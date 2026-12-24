@@ -1,8 +1,6 @@
 // Week 4 data tables: people, verbs (good or bad idea, How often …?), pictures.
 // Compass Unit 3, pages 44–61: Why do we get sick? Health problems · should / shouldn't · hygiene habits ·
 // adverbs of frequency · clean water · germs · talking to a doctor · values.
-import { IMAGES as W2 } from './week2-data.mjs';
-import { IMAGES as W3 } from './week3-data.mjs';
 import { SUBJECTS } from './week3-data.mjs';
 
 export { SUBJECTS };
@@ -41,12 +39,12 @@ export const VERBS = [
 
 const P = (name, alt, w = 1400, h = 1050) => ({ src: `assets/images/week-04/${name}`, w, h, alt });
 export const IMAGES = {
-  cover: P('week-04-cover', 'A school nurse\'s room: Ana is sneezing, Sam is washing his hands, Leo has a thermometer and Mia has a get-well card.', 1400, 788),
+  cover: P('week-04-cover', 'The school nurse is with the children: Ana is sneezing, Sam is washing his hands, Leo has a bandage and Mia has a get-well card.', 1400, 788),
   'h-sore-throat': P('h-sore-throat', 'Mia is holding her throat. She has a sore throat.'),
   'h-cough': P('h-cough', 'Sam is coughing into his elbow.'),
   'h-stomachache': P('h-stomachache', 'Leo is holding his tummy. He has a stomachache.'),
   'h-fever': P('h-fever', 'Ana is in bed with a thermometer in her mouth. She has a fever.'),
-  'h-leg': P('h-leg', 'Sam is sitting on the path and holding his leg. His leg hurts.'),
+  'h-leg': P('h-leg', 'Sam is sitting next to his bike and holding his leg. His leg hurts.'),
   'h-sneeze': P('h-sneeze', 'Ana is sneezing into a tissue.'),
   'h-toothache': P('h-toothache', 'Leo is holding his cheek. He has a toothache.'),
   'h-earache': P('h-earache', 'Mia is holding her ear. She has an earache.'),
@@ -75,7 +73,7 @@ export const IMAGES = {
   's-share': P('s-share', 'Leo is sharing his crayons with Ana.'),
   's-card': P('s-card', 'Leo and Ana are making a get-well card with a big heart.'),
   's-better': P('s-better', 'Mia is jumping out of bed. She feels better.'),
-  'c-well': P('c-well', 'An old well with a bucket in a sunny village.'),
+  'c-well': P('c-well', 'A well with a bucket.'),
   'c-village': P('c-village', 'A small village with round houses and trees.'),
   'c-carry': P('c-carry', 'A girl is carrying a big, heavy bottle of water.'),
   'c-river': P('c-river', 'Two children are filling bottles at the river.'),
@@ -89,19 +87,46 @@ export const IMAGES = {
   'v-honest': P('v-honest', 'Sam is telling his mom that he feels sick.'),
   'v-grateful': P('v-grateful', 'Mia is helping Leo up after he falls off his bike.'),
   'v-responsible': P('v-responsible', 'Ana is washing the dishes after lunch.'),
-  'v-kind': P('v-kind', 'Mia is giving Sam a get-well card.')
+  'v-kind': P('v-kind', 'Mia is giving Sam a get-well card.'),
+  'v-sleep': P('v-sleep', 'Pepper the cat is sleeping on a blue cushion.'),
+  'h-runny-nose': P('h-runny-nose', 'Sam has a red, runny nose.'),
+  'h-sick': P('h-sick', 'Sam is sitting on his bed in pyjamas. He feels sick.'),
+  's-home': P('s-home', 'Mia is at home in her pyjamas. The other children are going to school.'),
+  's-temperature': P('s-temperature', 'Mia is in bed. Her dad is taking her temperature.'),
+  's-rest': P('s-rest', 'Mia is resting in bed. There is a glass of water next to her.'),
+  's-drink': P('s-drink', 'Leo is sick. He is giving his drink to Ana.'),
+  'y-bite': P('y-bite', 'Leo is biting his nails.'),
+  'f-always': P('f-always', 'Mia is brushing her teeth. All seven days on the chart have a tick.'),
+  'f-usually': P('f-usually', 'Sam is ready for a shower. Five of seven days on the chart have a tick.'),
+  'f-sometimes': P('f-sometimes', 'Ana is using hand gel. Two of seven days on the chart have a tick.'),
+  'f-never': P('f-never', 'Sam and Leo show their clean hands before they eat. There are no ticks on the chart.'),
+  'f-every-day': P('f-every-day', 'Ana is washing her hands. There are seven suns above her, one for every day.'),
+  'f-once': P('f-once', 'Leo is cutting his nails. One of seven days on the chart has a tick.'),
+  'f-how-often': P('f-how-often', 'Ana is asking Leo a question. She has an empty week chart.'),
+  'g-candy': P('g-candy', 'Leo has a big pile of candy.'),
+  'g-touch': P('g-touch', 'Ana wants to touch used tissues. Mia says stop.'),
+  'g-spread': P('g-spread', 'Ana is sneezing without a tissue. Germs are flying to Leo.'),
+  'g-healthy': P('g-healthy', 'Leo is running and Ana is jumping. They are healthy.'),
+  'd-wrong': P('d-wrong', 'Leo is holding his chest. The doctor is asking what is wrong.'),
+  'd-patient': P('d-patient', 'Leo is a patient. He is sitting on the doctor\'s bed.'),
+  'd-feeling': P('d-feeling', 'Mia is in bed. The school nurse is asking how she feels.'),
+  'd-too-bad': P('d-too-bad', 'Leo has a hurt arm. Mia is being kind.'),
+  'd-terrible': P('d-terrible', 'Ana has a broken leg. Sam is very surprised and sorry.'),
+  'd-get-well': P('d-get-well', 'Leo is in bed. Ana is giving him flowers.'),
+  'c-bottle': P('c-bottle', 'A big bottle of water.'),
+  'c-heavy': P('c-heavy', 'A boy is trying to lift a big bottle of water. It is heavy.'),
+  'c-solar': P('c-solar', 'A solar panel in the sun.'),
+  'c-clean': P('c-clean', 'A girl is drinking a glass of clean water.')
 };
-// Pictures from earlier weeks (built by the same site).
-for (const k of ['v-sleep']) IMAGES[k] = W2[k] || W3[k];
 
 // Who is doing what in which picture.
 export const SCENES = [
   ['ana', 'rest', 'a-rest'], ['sam', 'drink-water', 'a-water'], ['leo', 'see-doctor', 'a-doctor'], ['leo', 'see-dentist', 'a-dentist'],
   ['mia', 'see-nurse', 'a-nurse'], ['ana', 'take-medicine', 'a-medicine'], ['mia', 'use-tissue', 'a-tissue'], ['ana', 'cover-mouth', 'a-cover'],
-  ['sam', 'temperature', 'a-temperature'], ['leo', 'bandage', 'a-bandage'], ['mia', 'stay-home', 'h-cold'],
+  ['sam', 'temperature', 'a-temperature'], ['leo', 'bandage', 'a-bandage'], ['mia', 'stay-home', 's-home'],
   ['ana', 'wash-hands', 'y-hands'], ['mia', 'brush-teeth', 'y-teeth'], ['sam', 'comb-hair', 'y-hair'], ['leo', 'wash-face', 'y-face'],
   ['ana', 'hand-gel', 'y-gel'], ['leo', 'cut-nails', 'y-nails'], ['sam', 'shower', 'y-shower'], ['mia', 'wipe-mouth', 'y-wipe'],
-  ['ana', 'throw-tissues', 'g-bin'], ['leo', 'share-drink', 's-share'], ['ana', 'school-fever', 'h-fever'], ['sam', 'play-football', 'h-leg'],
-  ['leo', 'eat-candy', 'h-toothache'], ['ana', 'sneeze-on', 'h-sneeze'], ['sam', 'dirty-hands', 'g-dirty'], ['ana', 'touch-tissues', 'g-everywhere'],
-  ['leo', 'bite-nails', 'y-nails']
+  ['ana', 'throw-tissues', 'g-bin'], ['leo', 'share-drink', 's-drink'], ['ana', 'school-fever', 'h-fever'], ['sam', 'play-football', 'h-leg'],
+  ['leo', 'eat-candy', 'g-candy'], ['ana', 'sneeze-on', 'g-spread'], ['sam', 'dirty-hands', 'g-dirty'], ['ana', 'touch-tissues', 'g-touch'],
+  ['leo', 'bite-nails', 'y-bite']
 ].map(([who, verb, image]) => ({ who, verb, image }));

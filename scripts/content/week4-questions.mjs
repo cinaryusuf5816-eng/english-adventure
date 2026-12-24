@@ -56,7 +56,7 @@ SCENES.forEach(({ who, verb: vid, image }) => {
 [
   ['a-doctor', ['He should go to the doctor.', 'He should goes to the doctor.', 'He shoulds go to the doctor.'], 'should + go. No -es.', 'He should go to the doctor.', 'affirmative'],
   ['a-medicine', ['She should take some medicine.', 'She should takes some medicine.', 'She should to take some medicine.'], 'should + take.', 'She should take some medicine.', 'affirmative'],
-  ['s-share', ["You shouldn't share a drink.", "You don't should share a drink.", "You shouldn't shares a drink."], "shouldn't + share.", "You shouldn't share a drink.", 'negative'],
+  ['s-drink', ["You shouldn't share a drink.", "You don't should share a drink.", "You shouldn't shares a drink."], "shouldn't + share.", "You shouldn't share a drink.", 'negative'],
   ['a-dentist', ['Should I go to the dentist?', 'Do I should go to the dentist?', 'I should go to the dentist?'], 'Should comes first.', 'Should I go to the dentist?', 'question'],
   ['h-fever', ['Should Ana go to school?', 'Should Ana goes to school?', 'Does Ana should go to school?'], 'Should + Ana + go.', 'Should Ana go to school?', 'question'],
   ['y-teeth', ['Mia always brushes her teeth.', 'Mia brushes always her teeth.', 'Always Mia brush her teeth.'], 'always goes before the verb.', 'Mia always brushes her teeth.', 'affirmative'],
@@ -65,16 +65,16 @@ SCENES.forEach(({ who, verb: vid, image }) => {
 ].forEach(([image, [r, ...wr], hint, explain, target]) => add('mc', { type: 'mcq', target, level: 2, prompt: 'Which sentence is right?', image, ...place(r, wr), hint, explain }));
 // Mixed (10)
 [
-  ['y-teeth', 'Every time = ___', ['always', 'sometimes', 'never'], 'always = 100%.', 'Every time = always.'],
-  ['g-dirty', 'Not one time = ___', ['never', 'usually', 'always'], 'never = 0%.', 'Not one time = never.'],
-  ['y-shower', 'Most times = ___', ['usually', 'never', 'sometimes'], 'usually = 80%.', 'Most times = usually.'],
-  ['y-gel', 'Some times, not always = ___', ['sometimes', 'always', 'never'], 'sometimes = 50%.', 'Some times = sometimes.'],
+  ['f-always', 'Every time = ___', ['always', 'sometimes', 'never'], 'always = 100%.', 'Every time = always.'],
+  ['f-never', 'Not one time = ___', ['never', 'usually', 'always'], 'never = 0%.', 'Not one time = never.'],
+  ['f-usually', 'Most times = ___', ['usually', 'never', 'sometimes'], 'usually = 80%.', 'Most times = usually.'],
+  ['f-sometimes', 'Some times, not always = ___', ['sometimes', 'always', 'never'], 'sometimes = 50%.', 'Some times = sometimes.'],
   ['d-talk', 'The doctor asks: “What’s the ___?”', ['matter', 'name', 'weather'], 'What is the problem?', 'What’s the matter?'],
   ['d-sorry', 'Leo is hurt. Ana says: “I’m ___.”', ['sorry', 'happy', 'hungry'], 'Show you care.', 'I’m sorry.'],
   ['h-headache', 'head + ache = ___', ['headache', 'earache', 'toothache'], 'Put the two words together.', 'head + ache = headache.'],
-  ['y-nails', 'Leo cuts his nails ___ a week.', ['once', 'always', 'never'], 'One time.', 'Leo cuts his nails once a week.'],
+  ['f-once', 'Leo cuts his nails ___ a week.', ['once', 'always', 'never'], 'One time.', 'Leo cuts his nails once a week.'],
   ['g-germs', 'Germs are very ___.', ['small', 'big', 'heavy'], 'We can’t see them.', 'Germs are very small.'],
-  ['c-carry', 'The water bottle is ___.', ['heavy', 'tiny', 'dirty'], 'It is full of water.', 'The water bottle is heavy.']
+  ['c-heavy', 'The water bottle is ___.', ['heavy', 'tiny', 'dirty'], 'It is full of water.', 'The water bottle is heavy.']
 ].forEach(([image, prompt, [r, ...wr], hint, explain]) => add('mc', { type: 'mcq', target: 'mixed', level: 1, prompt, image, ...place(r, wr), hint, explain }));
 
 // =================== B. Make a sentence (jumbled) 36 ===================
@@ -87,7 +87,7 @@ JB_SHOULD.forEach((vid) => {
   const s = subj(whoOf(vid) === 'they' ? 'we' : whoOf(vid)); const t = noEnd(S.buildSentence(s, verb(vid), 'negative').text);
   add('jb', { type: 'jumbled', target: 'negative', level: 1, image: imageOf(vid), tokens: t.split(' '), end: '.', answers: [t], hint: `Start with ${s.text}. Use shouldn't.`, explain: `${t}.` });
 });
-[['I', 'see-doctor'], ['I', 'school-fever'], ['leo', 'see-dentist'], ['ana', 'take-medicine'], ['we', 'share-drink'], ['mia', 'rest'], ['sam', 'bandage']].forEach(([who, vid]) => {
+[['I', 'see-doctor'], ['I', 'school-fever'], ['leo', 'see-dentist'], ['ana', 'take-medicine'], ['we', 'share-drink'], ['ana', 'rest'], ['leo', 'bandage']].forEach(([who, vid]) => {
   const q = S.buildSentence(subj(who), verb(vid), 'question'); const t = noEnd(q.text);
   add('jb', { type: 'jumbled', target: 'question', level: 2, image: imageOf(vid), tokens: t.split(' '), end: '?', answers: [t], hint: 'Start with Should.', explain: `${q.text} ${q.answers.yes}` });
 });
@@ -102,19 +102,19 @@ JB_SHOULD.forEach((vid) => {
 
 // =================== C. Fill in 32 ===================
 [
-  ['a-rest', 'Mia has a cold. She ___ rest.', 'should'], ['h-fever', "Ana has a fever. She ___ go to school.", "shouldn't"],
-  ['a-dentist', 'Leo has a toothache. He ___ go to the dentist.', 'should'], ['h-toothache', "Leo has a toothache. He ___ eat candy.", "shouldn't"],
-  ['a-cover', 'You ___ cover your mouth when you cough.', 'should'], ['s-share', "You ___ share a drink when you are sick.", "shouldn't"],
-  ['a-tissue', 'You ___ use a tissue when you sneeze.', 'should'], ['h-sneeze', "You ___ sneeze on your friends.", "shouldn't"],
+  ['s-rest', 'Mia has a cold. She ___ rest.', 'should'], ['h-fever', "Ana has a fever. She ___ go to school.", "shouldn't"],
+  ['a-dentist', 'Leo has a toothache. He ___ go to the dentist.', 'should'], ['g-candy', "Leo has a toothache. He ___ eat candy.", "shouldn't"],
+  ['a-cover', 'You ___ cover your mouth when you cough.', 'should'], ['s-drink', "You ___ share a drink when you are sick.", "shouldn't"],
+  ['a-tissue', 'You ___ use a tissue when you sneeze.', 'should'], ['g-spread', "You ___ sneeze on your friends.", "shouldn't"],
   ['g-dirty', "We ___ eat with dirty hands.", "shouldn't"], ['a-water', 'You ___ drink lots of water.', 'should']
 ].forEach(([image, text, ans]) => add('fb', { type: 'fill', target: ans === 'should' ? 'affirmative' : 'negative', level: 1, image, text, answers: [ans], pool: ['should', "shouldn't"], hint: ans === 'should' ? 'A good idea.' : 'A bad idea.', explain: text.replace('___', ans) }));
 [
-  ['y-teeth', 'Mia brushes her teeth every morning and every night. She ___ brushes her teeth.', 'always'],
-  ['g-dirty', 'We ___ eat with dirty hands. Not one time!', 'never'],
-  ['y-shower', 'Sam takes a shower most evenings. He ___ takes a shower in the evening.', 'usually'],
-  ['y-gel', 'Ana uses hand gel two or three days a week. She ___ uses hand gel.', 'sometimes'],
-  ['y-hands', 'Ana washes her hands before every meal. She ___ washes her hands before meals.', 'always'],
-  ['y-nails', 'Leo doesn’t bite his nails. Not one time! He ___ bites his nails.', 'never'],
+  ['f-always', 'Mia brushes her teeth every morning and every night. She ___ brushes her teeth.', 'always'],
+  ['f-never', 'We ___ eat with dirty hands. Not one time!', 'never'],
+  ['f-usually', 'Sam takes a shower most evenings. He ___ takes a shower in the evening.', 'usually'],
+  ['f-sometimes', 'Ana uses hand gel two or three days a week. She ___ uses hand gel.', 'sometimes'],
+  ['f-every-day', 'Ana washes her hands before every meal. She ___ washes her hands before meals.', 'always'],
+  ['y-bite', 'Leo doesn’t bite his nails. Not one time! He ___ bites his nails.', 'never'],
   ['y-face', 'Leo washes his face most mornings. He ___ washes his face in the morning.', 'usually'],
   ['a-water', 'Sam drinks juice some days and water other days. He ___ drinks juice.', 'sometimes']
 ].forEach(([image, text, ans]) => add('fb', { type: 'fill', target: 'affirmative', level: 2, image, text, answers: [ans], pool: ['always', 'usually', 'sometimes', 'never'], hint: 'always 100% · usually 80% · sometimes 50% · never 0%', explain: text.replace('___', ans) }));
@@ -128,7 +128,7 @@ JB_SHOULD.forEach((vid) => {
   ['h-cold', 'Mia has ___ cold.', 'a'], ['h-toothache', 'Leo has ___ toothache.', 'a']
 ].forEach(([image, text, ans]) => add('fb', { type: 'fill', target: 'vocabulary', level: 1, image, text, answers: [ans], pool: ['a', 'an'], hint: 'a e i o u → an.', explain: text.replace('___', ans) }));
 [
-  ['a-nurse', 'How are you feeling___', '?'], ['v-kind', 'Get well soon___', '!'], ['h-cold', 'I have a cold___', '.'], ['a-rest', 'Should I rest___', '?']
+  ['d-feeling', 'How are you feeling___', '?'], ['v-kind', 'Get well soon___', '!'], ['h-cold', 'I have a cold___', '.'], ['a-rest', 'Should I rest___', '?']
 ].forEach(([image, text, ans]) => add('fb', { type: 'fill', target: 'mixed', level: 1, image, text, answers: [ans], pool: ['.', '?', '!'], hint: '. a sentence · ? a question · ! a strong feeling', explain: text.replace('___', ans) }));
 
 // =================== D. Change it 18 ===================
@@ -145,7 +145,7 @@ CH_SHOULDNT.forEach(([who, vid]) => {
   const a = S.buildSentence(s, v, 'negative').text;
   add('cs', { type: 'change', target: 'negative', task: 'negative', cue: "A bad idea! Give advice with shouldn't.", level: 1, image: imageOf(vid), from, answers: [a, a.replace("shouldn't", 'should not')], hint: `shouldn't + ${v.base}.`, explain: a });
 });
-[['mia', 'rest'], ['leo', 'see-doctor'], ['ana', 'take-medicine'], ['sam', 'play-football']].forEach(([who, vid]) => {
+[['ana', 'rest'], ['leo', 'see-doctor'], ['ana', 'take-medicine'], ['sam', 'play-football']].forEach(([who, vid]) => {
   const s = subj(who); const v = verb(vid);
   const q = S.buildSentence(s, v, 'question');
   add('cs', { type: 'change', target: 'question', task: 'question', cue: 'Ask for advice. Start with Should.', level: 2, image: imageOf(vid), from: S.buildSentence(s, v, v.bad ? 'negative' : 'positive').text, answers: [q.text], hint: 'Should + who + verb?', explain: `${q.text} ${q.answers.yes}` });
@@ -158,22 +158,22 @@ CH_SHOULDNT.forEach(([who, vid]) => {
 
 // =================== E. Fix the mistake 18 ===================
 const fx = (target, image, words, wrong, right, other, hint, explain) => add('fx', { type: 'fix', target, level: 1, image, words, wrong, ...(() => { const p = place(right, [other]); return { fixes: p.options, fix: p.answer }; })(), hint, explain });
-fx('affirmative', 'a-rest', ['Mia', 'should', 'rests', 'in', 'bed.'], 2, 'rest', 'resting', 'should + rest (no -s).', 'Mia should rest in bed.');
+fx('affirmative', 's-rest', ['Mia', 'should', 'rests', 'in', 'bed.'], 2, 'rest', 'resting', 'should + rest (no -s).', 'Mia should rest in bed.');
 fx('affirmative', 'a-doctor', ['Leo', 'should', 'goes', 'to', 'the', 'doctor.'], 2, 'go', 'going', 'should + go.', 'Leo should go to the doctor.');
 fx('affirmative', 'a-medicine', ['Ana', 'should', 'takes', 'some', 'medicine.'], 2, 'take', 'took', 'should + take.', 'Ana should take some medicine.');
 fx('affirmative', 'a-tissue', ['You', 'shouldn’t', 'use', 'a', 'tissue.'], 1, 'should', 'does', 'Using a tissue is a good idea.', 'You should use a tissue.');
-fx('negative', 's-share', ['You', 'should', 'share', 'a', 'drink.'], 1, "shouldn't", 'do', 'You are sick. It is a bad idea.', "You shouldn't share a drink.");
+fx('negative', 's-drink', ['You', 'should', 'share', 'a', 'drink.'], 1, "shouldn't", 'do', 'You are sick. It is a bad idea.', "You shouldn't share a drink.");
 fx('negative', 'h-fever', ['Ana', 'should', 'go', 'to', 'school', 'with', 'a', 'fever.'], 1, "shouldn't", 'does', 'A fever → stay at home.', "Ana shouldn't go to school with a fever.");
-fx('negative', 'h-toothache', ['Leo', "shouldn't", 'eats', 'candy.'], 2, 'eat', 'eating', "shouldn't + eat.", "Leo shouldn't eat candy.");
-fx('negative', 'h-sneeze', ['We', "don't", 'sneeze', 'on', 'people.'], 1, "shouldn't", 'should', 'Give advice: a bad idea.', "We shouldn't sneeze on people.");
+fx('negative', 'g-candy', ['Leo', "shouldn't", 'eats', 'candy.'], 2, 'eat', 'eating', "shouldn't + eat.", "Leo shouldn't eat candy.");
+fx('negative', 'g-spread', ['We', "don't", 'sneeze', 'on', 'people.'], 1, "shouldn't", 'should', 'Give advice: a bad idea.', "We shouldn't sneeze on people.");
 fx('question', 'a-dentist', ['Should', 'Leo', 'goes', 'to', 'the', 'dentist?'], 2, 'go', 'went', 'Should + Leo + go.', 'Should Leo go to the dentist?');
 fx('question', 'a-doctor', ['Do', 'I', 'go', 'to', 'the', 'doctor?'], 0, 'Should', 'Does', 'Ask for advice.', 'Should I go to the doctor?');
 fx('question', 'y-shower', ['How', 'often', 'do', 'Sam', 'take', 'a', 'shower?'], 2, 'does', 'is', 'Sam = he → does.', 'How often does Sam take a shower?');
 fx('question', 'y-teeth', ['How', 'often', 'does', 'you', 'brush', 'your', 'teeth?'], 2, 'do', 'are', 'you → do.', 'How often do you brush your teeth?');
 fx('question', 'y-gel', ['How', 'often', 'does', 'Ana', 'uses', 'hand', 'gel?'], 4, 'use', 'using', 'does + use (no -s).', 'How often does Ana use hand gel?');
 fx('affirmative', 'y-hands', ['Ana', 'always', 'wash', 'her', 'hands.'], 2, 'washes', 'washing', 'Ana = she → washes.', 'Ana always washes her hands.');
-fx('affirmative', 'y-teeth', ['Mia', 'never', 'brushes', 'her', 'teeth', 'before', 'bed.'], 1, 'always', 'sometimes', 'She does it every night!', 'Mia always brushes her teeth before bed.');
-fx('negative', 'g-dirty', ['We', 'always', 'eat', 'with', 'dirty', 'hands.'], 1, 'never', 'usually', 'Not one time!', 'We never eat with dirty hands.');
+fx('affirmative', 'f-always', ['Mia', 'never', 'brushes', 'her', 'teeth', 'before', 'bed.'], 1, 'always', 'sometimes', 'She does it every night!', 'Mia always brushes her teeth before bed.');
+fx('negative', 'f-never', ['We', 'always', 'eat', 'with', 'dirty', 'hands.'], 1, 'never', 'usually', 'Not one time!', 'We never eat with dirty hands.');
 fx('affirmative', 'h-earache', ['Mia', 'has', 'a', 'earache.'], 2, 'an', 'the', 'earache starts with e → an.', 'Mia has an earache.');
 fx('affirmative', 'h-headache', ['Sam', 'have', 'a', 'headache.'], 1, 'has', 'is', 'Sam = he → has.', 'Sam has a headache.');
 
@@ -217,10 +217,10 @@ dl('question', 'a-dentist', [{ who: 'Leo', text: '___ I go to the dentist?' }, {
 dl('negative', 'h-fever', [{ who: 'Ana', text: 'Should I go to school today?' }, { who: 'Dad', text: "___ You have a fever." }], ["No, you shouldn't.", "No, you don't.", 'Yes, you should.'], 'A fever → stay at home.', "No, you shouldn't. You have a fever.");
 dl('affirmative', 'd-sorry', [{ who: 'Leo', text: 'I fell. My arm hurts.' }, { who: 'Ana', text: "Oh no! ___" }], ["I'm sorry.", "That's great!", 'Thank you.'], 'Show you care.', "Oh no! I'm sorry.");
 dl('affirmative', 'h-leg', [{ who: 'Sam', text: 'My leg hurts.' }, { who: 'Mia', text: "That's too ___. You should go to the nurse." }], ['bad', 'good', 'big'], "That's too bad.", "That's too bad. You should go to the nurse.");
-dl('question', 'a-nurse', [{ who: 'Nurse', text: 'How are you ___, Mia?' }, { who: 'Mia', text: 'Not very well. I have a headache.' }], ['feeling', 'doing', 'going'], 'How are you feeling?', 'How are you feeling, Mia?');
+dl('question', 'd-feeling', [{ who: 'Nurse', text: 'How are you ___, Mia?' }, { who: 'Mia', text: 'Not very well. I have a headache.' }], ['feeling', 'doing', 'going'], 'How are you feeling?', 'How are you feeling, Mia?');
 dl('question', 'y-teeth', [{ who: 'Leo', text: 'How often do you brush your teeth?' }, { who: 'Mia', text: '___' }], ['I always brush them twice a day.', 'Yes, I do.', 'In the bathroom.'], 'How often → always, usually …', 'I always brush them twice a day.');
 dl('question', 'y-shower', [{ who: 'Ana', text: 'How often ___ Sam take a shower?' }, { who: 'Leo', text: 'He usually takes a shower in the evening.' }], ['does', 'do', 'is'], 'Sam = he → does.', 'How often does Sam take a shower?');
-dl('negative', 's-share', [{ who: 'Leo', text: 'Can I have some of your juice?' }, { who: 'Mia', text: "Sorry, I have a cold. We ___ share drinks." }], ["shouldn't", 'should', "don't should"], 'Germs go from cup to cup.', "Sorry, I have a cold. We shouldn't share drinks.");
+dl('negative', 's-drink', [{ who: 'Ana', text: 'Can I have some of your juice?' }, { who: 'Leo', text: "Sorry, I have a cold. We ___ share drinks." }], ["shouldn't", 'should', "don't should"], 'Germs go from cup to cup.', "Sorry, I have a cold. We shouldn't share drinks.");
 dl('affirmative', 'v-grateful', [{ who: 'Mia', text: 'Here, let me help you up.' }, { who: 'Leo', text: '___' }], ['Thank you, Mia!', 'Go away!', "That's too bad."], 'Be grateful.', 'Thank you, Mia!');
 dl('affirmative', 'v-kind', [{ who: 'Mia', text: 'This card is for you, Sam. Get well ___!' }, { who: 'Sam', text: 'Thanks, Mia!' }], ['soon', 'late', 'bad'], 'Get well soon!', 'Get well soon!');
 
@@ -292,18 +292,18 @@ HABITS.forEach(([image, right], i) => {
   ['y-wipe', 'I ___ my mouth with a napkin.', ['wipe', 'comb', 'cut']], ['y-gel', 'I use hand ___.', ['gel', 'shower', 'face']]
 ].forEach(([image, prompt, [r, ...wr]]) => add('hy', { bank: 'hygiene', type: 'mcq', target: 'vocabulary', level: 1, image, prompt, ...place(r, wr), hint: 'Look at the picture.', explain: prompt.replace('___', r) }));
 [
-  ['y-teeth', 'Mia brushes her teeth every morning and every night. How often?', ['always', 'never', 'sometimes']],
-  ['g-dirty', 'We don’t eat with dirty hands. Not one time. How often?', ['never', 'always', 'usually']],
-  ['y-shower', 'Sam takes a shower five evenings a week. How often?', ['usually', 'never', 'always']],
-  ['y-gel', 'Ana uses hand gel two days a week. How often?', ['sometimes', 'always', 'never']],
-  ['y-nails', 'Leo cuts his nails one time every week. How often?', ['once a week', 'twice a day', 'never']],
+  ['f-always', 'Mia brushes her teeth every morning and every night. How often?', ['always', 'never', 'sometimes']],
+  ['f-never', 'We don’t eat with dirty hands. Not one time. How often?', ['never', 'always', 'usually']],
+  ['f-usually', 'Sam takes a shower five evenings a week. How often?', ['usually', 'never', 'always']],
+  ['f-sometimes', 'Ana uses hand gel two days a week. How often?', ['sometimes', 'always', 'never']],
+  ['f-once', 'Leo cuts his nails one time every week. How often?', ['once a week', 'twice a day', 'never']],
   ['y-teeth', 'Mia brushes her teeth in the morning and at night. How often?', ['twice a day', 'once a week', 'never']]
 ].forEach(([image, prompt, [r, ...wr]]) => add('hy', { bank: 'hygiene', type: 'mcq', target: 'vocabulary', level: 2, image, prompt, ...place(r, wr), hint: 'always 100% · usually 80% · sometimes 50% · never 0%', explain: r }));
 [
   ['y-hands', ['I always wash my hands.', 'I wash always my hands.', 'Always I wash my hands.'], 'always + verb.'],
   ['y-hair', ['He usually combs his hair.', 'He combs usually his hair.', 'He usually comb his hair.'], 'usually + combs.'],
   ['y-gel', ['She sometimes uses hand gel.', 'She uses sometimes hand gel.', 'She sometimes use hand gel.'], 'sometimes + uses.'],
-  ['y-nails', ['They never bite their nails.', 'They bite never their nails.', 'Never they bite their nails.'], 'never + verb.'],
+  ['y-bite', ['They never bite their nails.', 'They bite never their nails.', 'Never they bite their nails.'], 'never + verb.'],
   ['y-face', ['How often do you wash your face?', 'How often you wash your face?', 'How often does you wash your face?'], 'How often + do + you.'],
   ['y-shower', ['How often does he take a shower?', 'How often does he takes a shower?', 'How often he takes a shower?'], 'does + take.']
 ].forEach(([image, [r, ...wr], hint]) => add('hy', { bank: 'hygiene', type: 'mcq', target: r.endsWith('?') ? 'question' : 'affirmative', level: 2, image, prompt: 'Which sentence is right?', ...place(r, wr), hint, explain: r }));
@@ -316,16 +316,16 @@ ACTIONS.forEach(([image, right], i) => {
 });
 [
   ['d-talk', 'You want to know the problem. You ask:', ["What's the matter?", "What's your name?", 'Where do you live?']],
-  ['a-nurse', 'You want to know how a sick friend is. You ask:', ['How are you feeling?', 'How old are you?', 'What time is it?']],
-  ['a-doctor', 'Another way to say “What’s the matter?”:', ["What's wrong?", "What's right?", "What's this?"]],
+  ['d-feeling', 'You want to know how a sick friend is. You ask:', ['How are you feeling?', 'How old are you?', 'What time is it?']],
+  ['d-wrong', 'Another way to say “What’s the matter?”:', ["What's wrong?", "What's right?", "What's this?"]],
   ['d-sorry', 'Your friend is sad and hurt. You say:', ["I'm sorry.", 'Hooray!', "That's great!"]],
   ['h-leg', 'Sam’s leg hurts. You say:', ["That's too bad.", "That's fun.", 'Well done!']],
   ['h-toothache', 'Leo has a very big toothache. You say:', ["That's terrible!", "That's lovely!", 'Good job!']],
   ['v-kind', 'You give a card to a sick friend. You write:', ['Get well soon!', 'Happy birthday!', 'Good night!']],
   ['d-talk', 'The patient asks for advice:', ['What should I do?', 'What do you do?', 'Where should I go now?']],
-  ['a-doctor', 'Leo is with the doctor. Leo is the ___.', ['patient', 'nurse', 'dentist']],
+  ['d-patient', 'Leo is with the doctor. Leo is the ___.', ['patient', 'nurse', 'dentist']],
   ['a-nurse', 'At school, sick children go to the ___.', ['school nurse', 'dentist', 'river']],
-  ['h-cold', 'Mia has a cold. She shouldn’t go to school. She should stay ___.', ['at home', 'at the pool', 'in the park']],
+  ['s-home', 'Mia has a cold. She shouldn’t go to school. She should stay ___.', ['at home', 'at the pool', 'in the park']],
   ['a-temperature', 'Dad uses a thermometer to take Sam’s ___.', ['temperature', 'medicine', 'bandage']],
   ['a-bandage', 'The nurse puts a ___ on Leo’s knee.', ['bandage', 'tissue', 'remote']],
   ['a-medicine', 'Ana takes a spoon of ___.', ['medicine', 'hand gel', 'shampoo']]
@@ -335,15 +335,15 @@ ACTIONS.forEach(([image, right], i) => {
 [
   ['g-germs', 'Germs are very small. We ___ see them.', ['can’t', 'can'], 'They are too small.'],
   ['g-everywhere', 'Germs are ___.', ['everywhere', 'only at home'], 'On doors, desks, pencils …'],
-  ['h-sneeze', 'Germs ___ when we sneeze.', ['spread', 'sleep'], 'They go from person to person.'],
+  ['g-spread', 'Germs ___ when we sneeze.', ['spread', 'sleep'], 'They go from person to person.'],
   ['g-bin', 'Ana throws her used tissue ___.', ['away', 'on the desk'], 'Into the bin.'],
   ['g-dirty', 'Sam has dirty hands. He should ___ them.', ['wash', 'eat'], 'Wash your hands before you eat.'],
   ['c-village', 'A small town in the country is a ___.', ['village', 'river'], 'Look at the round houses.'],
   ['c-river', 'The children fill bottles at the ___.', ['river', 'school'], 'Water from the river.'],
   ['c-carry', 'She is ___ a heavy bottle.', ['carrying', 'eating'], 'carry = take in your arms.'],
   ['c-well', 'A ___ takes water from deep under the ground.', ['well', 'tap'], 'Look at the old well.'],
-  ['c-tap', 'A solar panel uses the ___ to make power.', ['sun', 'river'], 'solar = the sun.'],
-  ['c-tap', 'Clean water keeps us ___.', ['healthy', 'sick'], 'Clean water is good for us.'],
+  ['c-solar', 'A solar panel uses the ___ to make power.', ['sun', 'river'], 'solar = the sun.'],
+  ['c-clean', 'Clean water keeps us ___.', ['healthy', 'sick'], 'Clean water is good for us.'],
   ['v-honest', 'Sam tells his mom the truth. That is ___.', ['honesty', 'kindness'], 'The truth.'],
   ['v-kind', 'Mia makes a card for her sick friend. That is ___.', ['kindness', 'responsibility'], 'Being nice.'],
   ['v-grateful', 'Leo says “Thank you!” That is ___.', ['gratefulness', 'honesty'], 'Thank you.'],

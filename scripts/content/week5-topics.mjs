@@ -4,10 +4,12 @@ import { buildSentence } from '../../site/js/core/school.js';
 import { QUESTIONS as FIRST, CARDS as FIRST_CARDS, PASSAGES as FIRST_PASSAGES } from './week5-questions.mjs';
 import { LEARN as FIRST_LEARN, EXAMPLES as FIRST_EXAMPLES } from './week5-week.mjs';
 import { SCENES } from './week5-data.mjs';
-import { items, createSet, makeBanks, move, inside, isSingle, ingForm, curly, PEOPLE } from './topic-kit.mjs';
+import { items, createSet, makeBanks, move, inside, isSingle, ingForm, curly, PEOPLE, harder, withPronoun, pronounQuestion } from './topic-kit.mjs';
+import * as MORE_CONTENT from './week5-more.mjs';
 
 const say = (item, form) => inside(buildSentence(item.who, item.verb, form).text, item.who);
-const { list, choose, jumble, fill, change, fix, decide, dialogue, reading } = createSet('w5');
+const { list, choose, jumble, fill, change, fix, decide, dialogue, reading, more } = createSet('w5');
+const { SAY, NOTES, LESSON_SAY } = MORE_CONTENT;
 const rest = (item) => item.verb.rest.replace('{poss}', item.who.poss);
 const tail = (item) => `${rest(item) ? ` ${rest(item)}` : ''}.`;
 const wordAt = (text, word) => text.replace(/[.?]$/, '').split(' ').indexOf(word);
@@ -402,9 +404,10 @@ const sorted = FIRST.map((q) => {
   return move(q, n === 9 ? 'dont-dialogue' : n === 8 || n > 9 && [10, 16].includes(n) ? 'have-dialogue' : 'can-dialogue');
 });
 
-export const QUESTIONS = [...sorted, ...list];
+const STORY_PASSAGES = more(MORE_CONTENT);
+export const QUESTIONS = [...sorted, ...list].map((q) => harder(pronounQuestion(q)));
 export const ALL_CARDS = { ...FIRST_CARDS, ...curly(CARDS) };
-export const ALL_PASSAGES = { ...FIRST_PASSAGES, ...curly(PASSAGES) };
+export const ALL_PASSAGES = { ...FIRST_PASSAGES, ...curly(PASSAGES), ...STORY_PASSAGES };
 export const GROUPS = [
   { id: 'can', title: 'Can / Can’t', description: 'What you are able to do, and what is OK or not OK.' },
   { id: 'have', title: 'Have to / Has to', description: 'Rules and jobs: it is necessary. I have to … · He has to …' },
@@ -420,9 +423,12 @@ const common = (g, words) => [
   [g, `${g}-change`, 'Change it', 'Change the sentence.', g === 'can' ? 'Make it negative. Make a question.' : g === 'have' ? 'Change the person. Make a question.' : 'Make it negative. Change the person.', 'change'],
   [g, `${g}-fix`, 'Fix the mistake', 'Find the mistake. Fix it.', 'One word is wrong. Find it and fix it.', 'fix'],
   [g, `${g}-short`, 'Short answers', 'Choose the short answer.', g === 'can' ? 'Yes, I can. · No, he can’t.' : 'Yes, he does. · No, they don’t.'],
+  [g, `${g}-situation`, 'What is true?', 'Read. Think. Choose.', 'Short situations. Think first, then choose.', 'mcq'],
+  [g, `${g}-same`, 'Same meaning', 'Which sentence means the same?', g === 'can' ? 'Sam knows how to skate. = Sam can skate.' : g === 'have' ? 'It is necessary. = We have to do it.' : 'It isn’t necessary. = You don’t have to do it.', 'mcq'],
   [g, `${g}-decide`, 'True or false?', 'Read. True or false?', 'Read the card. Is the sentence true or false?', 'decide'],
   [g, `${g}-dialogue`, 'Dialogues', 'Complete the dialogue.', 'What do they say?', 'dialogue'],
-  [g, `${g}-reading`, 'Mini reading', 'Read. Answer.', 'Read a short text and answer four questions.', 'reading']
+  [g, `${g}-reading`, 'Mini reading', 'Read. Answer.', 'Read a short text and answer four questions.', 'reading'],
+  [g, `${g}-story`, 'Story time', 'Read the story. Answer.', 'Two long stories. Eight questions for each.', 'reading']
 ];
 export const BANKS = makeBanks([
   ...common('can', 'can or can’t?'),
@@ -431,13 +437,17 @@ export const BANKS = makeBanks([
   ...common('dont', 'don’t have to or doesn’t have to?'),
   ['mixed', 'mixed-compare', 'Can’t or don’t have to?', 'Choose the words.', 'Not allowed, or not necessary?'],
   ['mixed', 'mixed-kind', 'What kind of rule?', 'Choose.', 'Required, optional or not allowed?'],
+  ['mixed', 'mixed-sign', 'Signs and notes', 'Read the sign. What does it mean?', 'Can, can’t, have to or don’t have to? Read real signs.', 'mcq'],
   ['mixed', 'mixed-join', 'And, but, or', 'Fill in the gap.', 'Join two ideas.', 'fill'],
   ['mixed', 'mixed-decide', 'Look and decide', 'Look. Read. True or false?', 'Read a rule card. Is the sentence true or false?', 'decide'],
   ['mixed', 'mixed-reading', 'Mini reading', 'Read. Answer.', 'Six short texts about schools and trips.', 'reading'],
+  ['mixed', 'mixed-story', 'Story time', 'Read the story. Answer.', 'Two long stories. Eight questions for each.', 'reading'],
   ['words', 'school-actions', 'Actions at school', 'Look and choose.', 'lend, clean up, take a quiz, check out …'],
   ['words', 'school-places', 'Places and people', 'Look and choose.', 'library, auditorium, janitor, cafeteria worker …'],
   ['words', 'clothes', 'Clothes and uniforms', 'Look and choose.', 'jeans, socks, sneakers, shirt, uniform …'],
+  ['words', 'words-riddles', 'Riddles', 'Read the clue. What is it?', 'Which word is it? Read the clue.', 'mcq'],
   ['words', 'polite', 'Kind words', 'Complete the dialogue.', 'Offer help, say thank you and cheer up a friend.', 'dialogue'],
+  ['words', 'school-talk', 'Longer talks', 'Read the talk. Choose the missing line.', 'Four lines. One is missing.', 'dialogue'],
   ['words', 'school-life', 'School life and field trips', 'Choose.', 'Trip rules, different schools, encouragement and goals.']
 ], QUESTIONS);
 
@@ -458,7 +468,8 @@ export const EXAMPLES = curly([
   ...pictureExamples('have', [['leo', 'uniform'], ['they', 'wait-line'], ['ana', 'raise-hand'], ['ana', 'quiz'], ['sam', 'throw-away'], ['ana', 'clean-up'], ['we', 'sit-down'], ['mia', 'check-out'], ['they', 'field-trip'], ['ana', 'wash-hands'], ['we', 'hall'], ['you', 'share'], ['I', 'plan']]),
   ...textExamples('have', pair(HAVE, HAS), 24),
   ...pictureExamples('dont', [['sam', 'uniform'], ['mia', 'auditorium'], ['we', 'boat-school'], ['ana', 'principal-office'], ['they', 'cafeteria'], ['sam', 'stand-up'], ['leo', 'run'], ['they', 'swim'], ['ana', 'encourage'], ['I', 'read'], ['mia', 'lend'], ['you', 'help-books']]),
-  ...textExamples('dont', pair(DONT, DOESNT), 24)
+  ...textExamples('dont', pair(DONT, DOESNT), 24),
+  ...Object.entries(SAY).flatMap(([group, rows]) => rows.map((text, i) => ({ id: `${group}-s${i + 1}`, group, text })))
 ]);
 
 // ===================== lessons, topic by topic =====================
@@ -515,7 +526,12 @@ const compare = {
   ],
   teacherNote: 'Teach this only after both topics are safe. After each example ask “Can I do it if I want?” Yes → don’t have to. No → can’t.'
 };
+const notesOf = (id) => {
+  if (!NOTES[id]) throw new Error(`No notebook notes: ${id}`);
+  const { say: group, ...notes } = NOTES[id];
+  return { notes: curly({ ...notes, ...(group || LESSON_SAY[id] ? { more: group ? SAY[group] : LESSON_SAY[id] } : {}) }) };
+};
 const order = GROUPS.map((g) => g.id);
 export const LEARN = [...FIRST_LEARN.map((l) => (l.id === 'optional' ? optional : l)), compare]
-  .map((l) => ({ ...l, group: LESSON_GROUP[l.id] || 'words', examples: [...l.examples, ...curly(MORE[l.id] || [])].map(curly) }))
+  .map((l) => ({ ...l, group: LESSON_GROUP[l.id] || 'words', examples: [...l.examples, ...curly(MORE[l.id] || [])].map((ex) => (ex.text ? { ...ex, text: withPronoun(ex.text) } : ex)).map(curly), ...notesOf(l.id) }))
   .sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group) || (a.group === 'mixed' ? (b.id === 'cant-or-dont') - (a.id === 'cant-or-dont') : 0));

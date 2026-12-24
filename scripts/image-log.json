@@ -1645,6 +1645,1332 @@
       "check": "Visually reviewed for the target clue and consistency."
     },
     {
+      "key": "cover",
+      "site": "assets/images/week-04/week-04-cover",
+      "folder": "week-04",
+      "raw": "week-04-cover.jpg",
+      "topic": "Should and How Often — cover",
+      "alt": "The school nurse is with the children: Ana is sneezing, Sam is washing his hands, Leo has a bandage and Mia has a get-well card.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: The school nurse is with the children: Ana is sneezing, Sam is washing his hands, Leo has a bandage and Mia has a get-well card.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-sore-throat",
+      "site": "assets/images/week-04/h-sore-throat",
+      "folder": "week-04",
+      "raw": "h-sore-throat.jpg",
+      "topic": "Should and How Often — h sore throat",
+      "alt": "Mia is holding her throat. She has a sore throat.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is holding her throat. She has a sore throat.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-cough",
+      "site": "assets/images/week-04/h-cough",
+      "folder": "week-04",
+      "raw": "h-cough.jpg",
+      "topic": "Should and How Often — h cough",
+      "alt": "Sam is coughing into his elbow.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is coughing into his elbow.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-stomachache",
+      "site": "assets/images/week-04/h-stomachache",
+      "folder": "week-04",
+      "raw": "h-stomachache.jpg",
+      "topic": "Should and How Often — h stomachache",
+      "alt": "Leo is holding his tummy. He has a stomachache.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is holding his tummy. He has a stomachache.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-fever",
+      "site": "assets/images/week-04/h-fever",
+      "folder": "week-04",
+      "raw": "h-fever.jpg",
+      "topic": "Should and How Often — h fever",
+      "alt": "Ana is in bed with a thermometer in her mouth. She has a fever.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is in bed with a thermometer in her mouth. She has a fever.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-leg",
+      "site": "assets/images/week-04/h-leg",
+      "folder": "week-04",
+      "raw": "h-leg.jpg",
+      "topic": "Should and How Often — h leg",
+      "alt": "Sam is sitting next to his bike and holding his leg. His leg hurts.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is sitting next to his bike and holding his leg. His leg hurts.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-sneeze",
+      "site": "assets/images/week-04/h-sneeze",
+      "folder": "week-04",
+      "raw": "h-sneeze.jpg",
+      "topic": "Should and How Often — h sneeze",
+      "alt": "Ana is sneezing into a tissue.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is sneezing into a tissue.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-toothache",
+      "site": "assets/images/week-04/h-toothache",
+      "folder": "week-04",
+      "raw": "h-toothache.jpg",
+      "topic": "Should and How Often — h toothache",
+      "alt": "Leo is holding his cheek. He has a toothache.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is holding his cheek. He has a toothache.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-earache",
+      "site": "assets/images/week-04/h-earache",
+      "folder": "week-04",
+      "raw": "h-earache.jpg",
+      "topic": "Should and How Often — h earache",
+      "alt": "Mia is holding her ear. She has an earache.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is holding her ear. She has an earache.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-headache",
+      "site": "assets/images/week-04/h-headache",
+      "folder": "week-04",
+      "raw": "h-headache.jpg",
+      "topic": "Should and How Often — h headache",
+      "alt": "Sam is holding his head at his desk. He has a headache.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is holding his head at his desk. He has a headache.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-cold",
+      "site": "assets/images/week-04/h-cold",
+      "folder": "week-04",
+      "raw": "h-cold.jpg",
+      "topic": "Should and How Often — h cold",
+      "alt": "Mia is on the sofa with a blanket and tissues. She has a cold.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Canva AI in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is on the sofa with a blanket and tissues. She has a cold.",
+      "terms": "AI-generated in the teacher’s own Canva AI account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-doctor",
+      "site": "assets/images/week-04/a-doctor",
+      "folder": "week-04",
+      "raw": "a-doctor.jpg",
+      "topic": "Should and How Often — a doctor",
+      "alt": "A doctor is listening to Leo's chest.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A doctor is listening to Leo's chest.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-tissue",
+      "site": "assets/images/week-04/a-tissue",
+      "folder": "week-04",
+      "raw": "a-tissue.jpg",
+      "topic": "Should and How Often — a tissue",
+      "alt": "Mia is using a tissue.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is using a tissue.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-medicine",
+      "site": "assets/images/week-04/a-medicine",
+      "folder": "week-04",
+      "raw": "a-medicine.jpg",
+      "topic": "Should and How Often — a medicine",
+      "alt": "Ana is taking a spoon of medicine.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is taking a spoon of medicine.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-temperature",
+      "site": "assets/images/week-04/a-temperature",
+      "folder": "week-04",
+      "raw": "a-temperature.jpg",
+      "topic": "Should and How Often — a temperature",
+      "alt": "Sam's dad is taking Sam's temperature.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam's dad is taking Sam's temperature.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-bandage",
+      "site": "assets/images/week-04/a-bandage",
+      "folder": "week-04",
+      "raw": "a-bandage.jpg",
+      "topic": "Should and How Often — a bandage",
+      "alt": "The school nurse is putting a bandage on Leo's knee.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: The school nurse is putting a bandage on Leo's knee.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-cover",
+      "site": "assets/images/week-04/a-cover",
+      "folder": "week-04",
+      "raw": "a-cover.jpg",
+      "topic": "Should and How Often — a cover",
+      "alt": "Ana is covering her mouth with her elbow.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is covering her mouth with her elbow.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-water",
+      "site": "assets/images/week-04/a-water",
+      "folder": "week-04",
+      "raw": "a-water.jpg",
+      "topic": "Should and How Often — a water",
+      "alt": "Sam is drinking a big glass of water.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is drinking a big glass of water.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-dentist",
+      "site": "assets/images/week-04/a-dentist",
+      "folder": "week-04",
+      "raw": "a-dentist.jpg",
+      "topic": "Should and How Often — a dentist",
+      "alt": "Leo is at the dentist. He is opening his mouth.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is at the dentist. He is opening his mouth.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-nurse",
+      "site": "assets/images/week-04/a-nurse",
+      "folder": "week-04",
+      "raw": "a-nurse.jpg",
+      "topic": "Should and How Often — a nurse",
+      "alt": "Mia is talking to the school nurse.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is talking to the school nurse.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "a-rest",
+      "site": "assets/images/week-04/a-rest",
+      "folder": "week-04",
+      "raw": "a-rest.jpg",
+      "topic": "Should and How Often — a rest",
+      "alt": "Ana is resting in bed with a teddy bear and a book.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is resting in bed with a teddy bear and a book.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-teeth",
+      "site": "assets/images/week-04/y-teeth",
+      "folder": "week-04",
+      "raw": "y-teeth.jpg",
+      "topic": "Should and How Often — y teeth",
+      "alt": "Mia is brushing her teeth.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is brushing her teeth.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-hair",
+      "site": "assets/images/week-04/y-hair",
+      "folder": "week-04",
+      "raw": "y-hair.jpg",
+      "topic": "Should and How Often — y hair",
+      "alt": "Sam is combing his hair.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is combing his hair.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-face",
+      "site": "assets/images/week-04/y-face",
+      "folder": "week-04",
+      "raw": "y-face.jpg",
+      "topic": "Should and How Often — y face",
+      "alt": "Leo is washing his face.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is washing his face.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-gel",
+      "site": "assets/images/week-04/y-gel",
+      "folder": "week-04",
+      "raw": "y-gel.jpg",
+      "topic": "Should and How Often — y gel",
+      "alt": "Ana is using hand gel.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is using hand gel.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-nails",
+      "site": "assets/images/week-04/y-nails",
+      "folder": "week-04",
+      "raw": "y-nails.jpg",
+      "topic": "Should and How Often — y nails",
+      "alt": "Leo is cutting his nails.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is cutting his nails.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-shower",
+      "site": "assets/images/week-04/y-shower",
+      "folder": "week-04",
+      "raw": "y-shower.jpg",
+      "topic": "Should and How Often — y shower",
+      "alt": "Sam is taking a shower.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is taking a shower.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-wipe",
+      "site": "assets/images/week-04/y-wipe",
+      "folder": "week-04",
+      "raw": "y-wipe.jpg",
+      "topic": "Should and How Often — y wipe",
+      "alt": "Mia is wiping her mouth with a napkin.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is wiping her mouth with a napkin.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-hands",
+      "site": "assets/images/week-04/y-hands",
+      "folder": "week-04",
+      "raw": "y-hands.jpg",
+      "topic": "Should and How Often — y hands",
+      "alt": "Ana is washing her hands with soap.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is washing her hands with soap.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-hug",
+      "site": "assets/images/week-04/s-hug",
+      "folder": "week-04",
+      "raw": "s-hug.jpg",
+      "topic": "Should and How Often — s hug",
+      "alt": "Mia's grandma is giving Mia a big hug.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia's grandma is giving Mia a big hug.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-remote",
+      "site": "assets/images/week-04/s-remote",
+      "folder": "week-04",
+      "raw": "s-remote.jpg",
+      "topic": "Should and How Often — s remote",
+      "alt": "Sam is on the sofa with the TV remote.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is on the sofa with the TV remote.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-share",
+      "site": "assets/images/week-04/s-share",
+      "folder": "week-04",
+      "raw": "s-share.jpg",
+      "topic": "Should and How Often — s share",
+      "alt": "Leo is sharing his crayons with Ana.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is sharing his crayons with Ana.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-card",
+      "site": "assets/images/week-04/s-card",
+      "folder": "week-04",
+      "raw": "s-card.jpg",
+      "topic": "Should and How Often — s card",
+      "alt": "Leo and Ana are making a get-well card with a big heart.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo and Ana are making a get-well card with a big heart.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-better",
+      "site": "assets/images/week-04/s-better",
+      "folder": "week-04",
+      "raw": "s-better.jpg",
+      "topic": "Should and How Often — s better",
+      "alt": "Mia is jumping out of bed. She feels better.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is jumping out of bed. She feels better.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-well",
+      "site": "assets/images/week-04/c-well",
+      "folder": "week-04",
+      "raw": "c-well.jpg",
+      "topic": "Should and How Often — c well",
+      "alt": "A well with a bucket.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Canva AI in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A well with a bucket.",
+      "terms": "AI-generated in the teacher’s own Canva AI account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-village",
+      "site": "assets/images/week-04/c-village",
+      "folder": "week-04",
+      "raw": "c-village.jpg",
+      "topic": "Should and How Often — c village",
+      "alt": "A small village with round houses and trees.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A small village with round houses and trees.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-carry",
+      "site": "assets/images/week-04/c-carry",
+      "folder": "week-04",
+      "raw": "c-carry.jpg",
+      "topic": "Should and How Often — c carry",
+      "alt": "A girl is carrying a big, heavy bottle of water.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A girl is carrying a big, heavy bottle of water.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-river",
+      "site": "assets/images/week-04/c-river",
+      "folder": "week-04",
+      "raw": "c-river.jpg",
+      "topic": "Should and How Often — c river",
+      "alt": "Two children are filling bottles at the river.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Two children are filling bottles at the river.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-tap",
+      "site": "assets/images/week-04/c-tap",
+      "folder": "week-04",
+      "raw": "c-tap.jpg",
+      "topic": "Should and How Often — c tap",
+      "alt": "Two children are washing their hands at a new tap. There is a water tank and a solar panel.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Two children are washing their hands at a new tap. There is a water tank and a solar panel.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "g-germs",
+      "site": "assets/images/week-04/g-germs",
+      "folder": "week-04",
+      "raw": "g-germs.jpg",
+      "topic": "Should and How Often — g germs",
+      "alt": "A magnifying glass shows tiny germs on a hand.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A magnifying glass shows tiny germs on a hand.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "g-dirty",
+      "site": "assets/images/week-04/g-dirty",
+      "folder": "week-04",
+      "raw": "g-dirty.jpg",
+      "topic": "Should and How Often — g dirty",
+      "alt": "Sam is looking at his very dirty hands.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is looking at his very dirty hands.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "g-bin",
+      "site": "assets/images/week-04/g-bin",
+      "folder": "week-04",
+      "raw": "g-bin.jpg",
+      "topic": "Should and How Often — g bin",
+      "alt": "Ana is throwing a tissue into the bin.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is throwing a tissue into the bin.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "g-everywhere",
+      "site": "assets/images/week-04/g-everywhere",
+      "folder": "week-04",
+      "raw": "g-everywhere.jpg",
+      "topic": "Should and How Often — g everywhere",
+      "alt": "Tiny germs on a door handle, a desk and a pencil.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Tiny germs on a door handle, a desk and a pencil.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "d-talk",
+      "site": "assets/images/week-04/d-talk",
+      "folder": "week-04",
+      "raw": "d-talk.jpg",
+      "topic": "Should and How Often — d talk",
+      "alt": "Mia is telling the doctor how she feels.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is telling the doctor how she feels.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "d-sorry",
+      "site": "assets/images/week-04/d-sorry",
+      "folder": "week-04",
+      "raw": "d-sorry.jpg",
+      "topic": "Should and How Often — d sorry",
+      "alt": "Leo is sad. Ana is sitting with him and being kind.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is sad. Ana is sitting with him and being kind.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "v-honest",
+      "site": "assets/images/week-04/v-honest",
+      "folder": "week-04",
+      "raw": "v-honest.jpg",
+      "topic": "Should and How Often — v honest",
+      "alt": "Sam is telling his mom that he feels sick.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is telling his mom that he feels sick.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "v-grateful",
+      "site": "assets/images/week-04/v-grateful",
+      "folder": "week-04",
+      "raw": "v-grateful.jpg",
+      "topic": "Should and How Often — v grateful",
+      "alt": "Mia is helping Leo up after he falls off his bike.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is helping Leo up after he falls off his bike.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "v-responsible",
+      "site": "assets/images/week-04/v-responsible",
+      "folder": "week-04",
+      "raw": "v-responsible.jpg",
+      "topic": "Should and How Often — v responsible",
+      "alt": "Ana is washing the dishes after lunch.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is washing the dishes after lunch.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "v-kind",
+      "site": "assets/images/week-04/v-kind",
+      "folder": "week-04",
+      "raw": "v-kind.jpg",
+      "topic": "Should and How Often — v kind",
+      "alt": "Mia is giving Sam a get-well card.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is giving Sam a get-well card.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "v-sleep",
+      "site": "assets/images/week-04/v-sleep",
+      "folder": "week-04",
+      "raw": "v-sleep.jpg",
+      "topic": "Should and How Often — v sleep",
+      "alt": "Pepper the cat is sleeping on a blue cushion.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Pepper the cat is sleeping on a blue cushion.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-runny-nose",
+      "site": "assets/images/week-04/h-runny-nose",
+      "folder": "week-04",
+      "raw": "h-runny-nose.jpg",
+      "topic": "Should and How Often — h runny nose",
+      "alt": "Sam has a red, runny nose.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam has a red, runny nose.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "h-sick",
+      "site": "assets/images/week-04/h-sick",
+      "folder": "week-04",
+      "raw": "h-sick.jpg",
+      "topic": "Should and How Often — h sick",
+      "alt": "Sam is sitting on his bed in pyjamas. He feels sick.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is sitting on his bed in pyjamas. He feels sick.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-home",
+      "site": "assets/images/week-04/s-home",
+      "folder": "week-04",
+      "raw": "s-home.jpg",
+      "topic": "Should and How Often — s home",
+      "alt": "Mia is at home in her pyjamas. The other children are going to school.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is at home in her pyjamas. The other children are going to school.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-temperature",
+      "site": "assets/images/week-04/s-temperature",
+      "folder": "week-04",
+      "raw": "s-temperature.jpg",
+      "topic": "Should and How Often — s temperature",
+      "alt": "Mia is in bed. Her dad is taking her temperature.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is in bed. Her dad is taking her temperature.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-rest",
+      "site": "assets/images/week-04/s-rest",
+      "folder": "week-04",
+      "raw": "s-rest.jpg",
+      "topic": "Should and How Often — s rest",
+      "alt": "Mia is resting in bed. There is a glass of water next to her.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is resting in bed. There is a glass of water next to her.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "s-drink",
+      "site": "assets/images/week-04/s-drink",
+      "folder": "week-04",
+      "raw": "s-drink.jpg",
+      "topic": "Should and How Often — s drink",
+      "alt": "Leo is sick. He is giving his drink to Ana.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is sick. He is giving his drink to Ana.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "y-bite",
+      "site": "assets/images/week-04/y-bite",
+      "folder": "week-04",
+      "raw": "y-bite.jpg",
+      "topic": "Should and How Often — y bite",
+      "alt": "Leo is biting his nails.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is biting his nails.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "f-always",
+      "site": "assets/images/week-04/f-always",
+      "folder": "week-04",
+      "raw": "f-always.jpg",
+      "topic": "Should and How Often — f always",
+      "alt": "Mia is brushing her teeth. All seven days on the chart have a tick.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is brushing her teeth. All seven days on the chart have a tick.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "f-usually",
+      "site": "assets/images/week-04/f-usually",
+      "folder": "week-04",
+      "raw": "f-usually.jpg",
+      "topic": "Should and How Often — f usually",
+      "alt": "Sam is ready for a shower. Five of seven days on the chart have a tick.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam is ready for a shower. Five of seven days on the chart have a tick.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "f-sometimes",
+      "site": "assets/images/week-04/f-sometimes",
+      "folder": "week-04",
+      "raw": "f-sometimes.jpg",
+      "topic": "Should and How Often — f sometimes",
+      "alt": "Ana is using hand gel. Two of seven days on the chart have a tick.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is using hand gel. Two of seven days on the chart have a tick.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "f-never",
+      "site": "assets/images/week-04/f-never",
+      "folder": "week-04",
+      "raw": "f-never.jpg",
+      "topic": "Should and How Often — f never",
+      "alt": "Sam and Leo show their clean hands before they eat. There are no ticks on the chart.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Sam and Leo show their clean hands before they eat. There are no ticks on the chart.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "f-every-day",
+      "site": "assets/images/week-04/f-every-day",
+      "folder": "week-04",
+      "raw": "f-every-day.jpg",
+      "topic": "Should and How Often — f every day",
+      "alt": "Ana is washing her hands. There are seven suns above her, one for every day.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is washing her hands. There are seven suns above her, one for every day.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "f-once",
+      "site": "assets/images/week-04/f-once",
+      "folder": "week-04",
+      "raw": "f-once.jpg",
+      "topic": "Should and How Often — f once",
+      "alt": "Leo is cutting his nails. One of seven days on the chart has a tick.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Canva AI in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is cutting his nails. One of seven days on the chart has a tick.",
+      "terms": "AI-generated in the teacher’s own Canva AI account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "f-how-often",
+      "site": "assets/images/week-04/f-how-often",
+      "folder": "week-04",
+      "raw": "f-how-often.jpg",
+      "topic": "Should and How Often — f how often",
+      "alt": "Ana is asking Leo a question. She has an empty week chart.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is asking Leo a question. She has an empty week chart.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "g-candy",
+      "site": "assets/images/week-04/g-candy",
+      "folder": "week-04",
+      "raw": "g-candy.jpg",
+      "topic": "Should and How Often — g candy",
+      "alt": "Leo has a big pile of candy.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo has a big pile of candy.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "g-touch",
+      "site": "assets/images/week-04/g-touch",
+      "folder": "week-04",
+      "raw": "g-touch.jpg",
+      "topic": "Should and How Often — g touch",
+      "alt": "Ana wants to touch used tissues. Mia says stop.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana wants to touch used tissues. Mia says stop.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "g-spread",
+      "site": "assets/images/week-04/g-spread",
+      "folder": "week-04",
+      "raw": "g-spread.jpg",
+      "topic": "Should and How Often — g spread",
+      "alt": "Ana is sneezing without a tissue. Germs are flying to Leo.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana is sneezing without a tissue. Germs are flying to Leo.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "g-healthy",
+      "site": "assets/images/week-04/g-healthy",
+      "folder": "week-04",
+      "raw": "g-healthy.jpg",
+      "topic": "Should and How Often — g healthy",
+      "alt": "Leo is running and Ana is jumping. They are healthy.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is running and Ana is jumping. They are healthy.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "d-wrong",
+      "site": "assets/images/week-04/d-wrong",
+      "folder": "week-04",
+      "raw": "d-wrong.jpg",
+      "topic": "Should and How Often — d wrong",
+      "alt": "Leo is holding his chest. The doctor is asking what is wrong.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is holding his chest. The doctor is asking what is wrong.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "d-patient",
+      "site": "assets/images/week-04/d-patient",
+      "folder": "week-04",
+      "raw": "d-patient.jpg",
+      "topic": "Should and How Often — d patient",
+      "alt": "Leo is a patient. He is sitting on the doctor's bed.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is a patient. He is sitting on the doctor's bed.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "d-feeling",
+      "site": "assets/images/week-04/d-feeling",
+      "folder": "week-04",
+      "raw": "d-feeling.jpg",
+      "topic": "Should and How Often — d feeling",
+      "alt": "Mia is in bed. The school nurse is asking how she feels.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with ChatGPT in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Mia is in bed. The school nurse is asking how she feels.",
+      "terms": "AI-generated in the teacher’s own ChatGPT account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "d-too-bad",
+      "site": "assets/images/week-04/d-too-bad",
+      "folder": "week-04",
+      "raw": "d-too-bad.jpg",
+      "topic": "Should and How Often — d too bad",
+      "alt": "Leo has a hurt arm. Mia is being kind.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo has a hurt arm. Mia is being kind.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "d-terrible",
+      "site": "assets/images/week-04/d-terrible",
+      "folder": "week-04",
+      "raw": "d-terrible.jpg",
+      "topic": "Should and How Often — d terrible",
+      "alt": "Ana has a broken leg. Sam is very surprised and sorry.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Canva AI in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Ana has a broken leg. Sam is very surprised and sorry.",
+      "terms": "AI-generated in the teacher’s own Canva AI account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "d-get-well",
+      "site": "assets/images/week-04/d-get-well",
+      "folder": "week-04",
+      "raw": "d-get-well.jpg",
+      "topic": "Should and How Often — d get well",
+      "alt": "Leo is in bed. Ana is giving him flowers.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: Leo is in bed. Ana is giving him flowers.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-bottle",
+      "site": "assets/images/week-04/c-bottle",
+      "folder": "week-04",
+      "raw": "c-bottle.jpg",
+      "topic": "Should and How Often — c bottle",
+      "alt": "A big bottle of water.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A big bottle of water.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-heavy",
+      "site": "assets/images/week-04/c-heavy",
+      "folder": "week-04",
+      "raw": "c-heavy.jpg",
+      "topic": "Should and How Often — c heavy",
+      "alt": "A boy is trying to lift a big bottle of water. It is heavy.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A boy is trying to lift a big bottle of water. It is heavy.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-solar",
+      "site": "assets/images/week-04/c-solar",
+      "folder": "week-04",
+      "raw": "c-solar.jpg",
+      "topic": "Should and How Often — c solar",
+      "alt": "A solar panel in the sun.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A solar panel in the sun.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
+      "key": "c-clean",
+      "site": "assets/images/week-04/c-clean",
+      "folder": "week-04",
+      "raw": "c-clean.jpg",
+      "topic": "Should and How Often — c clean",
+      "alt": "A girl is drinking a glass of clean water.",
+      "usedOn": [
+        "Words",
+        "Practice and Challenge"
+      ],
+      "source": "Generated with Gemini in the teacher’s own account. Optimized to large and small WebP.",
+      "date": "2026-12-24",
+      "prompt": "Hand-painted opaque gouache on cream paper, 1960s picture-book style, flat simple shapes, dry brush texture, no text. Scene: A girl is drinking a glass of clean water.",
+      "terms": "AI-generated in the teacher’s own Gemini account; use is governed by the terms of that account.",
+      "check": "Visually reviewed for the target clue and consistency."
+    },
+    {
       "key": "clothes-uniform",
       "site": "assets/images/week-05/clothes-uniform",
       "folder": "week-05",

@@ -65,8 +65,8 @@ export const WORDS = [
   w('earache', 'an earache', 'h-earache', 'Mia has an earache.'),
   w('headache', 'a headache', 'h-headache', 'Sam has a headache. His head hurts.'),
   w('cold', 'a cold', 'h-cold', 'Mia has a cold. Her nose is red.'),
-  w('runny-nose', 'a runny nose', 'a-tissue', 'Mia has a runny nose. She needs a tissue.'),
-  w('feel-sick', 'feel sick', 'v-honest', 'Sam feels sick. He tells his mom.')
+  w('runny-nose', 'a runny nose', 'h-runny-nose', 'Sam has a runny nose. He needs a tissue.'),
+  w('feel-sick', 'feel sick', 'h-sick', 'Sam feels sick. He can’t go to school today.')
 ];
 
 export const EXTRA_WORD_SETS = [
@@ -101,13 +101,13 @@ export const EXTRA_WORD_SETS = [
   {
     id: 'often', title: 'How often? always … never',
     words: [
-      w('always', 'always', 'y-teeth', 'Mia always brushes her teeth before bed. (every time)'),
-      w('usually', 'usually', 'y-shower', 'Sam usually takes a shower in the evening. (most times)'),
-      w('sometimes', 'sometimes', 'y-gel', 'Ana sometimes uses hand gel. (some times)'),
-      w('never', 'never', 'g-dirty', 'We never eat with dirty hands! (not one time)'),
-      w('every-day', 'every day', 'y-hands', 'Ana washes her hands every day.'),
-      w('once-a-week', 'once a week', 'y-nails', 'Leo cuts his nails once a week.'),
-      w('how-often', 'How often …?', 'y-face', 'How often do you wash your face?')
+      w('always', 'always', 'f-always', 'Mia always brushes her teeth before bed. (every time)'),
+      w('usually', 'usually', 'f-usually', 'Sam usually takes a shower in the evening. (most times)'),
+      w('sometimes', 'sometimes', 'f-sometimes', 'Ana sometimes uses hand gel. (some times)'),
+      w('never', 'never', 'f-never', 'We never eat with dirty hands! (not one time)'),
+      w('every-day', 'every day', 'f-every-day', 'Ana washes her hands every day.'),
+      w('once-a-week', 'once a week', 'f-once', 'Leo cuts his nails once a week.'),
+      w('how-often', 'How often …?', 'f-how-often', 'How often do you wash your face?')
     ]
   },
   {
@@ -118,7 +118,7 @@ export const EXTRA_WORD_SETS = [
       w('share', 'share', 's-share', 'Leo shares his crayons with Ana.'),
       w('get-well-card', 'a get-well card', 's-card', 'Leo and Ana are making a get-well card.'),
       w('feel-better', 'feel better', 's-better', 'Mia feels better today!'),
-      w('stay-at-home', 'stay at home', 'h-cold', 'Mia has a cold. She is staying at home.')
+      w('stay-at-home', 'stay at home', 's-home', 'Mia has a cold. She is staying at home.')
     ]
   },
   {
@@ -127,12 +127,12 @@ export const EXTRA_WORD_SETS = [
       w('village', 'a village', 'c-village', 'This is a small village with round houses.'),
       w('well', 'a well', 'c-well', 'A well takes water from deep under the ground.'),
       w('river', 'a river', 'c-river', 'The children are filling bottles at the river.'),
-      w('bottle', 'a bottle', 'c-carry', 'The bottle is big and full of water.'),
+      w('bottle', 'a bottle', 'c-bottle', 'The bottle is big and full of water.'),
       w('carry', 'carry', 'c-carry', 'She is carrying a heavy bottle.'),
-      w('heavy', 'heavy', 'c-carry', 'A bottle of water is heavy.'),
+      w('heavy', 'heavy', 'c-heavy', 'A bottle of water is heavy.'),
       w('tap', 'a tap', 'c-tap', 'Clean water comes out of the tap.'),
-      w('solar-panel', 'a solar panel', 'c-tap', 'The solar panel uses the sun to make power.'),
-      w('clean-water', 'clean water', 'c-tap', 'Clean water keeps us healthy.')
+      w('solar-panel', 'a solar panel', 'c-solar', 'The solar panel uses the sun to make power.'),
+      w('clean-water', 'clean water', 'c-clean', 'Clean water keeps us healthy.')
     ]
   },
   {
@@ -142,21 +142,21 @@ export const EXTRA_WORD_SETS = [
       w('everywhere', 'everywhere', 'g-everywhere', 'Germs are everywhere: on desks, doors and pencils.'),
       w('dirty-hands', 'dirty hands', 'g-dirty', 'Sam has dirty hands. He should wash them!'),
       w('throw-away', 'throw away', 'g-bin', 'Ana throws her tissue away.'),
-      w('spread', 'spread', 'h-sneeze', 'Germs spread when we sneeze. Use a tissue!'),
-      w('healthy', 'healthy', 's-better', 'Mia is healthy again.')
+      w('spread', 'spread', 'g-spread', 'Germs spread when we sneeze. Use a tissue!'),
+      w('healthy', 'healthy', 'g-healthy', 'Leo and Ana are healthy and strong.')
     ]
   },
   {
     id: 'doctor', title: 'At the doctor’s: kind words',
     words: [
       w('whats-the-matter', 'What’s the matter?', 'd-talk', '“What’s the matter, Mia?” asks the doctor.'),
-      w('whats-wrong', 'What’s wrong?', 'a-doctor', '“What’s wrong, Leo?” “My chest hurts.”'),
-      w('how-are-you-feeling', 'How are you feeling?', 'a-nurse', '“How are you feeling?” “Not very good.”'),
+      w('whats-wrong', 'What’s wrong?', 'd-wrong', '“What’s wrong, Leo?” “My chest hurts.”'),
+      w('how-are-you-feeling', 'How are you feeling?', 'd-feeling', '“How are you feeling?” “Not very good.”'),
       w('im-sorry', 'I’m sorry.', 'd-sorry', '“I’m sorry, Leo.”'),
-      w('too-bad', 'That’s too bad.', 'h-leg', '“Your leg hurts? That’s too bad.”'),
-      w('terrible', 'That’s terrible!', 'h-toothache', '“A big toothache? That’s terrible!”'),
-      w('patient', 'a patient', 'a-doctor', 'Leo is the patient. The doctor helps him.'),
-      w('get-well-soon', 'Get well soon!', 'v-kind', '“Get well soon, Sam!” says Mia.')
+      w('too-bad', 'That’s too bad.', 'd-too-bad', '“Your arm hurts? That’s too bad.”'),
+      w('terrible', 'That’s terrible!', 'd-terrible', '“Your leg is broken? That’s terrible!”'),
+      w('patient', 'a patient', 'd-patient', 'Leo is the patient. The doctor helps him.'),
+      w('get-well-soon', 'Get well soon!', 'd-get-well', '“Get well soon, Leo!” says Ana.')
     ]
   },
   {
@@ -229,13 +229,13 @@ export const LEARN = [
     teacherNote: 'Should gives advice. Pupils say a problem; a friend gives advice with should. Keep the advice short: You should rest.'
   },
   {
-    id: 'shouldnt', title: 'shouldn’t = a bad idea', rule: '**shouldn’t** + verb = **a bad idea**. should + not = shouldn’t.', image: 's-share',
+    id: 'shouldnt', title: 'shouldn’t = a bad idea', rule: '**shouldn’t** + verb = **a bad idea**. should + not = shouldn’t.', image: 's-drink',
     examples: [
       { machine: { subject: 'leo', verb: 'share-drink', to: 'shouldnt' } },
-      ex('You are sick. You **shouldn’t** share a drink.', 's-share', { label: 'Germs go from cup to cup.' }),
+      ex('You are sick. You **shouldn’t** share a drink.', 's-drink', { label: 'Germs go from cup to cup.' }),
       ex('You have a fever. You **shouldn’t** go to school.', 'h-fever'),
-      ex('You have a toothache. You **shouldn’t** eat lots of candy.', 'h-toothache'),
-      ex('You **shouldn’t** sneeze on people.', 'h-sneeze'),
+      ex('You have a toothache. You **shouldn’t** eat lots of candy.', 'g-candy'),
+      ex('You **shouldn’t** sneeze on people.', 'g-spread'),
       ex('You **shouldn’t** eat with dirty hands.', 'g-dirty')
     ],
     groups: [{ label: 'good idea ✓', words: ['should rest', 'should drink water', 'should use a tissue'] }, { label: 'bad idea ✗', words: ['shouldn’t share a drink', 'shouldn’t eat candy', 'shouldn’t sneeze on people'] }],
@@ -253,7 +253,7 @@ export const LEARN = [
       ex('She **should take** medicine.', 'a-medicine', { label: 'not: should takes' }),
       ex('He **should go** to the doctor.', 'a-doctor', { label: 'not: should goes' }),
       ex('They **should drink** water.', 'a-water', { label: 'should + drink' }),
-      ex('Leo **should brush** his teeth.', 'y-teeth', { label: 'not: should brushes' })
+      ex('Mia **should brush** her teeth.', 'y-teeth', { label: 'not: should brushes' })
     ],
     practice: [
       pr('together', 'Which one is right?', 'a-doctor', ['He should go to the doctor.', 'He should goes to the doctor.'], 'a', 'should + go (no -es).'),
@@ -269,11 +269,11 @@ export const LEARN = [
       qa('**Should** I go to school with a fever?', 'No, you shouldn’t.', 'h-fever'),
       qa('**Should** I use a tissue?', 'Yes, you should.', 'a-tissue'),
       qa('**Should** Leo go to the dentist?', 'Yes, he should.', 'a-dentist'),
-      qa('**Should** we share our drinks?', 'No, we shouldn’t.', 's-share')
+      qa('**Should** we share our drinks?', 'No, we shouldn’t.', 's-drink')
     ],
     practice: [
       pr('together', 'Should I drink water?', 'a-water', ['Yes, you should.', 'Yes, you do.'], 'a', 'Should …? → Yes, you should.'),
-      pr('try', 'Should Sam sneeze on people?', 'h-sneeze', ['Yes, he should.', 'No, he shouldn’t.'], 'b', 'A bad idea → No, he shouldn’t.')
+      pr('try', 'Should Ana sneeze on people?', 'g-spread', ['Yes, she should.', 'No, she shouldn’t.'], 'b', 'A bad idea → No, she shouldn’t.')
     ],
     teacherNote: 'Should jumps to the front, like is / are in Week 2. The short answer repeats should: Yes, you should.'
   },
@@ -312,12 +312,12 @@ export const LEARN = [
     teacherNote: 'Sing the actions: This is the way I brush my teeth … Pupils mime each habit. Talk about when: in the morning, before lunch, at night.'
   },
   {
-    id: 'often-words', title: 'always, usually, sometimes, never', rule: '**always** 100% · **usually** 80% · **sometimes** 50% · **never** 0%', image: 'y-teeth',
+    id: 'often-words', title: 'always, usually, sometimes, never', rule: '**always** 100% · **usually** 80% · **sometimes** 50% · **never** 0%', image: 'f-always',
     examples: [
-      ex('Mia **always** brushes her teeth before bed.', 'y-teeth', { label: 'always = every time' }),
-      ex('Sam **usually** takes a shower in the evening.', 'y-shower', { label: 'usually = most times' }),
-      ex('Ana **sometimes** uses hand gel.', 'y-gel', { label: 'sometimes = some times' }),
-      ex('We **never** eat with dirty hands.', 'g-dirty', { label: 'never = not one time' }),
+      ex('Mia **always** brushes her teeth before bed.', 'f-always', { label: 'always = every time' }),
+      ex('Sam **usually** takes a shower in the evening.', 'f-usually', { label: 'usually = most times' }),
+      ex('Ana **sometimes** uses hand gel.', 'f-sometimes', { label: 'sometimes = some times' }),
+      ex('We **never** eat with dirty hands.', 'f-never', { label: 'never = not one time' }),
       ex('Leo **always** washes his face in the morning.', 'y-face', { label: 'always = every time' }),
       ex('Mia **usually** wipes her mouth with a napkin.', 'y-wipe', { label: 'usually = most times' })
     ],
@@ -326,8 +326,8 @@ export const LEARN = [
       { label: '50%', words: ['sometimes'] }, { label: '0%', words: ['never'] }
     ],
     practice: [
-      pr('together', 'Every time = ___', 'y-teeth', ['always', 'never'], 'a', 'always = 100%.'),
-      pr('try', 'Not one time = ___', 'g-dirty', ['sometimes', 'never'], 'b', 'never = 0%.')
+      pr('together', 'Every time = ___', 'f-always', ['always', 'never'], 'a', 'always = 100%.'),
+      pr('try', 'Not one time = ___', 'f-never', ['sometimes', 'never'], 'b', 'never = 0%.')
     ],
     teacherNote: 'Draw a line from 0% to 100% on the board. Pupils stand at the place that is true for them: I always / usually / sometimes / never …'
   },
@@ -338,7 +338,7 @@ export const LEARN = [
       ex('I **always** wash my hands.', 'y-hands', { label: 'before the verb' }),
       ex('He **usually** combs his hair.', 'y-hair', { label: 'he → combs (-s)' }),
       ex('She **sometimes** uses hand gel.', 'y-gel'),
-      ex('They **never** bite their nails.', 'y-nails'),
+      ex('They **never** bite their nails.', 'y-bite'),
       ex('We **always** throw used tissues away.', 'g-bin')
     ],
     practice: [
@@ -348,13 +348,13 @@ export const LEARN = [
     teacherNote: 'The adverb sits between who and the verb. The verb keeps its Week 1 form: he always washes.'
   },
   {
-    id: 'how-often', title: 'How often …?', rule: '**How often do** you …? **How often does** he / she …?', image: 'y-shower',
+    id: 'how-often', title: 'How often …?', rule: '**How often do** you …? **How often does** he / she …?', image: 'f-how-often',
     examples: [
       { machine: { subject: 'sam', verb: 'shower', to: 'often' } },
       { machine: { subject: 'they', verb: 'dirty-hands', to: 'often' } },
       qa('**How often do** you brush your teeth?', 'I always brush my teeth after meals.', 'y-teeth'),
       qa('**How often does** Ana use hand gel?', 'She sometimes uses hand gel.', 'y-gel'),
-      qa('**How often does** Leo cut his nails?', 'Once a week.', 'y-nails'),
+      qa('**How often does** Leo cut his nails?', 'Once a week.', 'f-once'),
       qa('**How often do** they wash their hands?', 'They always wash their hands before meals.', 'y-hands')
     ],
     practice: [
@@ -364,18 +364,18 @@ export const LEARN = [
     teacherNote: 'This uses do / does from Week 1. After does the verb has no -s: How often does he wash …?'
   },
   {
-    id: 'every', title: 'every day, once a week', rule: 'At the end: **every day · every morning · once a week · twice a day**.', image: 'y-nails',
+    id: 'every', title: 'every day, once a week', rule: 'At the end: **every day · every morning · once a week · twice a day**.', image: 'f-every-day',
     examples: [
-      ex('Ana washes her hands **every day**.', 'y-hands'),
+      ex('Ana washes her hands **every day**.', 'f-every-day'),
       ex('Mia brushes her teeth **twice a day**.', 'y-teeth', { label: 'twice = two times' }),
-      ex('Leo cuts his nails **once a week**.', 'y-nails', { label: 'once = one time' }),
+      ex('Leo cuts his nails **once a week**.', 'f-once', { label: 'once = one time' }),
       ex('Sam takes a shower **every evening**.', 'y-shower'),
       ex('Leo washes his face **every morning**.', 'y-face'),
       qa('**How often** do you cut your nails?', '**Once a week.**', 'y-nails')
     ],
     groups: [{ label: 'before the verb', words: ['always', 'usually', 'sometimes', 'never'] }, { label: 'at the end', words: ['every day', 'once a week', 'twice a day'] }],
     practice: [
-      pr('together', 'One time a week = ___', 'y-nails', ['once a week', 'twice a week'], 'a', 'once = one time.'),
+      pr('together', 'One time a week = ___', 'f-once', ['once a week', 'twice a week'], 'a', 'once = one time.'),
       pr('try', 'Mia brushes her teeth ___.', 'y-teeth', ['twice a day', 'never'], 'a', 'In the morning and at night = twice a day.')
     ],
     teacherNote: 'Phrases with every / once / twice usually go at the end of the sentence, not before the verb.'
@@ -405,7 +405,7 @@ export const LEARN = [
     examples: [
       ex('**Germs** are very small. We can’t see them with our eyes.', 'g-germs'),
       ex('Germs are **everywhere**: on doors, desks and pencils.', 'g-everywhere'),
-      ex('Germs **spread** when we sneeze and cough.', 'h-sneeze'),
+      ex('Germs **spread** when we sneeze and cough.', 'g-spread'),
       ex('Sam has **dirty hands**. He should wash them before he eats.', 'g-dirty'),
       ex('Ana **throws** her used tissue **away**.', 'g-bin'),
       ex('Wash your hands and the germs go away!', 'y-hands')
@@ -420,8 +420,8 @@ export const LEARN = [
     id: 'story-order', title: 'First, next, after that, last', rule: 'A story happens in order: **First … Next … After that … Last …**', image: 's-better',
     examples: [
       ex('**First**, Mia wakes up with a cold.', 'h-cold'),
-      ex('**Next**, Dad takes her temperature.', 'a-temperature', { label: 'Dad helps Mia too.' }),
-      ex('**After that**, she rests in bed and drinks water.', 'a-rest'),
+      ex('**Next**, Dad takes her temperature.', 's-temperature'),
+      ex('**After that**, she rests in bed and drinks water.', 's-rest'),
       ex('**Last**, Mia feels better!', 's-better'),
       ex('Grandma visits and gives Mia a big **hug**.', 's-hug', { label: 'This happens after that too.' }),
       ex('Leo and Ana make a **get-well card** for Mia.', 's-card')
@@ -439,11 +439,11 @@ export const LEARN = [
       ex('Some children **carry** big, **heavy** bottles from the **river**.', 'c-carry'),
       ex('River water is not always clean.', 'c-river'),
       ex('A **well** takes water from deep under the ground.', 'c-well'),
-      ex('A **solar panel** gives power to the pump. Clean water comes out of the **tap**.', 'c-tap'),
+      ex('A **solar panel** gives power to the pump. Clean water comes out of the **tap**.', 'c-solar'),
       ex('Now the children can wash their hands with clean water.', 'c-tap', { label: 'Clean water stops germs.' })
     ],
     practice: [
-      pr('together', 'The bottle is full of water. It is ___.', 'c-carry', ['heavy', 'tiny'], 'a', 'Water is heavy.'),
+      pr('together', 'The bottle is full of water. It is ___.', 'c-heavy', ['heavy', 'tiny'], 'a', 'Water is heavy.'),
       pr('try', 'Clean water comes out of the ___.', 'c-tap', ['tap', 'tissue'], 'a', 'The tap.')
     ],
     teacherNote: 'Talk about where our water comes from. How far do you walk to get water? (Only to the tap!)'
@@ -452,10 +452,10 @@ export const LEARN = [
     id: 'punctuation', title: '. ? ! at the end', rule: 'A sentence ends with **.** A question ends with **?** A strong feeling ends with **!**', image: 'v-kind',
     examples: [
       ex('I have a cold**.**', 'h-cold', { label: 'statement → .' }),
-      ex('How are you feeling**?**', 'a-nurse', { label: 'question → ?' }),
+      ex('How are you feeling**?**', 'd-feeling', { label: 'question → ?' }),
       ex('Get well soon**!**', 'v-kind', { label: 'strong feeling → !' }),
-      ex('Dear Sam, I’m sorry you have a cold. You should rest. Get well soon! From Mia', 's-card', { label: 'A get-well note' }),
-      ex('That’s terrible**!**', 'h-toothache', { label: 'strong feeling → !' }),
+      ex('Dear Sam, I’m sorry you have a cold. You should rest. Get well soon! From Mia', 'v-kind', { label: 'A get-well note' }),
+      ex('That’s terrible**!**', 'd-terrible', { label: 'strong feeling → !' }),
       ex('What should I do**?**', 'd-talk', { label: 'question → ?' })
     ],
     practice: [
@@ -487,10 +487,10 @@ export const SPEAKING = [
   ['You have a cold. What should you do?', 'a-rest', ['I should …'], 'I should rest and drink water.'],
   ['You have a toothache. What should you do?', 'a-dentist', ['I should …', 'I shouldn’t …'], 'I should go to the dentist. I shouldn’t eat candy.'],
   ['Your friend is sneezing. Give some advice.', 'h-sneeze', ['You should …'], 'You should use a tissue.', true],
-  ['What shouldn’t you do when you are sick?', 's-share', ['I shouldn’t …'], 'I shouldn’t share my drink.', true],
+  ['What shouldn’t you do when you are sick?', 's-drink', ['I shouldn’t …'], 'I shouldn’t share my drink.', true],
   ['Ask for advice. Start with Should I …?', 'd-talk', ['Should I …?'], 'Should I go to the doctor?', true],
   ['Should you go to school with a fever?', 'h-fever', ['Yes, I should.', 'No, I shouldn’t.'], 'No, I shouldn’t.'],
-  ['How is your day different when you are sick?', 'a-rest', ['I stay …', 'I don’t …'], 'I stay at home. I don’t go to school.', true],
+  ['How is your day different when you are sick?', 's-home', ['I stay …', 'I don’t …'], 'I stay at home. I don’t go to school.', true],
   ['Name four hygiene habits.', 'y-hands', ['I wash …', 'I brush …'], 'I wash my hands, brush my teeth, comb my hair and take a shower.', true],
   ['How often do you brush your teeth?', 'y-teeth', ['I always …', 'twice a day'], 'I always brush my teeth twice a day.', true],
   ['How often do you take a shower?', 'y-shower', ['I usually …', 'every …'], 'I usually take a shower every evening.', true],
@@ -501,7 +501,7 @@ export const SPEAKING = [
   ['Your friend says: “My leg hurts.” Show you care.', 'h-leg', ['I’m sorry.', 'That’s too bad.'], 'That’s too bad. You should go to the school nurse.', true],
   ['What are germs? Say two things.', 'g-germs', ['Germs are …', 'They …'], 'Germs are tiny. They are everywhere.'],
   ['Name an action that stops germs from spreading.', 'a-cover', ['We should …'], 'We should cover our mouth when we cough.', true],
-  ['Why is clean water important?', 'c-tap', ['Because …'], 'Because dirty water can make people sick.'],
+  ['Why is clean water important?', 'c-clean', ['Because …'], 'Because dirty water can make people sick.'],
   ['Tell the story of Mia’s cold. Use First, Next, Last.', 's-better', ['First, …', 'Next, …', 'Last, …'], 'First, Mia has a cold. Next, she rests. Last, she feels better.'],
   ['How can you show kindness to a sick friend?', 'v-kind', ['When I …, I am being kind.'], 'When I make a get-well card, I am being kind.', true],
   ['Why do we get sick? Give your answer.', 'g-everywhere', ['Because …', 'We should …'], 'Because germs spread. We should wash our hands.', true]
@@ -513,15 +513,15 @@ export const EXAMPLES = [
   ['ex-05', 'a-nurse', 'mia', 'see-nurse', 'the school nurse'], ['ex-06', 'a-medicine', 'ana', 'take-medicine', 'take medicine'],
   ['ex-07', 'a-tissue', 'mia', 'use-tissue', 'use a tissue'], ['ex-08', 'a-cover', 'ana', 'cover-mouth', 'cover your mouth'],
   ['ex-09', 'a-temperature', 'sam', 'temperature', 'take your temperature'], ['ex-10', 'a-bandage', 'leo', 'bandage', 'put on a bandage'],
-  ['ex-11', 'h-cold', 'mia', 'stay-home', 'stay at home'], ['ex-12', 'y-hands', 'ana', 'wash-hands', 'always'],
+  ['ex-11', 's-home', 'mia', 'stay-home', 'stay at home'], ['ex-12', 'y-hands', 'ana', 'wash-hands', 'always'],
   ['ex-13', 'y-teeth', 'mia', 'brush-teeth', 'always'], ['ex-14', 'y-hair', 'sam', 'comb-hair', 'usually'],
   ['ex-15', 'y-face', 'leo', 'wash-face', 'usually'], ['ex-16', 'y-gel', 'ana', 'hand-gel', 'sometimes'],
   ['ex-17', 'y-nails', 'leo', 'cut-nails', 'sometimes'], ['ex-18', 'y-shower', 'sam', 'shower', 'usually'],
   ['ex-19', 'y-wipe', 'mia', 'wipe-mouth', 'always'], ['ex-20', 'g-bin', 'ana', 'throw-tissues', 'throw away'],
-  ['ex-21', 's-share', 'leo', 'share-drink', 'shouldn’t share'], ['ex-22', 'h-fever', 'ana', 'school-fever', 'shouldn’t go to school'],
-  ['ex-23', 'h-leg', 'sam', 'play-football', 'shouldn’t play'], ['ex-24', 'h-toothache', 'leo', 'eat-candy', 'shouldn’t eat candy'],
-  ['ex-25', 'h-sneeze', 'ana', 'sneeze-on', 'shouldn’t sneeze on people'], ['ex-26', 'g-dirty', 'sam', 'dirty-hands', 'never'],
-  ['ex-27', 'g-everywhere', 'they', 'touch-tissues', 'never'], ['ex-28', 'y-nails', 'they', 'bite-nails', 'never']
+  ['ex-21', 's-drink', 'leo', 'share-drink', 'shouldn’t share'], ['ex-22', 'h-fever', 'ana', 'school-fever', 'shouldn’t go to school'],
+  ['ex-23', 'h-leg', 'sam', 'play-football', 'shouldn’t play'], ['ex-24', 'g-candy', 'leo', 'eat-candy', 'shouldn’t eat candy'],
+  ['ex-25', 'g-spread', 'ana', 'sneeze-on', 'shouldn’t sneeze on people'], ['ex-26', 'g-dirty', 'sam', 'dirty-hands', 'never'],
+  ['ex-27', 'g-touch', 'they', 'touch-tissues', 'never'], ['ex-28', 'y-bite', 'they', 'bite-nails', 'never']
 ].map(([id, image, subject, verb, note]) => ({ id, image, subject, verb, note }));
 
 export const PICTURE_REVEAL = [
@@ -549,8 +549,8 @@ export const PICTURE_REVEAL = [
 ].map(([image, subject, word, sentence]) => ({ image, subject, word, sentence }));
 
 export const QUESTION_DOOR = [
-  ['Mia', 'a-rest', 'Mia has a cold. Resting is a good idea.', ['Mia should rest.', 'Mia should rests.', 'Mia shoulds rest.'], 'a', 'Mia should rest.', 'should + rest (no -s).'],
-  ['Leo', 's-share', 'Leo is sick. Sharing a drink is a bad idea.', ['Leo should share a drink.', 'Leo shouldn’t share a drink.', 'Leo doesn’t should share a drink.'], 'b', 'Leo shouldn’t share a drink.', 'A bad idea → shouldn’t.'],
+  ['Mia', 's-rest', 'Mia has a cold. Resting is a good idea.', ['Mia should rest.', 'Mia should rests.', 'Mia shoulds rest.'], 'a', 'Mia should rest.', 'should + rest (no -s).'],
+  ['Leo', 's-drink', 'Leo is sick. Sharing a drink is a bad idea.', ['Leo should share a drink.', 'Leo shouldn’t share a drink.', 'Leo doesn’t should share a drink.'], 'b', 'Leo shouldn’t share a drink.', 'A bad idea → shouldn’t.'],
   ['you', 'a-doctor', 'You want advice. Ask about the doctor.', ['Should I go to the doctor?', 'I should go to the doctor?', 'Do I should go to the doctor?'], 'a', 'Yes, you should.', 'Should comes first.'],
   ['Ana', 'h-fever', 'Ana has a fever. Ask about school.', ['Should Ana go to school?', 'Should Ana goes to school?', 'Ana should go to school?'], 'a', 'No, she shouldn’t.', 'Should + Ana + go.'],
   ['Sam', 'y-shower', 'Ask about Sam’s shower.', ['How often does Sam take a shower?', 'How often do Sam take a shower?', 'How often does Sam takes a shower?'], 'a', 'He usually takes a shower in the evening.', 'Sam = he → does + take.'],
@@ -559,29 +559,29 @@ export const QUESTION_DOOR = [
   ['we', 'g-dirty', 'We don’t eat with dirty hands. Not one time!', ['We sometimes eat with dirty hands.', 'We never eat with dirty hands.', 'We eat never with dirty hands.'], 'b', 'We never eat with dirty hands.', 'never = 0%, before the verb.'],
   ['the doctor', 'd-talk', 'The doctor wants to know the problem.', ['What’s the matter?', 'What’s your name?', 'Where’s the matter?'], 'a', 'My throat hurts.', 'What’s the matter? = What is the problem?'],
   ['Ana', 'd-sorry', 'Leo is hurt and sad. Ana is kind.', ['That’s great!', 'That’s too bad.', 'Hooray!'], 'b', 'That’s too bad, Leo. I’m sorry.', 'Show you care.'],
-  ['Leo', 'h-earache', 'Leo has an earache.', ['Leo has a earache.', 'Leo has an earache.', 'Leo have an earache.'], 'b', 'Leo has an earache.', 'an + earache · Leo has.'],
+  ['Mia', 'h-earache', 'Mia has an earache.', ['Mia has a earache.', 'Mia has an earache.', 'Mia have an earache.'], 'b', 'Mia has an earache.', 'an + earache · Mia has.'],
   ['Ana', 'a-cover', 'Ana is coughing. Covering her mouth is a good idea.', ['Ana should cover her mouth.', 'Ana should covers her mouth.', 'Ana shouldn’t cover her mouth.'], 'a', 'Ana should cover her mouth.', 'should + cover.']
 ].map(([who, image, clue, options, answer, reveal, hint], i) => ({ id: `door-${String(i + 1).padStart(2, '0')}`, who, image, clue, options, answer, reveal, hint }));
 
 export const YES_NO = [
-  ['a-rest', 'Mia has a cold.', 'Should Mia rest?', ['Yes, she should.', 'No, she shouldn’t.'], 'a', 'Rest helps you get better.'],
+  ['s-rest', 'Mia has a cold.', 'Should Mia rest?', ['Yes, she should.', 'No, she shouldn’t.'], 'a', 'Rest helps you get better.'],
   ['h-fever', 'Ana has a fever.', 'Should Ana go to school?', ['Yes, she should.', 'No, she shouldn’t.'], 'b', 'Stay at home with a fever.'],
   ['a-dentist', 'Leo has a toothache.', 'Should Leo go to the dentist?', ['Yes, he should.', 'Yes, he does.'], 'a', 'Should …? → Yes, he should.'],
-  ['h-toothache', 'Leo has a toothache.', 'Should Leo eat lots of candy?', ['Yes, he should.', 'No, he shouldn’t.'], 'b', 'Candy is bad for teeth.'],
+  ['g-candy', 'Leo has a toothache.', 'Should Leo eat lots of candy?', ['Yes, he should.', 'No, he shouldn’t.'], 'b', 'Candy is bad for teeth.'],
   ['a-tissue', 'Mia is sneezing.', 'Should Mia use a tissue?', ['Yes, she should.', 'No, she shouldn’t.'], 'a', 'A tissue stops germs.'],
-  ['s-share', 'Leo has a cold.', 'Should Leo share his drink?', ['Yes, he should.', 'No, he shouldn’t.'], 'b', 'Germs go from cup to cup.'],
+  ['s-drink', 'Leo has a cold.', 'Should Leo share his drink?', ['Yes, he should.', 'No, he shouldn’t.'], 'b', 'Germs go from cup to cup.'],
   ['g-dirty', 'Sam has dirty hands.', 'Should Sam eat now?', ['Yes, he should.', 'No, he shouldn’t.'], 'b', 'Wash your hands first!'],
   ['a-cover', 'Ana is coughing.', 'Should Ana cover her mouth?', ['Yes, she should.', 'No, she shouldn’t.'], 'a', 'Cover your mouth when you cough.'],
   ['a-bandage', 'Leo’s knee hurts.', 'Should Leo put on a bandage?', ['Yes, he should.', 'No, he shouldn’t.'], 'a', 'A bandage helps.'],
-  ['h-sneeze', 'Ana is sneezing.', 'Should Ana sneeze on her friends?', ['Yes, she should.', 'No, she shouldn’t.'], 'b', 'Use a tissue.'],
-  ['y-teeth', 'Mia brushes her teeth every morning and every night.', 'Does Mia always brush her teeth?', ['Yes, she does.', 'No, she doesn’t.'], 'a', 'Every time = always.'],
-  ['g-dirty', 'We don’t eat with dirty hands. Not one time.', 'Do we sometimes eat with dirty hands?', ['Yes, we do.', 'No, we don’t.'], 'b', 'Not one time = never.'],
-  ['y-shower', 'Sam takes a shower most evenings.', 'Does Sam usually take a shower in the evening?', ['Yes, he does.', 'No, he doesn’t.'], 'a', 'Most times = usually.'],
-  ['y-nails', 'Leo cuts his nails once a week.', 'Does Leo cut his nails every day?', ['Yes, he does.', 'No, he doesn’t.'], 'b', 'Once a week, not every day.'],
-  ['y-gel', 'Ana uses hand gel at school, but not every day.', 'Does Ana always use hand gel?', ['Yes, she does.', 'No, she doesn’t.'], 'b', 'Not every day = sometimes.'],
+  ['g-spread', 'Ana is sneezing.', 'Should Ana sneeze on her friends?', ['Yes, she should.', 'No, she shouldn’t.'], 'b', 'Use a tissue.'],
+  ['f-always', 'Mia brushes her teeth every morning and every night.', 'Does Mia always brush her teeth?', ['Yes, she does.', 'No, she doesn’t.'], 'a', 'Every time = always.'],
+  ['f-never', 'We don’t eat with dirty hands. Not one time.', 'Do we sometimes eat with dirty hands?', ['Yes, we do.', 'No, we don’t.'], 'b', 'Not one time = never.'],
+  ['f-usually', 'Sam takes a shower most evenings.', 'Does Sam usually take a shower in the evening?', ['Yes, he does.', 'No, he doesn’t.'], 'a', 'Most times = usually.'],
+  ['f-once', 'Leo cuts his nails once a week.', 'Does Leo cut his nails every day?', ['Yes, he does.', 'No, he doesn’t.'], 'b', 'Once a week, not every day.'],
+  ['f-sometimes', 'Ana uses hand gel at school, but not every day.', 'Does Ana always use hand gel?', ['Yes, she does.', 'No, she doesn’t.'], 'b', 'Not every day = sometimes.'],
   ['g-germs', 'Germs are very small.', 'Can we see germs with our eyes?', ['Yes, we can.', 'No, we can’t.'], 'b', 'They are too small.'],
   ['g-everywhere', 'Germs are on doors, desks and pencils.', 'Are germs everywhere?', ['Yes, they are.', 'No, they aren’t.'], 'a', 'Read the clue.'],
   ['c-tap', 'The village has a new tap with clean water.', 'Is the water from the tap clean?', ['Yes, it is.', 'No, it isn’t.'], 'a', 'Read the clue.'],
-  ['c-carry', 'The bottle is big and full of water.', 'Is the bottle heavy?', ['Yes, it is.', 'No, it isn’t.'], 'a', 'Water is heavy.'],
+  ['c-heavy', 'The bottle is big and full of water.', 'Is the bottle heavy?', ['Yes, it is.', 'No, it isn’t.'], 'a', 'Water is heavy.'],
   ['s-better', 'Mia rested for two days. Now she is jumping out of bed.', 'Does Mia feel better?', ['Yes, she does.', 'No, she doesn’t.'], 'a', 'She is jumping and smiling.']
 ].map(([image, clue, question, options, answer, hint], i) => ({ id: `yn-${String(i + 1).padStart(2, '0')}`, image, clue, question, options, answer, hint }));

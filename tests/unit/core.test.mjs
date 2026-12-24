@@ -225,3 +225,17 @@ test('Change Machine: I play → He plays, and the + − ? overview', () => {
   const all = machineSteps(subj('sam'), verb('watch-tv'), 'all').map(stepText);
   assert.deepEqual(all, ['Sam watches TV.', "Sam doesn't watch TV.", 'Does Sam watch TV?']);
 });
+
+test('reading: a text keeps its questions in order, and no text starts for one or two questions', () => {
+  const pool = ['a', 'b', 'c'].flatMap((p) => Array.from({ length: 8 }, (_, i) => ({ id: `${p}${i}`, type: 'reading', bank: 'story', target: 'mixed', passage: p, level: 2 })));
+  const firsts = new Set();
+  for (let seed = 1; seed < 30; seed++) {
+    const ten = pickQuestions(pool, { bank: 'story', count: '10', rng: makeRng(seed) });
+    assert.equal(ten.length, 8);
+    assert.deepEqual(ten.map((q) => q.id), pool.filter((q) => q.passage === ten[0].passage).map((q) => q.id));
+    firsts.add(ten[0].passage);
+    assert.equal(pickQuestions(pool, { bank: 'story', count: 'all', rng: makeRng(seed) }).length, 24);
+    assert.equal(pickQuestions(pool, { bank: 'story', count: '5', rng: makeRng(seed) }).length, 5);
+  }
+  assert.equal(firsts.size, 3);
+});

@@ -45,6 +45,29 @@ export function inside(text, who) {
   const at = text.toLowerCase().indexOf(` ${who.text.toLowerCase()} `);
   return `${text.slice(0, at + 1)}${name}${text.slice(at + 1 + name.length)}`;
 }
+/**
+ * “My brother is always tired. My brother should …” → “… He should …”
+ * Only when the first sentence names the same person and nobody else.
+ */
+export function withPronoun(text) {
+  for (const who of Object.values(PEOPLE)) {
+    if (PRONOUN.test(who.text) || who.text === 'I') continue;
+    const at = text.lastIndexOf(` ${who.text} `);
+    if (at < 1 || !/[.!]$/.test(text.slice(0, at)) || /[.!?] [A-Z]/.test(text.slice(at + 1).replace(/^(Ms\.) /, ''))) continue;
+    const clue = text.slice(0, at);
+    if (!clue.toLowerCase().includes(who.text.toLowerCase())) continue;
+    if (['Sam', 'Mia', 'Leo', 'Ana', 'Dad', 'Mom', 'Grandpa', 'Pepper'].some((n) => !who.text.includes(n) && new RegExp(`\\b${n}\\b(?!’s|'s)`).test(clue))) continue;
+    return `${clue} ${who.short[0].toUpperCase()}${who.short.slice(1)} ${text.slice(at + who.text.length + 2)}`;
+  }
+  return text;
+}
+/** The same for a question (its sentence with the gap). */
+export function pronounQuestion(q) {
+  const field = { mcq: 'prompt', fill: 'text' }[q.type];
+  if (!field || !q[field].includes('___') || !/-(gap|do|fill)$/.test(q.bank)) return q;
+  const text = withPronoun(q[field]);
+  return text === q[field] ? q : { ...q, [field]: text, ...(typeof q.explain === 'string' ? { explain: withPronoun(q.explain) } : {}), v: (q.v ?? 1) + 1 };
+}
 export const noEnd = (text) => text.replace(/[.?!]$/, '');
 const curlyText = (text) => text.replace(/'/g, '’');
 export function curly(value) {
@@ -104,8 +127,68 @@ export function createSet(prefix) {
     },
     reading(bank, passage, rows) {
       for (const [prompt, choices, hint] of rows) add(bank, { type: 'reading', target: 'mixed', passage, prompt, ...place(choices[0], choices.slice(1)), hint, explain: choices[0] });
+    },
+    /**
+     * The richer part of a week (weekN-more.mjs): long stories, three-option questions and four-line dialogues.
+     * Every one of them asks the learner to think, so they are level 2. Returns the long passages.
+     */
+    more({ STORIES, CHOICES, TALKS }) {
+      const passages = {};
+      for (const [id, { bank, title, image, text, questions }] of Object.entries(STORIES)) {
+        passages[id] = { title, image, text, long: true };
+        for (const [prompt, choices, hint] of questions) add(bank, { type: 'reading', level: 2, target: 'mixed', passage: id, prompt, ...place(choices[0], choices.slice(1)), hint, explain: choices[0] });
+      }
+      for (const [bank, rows] of Object.entries(CHOICES)) {
+        for (const [prompt, choices, hint] of rows) add(bank, { type: 'mcq', level: 2, target: 'mixed', prompt, ...place(choices[0], choices.slice(1)), hint, explain: prompt.includes('___') && !prompt.includes('— ___') ? prompt.replace('___', noEnd(choices[0])) : choices[0] });
+      }
+      for (const [bank, rows] of Object.entries(TALKS)) {
+        for (const [lines, choices, hint] of rows) {
+          const filled = lines.find(([, t]) => t.includes('___'))[1].replace('___', choices[0]);
+          add(bank, { type: 'dialogue', level: 2, target: 'mixed', lines: lines.map(([who, text]) => ({ who, text })), ...place(choices[0], choices.slice(1)), hint, explain: filled });
+        }
+      }
+      return curly(passages);
     }
   };
+}
+
+const straight = (t) => t.replace(/’/g, "'");
+/**
+ * A question with only two answers is a coin toss. This gives it a third one:
+ * should | shouldn't  →  should go | shouldn't go | should goes   (meaning and form together)
+ * `extra` has a third answer for single questions: { id: 'text' }.
+ */
+export function harder(q, extra = {}) {
+  const key = q.options ? 'options' : q.pool ? 'pool' : null;
+  if (!key || !['mcq', 'fill', 'reading'].includes(q.type) || q[key].length !== 2) return q;
+  const list = q[key];
+  const done = (changes) => ({ ...q, ...changes, v: (q.v ?? 1) + 1 });
+  if (extra[q.id]) return done({ [key]: [...list, extra[q.id]] });
+  const field = q.type === 'fill' ? 'text' : 'prompt';
+  const right = q.type === 'fill' ? q.answers[0] : list[q.answer.charCodeAt(0) - 97];
+  const set = list.map((w) => straight(w).toLowerCase()).sort().join('|');
+  if (["should|shouldn't", "can|can't", 'has to|have to'].includes(set)) {
+    const verb = q[field].match(/___ ([a-z]+)/)?.[1];
+    if (!verb) return q;
+    const words = list.map((w) => `${w} ${verb}`);
+    return done({
+      [field]: q[field].replace(`___ ${verb}`, '___'),
+      [key]: [...words, `${right} ${sForm(verb)}`],
+      ...(q.type === 'fill' ? { answers: [`${right} ${verb}`, ...q.answers.slice(1).map((a) => `${a} ${verb}`)], base: verb } : {})
+    });
+  }
+  if (set === 'do|does') {
+    const be = right.toLowerCase() === 'does' ? 'is' : 'are';
+    return done({ [key]: [...list, right[0] === 'D' ? be[0].toUpperCase() + be.slice(1) : be] });
+  }
+  if (set === 'a|an') return done({ [key]: [...list, 'some'] });
+  if (set === "can't|don't have to") return done({ [key]: [...list, 'have to'] });
+  if (/^(don't|doesn't) have to$/.test(straight(right))) {
+    const single = right.startsWith('doesn');
+    const all = ['don’t have to', 'doesn’t have to', single ? 'has to' : 'have to'];
+    return done({ [key]: [...list, all.find((w) => !list.includes(w))] });
+  }
+  return q;
 }
 
 /** Banks in topic order; letters start again in every topic. rows: [group, id, title, instruction, description, type] */
@@ -115,7 +198,7 @@ export function makeBanks(rows, questions) {
     letters[group] = (letters[group] ?? -1) + 1;
     const expected = questions.filter((q) => (q.bank || q.type) === id).length;
     if (!expected) throw new Error(`Empty bank: ${id}`);
-    return { id, letter: 'ABCDEFGHIJKLMN'[letters[group]], title, instruction, description, group, ...(type ? { type } : {}), expected };
+    return { id, letter: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[letters[group]], title, instruction, description, group, ...(type ? { type } : {}), expected };
   });
 }
 

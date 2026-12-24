@@ -4,10 +4,12 @@ import { buildSentence, askOften } from '../../site/js/core/should.js';
 import { QUESTIONS as FIRST, CARDS as FIRST_CARDS, PASSAGES as FIRST_PASSAGES } from './week4-questions.mjs';
 import { LEARN as FIRST_LEARN, EXAMPLES as FIRST_EXAMPLES } from './week4-week.mjs';
 import { VERBS } from './week4-data.mjs';
-import { items, createSet, makeBanks, move, inside, isSingle, ingForm, curly } from './topic-kit.mjs';
+import { items, createSet, makeBanks, move, inside, isSingle, ingForm, curly, harder, withPronoun, pronounQuestion } from './topic-kit.mjs';
+import * as MORE_CONTENT from './week4-more.mjs';
 
 const say = (item, form) => inside(buildSentence(item.who, item.verb, form).text, item.who);
-const { list, choose, jumble, fill, change, fix, decide, dialogue, reading } = createSet('w4');
+const { list, choose, jumble, fill, change, fix, decide, dialogue, reading, more } = createSet('w4');
+const { SAY, NOTES, LESSON_SAY } = MORE_CONTENT;
 const rest = (item) => item.verb.rest.replace('{poss}', item.who.poss);
 const tail = (item) => `${rest(item) ? ` ${rest(item)}` : ''}.`;
 const wordAt = (text, word) => text.replace(/[.?]$/, '').split(' ').indexOf(word);
@@ -261,9 +263,19 @@ const sorted = FIRST.map((q) => {
   return move(q, `${topic}-${{ jumbled: 'order', change: 'change', fix: 'fix', decide: 'decide', dialogue: 'dialogue', reading: 'reading' }[q.type]}`);
 });
 
-export const QUESTIONS = [...sorted, ...list];
+const STORY_PASSAGES = more(MORE_CONTENT);
+// A third answer for the two-answer questions of the first set.
+const THIRD = curly({
+  'w4-hp-011': 'stomachache', 'w4-hp-012': 'toothache', 'w4-hp-013': 'earache', 'w4-hp-014': 'headache', 'w4-hp-015': 'ear', 'w4-hp-016': 'shirt', 'w4-hp-017': 'village', 'w4-hp-018': 'tissue',
+  'w4-hp-019': 'drinking', 'w4-hp-020': 'cutting', 'w4-hp-022': 'having', 'w4-hp-023': 'matter', 'w4-hp-024': 'a toothbrush', 'w4-hp-025': 'runny nose', 'w4-hp-026': 'comb',
+  'w4-wv-001': 'should', 'w4-wv-002': 'very big', 'w4-wv-003': 'drink', 'w4-wv-004': 'in her bag', 'w4-wv-005': 'bite', 'w4-wv-006': 'bottle', 'w4-wv-007': 'roof', 'w4-wv-008': 'wearing',
+  'w4-wv-009': 'bottle', 'w4-wv-010': 'moon', 'w4-wv-011': 'dirty', 'w4-wv-012': 'gratefulness', 'w4-wv-013': 'honesty', 'w4-wv-014': 'responsibility', 'w4-wv-015': 'honesty', 'w4-wv-016': 'scared',
+  'w4-rd-001': 'She has an earache.', 'w4-rd-002': 'The school nurse.', 'w4-rd-003': 'Eat candy.', 'w4-rd-004': 'On Sunday.', 'w4-rd-005': 'To a park.', 'w4-rd-008': 'Out of the river.',
+  'w4-rd-009': 'Only at night.', 'w4-rd-010': 'Only on people.', 'w4-rd-011': 'Only on Sundays.', 'w4-rd-012': 'Open the window.', 'w4-rd-013': 'Once a week.', 'w4-rd-014': 'On Sunday.', 'w4-rd-015': 'Never.'
+});
+export const QUESTIONS = [...sorted, ...list].map((q) => harder(pronounQuestion(q), THIRD));
 export const ALL_CARDS = { ...FIRST_CARDS, ...curly(CARDS) };
-export const ALL_PASSAGES = { ...FIRST_PASSAGES, ...curly(PASSAGES) };
+export const ALL_PASSAGES = { ...FIRST_PASSAGES, ...curly(PASSAGES), ...STORY_PASSAGES };
 export const GROUPS = [
   { id: 'should', title: 'Should / Shouldn’t', description: 'Advice: a good idea or a bad idea?' },
   { id: 'often', title: 'How often …?', description: 'always · usually · sometimes · never · once a week' },
@@ -278,9 +290,13 @@ export const BANKS = makeBanks([
   ['should', 'should-change', 'Change it', 'Change the sentence.', 'Give advice. Ask with Should.', 'change'],
   ['should', 'should-fix', 'Fix the mistake', 'Find the mistake. Fix it.', 'One word is wrong. Find it and fix it.', 'fix'],
   ['should', 'should-short', 'Short answers', 'Choose the short answer.', 'Yes, you should. · No, he shouldn’t.'],
+  ['should', 'should-situation', 'What should they do?', 'Read. Choose the best idea.', 'Real problems. Think first, then choose.', 'mcq'],
+  ['should', 'should-finish', 'Finish the idea', 'Choose the best ending.', 'because, so, when, before … What comes next?', 'mcq'],
+  ['should', 'should-same', 'Same meaning', 'Which sentence means the same?', 'It’s a good idea to rest. = You should rest.', 'mcq'],
   ['should', 'should-decide', 'True or false?', 'Read. True or false?', 'Read the card. Is the sentence true or false?', 'decide'],
   ['should', 'should-dialogue', 'Dialogues', 'Complete the dialogue.', 'Ask for advice and give it.', 'dialogue'],
   ['should', 'should-reading', 'Mini reading', 'Read. Answer.', 'Read a short text and answer four questions.', 'reading'],
+  ['should', 'should-story', 'Story time', 'Read the story. Answer.', 'Two long stories. Eight questions for each.', 'reading'],
   ['often', 'often-gap', 'Choose the word', 'Choose the word.', 'always, usually, sometimes or never?'],
   ['often', 'often-sentence', 'Which one is right?', 'Which one is right?', 'Where does always go? do or does?'],
   ['often', 'often-word', 'Fill in: always … never', 'Fill in the gap.', 'Read the clue. How often?', 'fill'],
@@ -291,24 +307,31 @@ export const BANKS = makeBanks([
   ['often', 'often-fix', 'Fix the mistake', 'Find the mistake. Fix it.', 'One word is wrong. Find it and fix it.', 'fix'],
   ['often', 'often-answer', 'Question and answer', 'Choose the answer.', 'How often does Mia read? (7 days a week)'],
   ['often', 'often-times', 'Once, twice, every day', 'Choose the words.', 'once a week · twice a day · every day'],
+  ['often', 'often-think', 'Work it out', 'Read. Think. Choose.', 'Count the days and the times. Then choose.', 'mcq'],
+  ['often', 'often-same', 'Same meaning', 'Which sentence means the same?', 'Monday, Wednesday and Friday = three times a week', 'mcq'],
   ['often', 'often-decide', 'True or false?', 'Read. True or false?', 'Read the card. Is the sentence true or false?', 'decide'],
   ['often', 'often-dialogue', 'Dialogues', 'Complete the dialogue.', 'Ask How often …? and answer.', 'dialogue'],
   ['often', 'often-reading', 'Mini reading', 'Read. Answer.', 'Read a short text and answer four questions.', 'reading'],
+  ['often', 'often-story', 'Story time', 'Read the story. Answer.', 'Two long stories. Eight questions for each.', 'reading'],
   ['health', 'health', 'Health problems', 'Look and choose.', 'a cold, a fever, a sore throat, a headache …'],
   ['health', 'hygiene', 'Clean habits', 'Look and choose.', 'brush my teeth, wash my hands, comb my hair …'],
   ['health', 'doctor', 'Get better!', 'Look and choose.', 'go to the doctor, take medicine · What’s the matter?'],
   ['health', 'world', 'Germs, clean water and values', 'Look and choose.', 'germs, a well, a tap · honesty, kindness …'],
   ['health', 'health-more', 'a / an and . ? !', 'Read and answer.', 'an earache, a cold · Get well soon!'],
+  ['health', 'health-riddles', 'Riddles', 'Read the clue. What is it?', 'Which word is it? Read the clue.', 'mcq'],
   ['health', 'health-decide', 'True or false?', 'Read. True or false?', 'Germs, the school nurse, a new tap.', 'decide'],
   ['health', 'health-dialogue', 'At the doctor’s', 'Complete the dialogue.', 'Say what is wrong. Be kind.', 'dialogue'],
-  ['health', 'health-reading', 'Mini reading', 'Read. Answer.', 'Clean water in the village.', 'reading']
+  ['health', 'health-talk', 'Longer talks', 'Read the talk. Choose the missing line.', 'Four lines. One is missing.', 'dialogue'],
+  ['health', 'health-reading', 'Mini reading', 'Read. Answer.', 'Clean water in the village.', 'reading'],
+  ['health', 'health-story', 'Story time', 'Read the story. Answer.', 'Two long stories. Eight questions for each.', 'reading']
 ], QUESTIONS);
 
 // ===================== examples, topic by topic =====================
 export const EXAMPLE_GROUPS = [
   { id: 'should', title: 'Should', description: 'A good idea.', form: 'positive', modes: ['should', 'question'] },
   { id: 'shouldnt', title: 'Shouldn’t', description: 'A bad idea.', form: 'negative', modes: ['shouldnt', 'question'] },
-  { id: 'often', title: 'How often …?', description: 'always, usually, sometimes, never', form: 'often', modes: ['often'] }
+  { id: 'often', title: 'How often …?', description: 'always, usually, sometimes, never', form: 'often', modes: ['often'] },
+  { id: 'health', title: 'Talking about health', description: 'What people really say when somebody is sick.', form: 'positive', modes: [] }
 ];
 const verb = (id) => VERBS.find((v) => v.id === id);
 const known = (x) => ['I', 'you', 'we', 'they', 'mia', 'sam', 'leo', 'ana'].includes(x.who.id);
@@ -317,7 +340,8 @@ export const EXAMPLES = curly([
   ...FIRST_EXAMPLES.map(({ note, ...x }) => ({ ...x, group: verb(x.verb).good ? 'should' : 'shouldnt' })),
   ...texts('should', GOOD, 14), ...texts('shouldnt', BAD, 14),
   ...FIRST_EXAMPLES.filter((x) => verb(x.verb).often).map(({ note, ...x }, i) => ({ ...x, id: `often-${i + 1}`, group: 'often' })),
-  ...texts('often', OFTEN, 16)
+  ...texts('often', OFTEN, 16),
+  ...Object.entries(SAY).flatMap(([group, rows]) => rows.map((text, i) => ({ id: `${group}-s${i + 1}`, group, text })))
 ]);
 
 // ===================== lessons, topic by topic =====================
@@ -326,13 +350,18 @@ const toldOften = (x) => ({ text: `${x.clue} ${tell(x).replace(` ${x.adverb} `, 
 const MORE = {
   should: GOOD.slice(7, 15).map((x) => told(x, 'positive', 'should')),
   shouldnt: BAD.slice(4, 12).map((x) => told(x, 'negative', "shouldn't")),
-  'should-question': [0, 1, 2, 5, 6, 11].map((i) => { const x = SHOULD_Q[i]; const who = x.who.id === 'I' ? 'you' : x.who.short; return { q: `${x.clue} ${say(x, 'question').replace(/^Should/, '**Should**')}`, a: x.yes ? `Yes, ${who} should.` : `No, ${who} shouldn’t.` }; }),
+  'should-question': [0, 1, 2, 5, 6, 11].map((i) => { const x = SHOULD_Q[i]; const who = x.who.id === 'I' ? 'you' : x.who.short; return { q: `${x.clue} ${say(x, 'question').replace(new RegExp(`^Should ${x.who.text} `, 'i'), (m) => (x.clue.toLowerCase().includes(x.who.text.toLowerCase()) && x.who.short ? `Should ${x.who.short} ` : m)).replace(/^Should/, '**Should**')}`, a: x.yes ? `Yes, ${who} should.` : `No, ${who} shouldn’t.` }; }),
   'often-words': OFTEN.slice(0, 8).map(toldOften),
   'often-place': OFTEN.slice(12, 20).map((x) => ({ text: tell(x).replace(` ${x.adverb} `, ` **${x.adverb}** `) })),
   'how-often': OFTEN.slice(8, 16).map((x) => ({ q: ask(x).replace(/^How often (does|do)/, '**How often $1**'), a: tell(x) }))
 };
 const LESSON_GROUP = { should: 'should', shouldnt: 'should', 'no-s': 'should', 'should-question': 'should', advice: 'should', 'often-words': 'often', 'often-place': 'often', 'how-often': 'often', every: 'often' };
+const notesOf = (id) => {
+  if (!NOTES[id]) throw new Error(`No notebook notes: ${id}`);
+  const { say: group, ...notes } = NOTES[id];
+  return { notes: curly({ ...notes, ...(group || LESSON_SAY[id] ? { more: group ? SAY[group] : LESSON_SAY[id] } : {}) }) };
+};
 const order = GROUPS.map((g) => g.id);
 export const LEARN = FIRST_LEARN
-  .map((l) => ({ ...l, group: LESSON_GROUP[l.id] || 'health', examples: [...l.examples, ...curly(MORE[l.id] || [])] }))
+  .map((l) => ({ ...l, group: LESSON_GROUP[l.id] || 'health', examples: [...l.examples, ...curly(MORE[l.id] || [])].map((ex) => (ex.text ? { ...ex, text: withPronoun(ex.text) } : ex)), ...notesOf(l.id) }))
   .sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group));

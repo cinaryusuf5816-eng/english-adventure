@@ -645,19 +645,19 @@
           "image": "plan"
         },
         {
-          "text": "Sam doesn’t need help on two wheels. Sam **can** ride a bike."
+          "text": "Sam doesn’t need help on two wheels. He **can** ride a bike."
         },
         {
-          "text": "Ana has music lessons every Monday. Ana **can** play the piano."
+          "text": "Ana has music lessons every Monday. She **can** play the piano."
         },
         {
           "text": "They use English at school and Turkish at home. They **can** speak two languages."
         },
         {
-          "text": "Pepper the cat has sharp claws. Pepper **can** climb trees."
+          "text": "Pepper the cat has sharp claws. It **can** climb trees."
         },
         {
-          "text": "Everyone loves Dad’s food. Dad **can** cook very well."
+          "text": "Everyone loves Dad’s food. He **can** cook very well."
         },
         {
           "text": "This chair is free. You **can** sit here."
@@ -694,7 +694,72 @@
         }
       ],
       "teacherNote": "Ask pupils to share one ability. A partner says the same sentence using he or she.",
-      "group": "can"
+      "group": "can",
+      "notes": {
+        "when": [
+          "to say what someone **is able to** do",
+          "It is the same for everyone: I can, he can, they can."
+        ],
+        "table": {
+          "head": [
+            "who",
+            "can",
+            "verb"
+          ],
+          "rows": [
+            [
+              "I / You",
+              "**can**",
+              "swim."
+            ],
+            [
+              "He / She / It",
+              "**can**",
+              "swim."
+            ],
+            [
+              "We / They",
+              "**can**",
+              "swim."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "She can swim**s**.",
+            "She can **swim**."
+          ],
+          [
+            "He **cans** run.",
+            "He **can** run."
+          ],
+          [
+            "I can **to** sing.",
+            "I can **sing**."
+          ]
+        ],
+        "tip": "Add **well / fast / a little**: I can swim **a little**.",
+        "more": [
+          "I **can** hear you, but I **can’t** see you.",
+          "**What can** we do on a rainy day?",
+          "My grandpa is eighty, and he **can** still ride a bike.",
+          "If you finish early, you **can** read a comic.",
+          "**Can** I ask you something? — Sure!",
+          "She **can** play the violin, and she **can** sing, too.",
+          "We **can’t** start because Leo isn’t here yet.",
+          "**Who can** answer this question?",
+          "You **can** sit with us if you want.",
+          "This robot **can** dance, but it **can’t** jump.",
+          "**How many** languages **can** you speak?",
+          "I’m sorry, I **can’t** remember your name.",
+          "**Can** you wait here until I come back?",
+          "Nobody **can** eat ten pizzas!",
+          "Shh! You **can’t** talk during the film.",
+          "Cats **can** see very well in the dark.",
+          "**Where can** I buy a ticket?",
+          "You **can’t** park here. It’s for the school bus."
+        ]
+      }
     },
     {
       "id": "can-not",
@@ -739,7 +804,7 @@
           "image": "check-out"
         },
         {
-          "text": "The baby is three months old. The baby **can’t** talk yet."
+          "text": "The baby is three months old. She **can’t** talk yet."
         },
         {
           "text": "The sign says “No food.” You **can’t** eat in the library."
@@ -760,7 +825,7 @@
           "text": "The door is locked. Mia **can’t** open the door."
         },
         {
-          "text": "The keys are not in Dad’s bag or on the table. Dad **can’t** find his keys."
+          "text": "The keys are not in Dad’s bag or on the table. He **can’t** find his keys."
         }
       ],
       "practice": [
@@ -788,7 +853,59 @@
         }
       ],
       "teacherNote": "Explain that a person may be able to stand up but still not be allowed to do it on a moving bus.",
-      "group": "can"
+      "group": "can",
+      "notes": {
+        "when": [
+          "It is **impossible**: I can’t fly.",
+          "It is **not allowed**: You can’t run here.",
+          "can + not = **can’t**"
+        ],
+        "table": {
+          "head": [
+            "who",
+            "can’t",
+            "verb"
+          ],
+          "rows": [
+            [
+              "I / You",
+              "**can’t**",
+              "fly."
+            ],
+            [
+              "He / She / It",
+              "**can’t**",
+              "fly."
+            ],
+            [
+              "We / They",
+              "**can’t**",
+              "fly."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "I **don’t can** fly.",
+            "I **can’t** fly."
+          ],
+          [
+            "He can’t **runs**.",
+            "He can’t **run**."
+          ]
+        ],
+        "tip": "I can’t do it **yet**! Yet = but I am trying.",
+        "more": [
+          "I **can’t** find my other shoe!",
+          "You **can’t** use your phone in the cinema.",
+          "It’s too dark. We **can’t** see the path.",
+          "He **can’t** talk now because he is eating.",
+          "Snakes **can’t** close their eyes.",
+          "Sorry, you **can’t** come in. We’re closed.",
+          "She **can’t** reach the top shelf, so she needs a chair.",
+          "**Why can’t** we go out? — It’s too windy."
+        ]
+      }
     },
     {
       "id": "ability-question",
@@ -893,7 +1010,58 @@
         }
       ],
       "teacherNote": "Use both short answers in a class survey. A learner can say “No, I can’t yet.”",
-      "group": "can"
+      "group": "can",
+      "notes": {
+        "when": [
+          "Can jumps to the front: She can … → **Can she …?**",
+          "Answer with **can** or **can’t**."
+        ],
+        "table": {
+          "head": [
+            "question",
+            "yes",
+            "no"
+          ],
+          "rows": [
+            [
+              "**Can** you swim?",
+              "Yes, I **can**.",
+              "No, I **can’t**."
+            ],
+            [
+              "**Can** he swim?",
+              "Yes, he **can**.",
+              "No, he **can’t**."
+            ],
+            [
+              "**Can** they swim?",
+              "Yes, they **can**.",
+              "No, they **can’t**."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "**Do** you can swim?",
+            "**Can** you swim?"
+          ],
+          [
+            "Yes, I **do**.",
+            "Yes, I **can**."
+          ]
+        ],
+        "tip": "Ask more: **What** can you cook? **How far** can you swim?",
+        "more": [
+          "**What can** your little sister say?",
+          "**How fast can** a rabbit run?",
+          "**Can** anybody here speak German?",
+          "**Who can** whistle? — Me! Listen!",
+          "**Can** your dog do any tricks? — Yes, it can sit and roll over.",
+          "**How many** push-ups **can** you do?",
+          "**Which** animals **can** swim and fly?",
+          "**Can** you see the moon from your window?"
+        ]
+      }
     },
     {
       "id": "permission",
@@ -981,7 +1149,54 @@
         }
       ],
       "teacherNote": "Give the learner a place and a goal. Ask whom they should speak to before they ask.",
-      "group": "can"
+      "group": "can",
+      "notes": {
+        "when": [
+          "to ask **“Is it OK?”**",
+          "to ask politely, add **please**"
+        ],
+        "table": {
+          "head": [
+            "ask",
+            "OK",
+            "not OK"
+          ],
+          "rows": [
+            [
+              "**Can I** go out, please?",
+              "Yes, you can.",
+              "Sorry, you can’t."
+            ],
+            [
+              "**Can we** sit here?",
+              "Sure!",
+              "I’m sorry, no."
+            ],
+            [
+              "**Can I** use your pen?",
+              "Here you are.",
+              "Sorry, I need it."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "**I can** go out?",
+            "**Can I** go out?"
+          ]
+        ],
+        "tip": "Can **I** = I want to do it. Can **you** = I want you to do it.",
+        "more": [
+          "**Can I** go to the bathroom, please?",
+          "I’ve finished. **Can I** read my book now?",
+          "**Can we** play outside after lunch? — If it isn’t raining.",
+          "**Can I** use a red pen? — No, blue or black, please.",
+          "**Can** Leo come with us? — Of course he can.",
+          "Excuse me, **can we** take a photo here?",
+          "**When can I** go home? — In ten minutes.",
+          "You **can** have one more cookie, but only one!"
+        ]
+      }
     },
     {
       "id": "requests",
@@ -1069,7 +1284,58 @@
         }
       ],
       "teacherNote": "Model the request as a question, at a clear pace. Partners swap roles.",
-      "group": "can"
+      "group": "can",
+      "notes": {
+        "when": [
+          "to ask someone to **do something for you**",
+          "Say **please** and **thank you**."
+        ],
+        "table": {
+          "head": [
+            "ask",
+            "yes",
+            "no"
+          ],
+          "rows": [
+            [
+              "**Can you** help me, please?",
+              "Of course!",
+              "Sorry, I’m busy."
+            ],
+            [
+              "**Can you** open the door?",
+              "No problem.",
+              "Sorry, I can’t reach it."
+            ],
+            [
+              "**Can you** say that again?",
+              "Sure.",
+              "—"
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "Can you **to help** me?",
+            "Can you **help** me?"
+          ],
+          [
+            "Can you help **I**?",
+            "Can you help **me**?"
+          ]
+        ],
+        "tip": "When you say no, give a reason. It sounds kinder.",
+        "more": [
+          "**Can you** speak a little louder, please?",
+          "**Can you** pass me the salt?",
+          "I can’t hear the film. **Can you** be quiet, please?",
+          "**Can you** take a photo of us, please?",
+          "**Can you** feed the cat while I’m away?",
+          "Mom, **can you** pick me up at five?",
+          "**Can you** spell that for me? — Sure. L-E-N-D.",
+          "**Can you** tell me the time, please? — It’s half past two."
+        ]
+      }
     },
     {
       "id": "have-to",
@@ -1123,7 +1389,7 @@
           "text": "School starts at eight. I **have to** get up at seven."
         },
         {
-          "text": "Mia lives far from school. Mia **has to** take the bus."
+          "text": "Mia lives far from school. She **has to** take the bus."
         },
         {
           "text": "We are riding our bikes. We **have to** wear helmets."
@@ -1141,7 +1407,7 @@
           "text": "There are many people at the bus stop. They **have to** wait in line."
         },
         {
-          "text": "My brother has a match in the morning. My brother **has to** go to bed early."
+          "text": "My brother has a match in the morning. He **has to** go to bed early."
         }
       ],
       "practice": [
@@ -1169,7 +1435,75 @@
         }
       ],
       "teacherNote": "Name the rule as a fact about the school in the example. Invite pupils to compare it to their own rules.",
-      "group": "have"
+      "group": "have",
+      "notes": {
+        "when": [
+          "for **rules**: We have to wear a uniform.",
+          "for **jobs** and things that are **necessary**: I have to feed the cat."
+        ],
+        "table": {
+          "head": [
+            "who",
+            "have to / has to",
+            "verb"
+          ],
+          "rows": [
+            [
+              "I / You / We / They",
+              "**have to**",
+              "go."
+            ],
+            [
+              "He / She / It",
+              "**has to**",
+              "go."
+            ],
+            [
+              "Leo",
+              "**has to**",
+              "go."
+            ],
+            [
+              "Leo and Mia",
+              "**have to**",
+              "go."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "He **have to** go.",
+            "He **has to** go."
+          ],
+          [
+            "She has to go**es**.",
+            "She has to **go**."
+          ],
+          [
+            "I **have go**.",
+            "I **have to** go."
+          ]
+        ],
+        "tip": "Say it fast: “hafta” and “hasta”.",
+        "more": [
+          "I’m sorry, I **have to** go now.",
+          "We **have to** hurry, or we’ll miss the train.",
+          "**What time** do you **have to** get up?",
+          "Mom **has to** work late, so Dad is cooking.",
+          "Before we eat, we **have to** wash our hands.",
+          "My tooth hurts. I **have to** see the dentist.",
+          "**Why** does she **have to** leave so early?",
+          "Everyone **has to** wear a helmet in the skate park.",
+          "If you want to win, you **have to** practise.",
+          "Our plane is at six, so we **have to** get up at three!",
+          "**Who has to** clean the board today?",
+          "He **has to** speak slowly because we are learning.",
+          "First you **have to** mix the eggs and the milk.",
+          "Do I **have to** say it again? — Yes, please.",
+          "Every player **has to** touch the ball once.",
+          "**How long** do we **have to** wait?"
+        ]
+      }
     },
     {
       "id": "do-we-have-to",
@@ -1274,7 +1608,58 @@
         }
       ],
       "teacherNote": "Have pupils ask three questions about real or invented field trip rules and respond with short answers.",
-      "group": "have"
+      "group": "have",
+      "notes": {
+        "when": [
+          "to ask if something is **necessary**",
+          "Answer with **do / does**, not with have."
+        ],
+        "table": {
+          "head": [
+            "question",
+            "yes",
+            "no"
+          ],
+          "rows": [
+            [
+              "**Do** you **have to** go?",
+              "Yes, I **do**.",
+              "No, I **don’t**."
+            ],
+            [
+              "**Does** he **have to** go?",
+              "Yes, he **does**.",
+              "No, he **doesn’t**."
+            ],
+            [
+              "**Do** they **have to** go?",
+              "Yes, they **do**.",
+              "No, they **don’t**."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "Does he **has to** go?",
+            "Does he **have to** go?"
+          ],
+          [
+            "Yes, I **have**.",
+            "Yes, I **do**."
+          ]
+        ],
+        "tip": "**What / When / Why** do we have to …?",
+        "more": [
+          "**What do** we **have to** bring tomorrow?",
+          "**Where do** I **have to** sign?",
+          "**How many** pages **do** we **have to** read?",
+          "**Do** I **have to** finish my vegetables? — Yes, you do!",
+          "**Who does** she **have to** call?",
+          "**Why do** they **have to** move to another city?",
+          "**When does** the baby **have to** sleep?",
+          "**Do** we really **have to** go now? The party is so good!"
+        ]
+      }
     },
     {
       "id": "optional",
@@ -1302,7 +1687,7 @@
           "text": "It is Sunday. I **don’t have to** get up early."
         },
         {
-          "text": "A tie is optional at Sam’s school. Sam **doesn’t have to** wear a tie."
+          "text": "A tie is optional at Sam’s school. He **doesn’t have to** wear a tie."
         },
         {
           "text": "My school has no uniform. I **don’t have to** wear a uniform."
@@ -1362,7 +1747,65 @@
         }
       ],
       "teacherNote": "Teach the meaning first: it is fine to do it, and fine not to do it. Leave the contrast with can’t for the lesson “Can’t or don’t have to?”.",
-      "group": "dont"
+      "group": "dont",
+      "notes": {
+        "when": [
+          "It is **not necessary**. You can choose.",
+          "You can do it if you **want** to."
+        ],
+        "table": {
+          "head": [
+            "who",
+            "don’t / doesn’t have to",
+            "verb"
+          ],
+          "rows": [
+            [
+              "I / You / We / They",
+              "**don’t have to**",
+              "pay."
+            ],
+            [
+              "He / She / It",
+              "**doesn’t have to**",
+              "pay."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "He **don’t** have to pay.",
+            "He **doesn’t** have to pay."
+          ],
+          [
+            "She doesn’t **has** to pay.",
+            "She doesn’t **have** to pay."
+          ],
+          [
+            "I **haven’t to** pay.",
+            "I **don’t have to** pay."
+          ]
+        ],
+        "tip": "Test it: “It’s OK if I don’t.” → don’t have to.",
+        "more": [
+          "You **don’t have to** shout. I can hear you!",
+          "It’s only a game. We **don’t have to** win.",
+          "She **doesn’t have to** come if she is tired.",
+          "Good news! We **don’t have to** walk. Dad is here.",
+          "You **don’t have to** be perfect. Just try.",
+          "He **doesn’t have to** bring a gift, but it’s kind.",
+          "**Do** we **have to** dance? — No, you can just watch.",
+          "I **don’t have to** ask Mom. She always says yes.",
+          "The door is open, so you **don’t have to** knock.",
+          "They **don’t have to** hurry because the film starts at eight.",
+          "If it rains, we **don’t have to** water the garden.",
+          "My sister **doesn’t have to** share a room with me.",
+          "You **don’t have to** know every word to understand a story.",
+          "Thanks, but you **don’t have to** help. I’m nearly finished.",
+          "A cat **doesn’t have to** go for a walk. A dog does!",
+          "We **don’t have to** choose now. We can think about it."
+        ]
+      }
     },
     {
       "id": "cant-or-dont",
@@ -1422,7 +1865,63 @@
         }
       ],
       "teacherNote": "Teach this only after both topics are safe. After each example ask “Can I do it if I want?” Yes → don’t have to. No → can’t.",
-      "group": "mixed"
+      "group": "mixed",
+      "notes": {
+        "when": [
+          "Ask: **Is it OK if I do it?**",
+          "No → **can’t**. Yes, it’s my choice → **don’t have to**."
+        ],
+        "table": {
+          "head": [
+            "",
+            "Is it OK?",
+            "Is it necessary?"
+          ],
+          "rows": [
+            [
+              "**have to**",
+              "✓",
+              "✓ yes"
+            ],
+            [
+              "**don’t have to**",
+              "✓",
+              "✗ no"
+            ],
+            [
+              "**can**",
+              "✓",
+              "✗ no"
+            ],
+            [
+              "**can’t**",
+              "✗",
+              "—"
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "You **don’t have to** touch fire!",
+            "You **can’t** touch fire!"
+          ],
+          [
+            "It’s free. We **can’t** pay.",
+            "It’s free. We **don’t have to** pay."
+          ]
+        ],
+        "tip": "One small word changes everything. Read the reason first.",
+        "more": [
+          "The pool is closed. We **can’t** swim today.",
+          "The pool is open, but you **don’t have to** swim. You can sit in the sun.",
+          "You **can’t** open my letter. It’s private!",
+          "You **don’t have to** open the gift now. You can wait.",
+          "Shh! You **can’t** talk in the exam.",
+          "You **don’t have to** talk if you are shy.",
+          "It’s a secret. You **can’t** tell anyone.",
+          "It isn’t a secret, but you **don’t have to** tell everyone."
+        ]
+      }
     },
     {
       "id": "connectors",
@@ -1480,7 +1979,51 @@
         }
       ],
       "teacherNote": "Let pairs write three rules for a place. Ask them to join two of the ideas using the correct connector.",
-      "group": "mixed"
+      "group": "mixed",
+      "notes": {
+        "when": [
+          "**and** = one more idea",
+          "**but** = a different idea",
+          "**or** = a choice"
+        ],
+        "table": {
+          "head": [
+            "word",
+            "example"
+          ],
+          "rows": [
+            [
+              "**and**",
+              "I can sing, **and** I can dance."
+            ],
+            [
+              "**but**",
+              "I can sing, **but** I can’t dance."
+            ],
+            [
+              "**or**",
+              "You can sing **or** dance."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "I can swim, **and** I can’t dive.",
+            "I can swim, **but** I can’t dive."
+          ]
+        ],
+        "tip": "**because** gives a reason: I can’t come **because** I’m sick.",
+        "more": [
+          "I like tea, **but** I don’t like coffee.",
+          "Do you want to walk **or** take the bus?",
+          "It was late, **so** we went home.",
+          "I can’t play today **because** my foot hurts.",
+          "She sings **and** dances at the same time.",
+          "The test was long, **but** it wasn’t hard.",
+          "Take an umbrella, **or** you will get wet!",
+          "He is small, **but** he is very strong."
+        ]
+      }
     },
     {
       "id": "trip-rules",
@@ -1538,7 +2081,50 @@
         }
       ],
       "teacherNote": "Read an original list of trip rules aloud. Ask pupils to retell one required, one optional and one forbidden action.",
-      "group": "mixed"
+      "group": "mixed",
+      "notes": {
+        "when": [
+          "**required** → have to",
+          "**optional** → don’t have to",
+          "**not allowed** → can’t",
+          "**OK** → can"
+        ],
+        "table": {
+          "head": [
+            "the teacher says",
+            "the rule"
+          ],
+          "rows": [
+            [
+              "“Bring your form.”",
+              "We **have to** bring it."
+            ],
+            [
+              "“A camera is optional.”",
+              "We **don’t have to** bring one."
+            ],
+            [
+              "“No running!”",
+              "We **can’t** run."
+            ],
+            [
+              "“Photos are OK.”",
+              "We **can** take photos."
+            ]
+          ]
+        },
+        "tip": "Write four rules for your next trip: one of each kind.",
+        "more": [
+          "We **have to** be at the bus at 8:15.",
+          "We **can** sit next to our friends.",
+          "We **don’t have to** bring money because the tickets are free.",
+          "We **can’t** leave the group without a teacher.",
+          "We **have to** wear comfortable shoes.",
+          "We **can** eat our sandwiches in the park.",
+          "We **can’t** feed the animals.",
+          "We **don’t have to** take notes. The guide gives us a booklet."
+        ]
+      }
     },
     {
       "id": "school-actions",
@@ -1596,7 +2182,54 @@
         }
       ],
       "teacherNote": "Mime sit down, stand up and raise your hand. Let a pupil give each instruction.",
-      "group": "words"
+      "group": "words",
+      "notes": {
+        "when": [
+          "We use these words **every day** at school.",
+          "Some have two parts: **clean up, sit down, throw away**."
+        ],
+        "table": {
+          "head": [
+            "action",
+            "with …"
+          ],
+          "rows": [
+            [
+              "**lend**",
+              "a pencil to a friend"
+            ],
+            [
+              "**throw away**",
+              "paper"
+            ],
+            [
+              "**check out**",
+              "a library book"
+            ],
+            [
+              "**raise**",
+              "your hand"
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "Can you **borrow** me a pen?",
+            "Can you **lend** me a pen?"
+          ]
+        ],
+        "tip": "I **lend** (I give). I **borrow** (I take).",
+        "more": [
+          "Can you **lend** me your eraser for a second?",
+          "Don’t **throw away** that box! We can use it.",
+          "**Sit down**, please. The film is starting.",
+          "Everybody **stands up** when the principal comes in.",
+          "We are **taking a quiz** on Friday. Are you ready?",
+          "If you know the answer, **raise your hand**.",
+          "She **checked out** three books about space.",
+          "After the party, we all **cleaned up** together."
+        ]
+      }
     },
     {
       "id": "offer-help",
@@ -1660,7 +2293,48 @@
         }
       ],
       "teacherNote": "Show that either accepting or declining help can be polite when it fits the situation.",
-      "group": "words"
+      "group": "words",
+      "notes": {
+        "when": [
+          "**Offer** when somebody has a problem.",
+          "Say **thank you**, also when you say no."
+        ],
+        "table": {
+          "head": [
+            "offer",
+            "yes",
+            "no"
+          ],
+          "rows": [
+            [
+              "**Can I help you?**",
+              "Yes, please.",
+              "No, thank you."
+            ],
+            [
+              "**Let me help you.**",
+              "Thanks a lot!",
+              "It’s OK, I can do it."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "Let me **to help** you.",
+            "Let me **help** you."
+          ]
+        ],
+        "more": [
+          "You look lost. **Can I help you?**",
+          "That bag looks heavy. **Let me take** one side.",
+          "Do you **need a hand** with the chairs?",
+          "I can hold the door **for you**.",
+          "**No, thank you.** I’m nearly done.",
+          "Oh, **yes, please!** You’re so kind.",
+          "**Thanks for your help!** — You’re welcome.",
+          "I don’t understand this. — **Let’s look** at it together."
+        ]
+      }
     },
     {
       "id": "places-and-people",
@@ -1718,7 +2392,53 @@
         }
       ],
       "teacherNote": "Name the adults who help at your school. Have children use Can you …, please? to ask one of them for help.",
-      "group": "words"
+      "group": "words",
+      "notes": {
+        "when": [
+          "Say **in** the library, **in** the gym.",
+          "Say what the person **does** there."
+        ],
+        "table": {
+          "head": [
+            "place",
+            "person",
+            "job"
+          ],
+          "rows": [
+            [
+              "library",
+              "librarian",
+              "finds books"
+            ],
+            [
+              "cafeteria",
+              "cafeteria worker",
+              "serves food"
+            ],
+            [
+              "office",
+              "principal",
+              "leads the school"
+            ],
+            [
+              "the whole school",
+              "janitor",
+              "keeps it clean"
+            ]
+          ]
+        },
+        "tip": "library → librar**ian**",
+        "more": [
+          "Where’s the **principal’s office**? — Next to the front door.",
+          "The **auditorium** is full tonight. All the parents are here.",
+          "Our **librarian** knows every book by heart!",
+          "Walk down the **hall** and turn left at the stairs.",
+          "The **janitor** has a hundred keys. Which one is it?",
+          "It smells like pizza in the **cafeteria**!",
+          "We change our shoes before we go into the **gym**.",
+          "There are twenty-four desks in our **classroom**."
+        ]
+      }
     },
     {
       "id": "describe-character",
@@ -1776,7 +2496,48 @@
         }
       ],
       "teacherNote": "Ask which action or words support each description. Different adjectives can work if students explain their evidence.",
-      "group": "words"
+      "group": "words",
+      "notes": {
+        "when": [
+          "Say what you think: **I think …**",
+          "Give a detail from the story: **because …**"
+        ],
+        "table": {
+          "head": [
+            "word",
+            "because …"
+          ],
+          "rows": [
+            [
+              "**helpful**",
+              "she carries his books."
+            ],
+            [
+              "**honest**",
+              "he tells the truth."
+            ],
+            [
+              "**patient**",
+              "she waits and doesn’t shout."
+            ],
+            [
+              "**brave**",
+              "he tries again after he falls."
+            ]
+          ]
+        },
+        "tip": "I think Mia is **helpful because** she carries a book for Leo.",
+        "more": [
+          "Grandpa tells the same joke every day. He is **funny**.",
+          "She never gives up. She is **strong**.",
+          "Leo asks a lot of questions. He is **curious**.",
+          "My sister always knows when I’m sad. She is **caring**.",
+          "He says hello to every new pupil. He is **friendly**.",
+          "What is your best friend **like**?",
+          "Is the boy in the story **brave** or just lucky?",
+          "I like Mia **because** she listens to everybody."
+        ]
+      }
     },
     {
       "id": "clothes",
@@ -1834,7 +2595,54 @@
         }
       ],
       "teacherNote": "Compare the school outfit and the casual outfit. Let pupils use pants or trousers and sneakers or trainers in speaking.",
-      "group": "words"
+      "group": "words",
+      "notes": {
+        "when": [
+          "**a** shirt, **a** skirt, **a** tie, **a** jacket",
+          "no **a**: jeans, pants, shorts, socks, shoes"
+        ],
+        "table": {
+          "head": [
+            "one",
+            "two parts: always + s"
+          ],
+          "rows": [
+            [
+              "a shirt",
+              "jean**s**"
+            ],
+            [
+              "a skirt",
+              "pant**s**"
+            ],
+            [
+              "a tie",
+              "short**s**"
+            ],
+            [
+              "a jacket",
+              "sock**s**, shoe**s**"
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "He is wearing **a jeans**.",
+            "He is wearing **jeans**."
+          ]
+        ],
+        "tip": "**a pair of** jeans = one",
+        "more": [
+          "**What are you wearing** today?",
+          "These **jeans** are too short for me now.",
+          "Is that your **jacket** on the floor?",
+          "My **socks** don’t match. One is blue, and one is green!",
+          "It’s cold, so put on a **sweater**.",
+          "Whose **sneakers** are these? — They’re Leo’s.",
+          "He takes off his **tie** as soon as he gets home.",
+          "We don’t wear a **uniform** on the last day of school."
+        ]
+      }
     },
     {
       "id": "different-schools",
@@ -1892,7 +2700,48 @@
         }
       ],
       "teacherNote": "Use original Mini reading passages and invite pupils to connect one detail to a place or an experience they know.",
-      "group": "words"
+      "group": "words",
+      "notes": {
+        "when": [
+          "**like** my school = the same",
+          "**different from** my school = not the same"
+        ],
+        "table": {
+          "head": [
+            "school",
+            "special",
+            "children have to …"
+          ],
+          "rows": [
+            [
+              "boat school",
+              "it moves on the river",
+              "wait for the boat"
+            ],
+            [
+              "forest school",
+              "lessons under trees",
+              "wear boots"
+            ],
+            [
+              "tree school",
+              "a tree in the classroom",
+              "—"
+            ]
+          ]
+        },
+        "tip": "**Both** schools have teachers. **Only** one can move!",
+        "more": [
+          "In winter, the forest school **lights a fire**.",
+          "The boat picks up the children, and **the lesson starts** on the river.",
+          "My cousin studies **at home** with her mom.",
+          "Some schools have only **ten pupils**.",
+          "**Imagine** a classroom without walls!",
+          "Their playground is on the **roof**.",
+          "**Which school** would you like to visit?",
+          "The schools look different, **but** the children laugh in the same way."
+        ]
+      }
     },
     {
       "id": "encouragement",
@@ -1950,7 +2799,44 @@
         }
       ],
       "teacherNote": "Practise a short performance or reading in pairs. Each pupil gives one specific piece of positive feedback.",
-      "group": "words"
+      "group": "words",
+      "notes": {
+        "when": [
+          "First say what is **good**.",
+          "Then say **one thing** to try."
+        ],
+        "table": {
+          "head": [
+            "your friend …",
+            "you say …"
+          ],
+          "rows": [
+            [
+              "finished!",
+              "**Great job!** · **Well done!**"
+            ],
+            [
+              "is still trying",
+              "**Keep trying!** · **You’re almost there!**"
+            ],
+            [
+              "is nervous",
+              "**You can do it!**"
+            ]
+          ]
+        },
+        "tip": "Say why: Great job! **Your picture is so clear.**",
+        "more": [
+          "**Don’t give up!** You were so close.",
+          "**Good luck** with your quiz tomorrow!",
+          "It’s OK. **Everybody makes mistakes.**",
+          "**You did it!** I knew you could.",
+          "**Take your time.** There’s no hurry.",
+          "That was **much better** than last week.",
+          "**I’m proud of you.**",
+          "Let’s try again **together**."
+        ]
+      }
     },
     {
       "id": "study-goals",
@@ -2008,7 +2894,53 @@
         }
       ],
       "teacherNote": "Give learners time to choose a small study goal, a date and one action. End by asking what they can do at school now.",
-      "group": "words"
+      "group": "words",
+      "notes": {
+        "when": [
+          "A good goal is **small** and **clear**.",
+          "It has a **date**."
+        ],
+        "table": {
+          "head": [
+            "step",
+            "example"
+          ],
+          "rows": [
+            [
+              "**1. What?**",
+              "Learn ten new words."
+            ],
+            [
+              "**2. When?**",
+              "By Friday."
+            ],
+            [
+              "**3. How?**",
+              "Two words a day, with cards."
+            ],
+            [
+              "**4. Check**",
+              "Ask a friend to test me."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "I want to be better.",
+            "I want to read **two pages every day**."
+          ]
+        ],
+        "more": [
+          "This week, I want to **learn ten new words**.",
+          "I practise for **fifteen minutes** before dinner.",
+          "I put my phone in another room **when I study**.",
+          "My goal was too big, so I made it **smaller**.",
+          "**How did it go?** — I finished two days early!",
+          "I write my goal on a card and put it **on the wall**.",
+          "**What helps you** when you study?",
+          "If I reach my goal, I’m going to **bake a cake**!"
+        ]
+      }
     }
   ],
   "speaking": [
@@ -4323,6 +5255,256 @@
         "rest": ""
       },
       "note": "Leo is early today."
+    },
+    {
+      "id": "can-s1",
+      "group": "can",
+      "text": "I **can** hear you, but I **can’t** see you."
+    },
+    {
+      "id": "can-s2",
+      "group": "can",
+      "text": "**What can** we do on a rainy day?"
+    },
+    {
+      "id": "can-s3",
+      "group": "can",
+      "text": "My grandpa is eighty, and he **can** still ride a bike."
+    },
+    {
+      "id": "can-s4",
+      "group": "can",
+      "text": "If you finish early, you **can** read a comic."
+    },
+    {
+      "id": "can-s5",
+      "group": "can",
+      "text": "**Can** I ask you something? — Sure!"
+    },
+    {
+      "id": "can-s6",
+      "group": "can",
+      "text": "She **can** play the violin, and she **can** sing, too."
+    },
+    {
+      "id": "can-s7",
+      "group": "can",
+      "text": "We **can’t** start because Leo isn’t here yet."
+    },
+    {
+      "id": "can-s8",
+      "group": "can",
+      "text": "**Who can** answer this question?"
+    },
+    {
+      "id": "can-s9",
+      "group": "can",
+      "text": "You **can** sit with us if you want."
+    },
+    {
+      "id": "can-s10",
+      "group": "can",
+      "text": "This robot **can** dance, but it **can’t** jump."
+    },
+    {
+      "id": "can-s11",
+      "group": "can",
+      "text": "**How many** languages **can** you speak?"
+    },
+    {
+      "id": "can-s12",
+      "group": "can",
+      "text": "I’m sorry, I **can’t** remember your name."
+    },
+    {
+      "id": "can-s13",
+      "group": "can",
+      "text": "**Can** you wait here until I come back?"
+    },
+    {
+      "id": "can-s14",
+      "group": "can",
+      "text": "Nobody **can** eat ten pizzas!"
+    },
+    {
+      "id": "can-s15",
+      "group": "can",
+      "text": "Shh! You **can’t** talk during the film."
+    },
+    {
+      "id": "can-s16",
+      "group": "can",
+      "text": "Cats **can** see very well in the dark."
+    },
+    {
+      "id": "can-s17",
+      "group": "can",
+      "text": "**Where can** I buy a ticket?"
+    },
+    {
+      "id": "can-s18",
+      "group": "can",
+      "text": "You **can’t** park here. It’s for the school bus."
+    },
+    {
+      "id": "have-s1",
+      "group": "have",
+      "text": "I’m sorry, I **have to** go now."
+    },
+    {
+      "id": "have-s2",
+      "group": "have",
+      "text": "We **have to** hurry, or we’ll miss the train."
+    },
+    {
+      "id": "have-s3",
+      "group": "have",
+      "text": "**What time** do you **have to** get up?"
+    },
+    {
+      "id": "have-s4",
+      "group": "have",
+      "text": "Mom **has to** work late, so Dad is cooking."
+    },
+    {
+      "id": "have-s5",
+      "group": "have",
+      "text": "Before we eat, we **have to** wash our hands."
+    },
+    {
+      "id": "have-s6",
+      "group": "have",
+      "text": "My tooth hurts. I **have to** see the dentist."
+    },
+    {
+      "id": "have-s7",
+      "group": "have",
+      "text": "**Why** does she **have to** leave so early?"
+    },
+    {
+      "id": "have-s8",
+      "group": "have",
+      "text": "Everyone **has to** wear a helmet in the skate park."
+    },
+    {
+      "id": "have-s9",
+      "group": "have",
+      "text": "If you want to win, you **have to** practise."
+    },
+    {
+      "id": "have-s10",
+      "group": "have",
+      "text": "Our plane is at six, so we **have to** get up at three!"
+    },
+    {
+      "id": "have-s11",
+      "group": "have",
+      "text": "**Who has to** clean the board today?"
+    },
+    {
+      "id": "have-s12",
+      "group": "have",
+      "text": "He **has to** speak slowly because we are learning."
+    },
+    {
+      "id": "have-s13",
+      "group": "have",
+      "text": "First you **have to** mix the eggs and the milk."
+    },
+    {
+      "id": "have-s14",
+      "group": "have",
+      "text": "Do I **have to** say it again? — Yes, please."
+    },
+    {
+      "id": "have-s15",
+      "group": "have",
+      "text": "Every player **has to** touch the ball once."
+    },
+    {
+      "id": "have-s16",
+      "group": "have",
+      "text": "**How long** do we **have to** wait?"
+    },
+    {
+      "id": "dont-s1",
+      "group": "dont",
+      "text": "You **don’t have to** shout. I can hear you!"
+    },
+    {
+      "id": "dont-s2",
+      "group": "dont",
+      "text": "It’s only a game. We **don’t have to** win."
+    },
+    {
+      "id": "dont-s3",
+      "group": "dont",
+      "text": "She **doesn’t have to** come if she is tired."
+    },
+    {
+      "id": "dont-s4",
+      "group": "dont",
+      "text": "Good news! We **don’t have to** walk. Dad is here."
+    },
+    {
+      "id": "dont-s5",
+      "group": "dont",
+      "text": "You **don’t have to** be perfect. Just try."
+    },
+    {
+      "id": "dont-s6",
+      "group": "dont",
+      "text": "He **doesn’t have to** bring a gift, but it’s kind."
+    },
+    {
+      "id": "dont-s7",
+      "group": "dont",
+      "text": "**Do** we **have to** dance? — No, you can just watch."
+    },
+    {
+      "id": "dont-s8",
+      "group": "dont",
+      "text": "I **don’t have to** ask Mom. She always says yes."
+    },
+    {
+      "id": "dont-s9",
+      "group": "dont",
+      "text": "The door is open, so you **don’t have to** knock."
+    },
+    {
+      "id": "dont-s10",
+      "group": "dont",
+      "text": "They **don’t have to** hurry because the film starts at eight."
+    },
+    {
+      "id": "dont-s11",
+      "group": "dont",
+      "text": "If it rains, we **don’t have to** water the garden."
+    },
+    {
+      "id": "dont-s12",
+      "group": "dont",
+      "text": "My sister **doesn’t have to** share a room with me."
+    },
+    {
+      "id": "dont-s13",
+      "group": "dont",
+      "text": "You **don’t have to** know every word to understand a story."
+    },
+    {
+      "id": "dont-s14",
+      "group": "dont",
+      "text": "Thanks, but you **don’t have to** help. I’m nearly finished."
+    },
+    {
+      "id": "dont-s15",
+      "group": "dont",
+      "text": "A cat **doesn’t have to** go for a walk. A dog does!"
+    },
+    {
+      "id": "dont-s16",
+      "group": "dont",
+      "text": "We **don’t have to** choose now. We can think about it."
     }
   ]
 }

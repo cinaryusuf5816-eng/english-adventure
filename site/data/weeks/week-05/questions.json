@@ -97,8 +97,28 @@
       "expected": 20
     },
     {
-      "id": "can-decide",
+      "id": "can-situation",
       "letter": "H",
+      "title": "What is true?",
+      "instruction": "Read. Think. Choose.",
+      "description": "Short situations. Think first, then choose.",
+      "group": "can",
+      "type": "mcq",
+      "expected": 16
+    },
+    {
+      "id": "can-same",
+      "letter": "I",
+      "title": "Same meaning",
+      "instruction": "Which sentence means the same?",
+      "description": "Sam knows how to skate. = Sam can skate.",
+      "group": "can",
+      "type": "mcq",
+      "expected": 10
+    },
+    {
+      "id": "can-decide",
+      "letter": "J",
       "title": "True or false?",
       "instruction": "Read. True or false?",
       "description": "Read the card. Is the sentence true or false?",
@@ -108,7 +128,7 @@
     },
     {
       "id": "can-dialogue",
-      "letter": "I",
+      "letter": "K",
       "title": "Dialogues",
       "instruction": "Complete the dialogue.",
       "description": "What do they say?",
@@ -118,7 +138,7 @@
     },
     {
       "id": "can-reading",
-      "letter": "J",
+      "letter": "L",
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Read a short text and answer four questions.",
@@ -127,8 +147,18 @@
       "expected": 8
     },
     {
+      "id": "can-story",
+      "letter": "M",
+      "title": "Story time",
+      "instruction": "Read the story. Answer.",
+      "description": "Two long stories. Eight questions for each.",
+      "group": "can",
+      "type": "reading",
+      "expected": 16
+    },
+    {
       "id": "can-uses",
-      "letter": "K",
+      "letter": "N",
       "title": "Ability, permission or request?",
       "instruction": "What does can mean here?",
       "description": "I can swim. · Can I go? · Can you help me?",
@@ -203,8 +233,28 @@
       "expected": 20
     },
     {
-      "id": "have-decide",
+      "id": "have-situation",
       "letter": "H",
+      "title": "What is true?",
+      "instruction": "Read. Think. Choose.",
+      "description": "Short situations. Think first, then choose.",
+      "group": "have",
+      "type": "mcq",
+      "expected": 14
+    },
+    {
+      "id": "have-same",
+      "letter": "I",
+      "title": "Same meaning",
+      "instruction": "Which sentence means the same?",
+      "description": "It is necessary. = We have to do it.",
+      "group": "have",
+      "type": "mcq",
+      "expected": 10
+    },
+    {
+      "id": "have-decide",
+      "letter": "J",
       "title": "True or false?",
       "instruction": "Read. True or false?",
       "description": "Read the card. Is the sentence true or false?",
@@ -214,7 +264,7 @@
     },
     {
       "id": "have-dialogue",
-      "letter": "I",
+      "letter": "K",
       "title": "Dialogues",
       "instruction": "Complete the dialogue.",
       "description": "What do they say?",
@@ -224,13 +274,23 @@
     },
     {
       "id": "have-reading",
-      "letter": "J",
+      "letter": "L",
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Read a short text and answer four questions.",
       "group": "have",
       "type": "reading",
       "expected": 8
+    },
+    {
+      "id": "have-story",
+      "letter": "M",
+      "title": "Story time",
+      "instruction": "Read the story. Answer.",
+      "description": "Two long stories. Eight questions for each.",
+      "group": "have",
+      "type": "reading",
+      "expected": 16
     },
     {
       "id": "dont-gap",
@@ -300,8 +360,28 @@
       "expected": 16
     },
     {
-      "id": "dont-decide",
+      "id": "dont-situation",
       "letter": "H",
+      "title": "What is true?",
+      "instruction": "Read. Think. Choose.",
+      "description": "Short situations. Think first, then choose.",
+      "group": "dont",
+      "type": "mcq",
+      "expected": 12
+    },
+    {
+      "id": "dont-same",
+      "letter": "I",
+      "title": "Same meaning",
+      "instruction": "Which sentence means the same?",
+      "description": "It isn’t necessary. = You don’t have to do it.",
+      "group": "dont",
+      "type": "mcq",
+      "expected": 10
+    },
+    {
+      "id": "dont-decide",
+      "letter": "J",
       "title": "True or false?",
       "instruction": "Read. True or false?",
       "description": "Read the card. Is the sentence true or false?",
@@ -311,7 +391,7 @@
     },
     {
       "id": "dont-dialogue",
-      "letter": "I",
+      "letter": "K",
       "title": "Dialogues",
       "instruction": "Complete the dialogue.",
       "description": "What do they say?",
@@ -321,13 +401,23 @@
     },
     {
       "id": "dont-reading",
-      "letter": "J",
+      "letter": "L",
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Read a short text and answer four questions.",
       "group": "dont",
       "type": "reading",
       "expected": 8
+    },
+    {
+      "id": "dont-story",
+      "letter": "M",
+      "title": "Story time",
+      "instruction": "Read the story. Answer.",
+      "description": "Two long stories. Eight questions for each.",
+      "group": "dont",
+      "type": "reading",
+      "expected": 16
     },
     {
       "id": "mixed-compare",
@@ -348,8 +438,18 @@
       "expected": 12
     },
     {
-      "id": "mixed-join",
+      "id": "mixed-sign",
       "letter": "C",
+      "title": "Signs and notes",
+      "instruction": "Read the sign. What does it mean?",
+      "description": "Can, can’t, have to or don’t have to? Read real signs.",
+      "group": "mixed",
+      "type": "mcq",
+      "expected": 16
+    },
+    {
+      "id": "mixed-join",
+      "letter": "D",
       "title": "And, but, or",
       "instruction": "Fill in the gap.",
       "description": "Join two ideas.",
@@ -359,7 +459,7 @@
     },
     {
       "id": "mixed-decide",
-      "letter": "D",
+      "letter": "E",
       "title": "Look and decide",
       "instruction": "Look. Read. True or false?",
       "description": "Read a rule card. Is the sentence true or false?",
@@ -369,13 +469,23 @@
     },
     {
       "id": "mixed-reading",
-      "letter": "E",
+      "letter": "F",
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Six short texts about schools and trips.",
       "group": "mixed",
       "type": "reading",
       "expected": 24
+    },
+    {
+      "id": "mixed-story",
+      "letter": "G",
+      "title": "Story time",
+      "instruction": "Read the story. Answer.",
+      "description": "Two long stories. Eight questions for each.",
+      "group": "mixed",
+      "type": "reading",
+      "expected": 16
     },
     {
       "id": "school-actions",
@@ -405,8 +515,18 @@
       "expected": 20
     },
     {
-      "id": "polite",
+      "id": "words-riddles",
       "letter": "D",
+      "title": "Riddles",
+      "instruction": "Read the clue. What is it?",
+      "description": "Which word is it? Read the clue.",
+      "group": "words",
+      "type": "mcq",
+      "expected": 18
+    },
+    {
+      "id": "polite",
+      "letter": "E",
       "title": "Kind words",
       "instruction": "Complete the dialogue.",
       "description": "Offer help, say thank you and cheer up a friend.",
@@ -415,8 +535,18 @@
       "expected": 6
     },
     {
+      "id": "school-talk",
+      "letter": "F",
+      "title": "Longer talks",
+      "instruction": "Read the talk. Choose the missing line.",
+      "description": "Four lines. One is missing.",
+      "group": "words",
+      "type": "dialogue",
+      "expected": 12
+    },
+    {
       "id": "school-life",
-      "letter": "E",
+      "letter": "G",
       "title": "School life and field trips",
       "instruction": "Choose.",
       "description": "Trip rules, different schools, encouragement and goals.",
@@ -612,6 +742,54 @@
     "dont-library": {
       "title": "The new library",
       "text": "The new library is great. You don’t have to pay, and you don’t have to be quiet in the game room. Children don’t have to bring a card. Mia has to return her book in two weeks."
+    },
+    "can-story-key": {
+      "title": "The Locked Gym",
+      "image": "gym",
+      "text": "It is raining, and the volleyball team is standing outside the gym. The door is locked! “Can you open it?” Mia asks Leo. Leo pulls hard, but he can’t.\n\nSam looks up. There is a small open window above the door. “I can climb,” he says, “but I can’t go through that window. I’m too big.” Everybody looks at Ana. Ana is small, and she can climb like a cat.\n\n“Wait!” says Mia. “It’s dangerous. Can we think for a minute first?” Then she hears a sound. Somebody is singing in the hall. It is Mr. Reed, the janitor!\n\n“Can you help us, please?” shout the children. Mr. Reed laughs and pushes the door. It opens! “You can’t pull this door,” he says. “You can only push it.”",
+      "long": true
+    },
+    "can-story-talent": {
+      "title": "I Can’t Do Anything!",
+      "image": "auditorium",
+      "text": "The talent show is on Friday, and Leo is worried. “Mia can sing,” he says. “Ana can dance, and Sam can do magic. But I can’t do anything!”\n\n“That’s not true,” says Ana. “You can run fast.” “I can’t run on a stage!” says Leo.\n\nOn Thursday, the friends practise. Mia is nervous and forgets the words of her song. Leo makes a funny face and tells a joke about a singing fish. Mia laughs so much that she isn’t nervous any more. Then Sam drops his cards, and Leo tells another joke.\n\n“Leo,” says Ms. Rosa from the back of the room, “can you do that on Friday? We need someone to talk between the acts.”\n\nOn Friday, two hundred people laugh. Leo can do something very well.",
+      "long": true
+    },
+    "have-story-morning": {
+      "title": "Ana Is the Teacher",
+      "image": "teacher",
+      "text": "Today is “Change Day” at school. For one morning, a pupil has to do the teacher’s job, and the teacher has to sit with the class. This year, it is Ana!\n\nAna thinks it is easy, but her list is long. She has to come to school at half past seven. She has to write the date on the board and count the pupils. She has to plan a game, too.\n\nAt ten, everybody talks at the same time. Ana has to clap three times. Then one pupil puts up her hand. “I have a question,” she says. “Do we have to do homework today?” It is Ms. Rosa!\n\nEverybody laughs. At noon, Ana sits down. She is very tired. “Teachers have to do a hundred things,” she says. Ms. Rosa smiles. “A hundred and one,” she answers.",
+      "long": true
+    },
+    "have-story-puppy": {
+      "title": "A Puppy for Sam",
+      "image": "plan",
+      "text": "Sam wants a puppy. “A puppy is not a toy,” says Dad. “Somebody has to look after it every day.” “I know!” says Sam. “I’m ready.”\n\nDad has an idea. The neighbor, Mrs. Hill, has to visit her sister for a week, and her puppy, Biscuit, needs a home. “Let’s try,” says Dad.\n\nOn Monday, Sam has to get up at six because Biscuit has to go out. On Tuesday, it rains, but they have to walk in the park. On Wednesday, Biscuit eats Sam’s sock. Sam has to give him his food twice a day and brush him every evening.\n\nOn Sunday, Mrs. Hill comes back. The house is very quiet. “So, do you still want a puppy?” asks Dad. Sam looks at his wet boots. “Yes,” he says. “But first, I have to buy more socks.”",
+      "long": true
+    },
+    "dont-story-snow": {
+      "title": "Snow Day",
+      "image": "read",
+      "text": "Mia opens her eyes at seven. It is very quiet. She looks out of the window, and everything is white! Mom comes in with her phone. “The school is closed,” she says. “You don’t have to get up.”\n\nMia is so happy that she jumps out of bed. “You don’t have to wear your uniform,” says Mom, “but you have to wear something warm.”\n\nDad doesn’t have to drive to work today because the roads are closed. He makes pancakes. “Do I have to eat an apple first?” asks Mia. “No, you don’t,” says Dad. “Today we have pancakes first!”\n\nIn the afternoon, Mia builds a snowman with Leo. At six, she sits down with her math book. “You don’t have to study today,” says Mom. “I know,” says Mia. “But I want to. Then I don’t have to do it tomorrow!”",
+      "long": true
+    },
+    "dont-story-club": {
+      "title": "The Free Club",
+      "image": "forest-school",
+      "text": "There is a new club at Leo’s school. The poster says: “The Free Club! Every Thursday, under the big tree.” Leo wants to know more, so he asks Ms. Green.\n\n“Do we have to pay?” “No, you don’t. It’s free.” “Do we have to come every week?” “No. You don’t have to come when you are busy.” “So, what do we have to do?” Ms. Green smiles. “You have to choose. That’s the only rule.”\n\nOn Thursday, eleven children sit under the tree. Ana paints, and two boys build a small boat. Sam doesn’t do anything. He looks at the clouds. “Sam doesn’t have to make something,” says Ms. Green. “Looking is OK, too.”\n\nThen Sam jumps up. “I’ve got it!” he shouts. “A cloud book!” Now he has to find a very big notebook.",
+      "long": true
+    },
+    "mixed-story-museum": {
+      "title": "The Museum Trip",
+      "image": "stay-together",
+      "text": "The class is on the bus to the museum. “Listen, please,” says Ms. Rosa. “We have to stay together. You can take photos, but you can’t use a flash. You don’t have to write anything today. Just look!”\n\nIn the museum, there is a huge dinosaur. Sam wants to touch its foot, but the sign says no. Ana doesn’t have to draw, but she does. She sits on the floor with her pencils.\n\nAt twelve, Ms. Rosa counts the children. “… twenty-two, twenty-three. Somebody isn’t here!” They can’t find Ana. Everyone has to go back. She is still in front of the dinosaur, and three visitors are watching her.\n\n“I’m sorry,” says Ana. “I have to look at the clock next time.” The museum guide looks at the picture. “Can we put this on our wall?” she asks.",
+      "long": true
+    },
+    "mixed-story-newboy": {
+      "title": "Two Schools",
+      "image": "school-day",
+      "text": "Deniz is new in Leo’s class. Last year he went to a school in the mountains. At break, everybody asks him questions.\n\n“Do you have to wear a uniform there?” asks Mia. “No, we don’t have to,” says Deniz. “But in winter we have to wear boots in class!” “Can you go home for lunch?” asks Sam. “Yes, we can. The village is small. I can walk home in two minutes.”\n\nLeo tells him about this school. “We have to wear a uniform, and we can’t run in the hall. But we don’t have to bring food. The cafeteria is great.”\n\nDeniz is quiet for a moment. “I miss my old teacher,” he says. “Can I write to her from here?” “Of course!” says Ana. “And you don’t have to do it alone. We can all write something!”",
+      "long": true
     }
   },
   "questions": [
@@ -2414,403 +2592,443 @@
     },
     {
       "id": "w5-fill-001",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "run",
-      "text": "Leo is fast. He ___ run a lap without stopping.",
+      "text": "Leo is fast. He ___ a lap without stopping.",
       "target": "affirmative",
       "pool": [
-        "can",
-        "can’t"
+        "can run",
+        "can’t run",
+        "can runs"
       ],
       "answers": [
-        "can"
+        "can run"
       ],
       "hint": "Able to do it or allowed to do it.",
       "explain": "Leo is fast. He can run a lap without stopping.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "run"
     },
     {
       "id": "w5-fill-002",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "read",
-      "text": "Mia knows the words. She ___ read this story.",
+      "text": "Mia knows the words. She ___ this story.",
       "target": "affirmative",
       "pool": [
-        "can",
-        "can’t"
+        "can read",
+        "can’t read",
+        "can reads"
       ],
       "answers": [
-        "can"
+        "can read"
       ],
       "hint": "Able to do it or allowed to do it.",
       "explain": "Mia knows the words. She can read this story.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "read"
     },
     {
       "id": "w5-fill-003",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "share",
-      "text": "The teacher says it is OK. We ___ share a book.",
+      "text": "The teacher says it is OK. We ___ a book.",
       "target": "affirmative",
       "pool": [
-        "can",
-        "can’t"
+        "can share",
+        "can’t share",
+        "can shares"
       ],
       "answers": [
-        "can"
+        "can share"
       ],
       "hint": "Able to do it or allowed to do it.",
       "explain": "The teacher says it is OK. We can share a book.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "share"
     },
     {
       "id": "w5-fill-004",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "check-out",
-      "text": "Mia has her card. The librarian says she ___ check out a book.",
+      "text": "Mia has her card. The librarian says she ___ out a book.",
       "target": "affirmative",
       "pool": [
-        "can",
-        "can’t"
+        "can check",
+        "can’t check",
+        "can checks"
       ],
       "answers": [
-        "can"
+        "can check"
       ],
       "hint": "Able to do it or allowed to do it.",
       "explain": "Mia has her card. The librarian says she can check out a book.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "check"
     },
     {
       "id": "w5-fill-005",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "encourage",
-      "text": "Ana knows every step. She ___ dance on stage.",
+      "text": "Ana knows every step. She ___ on stage.",
       "target": "affirmative",
       "pool": [
-        "can",
-        "can’t"
+        "can dance",
+        "can’t dance",
+        "can dances"
       ],
       "answers": [
-        "can"
+        "can dance"
       ],
       "hint": "Able to do it or allowed to do it.",
       "explain": "Ana knows every step. She can dance on stage.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "dance"
     },
     {
       "id": "w5-fill-006",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "cafeteria",
-      "text": "It is lunchtime. We ___ eat in the cafeteria now.",
+      "text": "It is lunchtime. We ___ in the cafeteria now.",
       "target": "affirmative",
       "pool": [
-        "can",
-        "can’t"
+        "can eat",
+        "can’t eat",
+        "can eats"
       ],
       "answers": [
-        "can"
+        "can eat"
       ],
       "hint": "Able to do it or allowed to do it.",
       "explain": "It is lunchtime. We can eat in the cafeteria now.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "eat"
     },
     {
       "id": "w5-fill-007",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "hall",
-      "text": "The rule says walk. We ___ run in the hall.",
+      "text": "The rule says walk. We ___ in the hall.",
       "target": "negative",
       "pool": [
-        "can",
-        "can’t"
+        "can run",
+        "can’t run",
+        "can’t runs"
       ],
       "answers": [
-        "can’t"
+        "can’t run"
       ],
       "hint": "The rule says no, or this person is unable to do it.",
       "explain": "The rule says walk. We can’t run in the hall.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "run"
     },
     {
       "id": "w5-fill-008",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "wait-line",
-      "text": "The bus is moving. You ___ stand up.",
+      "text": "The bus is moving. You ___ up.",
       "target": "negative",
       "pool": [
-        "can",
-        "can’t"
+        "can stand",
+        "can’t stand",
+        "can’t stands"
       ],
       "answers": [
-        "can’t"
+        "can’t stand"
       ],
       "hint": "The rule says no, or this person is unable to do it.",
       "explain": "The bus is moving. You can’t stand up.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "stand"
     },
     {
       "id": "w5-fill-009",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "swim",
-      "text": "Leo has never learned to swim. He ___ swim yet.",
+      "text": "Leo has never learned to swim. He ___ yet.",
       "target": "negative",
       "pool": [
-        "can",
-        "can’t"
+        "can swim",
+        "can’t swim",
+        "can’t swims"
       ],
       "answers": [
-        "can’t"
+        "can’t swim"
       ],
       "hint": "The rule says no, or this person is unable to do it.",
       "explain": "Leo has never learned to swim. He can’t swim yet.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "swim"
     },
     {
       "id": "w5-fill-010",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "quiz",
-      "text": "We work alone in a quiz. We ___ share answers.",
+      "text": "We work alone in a quiz. We ___ answers.",
       "target": "negative",
       "pool": [
-        "can",
-        "can’t"
+        "can share",
+        "can’t share",
+        "can’t shares"
       ],
       "answers": [
-        "can’t"
+        "can’t share"
       ],
       "hint": "The rule says no, or this person is unable to do it.",
       "explain": "We work alone in a quiz. We can’t share answers.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "share"
     },
     {
       "id": "w5-fill-011",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "check-out",
-      "text": "The library is closed today. You ___ get a book.",
+      "text": "The library is closed today. You ___ a book.",
       "target": "negative",
       "pool": [
-        "can",
-        "can’t"
+        "can get",
+        "can’t get",
+        "can’t gets"
       ],
       "answers": [
-        "can’t"
+        "can’t get"
       ],
       "hint": "The rule says no, or this person is unable to do it.",
       "explain": "The library is closed today. You can’t get a book.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "get"
     },
     {
       "id": "w5-fill-012",
-      "v": 1,
+      "v": 2,
       "level": 1,
       "type": "fill",
       "image": "field-trip",
-      "text": "The zoo sign says “Stay with your group.” We ___ leave it.",
+      "text": "The zoo sign says “Stay with your group.” We ___ it.",
       "target": "negative",
       "pool": [
-        "can",
-        "can’t"
+        "can leave",
+        "can’t leave",
+        "can’t leaves"
       ],
       "answers": [
-        "can’t"
+        "can’t leave"
       ],
       "hint": "The rule says no, or this person is unable to do it.",
       "explain": "The zoo sign says “Stay with your group.” We can’t leave it.",
       "bank": "can-fill",
-      "core": true
+      "core": true,
+      "base": "leave"
     },
     {
       "id": "w5-fill-013",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "uniform",
-      "text": "It is a school rule. We ___ wear uniforms.",
+      "text": "It is a school rule. We ___ uniforms.",
       "target": "affirmative",
       "pool": [
-        "have to",
-        "has to"
+        "have to wear",
+        "has to wear",
+        "have to wears"
       ],
       "answers": [
-        "have to"
+        "have to wear"
       ],
       "hint": "Use have to with I, you, we and they.",
       "explain": "It is a school rule. We have to wear uniforms.",
       "bank": "have-fill",
-      "core": true
+      "core": true,
+      "base": "wear"
     },
     {
       "id": "w5-fill-014",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "field-trip",
-      "text": "The teacher says we must stay together. We ___ stay with her.",
+      "text": "The teacher says we must stay together. We ___ with her.",
       "target": "affirmative",
       "pool": [
-        "have to",
-        "has to"
+        "have to stay",
+        "has to stay",
+        "have to stays"
       ],
       "answers": [
-        "have to"
+        "have to stay"
       ],
       "hint": "Use have to with I, you, we and they.",
       "explain": "The teacher says we must stay together. We have to stay with her.",
       "bank": "have-fill",
-      "core": true
+      "core": true,
+      "base": "stay"
     },
     {
       "id": "w5-fill-015",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "form",
-      "text": "I need a signed form. I ___ bring it in.",
+      "text": "I need a signed form. I ___ it in.",
       "target": "affirmative",
       "pool": [
-        "have to",
-        "has to"
+        "have to bring",
+        "has to bring",
+        "have to brings"
       ],
       "answers": [
-        "have to"
+        "have to bring"
       ],
       "hint": "Use have to with I, you, we and they.",
       "explain": "I need a signed form. I have to bring it in.",
       "bank": "have-fill",
-      "core": true
+      "core": true,
+      "base": "bring"
     },
     {
       "id": "w5-fill-016",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "wait-line",
-      "text": "The bus driver says everyone must line up. You ___ wait in line.",
+      "text": "The bus driver says everyone must line up. You ___ in line.",
       "target": "affirmative",
       "pool": [
-        "have to",
-        "has to"
+        "have to wait",
+        "has to wait",
+        "have to waits"
       ],
       "answers": [
-        "have to"
+        "have to wait"
       ],
       "hint": "Use have to with I, you, we and they.",
       "explain": "The bus driver says everyone must line up. You have to wait in line.",
       "bank": "have-fill",
-      "core": true
+      "core": true,
+      "base": "wait"
     },
     {
       "id": "w5-fill-017",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "quiz",
-      "text": "Ana must take the quiz. She ___ finish it before lunch.",
+      "text": "Ana must take the quiz. She ___ it before lunch.",
       "target": "affirmative",
       "pool": [
-        "have to",
-        "has to"
+        "have to finish",
+        "has to finish",
+        "has to finishes"
       ],
       "answers": [
-        "has to"
+        "has to finish"
       ],
       "hint": "Use has to with he, she and it.",
       "explain": "Ana must take the quiz. She has to finish it before lunch.",
       "bank": "have-fill",
-      "core": true
+      "core": true,
+      "base": "finish"
     },
     {
       "id": "w5-fill-018",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "uniform",
-      "text": "A uniform is required. Leo ___ wear one.",
+      "text": "A uniform is required. Leo ___ one.",
       "target": "affirmative",
       "pool": [
-        "have to",
-        "has to"
+        "have to wear",
+        "has to wear",
+        "has to wears"
       ],
       "answers": [
-        "has to"
+        "has to wear"
       ],
       "hint": "Use has to with he, she and it.",
       "explain": "A uniform is required. Leo has to wear one.",
       "bank": "have-fill",
-      "core": true
+      "core": true,
+      "base": "wear"
     },
     {
       "id": "w5-fill-019",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "clean-up",
-      "text": "The teacher says Ana must wipe the spill. She ___ clean her desk.",
+      "text": "The teacher says Ana must wipe the spill. She ___ her desk.",
       "target": "affirmative",
       "pool": [
-        "have to",
-        "has to"
+        "have to clean",
+        "has to clean",
+        "has to cleans"
       ],
       "answers": [
-        "has to"
+        "has to clean"
       ],
       "hint": "Use has to with he, she and it.",
       "explain": "The teacher says Ana must wipe the spill. She has to clean her desk.",
       "bank": "have-fill",
-      "core": true
+      "core": true,
+      "base": "clean"
     },
     {
       "id": "w5-fill-020",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "check-out",
-      "text": "Mia must use her card. She ___ show it to the librarian.",
+      "text": "Mia must use her card. She ___ it to the librarian.",
       "target": "affirmative",
       "pool": [
-        "have to",
-        "has to"
+        "have to show",
+        "has to show",
+        "has to shows"
       ],
       "answers": [
-        "has to"
+        "has to show"
       ],
       "hint": "Use has to with he, she and it.",
       "explain": "Mia must use her card. She has to show it to the librarian.",
       "bank": "have-fill",
-      "core": true
+      "core": true,
+      "base": "show"
     },
     {
       "id": "w5-fill-021",
@@ -2940,7 +3158,7 @@
     },
     {
       "id": "w5-fill-027",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "form",
@@ -2948,7 +3166,8 @@
       "target": "question",
       "pool": [
         "Do",
-        "Does"
+        "Does",
+        "Are"
       ],
       "answers": [
         "Do"
@@ -2960,7 +3179,7 @@
     },
     {
       "id": "w5-fill-028",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "wait-line",
@@ -2968,7 +3187,8 @@
       "target": "question",
       "pool": [
         "Do",
-        "Does"
+        "Does",
+        "Are"
       ],
       "answers": [
         "Do"
@@ -2980,7 +3200,7 @@
     },
     {
       "id": "w5-fill-029",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "uniform",
@@ -2988,7 +3208,8 @@
       "target": "question",
       "pool": [
         "Do",
-        "Does"
+        "Does",
+        "Is"
       ],
       "answers": [
         "Does"
@@ -3000,7 +3221,7 @@
     },
     {
       "id": "w5-fill-030",
-      "v": 2,
+      "v": 3,
       "level": 1,
       "type": "fill",
       "image": "quiz",
@@ -3008,7 +3229,8 @@
       "target": "question",
       "pool": [
         "Do",
-        "Does"
+        "Does",
+        "Is"
       ],
       "answers": [
         "Does"
@@ -6652,67 +6874,71 @@
     },
     {
       "id": "w5-can-gap-001",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Leo wins every race. Leo ___ run very fast.",
+      "prompt": "Leo wins every race. He ___ very fast.",
       "options": [
-        "can",
-        "can’t"
+        "can run",
+        "can’t run",
+        "can runs"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? Yes → can.",
-      "explain": "Leo wins every race. Leo can run very fast."
+      "explain": "Leo wins every race. He can run very fast."
     },
     {
       "id": "w5-can-gap-002",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Mia is on the swimming team. Mia ___ swim well.",
+      "prompt": "Mia is on the swimming team. She ___ well.",
       "options": [
-        "can’t",
-        "can"
+        "can’t swim",
+        "can swim",
+        "can swims"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? Yes → can.",
-      "explain": "Mia is on the swimming team. Mia can swim well."
+      "explain": "Mia is on the swimming team. She can swim well."
     },
     {
       "id": "w5-can-gap-003",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "A bird has strong wings. A bird ___ fly.",
+      "prompt": "A bird has strong wings. It ___.",
       "options": [
-        "can",
-        "can’t"
+        "can fly",
+        "can’t fly",
+        "can flies"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? Yes → can.",
-      "explain": "A bird has strong wings. A bird can fly."
+      "explain": "A bird has strong wings. It can fly."
     },
     {
       "id": "w5-can-gap-004",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "I know all the numbers in English. I ___ count to one hundred.",
+      "prompt": "I know all the numbers in English. I ___ to one hundred.",
       "options": [
-        "can’t",
-        "can"
+        "can’t count",
+        "can count",
+        "can counts"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? Yes → can.",
@@ -6720,16 +6946,17 @@
     },
     {
       "id": "w5-can-gap-005",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "The teacher says yes to tablets today. We ___ use our tablets.",
+      "prompt": "The teacher says yes to tablets today. We ___ our tablets.",
       "options": [
-        "can",
-        "can’t"
+        "can use",
+        "can’t use",
+        "can uses"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? Yes → can.",
@@ -6737,50 +6964,53 @@
     },
     {
       "id": "w5-can-gap-006",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Sam doesn’t need help on two wheels. Sam ___ ride a bike.",
+      "prompt": "Sam doesn’t need help on two wheels. He ___ a bike.",
       "options": [
-        "can’t",
-        "can"
+        "can’t ride",
+        "can ride",
+        "can rides"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? Yes → can.",
-      "explain": "Sam doesn’t need help on two wheels. Sam can ride a bike."
+      "explain": "Sam doesn’t need help on two wheels. He can ride a bike."
     },
     {
       "id": "w5-can-gap-007",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Ana has music lessons every Monday. Ana ___ play the piano.",
+      "prompt": "Ana has music lessons every Monday. She ___ the piano.",
       "options": [
-        "can",
-        "can’t"
+        "can play",
+        "can’t play",
+        "can plays"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? Yes → can.",
-      "explain": "Ana has music lessons every Monday. Ana can play the piano."
+      "explain": "Ana has music lessons every Monday. She can play the piano."
     },
     {
       "id": "w5-can-gap-008",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "They use English at school and Turkish at home. They ___ speak two languages.",
+      "prompt": "They use English at school and Turkish at home. They ___ two languages.",
       "options": [
-        "can’t",
-        "can"
+        "can’t speak",
+        "can speak",
+        "can speaks"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? Yes → can.",
@@ -6788,50 +7018,53 @@
     },
     {
       "id": "w5-can-gap-009",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Pepper the cat has sharp claws. Pepper ___ climb trees.",
+      "prompt": "Pepper the cat has sharp claws. It ___ trees.",
       "options": [
-        "can",
-        "can’t"
+        "can climb",
+        "can’t climb",
+        "can climbs"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? Yes → can.",
-      "explain": "Pepper the cat has sharp claws. Pepper can climb trees."
+      "explain": "Pepper the cat has sharp claws. It can climb trees."
     },
     {
       "id": "w5-can-gap-010",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Everyone loves Dad’s food. Dad ___ cook very well.",
+      "prompt": "Everyone loves Dad’s food. He ___ very well.",
       "options": [
-        "can’t",
-        "can"
+        "can’t cook",
+        "can cook",
+        "can cooks"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? Yes → can.",
-      "explain": "Everyone loves Dad’s food. Dad can cook very well."
+      "explain": "Everyone loves Dad’s food. He can cook very well."
     },
     {
       "id": "w5-can-gap-011",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "This chair is free. You ___ sit here.",
+      "prompt": "This chair is free. You ___ here.",
       "options": [
-        "can",
-        "can’t"
+        "can sit",
+        "can’t sit",
+        "can sits"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? Yes → can.",
@@ -6839,16 +7072,17 @@
     },
     {
       "id": "w5-can-gap-012",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "It is hot, and the teacher says OK. You ___ open the window.",
+      "prompt": "It is hot, and the teacher says OK. You ___ the window.",
       "options": [
-        "can’t",
-        "can"
+        "can’t open",
+        "can open",
+        "can opens"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? Yes → can.",
@@ -7072,13 +7306,13 @@
     },
     {
       "id": "w5-can-fill-001",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Ana has music lessons every Monday. Ana ___ the piano.",
+      "text": "Ana has music lessons every Monday. She ___ the piano.",
       "answers": [
         "can play"
       ],
@@ -7088,7 +7322,7 @@
         "can to play"
       ],
       "hint": "Is it possible or OK? Yes → can. Then use the base verb.",
-      "explain": "Ana has music lessons every Monday. Ana can play the piano.",
+      "explain": "Ana has music lessons every Monday. She can play the piano.",
       "base": "play"
     },
     {
@@ -7114,13 +7348,13 @@
     },
     {
       "id": "w5-can-fill-003",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Pepper the cat has sharp claws. Pepper ___ trees.",
+      "text": "Pepper the cat has sharp claws. It ___ trees.",
       "answers": [
         "can climb"
       ],
@@ -7130,18 +7364,18 @@
         "can to climb"
       ],
       "hint": "Is it possible or OK? Yes → can. Then use the base verb.",
-      "explain": "Pepper the cat has sharp claws. Pepper can climb trees.",
+      "explain": "Pepper the cat has sharp claws. It can climb trees.",
       "base": "climb"
     },
     {
       "id": "w5-can-fill-004",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Everyone loves Dad’s food. Dad ___ very well.",
+      "text": "Everyone loves Dad’s food. He ___ very well.",
       "answers": [
         "can cook"
       ],
@@ -7151,7 +7385,7 @@
         "can to cook"
       ],
       "hint": "Is it possible or OK? Yes → can. Then use the base verb.",
-      "explain": "Everyone loves Dad’s food. Dad can cook very well.",
+      "explain": "Everyone loves Dad’s food. He can cook very well.",
       "base": "cook"
     },
     {
@@ -7240,13 +7474,13 @@
     },
     {
       "id": "w5-can-fill-009",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Mom is a bus driver. Mom ___ a bus.",
+      "text": "Mom is a bus driver. She ___ a bus.",
       "answers": [
         "can drive"
       ],
@@ -7256,18 +7490,18 @@
         "can to drive"
       ],
       "hint": "Is it possible or OK? Yes → can. Then use the base verb.",
-      "explain": "Mom is a bus driver. Mom can drive a bus.",
+      "explain": "Mom is a bus driver. She can drive a bus.",
       "base": "drive"
     },
     {
       "id": "w5-can-fill-010",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "My sister knows all the letters in her name. My sister ___ her name.",
+      "text": "My sister knows all the letters in her name. She ___ her name.",
       "answers": [
         "can write"
       ],
@@ -7277,18 +7511,18 @@
         "can to write"
       ],
       "hint": "Is it possible or OK? Yes → can. Then use the base verb.",
-      "explain": "My sister knows all the letters in her name. My sister can write her name.",
+      "explain": "My sister knows all the letters in her name. She can write her name.",
       "base": "write"
     },
     {
       "id": "w5-can-fill-011",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "A fish lives in the sea. A fish ___ under water.",
+      "text": "A fish lives in the sea. It ___ under water.",
       "answers": [
         "can breathe"
       ],
@@ -7298,18 +7532,18 @@
         "can to breathe"
       ],
       "hint": "Is it possible or OK? Yes → can. Then use the base verb.",
-      "explain": "A fish lives in the sea. A fish can breathe under water.",
+      "explain": "A fish lives in the sea. It can breathe under water.",
       "base": "breathe"
     },
     {
       "id": "w5-can-fill-012",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "My brother is very strong. My brother ___ the heavy box.",
+      "text": "My brother is very strong. He ___ the heavy box.",
       "answers": [
         "can carry"
       ],
@@ -7319,7 +7553,7 @@
         "can to carry"
       ],
       "hint": "Is it possible or OK? Yes → can. Then use the base verb.",
-      "explain": "My brother is very strong. My brother can carry the heavy box.",
+      "explain": "My brother is very strong. He can carry the heavy box.",
       "base": "carry"
     },
     {
@@ -7709,50 +7943,53 @@
     },
     {
       "id": "w5-can-gap-013",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "A fish has no legs. A fish ___ walk on land.",
+      "prompt": "A fish has no legs. It ___ on land.",
       "options": [
-        "can’t",
-        "can"
+        "can’t walk",
+        "can walk",
+        "can’t walks"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? No → can’t.",
-      "explain": "A fish has no legs. A fish can’t walk on land."
+      "explain": "A fish has no legs. It can’t walk on land."
     },
     {
       "id": "w5-can-gap-014",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "A penguin has very small wings. A penguin ___ fly.",
+      "prompt": "A penguin has very small wings. It ___.",
       "options": [
-        "can",
-        "can’t"
+        "can fly",
+        "can’t fly",
+        "can’t flies"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? No → can’t.",
-      "explain": "A penguin has very small wings. A penguin can’t fly."
+      "explain": "A penguin has very small wings. It can’t fly."
     },
     {
       "id": "w5-can-gap-015",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The sign says “Walk!” We ___ run in the hall.",
+      "prompt": "The sign says “Walk!” We ___ in the hall.",
       "options": [
-        "can’t",
-        "can"
+        "can’t run",
+        "can run",
+        "can’t runs"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? No → can’t.",
@@ -7760,50 +7997,53 @@
     },
     {
       "id": "w5-can-gap-016",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Leo is still learning in the small pool. Leo ___ swim yet.",
+      "prompt": "Leo is still learning in the small pool. He ___ yet.",
       "options": [
-        "can",
-        "can’t"
+        "can swim",
+        "can’t swim",
+        "can’t swims"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? No → can’t.",
-      "explain": "Leo is still learning in the small pool. Leo can’t swim yet."
+      "explain": "Leo is still learning in the small pool. He can’t swim yet."
     },
     {
       "id": "w5-can-gap-017",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The baby is three months old. The baby ___ talk yet.",
+      "prompt": "The baby is three months old. She ___ yet.",
       "options": [
-        "can’t",
-        "can"
+        "can’t talk",
+        "can talk",
+        "can’t talks"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? No → can’t.",
-      "explain": "The baby is three months old. The baby can’t talk yet."
+      "explain": "The baby is three months old. She can’t talk yet."
     },
     {
       "id": "w5-can-gap-018",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The sign says “No food.” You ___ eat in the library.",
+      "prompt": "The sign says “No food.” You ___ in the library.",
       "options": [
-        "can",
-        "can’t"
+        "can eat",
+        "can’t eat",
+        "can’t eats"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? No → can’t.",
@@ -7811,16 +8051,17 @@
     },
     {
       "id": "w5-can-gap-019",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "I am too short. I ___ reach the top shelf.",
+      "prompt": "I am too short. I ___ the top shelf.",
       "options": [
-        "can’t",
-        "can"
+        "can’t reach",
+        "can reach",
+        "can’t reaches"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? No → can’t.",
@@ -7828,16 +8069,17 @@
     },
     {
       "id": "w5-can-gap-020",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "It is raining hard, and Mom says no. Sam ___ play outside.",
+      "prompt": "It is raining hard, and Mom says no. Sam ___ outside.",
       "options": [
-        "can",
-        "can’t"
+        "can play",
+        "can’t play",
+        "can’t plays"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? No → can’t.",
@@ -7845,16 +8087,17 @@
     },
     {
       "id": "w5-can-gap-021",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The class is very noisy. Ana ___ hear the teacher.",
+      "prompt": "The class is very noisy. Ana ___ the teacher.",
       "options": [
-        "can’t",
-        "can"
+        "can’t hear",
+        "can hear",
+        "can’t hears"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? No → can’t.",
@@ -7862,16 +8105,17 @@
     },
     {
       "id": "w5-can-gap-022",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The school rule says “No phones.” They ___ use their phones.",
+      "prompt": "The school rule says “No phones.” They ___ their phones.",
       "options": [
-        "can",
-        "can’t"
+        "can use",
+        "can’t use",
+        "can’t uses"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? No → can’t.",
@@ -7879,16 +8123,17 @@
     },
     {
       "id": "w5-can-gap-023",
-      "v": 1,
+      "v": 2,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The door is locked. Mia ___ open the door.",
+      "prompt": "The door is locked. Mia ___ the door.",
       "options": [
-        "can’t",
-        "can"
+        "can’t open",
+        "can open",
+        "can’t opens"
       ],
       "answer": "a",
       "hint": "Is it possible or OK? No → can’t.",
@@ -7896,20 +8141,21 @@
     },
     {
       "id": "w5-can-gap-024",
-      "v": 1,
+      "v": 3,
       "bank": "can-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The keys are not in Dad’s bag or on the table. Dad ___ find his keys.",
+      "prompt": "The keys are not in Dad’s bag or on the table. He ___ his keys.",
       "options": [
-        "can",
-        "can’t"
+        "can find",
+        "can’t find",
+        "can’t finds"
       ],
       "answer": "b",
       "hint": "Is it possible or OK? No → can’t.",
-      "explain": "The keys are not in Dad’s bag or on the table. Dad can’t find his keys."
+      "explain": "The keys are not in Dad’s bag or on the table. He can’t find his keys."
     },
     {
       "id": "w5-can-sentence-013",
@@ -8234,13 +8480,13 @@
     },
     {
       "id": "w5-can-fill-018",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "The keys are not in Dad’s bag or on the table. Dad ___ his keys.",
+      "text": "The keys are not in Dad’s bag or on the table. He ___ his keys.",
       "answers": [
         "can’t find"
       ],
@@ -8250,7 +8496,7 @@
         "can’t to find"
       ],
       "hint": "Is it possible or OK? No → can’t. Then use the base verb.",
-      "explain": "The keys are not in Dad’s bag or on the table. Dad can’t find his keys.",
+      "explain": "The keys are not in Dad’s bag or on the table. He can’t find his keys.",
       "base": "find"
     },
     {
@@ -8276,13 +8522,13 @@
     },
     {
       "id": "w5-can-fill-020",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "My brother is only ten. My brother ___ a car.",
+      "text": "My brother is only ten. He ___ a car.",
       "answers": [
         "can’t drive"
       ],
@@ -8292,7 +8538,7 @@
         "can’t to drive"
       ],
       "hint": "Is it possible or OK? No → can’t. Then use the base verb.",
-      "explain": "My brother is only ten. My brother can’t drive a car.",
+      "explain": "My brother is only ten. He can’t drive a car.",
       "base": "drive"
     },
     {
@@ -8360,13 +8606,13 @@
     },
     {
       "id": "w5-can-fill-024",
-      "v": 1,
+      "v": 2,
       "bank": "can-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "My sister always falls off. My sister ___ a bike.",
+      "text": "My sister always falls off. She ___ a bike.",
       "answers": [
         "can’t ride"
       ],
@@ -8376,7 +8622,7 @@
         "can’t to ride"
       ],
       "hint": "Is it possible or OK? No → can’t. Then use the base verb.",
-      "explain": "My sister always falls off. My sister can’t ride a bike.",
+      "explain": "My sister always falls off. She can’t ride a bike.",
       "base": "ride"
     },
     {
@@ -10792,16 +11038,17 @@
     },
     {
       "id": "w5-have-gap-001",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "It is a school rule. I ___ wear a uniform.",
+      "prompt": "It is a school rule. I ___ a uniform.",
       "options": [
-        "have to",
-        "has to"
+        "have to wear",
+        "has to wear",
+        "have to wears"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -10809,16 +11056,17 @@
     },
     {
       "id": "w5-have-gap-002",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "It is a rule for photo day. Leo ___ wear a tie.",
+      "prompt": "It is a rule for photo day. Leo ___ a tie.",
       "options": [
-        "have to",
-        "has to"
+        "have to wear",
+        "has to wear",
+        "has to wears"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
@@ -10826,16 +11074,17 @@
     },
     {
       "id": "w5-have-gap-003",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "School starts at eight. I ___ get up at seven.",
+      "prompt": "School starts at eight. I ___ up at seven.",
       "options": [
-        "have to",
-        "has to"
+        "have to get",
+        "has to get",
+        "have to gets"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -10843,33 +11092,35 @@
     },
     {
       "id": "w5-have-gap-004",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Mia lives far from school. Mia ___ take the bus.",
+      "prompt": "Mia lives far from school. She ___ the bus.",
       "options": [
-        "have to",
-        "has to"
+        "have to take",
+        "has to take",
+        "has to takes"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "Mia lives far from school. Mia has to take the bus."
+      "explain": "Mia lives far from school. She has to take the bus."
     },
     {
       "id": "w5-have-gap-005",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "We are riding our bikes. We ___ wear helmets.",
+      "prompt": "We are riding our bikes. We ___ helmets.",
       "options": [
-        "have to",
-        "has to"
+        "have to wear",
+        "has to wear",
+        "have to wears"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -10877,16 +11128,17 @@
     },
     {
       "id": "w5-have-gap-006",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "The homework is for tomorrow. Ana ___ finish her homework.",
+      "prompt": "The homework is for tomorrow. Ana ___ her homework.",
       "options": [
-        "have to",
-        "has to"
+        "have to finish",
+        "has to finish",
+        "has to finishes"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
@@ -10894,16 +11146,17 @@
     },
     {
       "id": "w5-have-gap-007",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "The baby is sleeping. We ___ be quiet.",
+      "prompt": "The baby is sleeping. We ___ quiet.",
       "options": [
-        "have to",
-        "has to"
+        "have to be",
+        "has to be",
+        "have to is"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -10911,16 +11164,17 @@
     },
     {
       "id": "w5-have-gap-008",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "There are toys everywhere! Sam ___ clean his room.",
+      "prompt": "There are toys everywhere! Sam ___ his room.",
       "options": [
-        "have to",
-        "has to"
+        "have to clean",
+        "has to clean",
+        "has to cleans"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
@@ -10928,16 +11182,17 @@
     },
     {
       "id": "w5-have-gap-009",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "There are many people at the bus stop. They ___ wait in line.",
+      "prompt": "There are many people at the bus stop. They ___ in line.",
       "options": [
-        "have to",
-        "has to"
+        "have to wait",
+        "has to wait",
+        "have to waits"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -10945,33 +11200,35 @@
     },
     {
       "id": "w5-have-gap-010",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "My brother has a match in the morning. My brother ___ go to bed early.",
+      "prompt": "My brother has a match in the morning. He ___ to bed early.",
       "options": [
-        "have to",
-        "has to"
+        "have to go",
+        "has to go",
+        "has to goes"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "My brother has a match in the morning. My brother has to go to bed early."
+      "explain": "My brother has a match in the morning. He has to go to bed early."
     },
     {
       "id": "w5-have-gap-011",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "The film is starting. You ___ turn off your phone.",
+      "prompt": "The film is starting. You ___ off your phone.",
       "options": [
-        "have to",
-        "has to"
+        "have to turn",
+        "has to turn",
+        "have to turns"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -10979,33 +11236,35 @@
     },
     {
       "id": "w5-have-gap-012",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "My sister wants to see the board. My sister ___ wear her glasses.",
+      "prompt": "My sister wants to see the board. She ___ her glasses.",
       "options": [
-        "have to",
-        "has to"
+        "have to wear",
+        "has to wear",
+        "has to wears"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "My sister wants to see the board. My sister has to wear her glasses."
+      "explain": "My sister wants to see the board. She has to wear her glasses."
     },
     {
       "id": "w5-have-gap-013",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "It is bedtime. You ___ brush your teeth.",
+      "prompt": "It is bedtime. You ___ your teeth.",
       "options": [
-        "have to",
-        "has to"
+        "have to brush",
+        "has to brush",
+        "have to brushes"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -11013,33 +11272,35 @@
     },
     {
       "id": "w5-have-gap-014",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Dad’s restaurant is open all week. Dad ___ work on Saturday.",
+      "prompt": "Dad’s restaurant is open all week. He ___ on Saturday.",
       "options": [
-        "have to",
-        "has to"
+        "have to work",
+        "has to work",
+        "has to works"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "Dad’s restaurant is open all week. Dad has to work on Saturday."
+      "explain": "Dad’s restaurant is open all week. He has to work on Saturday."
     },
     {
       "id": "w5-have-gap-015",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "The zoo is big and busy. The children ___ stay with the teacher.",
+      "prompt": "The zoo is big and busy. The children ___ with the teacher.",
       "options": [
-        "have to",
-        "has to"
+        "have to stay",
+        "has to stay",
+        "have to stays"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -11047,33 +11308,35 @@
     },
     {
       "id": "w5-have-gap-016",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "There is no bus to Mom’s office. Mom ___ drive to work.",
+      "prompt": "There is no bus to Mom’s office. She ___ to work.",
       "options": [
-        "have to",
-        "has to"
+        "have to drive",
+        "has to drive",
+        "has to drives"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "There is no bus to Mom’s office. Mom has to drive to work."
+      "explain": "There is no bus to Mom’s office. She has to drive to work."
     },
     {
       "id": "w5-have-gap-017",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "The project is for tomorrow. My friends ___ finish their project.",
+      "prompt": "The project is for tomorrow. My friends ___ their project.",
       "options": [
-        "have to",
-        "has to"
+        "have to finish",
+        "has to finish",
+        "have to finishes"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -11081,33 +11344,35 @@
     },
     {
       "id": "w5-have-gap-018",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "We gave Ms. Rosa our tests today. Ms. Rosa ___ check our tests.",
+      "prompt": "We gave Ms. Rosa our tests today. She ___ our tests.",
       "options": [
-        "have to",
-        "has to"
+        "have to check",
+        "has to check",
+        "has to checks"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "We gave Ms. Rosa our tests today. Ms. Rosa has to check our tests."
+      "explain": "We gave Ms. Rosa our tests today. She has to check our tests."
     },
     {
       "id": "w5-have-gap-019",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "There is paint on the desks. Mia and Sam ___ clean their desks.",
+      "prompt": "There is paint on the desks. Mia and Sam ___ their desks.",
       "options": [
-        "have to",
-        "has to"
+        "have to clean",
+        "has to clean",
+        "have to cleans"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -11115,33 +11380,35 @@
     },
     {
       "id": "w5-have-gap-020",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Pepper the cat is very sick. Pepper ___ stay at the vet.",
+      "prompt": "Pepper the cat is very sick. It ___ at the vet.",
       "options": [
-        "have to",
-        "has to"
+        "have to stay",
+        "has to stay",
+        "has to stays"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "Pepper the cat is very sick. Pepper has to stay at the vet."
+      "explain": "Pepper the cat is very sick. It has to stay at the vet."
     },
     {
       "id": "w5-have-gap-021",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Pepper is hungry. I ___ feed the cat.",
+      "prompt": "Pepper is hungry. I ___ the cat.",
       "options": [
-        "have to",
-        "has to"
+        "have to feed",
+        "has to feed",
+        "have to feeds"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -11149,33 +11416,35 @@
     },
     {
       "id": "w5-have-gap-022",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "The baby gets very tired. The baby ___ sleep in the afternoon.",
+      "prompt": "The baby gets very tired. She ___ in the afternoon.",
       "options": [
-        "have to",
-        "has to"
+        "have to sleep",
+        "has to sleep",
+        "has to sleeps"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "The baby gets very tired. The baby has to sleep in the afternoon."
+      "explain": "The baby gets very tired. She has to sleep in the afternoon."
     },
     {
       "id": "w5-have-gap-023",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "There is a test tomorrow. I ___ study tonight.",
+      "prompt": "There is a test tomorrow. I ___ tonight.",
       "options": [
-        "have to",
-        "has to"
+        "have to study",
+        "has to study",
+        "have to studies"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -11183,33 +11452,35 @@
     },
     {
       "id": "w5-have-gap-024",
-      "v": 1,
+      "v": 3,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Leo wants to ask a question in class. Leo ___ raise his hand.",
+      "prompt": "Leo wants to ask a question in class. He ___ his hand.",
       "options": [
-        "have to",
-        "has to"
+        "have to raise",
+        "has to raise",
+        "has to raises"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
-      "explain": "Leo wants to ask a question in class. Leo has to raise his hand."
+      "explain": "Leo wants to ask a question in class. He has to raise his hand."
     },
     {
       "id": "w5-have-gap-025",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Our shoes are full of mud. We ___ take off our shoes.",
+      "prompt": "Our shoes are full of mud. We ___ off our shoes.",
       "options": [
-        "have to",
-        "has to"
+        "have to take",
+        "has to take",
+        "have to takes"
       ],
       "answer": "a",
       "hint": "I / you / we / they → have to",
@@ -11217,16 +11488,17 @@
     },
     {
       "id": "w5-have-gap-026",
-      "v": 1,
+      "v": 2,
       "bank": "have-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Today is the last day. Mia ___ return her library book.",
+      "prompt": "Today is the last day. Mia ___ her library book.",
       "options": [
-        "have to",
-        "has to"
+        "have to return",
+        "has to return",
+        "has to returns"
       ],
       "answer": "b",
       "hint": "he / she / it → has to",
@@ -11687,13 +11959,13 @@
     },
     {
       "id": "w5-have-fill-002",
-      "v": 1,
+      "v": 2,
       "bank": "have-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Dad’s restaurant is open all week. Dad ___ on Saturday.",
+      "text": "Dad’s restaurant is open all week. He ___ on Saturday.",
       "answers": [
         "has to work"
       ],
@@ -11703,7 +11975,7 @@
         "has to works"
       ],
       "hint": "has to + base verb",
-      "explain": "Dad’s restaurant is open all week. Dad has to work on Saturday.",
+      "explain": "Dad’s restaurant is open all week. He has to work on Saturday.",
       "base": "work"
     },
     {
@@ -11729,13 +12001,13 @@
     },
     {
       "id": "w5-have-fill-004",
-      "v": 1,
+      "v": 2,
       "bank": "have-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "There is no bus to Mom’s office. Mom ___ to work.",
+      "text": "There is no bus to Mom’s office. She ___ to work.",
       "answers": [
         "has to drive"
       ],
@@ -11745,7 +12017,7 @@
         "has to drives"
       ],
       "hint": "has to + base verb",
-      "explain": "There is no bus to Mom’s office. Mom has to drive to work.",
+      "explain": "There is no bus to Mom’s office. She has to drive to work.",
       "base": "drive"
     },
     {
@@ -11771,13 +12043,13 @@
     },
     {
       "id": "w5-have-fill-006",
-      "v": 1,
+      "v": 2,
       "bank": "have-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "We gave Ms. Rosa our tests today. Ms. Rosa ___ our tests.",
+      "text": "We gave Ms. Rosa our tests today. She ___ our tests.",
       "answers": [
         "has to check"
       ],
@@ -11787,7 +12059,7 @@
         "has to checks"
       ],
       "hint": "has to + base verb",
-      "explain": "We gave Ms. Rosa our tests today. Ms. Rosa has to check our tests.",
+      "explain": "We gave Ms. Rosa our tests today. She has to check our tests.",
       "base": "check"
     },
     {
@@ -11813,13 +12085,13 @@
     },
     {
       "id": "w5-have-fill-008",
-      "v": 1,
+      "v": 2,
       "bank": "have-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Pepper the cat is very sick. Pepper ___ at the vet.",
+      "text": "Pepper the cat is very sick. It ___ at the vet.",
       "answers": [
         "has to stay"
       ],
@@ -11829,7 +12101,7 @@
         "has to stays"
       ],
       "hint": "has to + base verb",
-      "explain": "Pepper the cat is very sick. Pepper has to stay at the vet.",
+      "explain": "Pepper the cat is very sick. It has to stay at the vet.",
       "base": "stay"
     },
     {
@@ -11855,13 +12127,13 @@
     },
     {
       "id": "w5-have-fill-010",
-      "v": 1,
+      "v": 2,
       "bank": "have-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "The baby gets very tired. The baby ___ in the afternoon.",
+      "text": "The baby gets very tired. She ___ in the afternoon.",
       "answers": [
         "has to sleep"
       ],
@@ -11871,7 +12143,7 @@
         "has to sleeps"
       ],
       "hint": "has to + base verb",
-      "explain": "The baby gets very tired. The baby has to sleep in the afternoon.",
+      "explain": "The baby gets very tired. She has to sleep in the afternoon.",
       "base": "sleep"
     },
     {
@@ -11897,13 +12169,13 @@
     },
     {
       "id": "w5-have-fill-012",
-      "v": 1,
+      "v": 2,
       "bank": "have-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Leo wants to ask a question in class. Leo ___ his hand.",
+      "text": "Leo wants to ask a question in class. He ___ his hand.",
       "answers": [
         "has to raise"
       ],
@@ -11913,7 +12185,7 @@
         "has to raises"
       ],
       "hint": "has to + base verb",
-      "explain": "Leo wants to ask a question in class. Leo has to raise his hand.",
+      "explain": "Leo wants to ask a question in class. He has to raise his hand.",
       "base": "raise"
     },
     {
@@ -12065,13 +12337,13 @@
     },
     {
       "id": "w5-have-fill-020",
-      "v": 1,
+      "v": 2,
       "bank": "have-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "It is my brother’s turn today. My brother ___ the dog.",
+      "text": "It is my brother’s turn today. He ___ the dog.",
       "answers": [
         "has to walk"
       ],
@@ -12081,7 +12353,7 @@
         "has to walks"
       ],
       "hint": "has to + base verb",
-      "explain": "It is my brother’s turn today. My brother has to walk the dog.",
+      "explain": "It is my brother’s turn today. He has to walk the dog.",
       "base": "walk"
     },
     {
@@ -12107,13 +12379,13 @@
     },
     {
       "id": "w5-have-fill-022",
-      "v": 1,
+      "v": 2,
       "bank": "have-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "My sister’s concert is on Sunday. My sister ___ the piano.",
+      "text": "My sister’s concert is on Sunday. She ___ the piano.",
       "answers": [
         "has to practise"
       ],
@@ -12123,7 +12395,7 @@
         "has to practises"
       ],
       "hint": "has to + base verb",
-      "explain": "My sister’s concert is on Sunday. My sister has to practise the piano.",
+      "explain": "My sister’s concert is on Sunday. She has to practise the piano.",
       "base": "practise"
     },
     {
@@ -15127,7 +15399,7 @@
     },
     {
       "id": "w5-dont-gap-001",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15136,7 +15408,8 @@
       "prompt": "It is Sunday. I ___ get up early.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "I / you / we / they → don’t have to",
@@ -15144,24 +15417,25 @@
     },
     {
       "id": "w5-dont-gap-002",
-      "v": 1,
+      "v": 3,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "A tie is optional at Sam’s school. Sam ___ wear a tie.",
+      "prompt": "A tie is optional at Sam’s school. He ___ wear a tie.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "has to"
       ],
       "answer": "b",
       "hint": "he / she / it → doesn’t have to",
-      "explain": "A tie is optional at Sam’s school. Sam doesn’t have to wear a tie."
+      "explain": "A tie is optional at Sam’s school. He doesn’t have to wear a tie."
     },
     {
       "id": "w5-dont-gap-003",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15170,7 +15444,8 @@
       "prompt": "My school has no uniform. I ___ wear a uniform.",
       "options": [
         "don’t have to",
-        "have to"
+        "have to",
+        "doesn’t have to"
       ],
       "answer": "a",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15178,7 +15453,7 @@
     },
     {
       "id": "w5-dont-gap-004",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15187,7 +15462,8 @@
       "prompt": "It is Saturday. Leo ___ go to school today.",
       "options": [
         "has to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "don’t have to"
       ],
       "answer": "b",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15195,7 +15471,7 @@
     },
     {
       "id": "w5-dont-gap-005",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15204,7 +15480,8 @@
       "prompt": "We are eating at a restaurant. I ___ cook tonight.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "I / you / we / they → don’t have to",
@@ -15212,7 +15489,7 @@
     },
     {
       "id": "w5-dont-gap-006",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15221,7 +15498,8 @@
       "prompt": "It is sunny. Mia ___ take an umbrella.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "has to"
       ],
       "answer": "b",
       "hint": "he / she / it → doesn’t have to",
@@ -15229,7 +15507,7 @@
     },
     {
       "id": "w5-dont-gap-007",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15238,7 +15516,8 @@
       "prompt": "The teacher has pencils for everyone. We ___ bring pencils.",
       "options": [
         "don’t have to",
-        "have to"
+        "have to",
+        "doesn’t have to"
       ],
       "answer": "a",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15246,7 +15525,7 @@
     },
     {
       "id": "w5-dont-gap-008",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15255,7 +15534,8 @@
       "prompt": "Dad is coming by car. Ana ___ walk home.",
       "options": [
         "has to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "don’t have to"
       ],
       "answer": "b",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15263,7 +15543,7 @@
     },
     {
       "id": "w5-dont-gap-009",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15272,7 +15552,8 @@
       "prompt": "It is the first day of the holiday. We ___ do homework today.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "I / you / we / they → don’t have to",
@@ -15280,7 +15561,7 @@
     },
     {
       "id": "w5-dont-gap-010",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15289,7 +15570,8 @@
       "prompt": "There is a room for everyone in our house. My brother ___ share his room.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "has to"
       ],
       "answer": "b",
       "hint": "he / she / it → doesn’t have to",
@@ -15297,7 +15579,7 @@
     },
     {
       "id": "w5-dont-gap-011",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15306,7 +15588,8 @@
       "prompt": "We have lots of time. We ___ hurry.",
       "options": [
         "don’t have to",
-        "have to"
+        "have to",
+        "doesn’t have to"
       ],
       "answer": "a",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15314,24 +15597,25 @@
     },
     {
       "id": "w5-dont-gap-012",
-      "v": 1,
+      "v": 3,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "My sister is only two. My sister ___ go to school.",
+      "prompt": "My sister is only two. She ___ go to school.",
       "options": [
         "has to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "don’t have to"
       ],
       "answer": "b",
       "hint": "Is it necessary? No, it isn’t.",
-      "explain": "My sister is only two. My sister doesn’t have to go to school."
+      "explain": "My sister is only two. She doesn’t have to go to school."
     },
     {
       "id": "w5-dont-gap-013",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15340,7 +15624,8 @@
       "prompt": "They live next to the school. They ___ take the bus.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "I / you / we / they → don’t have to",
@@ -15348,7 +15633,7 @@
     },
     {
       "id": "w5-dont-gap-014",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15357,7 +15642,8 @@
       "prompt": "It is a holiday. Dad ___ work today.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "has to"
       ],
       "answer": "b",
       "hint": "he / she / it → doesn’t have to",
@@ -15365,7 +15651,7 @@
     },
     {
       "id": "w5-dont-gap-015",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15374,7 +15660,8 @@
       "prompt": "The museum is free. They ___ buy tickets.",
       "options": [
         "don’t have to",
-        "have to"
+        "have to",
+        "doesn’t have to"
       ],
       "answer": "a",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15382,7 +15669,7 @@
     },
     {
       "id": "w5-dont-gap-016",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15391,7 +15678,8 @@
       "prompt": "We are having pizza from the shop. Mom ___ cook dinner.",
       "options": [
         "has to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "don’t have to"
       ],
       "answer": "b",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15399,7 +15687,7 @@
     },
     {
       "id": "w5-dont-gap-017",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15408,7 +15696,8 @@
       "prompt": "Lunch is free at their school. They ___ pay for lunch.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "I / you / we / they → don’t have to",
@@ -15416,7 +15705,7 @@
     },
     {
       "id": "w5-dont-gap-018",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15425,7 +15714,8 @@
       "prompt": "The class is very quiet. Ms. Rosa ___ speak loudly.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "has to"
       ],
       "answer": "b",
       "hint": "he / she / it → doesn’t have to",
@@ -15433,7 +15723,7 @@
     },
     {
       "id": "w5-dont-gap-019",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15442,7 +15732,8 @@
       "prompt": "You are full. That’s OK. You ___ finish the soup.",
       "options": [
         "don’t have to",
-        "have to"
+        "have to",
+        "doesn’t have to"
       ],
       "answer": "a",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15450,7 +15741,7 @@
     },
     {
       "id": "w5-dont-gap-020",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15459,7 +15750,8 @@
       "prompt": "Cats clean themselves. Pepper ___ take a bath.",
       "options": [
         "has to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "don’t have to"
       ],
       "answer": "b",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15467,7 +15759,7 @@
     },
     {
       "id": "w5-dont-gap-021",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15476,7 +15768,8 @@
       "prompt": "You can write your answer if you want. You ___ speak in front of the class.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "I / you / we / they → don’t have to",
@@ -15484,24 +15777,25 @@
     },
     {
       "id": "w5-dont-gap-022",
-      "v": 1,
+      "v": 3,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The baby has no teeth. The baby ___ brush her teeth.",
+      "prompt": "The baby has no teeth. She ___ brush her teeth.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "has to"
       ],
       "answer": "b",
       "hint": "he / she / it → doesn’t have to",
-      "explain": "The baby has no teeth. The baby doesn’t have to brush her teeth."
+      "explain": "The baby has no teeth. She doesn’t have to brush her teeth."
     },
     {
       "id": "w5-dont-gap-023",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15510,7 +15804,8 @@
       "prompt": "I can do it alone, thank you. You ___ help me.",
       "options": [
         "don’t have to",
-        "have to"
+        "have to",
+        "doesn’t have to"
       ],
       "answer": "a",
       "hint": "Is it necessary? No, it isn’t.",
@@ -15518,24 +15813,25 @@
     },
     {
       "id": "w5-dont-gap-024",
-      "v": 1,
+      "v": 3,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Leo keeps his books at school. Leo ___ carry his books.",
+      "prompt": "Leo keeps his books at school. He ___ carry his books.",
       "options": [
         "has to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "don’t have to"
       ],
       "answer": "b",
       "hint": "Is it necessary? No, it isn’t.",
-      "explain": "Leo keeps his books at school. Leo doesn’t have to carry his books."
+      "explain": "Leo keeps his books at school. He doesn’t have to carry his books."
     },
     {
       "id": "w5-dont-gap-025",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15544,7 +15840,8 @@
       "prompt": "It is warm today. The children ___ wear coats.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "I / you / we / they → don’t have to",
@@ -15552,7 +15849,7 @@
     },
     {
       "id": "w5-dont-gap-026",
-      "v": 1,
+      "v": 2,
       "bank": "dont-gap",
       "core": true,
       "level": 1,
@@ -15561,7 +15858,8 @@
       "prompt": "Pencils are fine too. Mia ___ write with a pen.",
       "options": [
         "don’t have to",
-        "doesn’t have to"
+        "doesn’t have to",
+        "has to"
       ],
       "answer": "b",
       "hint": "he / she / it → doesn’t have to",
@@ -16190,13 +16488,13 @@
     },
     {
       "id": "w5-dont-fill-010",
-      "v": 1,
+      "v": 2,
       "bank": "dont-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "The baby has no teeth. The baby ___ her teeth.",
+      "text": "The baby has no teeth. She ___ her teeth.",
       "answers": [
         "doesn’t have to brush"
       ],
@@ -16206,7 +16504,7 @@
         "doesn’t has to brush"
       ],
       "hint": "It is not necessary. don’t / doesn’t + have to + base verb",
-      "explain": "The baby has no teeth. The baby doesn’t have to brush her teeth.",
+      "explain": "The baby has no teeth. She doesn’t have to brush her teeth.",
       "base": "brush"
     },
     {
@@ -16232,13 +16530,13 @@
     },
     {
       "id": "w5-dont-fill-012",
-      "v": 1,
+      "v": 2,
       "bank": "dont-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "Leo keeps his books at school. Leo ___ his books.",
+      "text": "Leo keeps his books at school. He ___ his books.",
       "answers": [
         "doesn’t have to carry"
       ],
@@ -16248,7 +16546,7 @@
         "doesn’t has to carry"
       ],
       "hint": "It is not necessary. don’t / doesn’t + have to + base verb",
-      "explain": "Leo keeps his books at school. Leo doesn’t have to carry his books.",
+      "explain": "Leo keeps his books at school. He doesn’t have to carry his books.",
       "base": "carry"
     },
     {
@@ -16316,13 +16614,13 @@
     },
     {
       "id": "w5-dont-fill-016",
-      "v": 1,
+      "v": 2,
       "bank": "dont-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "Ana has one from last year. Ana ___ a costume.",
+      "text": "Ana has one from last year. She ___ a costume.",
       "answers": [
         "doesn’t have to buy"
       ],
@@ -16332,7 +16630,7 @@
         "doesn’t has to buy"
       ],
       "hint": "It is not necessary. don’t / doesn’t + have to + base verb",
-      "explain": "Ana has one from last year. Ana doesn’t have to buy a costume.",
+      "explain": "Ana has one from last year. She doesn’t have to buy a costume.",
       "base": "buy"
     },
     {
@@ -16358,13 +16656,13 @@
     },
     {
       "id": "w5-dont-fill-018",
-      "v": 1,
+      "v": 2,
       "bank": "dont-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "Sam can choose his vegetables. Sam ___ the carrots.",
+      "text": "Sam can choose his vegetables. He ___ the carrots.",
       "answers": [
         "doesn’t have to eat"
       ],
@@ -16374,7 +16672,7 @@
         "doesn’t has to eat"
       ],
       "hint": "It is not necessary. don’t / doesn’t + have to + base verb",
-      "explain": "Sam can choose his vegetables. Sam doesn’t have to eat the carrots.",
+      "explain": "Sam can choose his vegetables. He doesn’t have to eat the carrots.",
       "base": "eat"
     },
     {
@@ -16442,13 +16740,13 @@
     },
     {
       "id": "w5-dont-fill-022",
-      "v": 1,
+      "v": 2,
       "bank": "dont-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "My sister can keep it for two weeks. My sister ___ the book today.",
+      "text": "My sister can keep it for two weeks. She ___ the book today.",
       "answers": [
         "doesn’t have to finish"
       ],
@@ -16458,7 +16756,7 @@
         "doesn’t has to finish"
       ],
       "hint": "It is not necessary. don’t / doesn’t + have to + base verb",
-      "explain": "My sister can keep it for two weeks. My sister doesn’t have to finish the book today.",
+      "explain": "My sister can keep it for two weeks. She doesn’t have to finish the book today.",
       "base": "finish"
     },
     {
@@ -16484,13 +16782,13 @@
     },
     {
       "id": "w5-dont-fill-024",
-      "v": 1,
+      "v": 2,
       "bank": "dont-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "Dad works at home. Dad ___ to work.",
+      "text": "Dad works at home. He ___ to work.",
       "answers": [
         "doesn’t have to drive"
       ],
@@ -16500,7 +16798,7 @@
         "doesn’t has to drive"
       ],
       "hint": "It is not necessary. don’t / doesn’t + have to + base verb",
-      "explain": "Dad works at home. Dad doesn’t have to drive to work.",
+      "explain": "Dad works at home. He doesn’t have to drive to work.",
       "base": "drive"
     },
     {
@@ -19017,7 +19315,7 @@
     },
     {
       "id": "w5-mixed-compare-001",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19026,7 +19324,8 @@
       "prompt": "The sign says “No food.” We ___ eat here.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "Is it OK to do it? No → can’t.",
@@ -19034,7 +19333,7 @@
     },
     {
       "id": "w5-mixed-compare-002",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19043,7 +19342,8 @@
       "prompt": "Lunch is free. We ___ pay for it.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "b",
       "hint": "Is it OK to do it? Yes, but it is not necessary.",
@@ -19051,7 +19351,7 @@
     },
     {
       "id": "w5-mixed-compare-003",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19060,7 +19360,8 @@
       "prompt": "The light is red. You ___ cross the road now.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "Is it OK to do it? No → can’t.",
@@ -19068,7 +19369,7 @@
     },
     {
       "id": "w5-mixed-compare-004",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19077,7 +19378,8 @@
       "prompt": "There are pencils on every desk. You ___ bring a pencil.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "b",
       "hint": "Is it OK to do it? Yes, but it is not necessary.",
@@ -19085,7 +19387,7 @@
     },
     {
       "id": "w5-mixed-compare-005",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19094,7 +19396,8 @@
       "prompt": "The sign says “No phones.” You ___ use your phone here.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "Is it OK to do it? No → can’t.",
@@ -19102,7 +19405,7 @@
     },
     {
       "id": "w5-mixed-compare-006",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19111,7 +19414,8 @@
       "prompt": "It is Sunday. We ___ go to school today.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "b",
       "hint": "Is it OK to do it? Yes, but it is not necessary.",
@@ -19119,7 +19423,7 @@
     },
     {
       "id": "w5-mixed-compare-007",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19128,7 +19432,8 @@
       "prompt": "The ice is very thin. We ___ walk on it.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "Is it OK to do it? No → can’t.",
@@ -19136,7 +19441,7 @@
     },
     {
       "id": "w5-mixed-compare-008",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19145,7 +19450,8 @@
       "prompt": "A costume is optional. You ___ wear one.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "b",
       "hint": "Is it OK to do it? Yes, but it is not necessary.",
@@ -19153,7 +19459,7 @@
     },
     {
       "id": "w5-mixed-compare-009",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19162,7 +19468,8 @@
       "prompt": "The museum sign says “Don’t touch.” You ___ touch the paintings.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "Is it OK to do it? No → can’t.",
@@ -19170,7 +19477,7 @@
     },
     {
       "id": "w5-mixed-compare-010",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19179,7 +19486,8 @@
       "prompt": "Dad is washing the dishes. We ___ wash them.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "b",
       "hint": "Is it OK to do it? Yes, but it is not necessary.",
@@ -19187,7 +19495,7 @@
     },
     {
       "id": "w5-mixed-compare-011",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19196,7 +19504,8 @@
       "prompt": "The bus is moving. You ___ stand up now.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "Is it OK to do it? No → can’t.",
@@ -19204,7 +19513,7 @@
     },
     {
       "id": "w5-mixed-compare-012",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19213,7 +19522,8 @@
       "prompt": "We have lots of time. We ___ hurry.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "b",
       "hint": "Is it OK to do it? Yes, but it is not necessary.",
@@ -19221,7 +19531,7 @@
     },
     {
       "id": "w5-mixed-compare-013",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19230,7 +19540,8 @@
       "prompt": "It is a test. We ___ look at our books.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "Is it OK to do it? No → can’t.",
@@ -19238,7 +19549,7 @@
     },
     {
       "id": "w5-mixed-compare-014",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19247,7 +19558,8 @@
       "prompt": "The game is easy. You ___ read all the rules.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "b",
       "hint": "Is it OK to do it? Yes, but it is not necessary.",
@@ -19255,7 +19567,7 @@
     },
     {
       "id": "w5-mixed-compare-015",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19264,7 +19576,8 @@
       "prompt": "The pool is closed. We ___ swim today.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "a",
       "hint": "Is it OK to do it? No → can’t.",
@@ -19272,7 +19585,7 @@
     },
     {
       "id": "w5-mixed-compare-016",
-      "v": 1,
+      "v": 2,
       "bank": "mixed-compare",
       "core": true,
       "level": 1,
@@ -19281,11 +19594,3556 @@
       "prompt": "You can write or draw your answer. You ___ write it.",
       "options": [
         "can’t",
-        "don’t have to"
+        "don’t have to",
+        "have to"
       ],
       "answer": "b",
       "hint": "Is it OK to do it? Yes, but it is not necessary.",
       "explain": "You can write or draw your answer. You don’t have to write it."
+    },
+    {
+      "id": "w5-can-story-001",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-key",
+      "prompt": "Why is the team outside?",
+      "options": [
+        "They think the door is locked.",
+        "They like the rain.",
+        "They are waiting for the bus."
+      ],
+      "answer": "a",
+      "hint": "Read the first part.",
+      "explain": "They think the door is locked."
+    },
+    {
+      "id": "w5-can-story-002",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-key",
+      "prompt": "Who tries to open the door first?",
+      "options": [
+        "Mia.",
+        "Leo.",
+        "Ana."
+      ],
+      "answer": "b",
+      "hint": "Who pulls hard?",
+      "explain": "Leo."
+    },
+    {
+      "id": "w5-can-story-003",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-key",
+      "prompt": "Why can’t Sam go through the window?",
+      "options": [
+        "He can’t climb.",
+        "The window is closed.",
+        "He is too big."
+      ],
+      "answer": "c",
+      "hint": "Read Sam’s words.",
+      "explain": "He is too big."
+    },
+    {
+      "id": "w5-can-story-004",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-key",
+      "prompt": "Why does everybody look at Ana?",
+      "options": [
+        "She is small and good at climbing.",
+        "She has the key.",
+        "She is singing."
+      ],
+      "answer": "a",
+      "hint": "“She can climb like a cat.”",
+      "explain": "She is small and good at climbing."
+    },
+    {
+      "id": "w5-can-story-005",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-key",
+      "prompt": "What does Mia think about the window idea?",
+      "options": [
+        "It is very funny.",
+        "It isn’t safe.",
+        "It is too easy."
+      ],
+      "answer": "b",
+      "hint": "Find the word dangerous.",
+      "explain": "It isn’t safe."
+    },
+    {
+      "id": "w5-can-story-006",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-key",
+      "prompt": "How do the children find Mr. Reed?",
+      "options": [
+        "They call him on the phone.",
+        "They see him in the window.",
+        "They hear him."
+      ],
+      "answer": "c",
+      "hint": "Someone is singing.",
+      "explain": "They hear him."
+    },
+    {
+      "id": "w5-can-story-007",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-key",
+      "prompt": "What was the children’s mistake?",
+      "options": [
+        "They pulled the door.",
+        "They pushed the door.",
+        "They went to the wrong gym."
+      ],
+      "answer": "a",
+      "hint": "Read the last two sentences.",
+      "explain": "They pulled the door."
+    },
+    {
+      "id": "w5-can-story-008",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-key",
+      "prompt": "What is the best lesson from the story?",
+      "options": [
+        "Never go to the gym in the rain.",
+        "Stop and think before you do something dangerous.",
+        "Small people can’t play volleyball."
+      ],
+      "answer": "b",
+      "hint": "What does Mia say?",
+      "explain": "Stop and think before you do something dangerous."
+    },
+    {
+      "id": "w5-can-story-009",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-talent",
+      "prompt": "Why is Leo worried?",
+      "options": [
+        "He can’t find his friends.",
+        "He forgot the date.",
+        "He thinks he has no talent."
+      ],
+      "answer": "c",
+      "hint": "“I can’t do anything!”",
+      "explain": "He thinks he has no talent."
+    },
+    {
+      "id": "w5-can-story-010",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-talent",
+      "prompt": "What can Sam do?",
+      "options": [
+        "Magic.",
+        "Dance.",
+        "Sing."
+      ],
+      "answer": "a",
+      "hint": "Read the first part.",
+      "explain": "Magic."
+    },
+    {
+      "id": "w5-can-story-011",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-talent",
+      "prompt": "Why doesn’t Leo like Ana’s idea?",
+      "options": [
+        "He can’t run.",
+        "You can’t run in a race on a stage.",
+        "He is tired of running."
+      ],
+      "answer": "b",
+      "hint": "Read his answer to Ana.",
+      "explain": "You can’t run in a race on a stage."
+    },
+    {
+      "id": "w5-can-story-012",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-talent",
+      "prompt": "What is Mia’s problem on Thursday?",
+      "options": [
+        "She drops her cards.",
+        "She can’t come.",
+        "She forgets her words."
+      ],
+      "answer": "c",
+      "hint": "She is nervous.",
+      "explain": "She forgets her words."
+    },
+    {
+      "id": "w5-can-story-013",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-talent",
+      "prompt": "How does Leo help Mia?",
+      "options": [
+        "He makes her laugh.",
+        "He sings for her.",
+        "He writes the words for her."
+      ],
+      "answer": "a",
+      "hint": "What happens after his joke?",
+      "explain": "He makes her laugh."
+    },
+    {
+      "id": "w5-can-story-014",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-talent",
+      "prompt": "“Can you do that on Friday?” What is “that”?",
+      "options": [
+        "Dropping cards.",
+        "Telling jokes.",
+        "Running fast."
+      ],
+      "answer": "b",
+      "hint": "What is Leo doing at that time?",
+      "explain": "Telling jokes."
+    },
+    {
+      "id": "w5-can-story-015",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-talent",
+      "prompt": "When does Leo talk in the show?",
+      "options": [
+        "Before the show starts.",
+        "After everybody goes home.",
+        "Between the acts."
+      ],
+      "answer": "c",
+      "hint": "Read Ms. Rosa’s words.",
+      "explain": "Between the acts."
+    },
+    {
+      "id": "w5-can-story-016",
+      "v": 1,
+      "bank": "can-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "can-story-talent",
+      "prompt": "What does Leo learn?",
+      "options": [
+        "He can make people laugh.",
+        "He can’t speak on a stage.",
+        "He can do magic."
+      ],
+      "answer": "a",
+      "hint": "Two hundred people laugh.",
+      "explain": "He can make people laugh."
+    },
+    {
+      "id": "w5-have-story-001",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-morning",
+      "prompt": "What happens on Change Day?",
+      "options": [
+        "Everybody changes clothes.",
+        "A pupil and the teacher change places.",
+        "The class goes to another school."
+      ],
+      "answer": "b",
+      "hint": "Read the first part.",
+      "explain": "A pupil and the teacher change places."
+    },
+    {
+      "id": "w5-have-story-002",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-morning",
+      "prompt": "What time does Ana have to be at school?",
+      "options": [
+        "At 8:30.",
+        "At 10:00.",
+        "At 7:30."
+      ],
+      "answer": "c",
+      "hint": "half past seven = …",
+      "explain": "At 7:30."
+    },
+    {
+      "id": "w5-have-story-003",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-morning",
+      "prompt": "Which job is on Ana’s list?",
+      "options": [
+        "Counting the pupils.",
+        "Cooking lunch.",
+        "Cleaning the windows."
+      ],
+      "answer": "a",
+      "hint": "Read the second part.",
+      "explain": "Counting the pupils."
+    },
+    {
+      "id": "w5-have-story-004",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-morning",
+      "prompt": "Why does Ana clap three times?",
+      "options": [
+        "She likes the game.",
+        "The class is too noisy.",
+        "The lesson is over."
+      ],
+      "answer": "b",
+      "hint": "Everybody talks at the same time.",
+      "explain": "The class is too noisy."
+    },
+    {
+      "id": "w5-have-story-005",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-morning",
+      "prompt": "Who asks about homework?",
+      "options": [
+        "Sam.",
+        "Ana.",
+        "Ms. Rosa."
+      ],
+      "answer": "c",
+      "hint": "Read the next short sentence.",
+      "explain": "Ms. Rosa."
+    },
+    {
+      "id": "w5-have-story-006",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-morning",
+      "prompt": "Why does everybody laugh?",
+      "options": [
+        "The teacher asks a pupil’s question.",
+        "Ana falls off her chair.",
+        "There is no homework."
+      ],
+      "answer": "a",
+      "hint": "Who usually asks this question?",
+      "explain": "The teacher asks a pupil’s question."
+    },
+    {
+      "id": "w5-have-story-007",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-morning",
+      "prompt": "How does Ana’s idea about the job change?",
+      "options": [
+        "First she is tired, then she isn’t.",
+        "First she thinks it’s easy, then she knows it’s hard.",
+        "She never thinks about it."
+      ],
+      "answer": "b",
+      "hint": "Read the start and the end.",
+      "explain": "First she thinks it’s easy, then she knows it’s hard."
+    },
+    {
+      "id": "w5-have-story-008",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-morning",
+      "prompt": "“A hundred and one.” What does Ms. Rosa mean?",
+      "options": [
+        "There are 101 pupils in the class.",
+        "Ana has to stay for 101 days.",
+        "There is always one more thing to do."
+      ],
+      "answer": "c",
+      "hint": "It is a joke about her job.",
+      "explain": "There is always one more thing to do."
+    },
+    {
+      "id": "w5-have-story-009",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-puppy",
+      "prompt": "Why does Dad say “A puppy is not a toy”?",
+      "options": [
+        "A puppy needs care every day.",
+        "A puppy costs less than a toy.",
+        "Sam has too many toys."
+      ],
+      "answer": "a",
+      "hint": "Read his next sentence.",
+      "explain": "A puppy needs care every day."
+    },
+    {
+      "id": "w5-have-story-010",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-puppy",
+      "prompt": "Whose puppy is Biscuit?",
+      "options": [
+        "Sam’s.",
+        "Mrs. Hill’s.",
+        "Dad’s sister’s."
+      ],
+      "answer": "b",
+      "hint": "Read the second part.",
+      "explain": "Mrs. Hill’s."
+    },
+    {
+      "id": "w5-have-story-011",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-puppy",
+      "prompt": "How long does Biscuit stay with Sam?",
+      "options": [
+        "One day.",
+        "A month.",
+        "About a week."
+      ],
+      "answer": "c",
+      "hint": "From Monday to Sunday.",
+      "explain": "About a week."
+    },
+    {
+      "id": "w5-have-story-012",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-puppy",
+      "prompt": "Why does Sam have to get up so early?",
+      "options": [
+        "The puppy has to go out.",
+        "He has to catch the bus.",
+        "It is raining."
+      ],
+      "answer": "a",
+      "hint": "Read about Monday.",
+      "explain": "The puppy has to go out."
+    },
+    {
+      "id": "w5-have-story-013",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-puppy",
+      "prompt": "How often does Sam have to feed Biscuit?",
+      "options": [
+        "Once a week.",
+        "Twice a day.",
+        "Every evening."
+      ],
+      "answer": "b",
+      "hint": "Find the word food.",
+      "explain": "Twice a day."
+    },
+    {
+      "id": "w5-have-story-014",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-puppy",
+      "prompt": "What does Dad want to find out?",
+      "options": [
+        "If Mrs. Hill likes her sister.",
+        "If Biscuit likes socks.",
+        "If Sam is ready to look after a dog."
+      ],
+      "answer": "c",
+      "hint": "Why does he say “Let’s try”?",
+      "explain": "If Sam is ready to look after a dog."
+    },
+    {
+      "id": "w5-have-story-015",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-puppy",
+      "prompt": "How does the house feel on Sunday?",
+      "options": [
+        "Too quiet.",
+        "Too noisy.",
+        "Too cold."
+      ],
+      "answer": "a",
+      "hint": "Biscuit isn’t there now.",
+      "explain": "Too quiet."
+    },
+    {
+      "id": "w5-have-story-016",
+      "v": 1,
+      "bank": "have-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "have-story-puppy",
+      "prompt": "Why does Sam have to buy socks?",
+      "options": [
+        "His boots are too big.",
+        "Biscuit eats socks.",
+        "Mrs. Hill needs socks."
+      ],
+      "answer": "b",
+      "hint": "Read about Wednesday.",
+      "explain": "Biscuit eats socks."
+    },
+    {
+      "id": "w5-dont-story-001",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-snow",
+      "prompt": "Why is the school closed?",
+      "options": [
+        "Because it is Sunday.",
+        "Because Mia is sick.",
+        "Because of the snow."
+      ],
+      "answer": "c",
+      "hint": "Everything is white.",
+      "explain": "Because of the snow."
+    },
+    {
+      "id": "w5-dont-story-002",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-snow",
+      "prompt": "What does Mia have to do before she goes out?",
+      "options": [
+        "Wear warm clothes.",
+        "Wear her uniform.",
+        "Eat an apple."
+      ],
+      "answer": "a",
+      "hint": "Find you have to.",
+      "explain": "Wear warm clothes."
+    },
+    {
+      "id": "w5-dont-story-003",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-snow",
+      "prompt": "Mia doesn’t have to get up. What does she do?",
+      "options": [
+        "She sleeps until noon.",
+        "She gets up anyway.",
+        "She calls the school."
+      ],
+      "answer": "b",
+      "hint": "She is so happy …",
+      "explain": "She gets up anyway."
+    },
+    {
+      "id": "w5-dont-story-004",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-snow",
+      "prompt": "Why is Dad at home?",
+      "options": [
+        "He is ill.",
+        "He lost his job.",
+        "He can’t drive on the closed roads."
+      ],
+      "answer": "c",
+      "hint": "Read the third part.",
+      "explain": "He can’t drive on the closed roads."
+    },
+    {
+      "id": "w5-dont-story-005",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-snow",
+      "prompt": "What is different about breakfast?",
+      "options": [
+        "They start with pancakes.",
+        "There is no food.",
+        "Mia cooks it."
+      ],
+      "answer": "a",
+      "hint": "What does Mia ask Dad?",
+      "explain": "They start with pancakes."
+    },
+    {
+      "id": "w5-dont-story-006",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-snow",
+      "prompt": "Who helps Mia with the snowman?",
+      "options": [
+        "Dad.",
+        "Leo.",
+        "Mom."
+      ],
+      "answer": "b",
+      "hint": "Read the last part.",
+      "explain": "Leo."
+    },
+    {
+      "id": "w5-dont-story-007",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-snow",
+      "prompt": "Why does Mia study in the evening?",
+      "options": [
+        "Mom says she has to.",
+        "She has a test at six.",
+        "She wants to be free tomorrow."
+      ],
+      "answer": "c",
+      "hint": "Read her last words.",
+      "explain": "She wants to be free tomorrow."
+    },
+    {
+      "id": "w5-dont-story-008",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-snow",
+      "prompt": "Which sentence is true?",
+      "options": [
+        "Studying today is Mia’s choice.",
+        "Mia has to study today.",
+        "Mia can’t study today."
+      ],
+      "answer": "a",
+      "hint": "don’t have to = you can choose",
+      "explain": "Studying today is Mia’s choice."
+    },
+    {
+      "id": "w5-dont-story-009",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-club",
+      "prompt": "Where does the club meet?",
+      "options": [
+        "In the library.",
+        "Under a tree.",
+        "On a boat."
+      ],
+      "answer": "b",
+      "hint": "Read the poster.",
+      "explain": "Under a tree."
+    },
+    {
+      "id": "w5-dont-story-010",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-club",
+      "prompt": "How much does it cost?",
+      "options": [
+        "One dollar a week.",
+        "The price of a notebook.",
+        "Nothing."
+      ],
+      "answer": "c",
+      "hint": "It’s free.",
+      "explain": "Nothing."
+    },
+    {
+      "id": "w5-dont-story-011",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-club",
+      "prompt": "When don’t the children have to come?",
+      "options": [
+        "When they are busy.",
+        "On Thursdays.",
+        "When the club starts."
+      ],
+      "answer": "a",
+      "hint": "Read the second part.",
+      "explain": "When they are busy."
+    },
+    {
+      "id": "w5-dont-story-012",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-club",
+      "prompt": "What is the only rule?",
+      "options": [
+        "You have to paint.",
+        "You have to choose what to do.",
+        "You have to bring a friend."
+      ],
+      "answer": "b",
+      "hint": "“That’s the only rule.”",
+      "explain": "You have to choose what to do."
+    },
+    {
+      "id": "w5-dont-story-013",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-club",
+      "prompt": "What do the two boys make?",
+      "options": [
+        "A poster.",
+        "A tree house.",
+        "A boat."
+      ],
+      "answer": "c",
+      "hint": "Read the third part.",
+      "explain": "A boat."
+    },
+    {
+      "id": "w5-dont-story-014",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-club",
+      "prompt": "What does Ms. Green think about Sam at first?",
+      "options": [
+        "It’s fine that he is only looking.",
+        "He is lazy and has to go home.",
+        "He has to paint like Ana."
+      ],
+      "answer": "a",
+      "hint": "“Looking is OK, too.”",
+      "explain": "It’s fine that he is only looking."
+    },
+    {
+      "id": "w5-dont-story-015",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-club",
+      "prompt": "Where does Sam’s idea come from?",
+      "options": [
+        "From the poster.",
+        "From the clouds.",
+        "From Ana’s picture."
+      ],
+      "answer": "b",
+      "hint": "What is he looking at?",
+      "explain": "From the clouds."
+    },
+    {
+      "id": "w5-dont-story-016",
+      "v": 1,
+      "bank": "dont-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "dont-story-club",
+      "prompt": "Why does Sam need a big notebook?",
+      "options": [
+        "For his homework.",
+        "For Ms. Green’s poster.",
+        "For his cloud book."
+      ],
+      "answer": "c",
+      "hint": "Read the last part.",
+      "explain": "For his cloud book."
+    },
+    {
+      "id": "w5-mixed-story-001",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-museum",
+      "prompt": "What can the children do in the museum?",
+      "options": [
+        "Take photos without a flash.",
+        "Touch the dinosaur.",
+        "Go around alone."
+      ],
+      "answer": "a",
+      "hint": "Read the teacher’s rules.",
+      "explain": "Take photos without a flash."
+    },
+    {
+      "id": "w5-mixed-story-002",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-museum",
+      "prompt": "What isn’t necessary today?",
+      "options": [
+        "Staying together.",
+        "Writing.",
+        "Listening to the teacher."
+      ],
+      "answer": "b",
+      "hint": "Find don’t have to.",
+      "explain": "Writing."
+    },
+    {
+      "id": "w5-mixed-story-003",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-museum",
+      "prompt": "Why doesn’t Sam touch the dinosaur?",
+      "options": [
+        "It is too far away.",
+        "He doesn’t want to.",
+        "It is not allowed."
+      ],
+      "answer": "c",
+      "hint": "Read the sign.",
+      "explain": "It is not allowed."
+    },
+    {
+      "id": "w5-mixed-story-004",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-museum",
+      "prompt": "Why does Ana draw?",
+      "options": [
+        "Because she wants to.",
+        "Because she has to.",
+        "Because Sam asks her."
+      ],
+      "answer": "a",
+      "hint": "“Ana doesn’t have to draw, but she does.”",
+      "explain": "Because she wants to."
+    },
+    {
+      "id": "w5-mixed-story-005",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-museum",
+      "prompt": "How many children are in the class?",
+      "options": [
+        "Twenty-three.",
+        "Twenty-four.",
+        "Twenty-two."
+      ],
+      "answer": "b",
+      "hint": "23 are there, and one isn’t.",
+      "explain": "Twenty-four."
+    },
+    {
+      "id": "w5-mixed-story-006",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-museum",
+      "prompt": "Which rule does Ana forget?",
+      "options": [
+        "Don’t use a flash.",
+        "Bring a pencil.",
+        "Stay with the group."
+      ],
+      "answer": "c",
+      "hint": "Everyone has to go back for her.",
+      "explain": "Stay with the group."
+    },
+    {
+      "id": "w5-mixed-story-007",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-museum",
+      "prompt": "How do the visitors feel about Ana’s picture?",
+      "options": [
+        "They like it.",
+        "They are angry.",
+        "They don’t see it."
+      ],
+      "answer": "a",
+      "hint": "They stop and watch.",
+      "explain": "They like it."
+    },
+    {
+      "id": "w5-mixed-story-008",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-museum",
+      "prompt": "What does the guide want to do?",
+      "options": [
+        "Buy Ana’s pencils.",
+        "Show Ana’s picture in the museum.",
+        "Clean the wall."
+      ],
+      "answer": "b",
+      "hint": "“Can we put this on our wall?”",
+      "explain": "Show Ana’s picture in the museum."
+    },
+    {
+      "id": "w5-mixed-story-009",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-newboy",
+      "prompt": "Where was Deniz’s old school?",
+      "options": [
+        "By the sea.",
+        "In a big city.",
+        "In the mountains."
+      ],
+      "answer": "c",
+      "hint": "Read the first part.",
+      "explain": "In the mountains."
+    },
+    {
+      "id": "w5-mixed-story-010",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-newboy",
+      "prompt": "What was necessary there in winter?",
+      "options": [
+        "Wearing boots in class.",
+        "Wearing a uniform.",
+        "Bringing lunch."
+      ],
+      "answer": "a",
+      "hint": "Find have to and winter.",
+      "explain": "Wearing boots in class."
+    },
+    {
+      "id": "w5-mixed-story-011",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-newboy",
+      "prompt": "Why was it easy to go home for lunch?",
+      "options": [
+        "He had a fast bike.",
+        "His home was very near.",
+        "The school had no roof."
+      ],
+      "answer": "b",
+      "hint": "It takes two minutes.",
+      "explain": "His home was very near."
+    },
+    {
+      "id": "w5-mixed-story-012",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-newboy",
+      "prompt": "Which rule is only at Leo’s school?",
+      "options": [
+        "Pupils have to wear boots.",
+        "Pupils can go home for lunch.",
+        "Pupils have to wear a uniform."
+      ],
+      "answer": "c",
+      "hint": "Compare the two schools.",
+      "explain": "Pupils have to wear a uniform."
+    },
+    {
+      "id": "w5-mixed-story-013",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-newboy",
+      "prompt": "What don’t the pupils have to bring to Leo’s school?",
+      "options": [
+        "Food.",
+        "A uniform.",
+        "Books."
+      ],
+      "answer": "a",
+      "hint": "Why is the cafeteria great?",
+      "explain": "Food."
+    },
+    {
+      "id": "w5-mixed-story-014",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-newboy",
+      "prompt": "How does Deniz feel in the last part?",
+      "options": [
+        "Very angry.",
+        "A little sad.",
+        "Bored."
+      ],
+      "answer": "b",
+      "hint": "“I miss my old teacher.”",
+      "explain": "A little sad."
+    },
+    {
+      "id": "w5-mixed-story-015",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-newboy",
+      "prompt": "What does Ana mean?",
+      "options": [
+        "Deniz can’t write a letter.",
+        "The letter has to be long.",
+        "Deniz’s new friends want to help him."
+      ],
+      "answer": "c",
+      "hint": "“You don’t have to do it alone.”",
+      "explain": "Deniz’s new friends want to help him."
+    },
+    {
+      "id": "w5-mixed-story-016",
+      "v": 1,
+      "bank": "mixed-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "mixed-story-newboy",
+      "prompt": "What are they going to do next?",
+      "options": [
+        "Write a letter together.",
+        "Go to the mountains.",
+        "Change the school rules."
+      ],
+      "answer": "a",
+      "hint": "Read the last sentence.",
+      "explain": "Write a letter together."
+    },
+    {
+      "id": "w5-can-situation-001",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You are at the library. You want to take a book home. What do you say?",
+      "options": [
+        "Can you check out this book for the teacher?",
+        "Can I check out this book, please?",
+        "I can’t read this book."
+      ],
+      "answer": "b",
+      "hint": "You are asking for permission.",
+      "explain": "Can I check out this book, please?"
+    },
+    {
+      "id": "w5-can-situation-002",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Your hands are full, and the door is closed. Leo is next to it.",
+      "options": [
+        "Can I open your bag?",
+        "Can you close the door?",
+        "Can you open the door, please?"
+      ],
+      "answer": "c",
+      "hint": "You need help.",
+      "explain": "Can you open the door, please?"
+    },
+    {
+      "id": "w5-can-situation-003",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It is dark, and Sam doesn’t have a light. What is true?",
+      "options": [
+        "He can’t read his book.",
+        "He can see everything.",
+        "He can count all the birds in the trees."
+      ],
+      "answer": "a",
+      "hint": "What is difficult in the dark?",
+      "explain": "He can’t read his book."
+    },
+    {
+      "id": "w5-can-situation-004",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia is three meters from the board, but she forgot her glasses.",
+      "options": [
+        "She can’t hear the teacher.",
+        "She can’t see the small words.",
+        "She can’t sit down."
+      ],
+      "answer": "b",
+      "hint": "What are glasses for?",
+      "explain": "She can’t see the small words."
+    },
+    {
+      "id": "w5-can-situation-005",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo speaks Turkish and English. A visitor speaks only Turkish.",
+      "options": [
+        "Leo can’t understand the visitor.",
+        "The visitor can’t speak.",
+        "Leo can help the visitor."
+      ],
+      "answer": "c",
+      "hint": "Which language do they share?",
+      "explain": "Leo can help the visitor."
+    },
+    {
+      "id": "w5-can-situation-006",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The teacher speaks very fast. You don’t understand. What do you say?",
+      "options": [
+        "Can you say that again, please?",
+        "Can I speak faster?",
+        "Can you sit down?"
+      ],
+      "answer": "a",
+      "hint": "You want to hear it again.",
+      "explain": "Can you say that again, please?"
+    },
+    {
+      "id": "w5-can-situation-007",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana broke her arm, so she is wearing a cast.",
+      "options": [
+        "She can’t walk, but she can swim.",
+        "She can walk, but she can’t play the piano.",
+        "She can do everything today."
+      ],
+      "answer": "b",
+      "hint": "You need two arms to …",
+      "explain": "She can walk, but she can’t play the piano."
+    },
+    {
+      "id": "w5-can-situation-008",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You are hungry, and there is one sandwich on the table. It isn’t yours.",
+      "options": [
+        "I can eat it now. Bye!",
+        "Can you be hungry?",
+        "Can I have this sandwich, please?"
+      ],
+      "answer": "c",
+      "hint": "Ask before you take it.",
+      "explain": "Can I have this sandwich, please?"
+    },
+    {
+      "id": "w5-can-situation-009",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The baby can say “mama” and “ball”. She is one year old.",
+      "options": [
+        "She can say two words.",
+        "She can tell a long story.",
+        "She can’t say anything."
+      ],
+      "answer": "a",
+      "hint": "Count the words.",
+      "explain": "She can say two words."
+    },
+    {
+      "id": "w5-can-situation-010",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The lift has a sign: “4 people.” There are four people in it, and Dad arrives.",
+      "options": [
+        "He can get in with two friends.",
+        "He can’t get in now.",
+        "He can take the lift home."
+      ],
+      "answer": "b",
+      "hint": "4 + 1 = 5",
+      "explain": "He can’t get in now."
+    },
+    {
+      "id": "w5-can-situation-011",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam is helping Mia with her bike. She says, “Thanks, but I can do it myself.” What does she mean?",
+      "options": [
+        "She wants more help.",
+        "She can’t ride a bike.",
+        "She doesn’t need help."
+      ],
+      "answer": "c",
+      "hint": "myself = without help",
+      "explain": "She doesn’t need help."
+    },
+    {
+      "id": "w5-can-situation-012",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo can swim 10 meters. The pool is 25 meters long.",
+      "options": [
+        "He can’t swim to the other side without a stop.",
+        "He can swim the pool twice without a stop.",
+        "He can’t swim at all."
+      ],
+      "answer": "a",
+      "hint": "Compare 10 and 25.",
+      "explain": "He can’t swim to the other side without a stop."
+    },
+    {
+      "id": "w5-can-situation-013",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "A penguin and a parrot are talking. Who says, “I can’t fly, but I can swim very well”?",
+      "options": [
+        "The parrot.",
+        "The penguin.",
+        "Both of them."
+      ],
+      "answer": "b",
+      "hint": "Which bird lives near cold water?",
+      "explain": "The penguin."
+    },
+    {
+      "id": "w5-can-situation-014",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You want to know about Mia’s talent. What do you ask?",
+      "options": [
+        "What are you doing now?",
+        "Can I go home?",
+        "What can you do well?"
+      ],
+      "answer": "c",
+      "hint": "talent = something you do well",
+      "explain": "What can you do well?"
+    },
+    {
+      "id": "w5-can-situation-015",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mom is on the phone. She shows one hand to Sam: stop. What does she mean?",
+      "options": [
+        "“I can’t talk to you now.”",
+        "“You can shout.”",
+        "“Can you call me?”"
+      ],
+      "answer": "a",
+      "hint": "She is busy.",
+      "explain": "“I can’t talk to you now.”"
+    },
+    {
+      "id": "w5-can-situation-016",
+      "v": 1,
+      "bank": "can-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The shop is open from nine to five. It is half past five.",
+      "options": [
+        "We can go in now.",
+        "We can’t buy milk there now.",
+        "We can’t go there tomorrow."
+      ],
+      "answer": "b",
+      "hint": "Is the shop open now?",
+      "explain": "We can’t buy milk there now."
+    },
+    {
+      "id": "w5-can-same-001",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam knows how to skate.",
+      "options": [
+        "Sam can’t skate.",
+        "Sam wants to skate.",
+        "Sam can skate."
+      ],
+      "answer": "c",
+      "hint": "know how to = can",
+      "explain": "Sam can skate."
+    },
+    {
+      "id": "w5-can-same-002",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo is able to lift this box.",
+      "options": [
+        "Leo can lift this box.",
+        "Leo likes this box.",
+        "Leo can’t lift this box."
+      ],
+      "answer": "a",
+      "hint": "be able to = can",
+      "explain": "Leo can lift this box."
+    },
+    {
+      "id": "w5-can-same-003",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Is it OK if I sit here?",
+      "options": [
+        "Can you sit here?",
+        "Can I sit here?",
+        "Do I sit here every day?"
+      ],
+      "answer": "b",
+      "hint": "Ask for permission.",
+      "explain": "Can I sit here?"
+    },
+    {
+      "id": "w5-can-same-004",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Please turn off the music.",
+      "options": [
+        "Can I turn on the music?",
+        "You can’t hear the music.",
+        "Can you turn off the music, please?"
+      ],
+      "answer": "c",
+      "hint": "It is a request.",
+      "explain": "Can you turn off the music, please?"
+    },
+    {
+      "id": "w5-can-same-005",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Food is not allowed in the gym.",
+      "options": [
+        "You can’t eat in the gym.",
+        "You can eat in the gym.",
+        "You can’t find the gym."
+      ],
+      "answer": "a",
+      "hint": "not allowed = can’t",
+      "explain": "You can’t eat in the gym."
+    },
+    {
+      "id": "w5-can-same-006",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It’s impossible to see the stage from here.",
+      "options": [
+        "We can see the stage well.",
+        "We can’t see the stage from here.",
+        "We don’t like the stage."
+      ],
+      "answer": "b",
+      "hint": "impossible = can’t",
+      "explain": "We can’t see the stage from here."
+    },
+    {
+      "id": "w5-can-same-007",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana is very good at drawing.",
+      "options": [
+        "Ana can’t draw.",
+        "Ana is drawing now.",
+        "Ana can draw very well."
+      ],
+      "answer": "c",
+      "hint": "good at = can … well",
+      "explain": "Ana can draw very well."
+    },
+    {
+      "id": "w5-can-same-008",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Photos are OK, but no videos, please.",
+      "options": [
+        "You can take photos, but you can’t make videos.",
+        "You can make videos, but you can’t take photos.",
+        "You can’t take photos or make videos."
+      ],
+      "answer": "a",
+      "hint": "What is OK? What isn’t?",
+      "explain": "You can take photos, but you can’t make videos."
+    },
+    {
+      "id": "w5-can-same-009",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia speaks Spanish, and she speaks French, too.",
+      "options": [
+        "Mia can’t speak French.",
+        "Mia can speak two languages.",
+        "Mia can speak only Spanish."
+      ],
+      "answer": "b",
+      "hint": "Count the languages.",
+      "explain": "Mia can speak two languages."
+    },
+    {
+      "id": "w5-can-same-010",
+      "v": 1,
+      "bank": "can-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The baby is too young to walk.",
+      "options": [
+        "The baby can walk fast.",
+        "The baby walks every day.",
+        "The baby can’t walk yet."
+      ],
+      "answer": "c",
+      "hint": "too young = not now",
+      "explain": "The baby can’t walk yet."
+    },
+    {
+      "id": "w5-have-situation-001",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The library book is due today. It’s four o’clock, and the library closes at five.",
+      "options": [
+        "Mia has to return it now.",
+        "Mia has to read it again next week.",
+        "Mia has to buy a new library."
+      ],
+      "answer": "a",
+      "hint": "due today = the last day",
+      "explain": "Mia has to return it now."
+    },
+    {
+      "id": "w5-have-situation-002",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo’s bus leaves at 7:40. He needs ten minutes to walk to the bus stop.",
+      "options": [
+        "He has to leave home at 7:45.",
+        "He has to leave home at 7:30 or earlier.",
+        "He has to leave home at 8:00."
+      ],
+      "answer": "b",
+      "hint": "7:40 – 10 minutes = …",
+      "explain": "He has to leave home at 7:30 or earlier."
+    },
+    {
+      "id": "w5-have-situation-003",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "There is no milk, no bread and no fruit in the kitchen.",
+      "options": [
+        "Somebody has to wash the car.",
+        "Somebody has to turn off the lights.",
+        "Somebody has to go to the market."
+      ],
+      "answer": "c",
+      "hint": "What does the family need?",
+      "explain": "Somebody has to go to the market."
+    },
+    {
+      "id": "w5-have-situation-004",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You are flying to another country. What do you have to show at the airport?",
+      "options": [
+        "Your passport.",
+        "Your school bag.",
+        "Your lunch box."
+      ],
+      "answer": "a",
+      "hint": "Everybody has to have one.",
+      "explain": "Your passport."
+    },
+    {
+      "id": "w5-have-situation-005",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The sign on the pool door says: “Shower first!”",
+      "options": [
+        "Swimmers have to shower at home after they swim.",
+        "Swimmers have to take a shower before they swim.",
+        "Swimmers have to bring a door."
+      ],
+      "answer": "b",
+      "hint": "first = before",
+      "explain": "Swimmers have to take a shower before they swim."
+    },
+    {
+      "id": "w5-have-situation-006",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ms. Rosa’s voice is very soft today, and the class is noisy.",
+      "options": [
+        "We have to sing louder.",
+        "She has to sit under the desk.",
+        "We have to be quiet to hear her."
+      ],
+      "answer": "c",
+      "hint": "How can everybody hear her?",
+      "explain": "We have to be quiet to hear her."
+    },
+    {
+      "id": "w5-have-situation-007",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam’s football shoes are very muddy, and Mom has just cleaned the floor.",
+      "options": [
+        "He has to take off his shoes at the door.",
+        "He has to run on the floor.",
+        "He has to clean the football."
+      ],
+      "answer": "a",
+      "hint": "Think about the clean floor.",
+      "explain": "He has to take off his shoes at the door."
+    },
+    {
+      "id": "w5-have-situation-008",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The class play is on Friday. Ana has forty lines to learn.",
+      "options": [
+        "She has to forget her lines.",
+        "She has to practise every day.",
+        "She has to come on Saturday."
+      ],
+      "answer": "b",
+      "hint": "Forty lines is a lot.",
+      "explain": "She has to practise every day."
+    },
+    {
+      "id": "w5-have-situation-009",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Your team has nine players, but the game needs ten.",
+      "options": [
+        "We have to find nine more players.",
+        "One player has to go home.",
+        "We have to find one more player."
+      ],
+      "answer": "c",
+      "hint": "10 – 9 = …",
+      "explain": "We have to find one more player."
+    },
+    {
+      "id": "w5-have-situation-010",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Dad’s car stops in the middle of the road. There is no gas in it.",
+      "options": [
+        "He has to put gas in the car.",
+        "He has to wash the windows.",
+        "He has to drive faster."
+      ],
+      "answer": "a",
+      "hint": "A car can’t go without it.",
+      "explain": "He has to put gas in the car."
+    },
+    {
+      "id": "w5-have-situation-011",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It’s Leo’s turn to feed the class fish, but he is at the dentist.",
+      "options": [
+        "The fish have to feed Leo.",
+        "Somebody else has to feed them.",
+        "Leo has to feed the dentist."
+      ],
+      "answer": "b",
+      "hint": "The fish are still hungry.",
+      "explain": "Somebody else has to feed them."
+    },
+    {
+      "id": "w5-have-situation-012",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Pilots, doctors and bus drivers: what is true for all of them?",
+      "options": [
+        "They have to wear a red hat.",
+        "They have to work on a plane.",
+        "They have to be careful at work."
+      ],
+      "answer": "c",
+      "hint": "People’s lives are in their hands.",
+      "explain": "They have to be careful at work."
+    },
+    {
+      "id": "w5-have-situation-013",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The test has two pages, and Mia finished only page one.",
+      "options": [
+        "She has to turn the page and go on.",
+        "She has to give the paper back now.",
+        "She has to do page one again."
+      ],
+      "answer": "a",
+      "hint": "What is left?",
+      "explain": "She has to turn the page and go on."
+    },
+    {
+      "id": "w5-have-situation-014",
+      "v": 1,
+      "bank": "have-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "A guest is coming, and there are four chairs for five people.",
+      "options": [
+        "We have to take one chair away.",
+        "We have to bring one more chair.",
+        "We have to eat five dinners."
+      ],
+      "answer": "b",
+      "hint": "5 – 4 = …",
+      "explain": "We have to bring one more chair."
+    },
+    {
+      "id": "w5-have-same-001",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It is necessary for us to wear helmets.",
+      "options": [
+        "We like wearing helmets.",
+        "We are wearing helmets now.",
+        "We have to wear helmets."
+      ],
+      "answer": "c",
+      "hint": "necessary = have to",
+      "explain": "We have to wear helmets."
+    },
+    {
+      "id": "w5-have-same-002",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana can’t go out before she finishes her homework.",
+      "options": [
+        "Ana has to finish her homework first.",
+        "Ana has to go out first.",
+        "Ana finishes her homework outside."
+      ],
+      "answer": "a",
+      "hint": "Which one is first?",
+      "explain": "Ana has to finish her homework first."
+    },
+    {
+      "id": "w5-have-same-003",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The rule is: everyone brings a signed form.",
+      "options": [
+        "Someone wants to bring a form.",
+        "Everyone has to bring a signed form.",
+        "Everyone signs the teacher’s book."
+      ],
+      "answer": "b",
+      "hint": "A rule = have to",
+      "explain": "Everyone has to bring a signed form."
+    },
+    {
+      "id": "w5-have-same-004",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Is it necessary for Leo to come early?",
+      "options": [
+        "Does Leo like coming early?",
+        "Is Leo early every day?",
+        "Does Leo have to come early?"
+      ],
+      "answer": "c",
+      "hint": "Ask about a rule.",
+      "explain": "Does Leo have to come early?"
+    },
+    {
+      "id": "w5-have-same-005",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Stop at the red light! It’s the law.",
+      "options": [
+        "Drivers have to stop at a red light.",
+        "Drivers want to stop at a red light.",
+        "Drivers stop at every light."
+      ],
+      "answer": "a",
+      "hint": "a law = a rule for everybody",
+      "explain": "Drivers have to stop at a red light."
+    },
+    {
+      "id": "w5-have-same-006",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "My sister’s job starts at six in the morning.",
+      "options": [
+        "She has to work at night.",
+        "She has to get up very early.",
+        "She has to go to bed at six."
+      ],
+      "answer": "b",
+      "hint": "What does she have to do before six?",
+      "explain": "She has to get up very early."
+    },
+    {
+      "id": "w5-have-same-007",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "“No shoes on the mat, please.”",
+      "options": [
+        "You have to buy new shoes.",
+        "You have to clean the mat.",
+        "You have to take off your shoes."
+      ],
+      "answer": "c",
+      "hint": "What do you do with your shoes?",
+      "explain": "You have to take off your shoes."
+    },
+    {
+      "id": "w5-have-same-008",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "What is necessary for the trip?",
+      "options": [
+        "What do we have to bring?",
+        "What do we usually eat?",
+        "Where are we going?"
+      ],
+      "answer": "a",
+      "hint": "necessary = have to",
+      "explain": "What do we have to bring?"
+    },
+    {
+      "id": "w5-have-same-009",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The plants die without water.",
+      "options": [
+        "We have to cut the plants.",
+        "We have to water the plants.",
+        "The plants have to stay in the dark."
+      ],
+      "answer": "b",
+      "hint": "What do plants need?",
+      "explain": "We have to water the plants."
+    },
+    {
+      "id": "w5-have-same-010",
+      "v": 1,
+      "bank": "have-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Every player needs a number on his or her shirt.",
+      "options": [
+        "Players have to count their shirts.",
+        "One player has to wear ten numbers.",
+        "Players have to wear a number."
+      ],
+      "answer": "c",
+      "hint": "needs = has to have",
+      "explain": "Players have to wear a number."
+    },
+    {
+      "id": "w5-dont-situation-001",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The concert is free, and Mia is looking for her money.",
+      "options": [
+        "You don’t have to pay, Mia.",
+        "You have to pay twice, Mia.",
+        "You have to go home, Mia."
+      ],
+      "answer": "a",
+      "hint": "free = 0 dollars",
+      "explain": "You don’t have to pay, Mia."
+    },
+    {
+      "id": "w5-dont-situation-002",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The bus is late, so the driver waits for everybody. Leo is running.",
+      "options": [
+        "You have to run faster!",
+        "You don’t have to run!",
+        "You have to drive the bus!"
+      ],
+      "answer": "b",
+      "hint": "Does he need to run?",
+      "explain": "You don’t have to run!"
+    },
+    {
+      "id": "w5-dont-situation-003",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam already has a pencil, a ruler and an eraser in his bag.",
+      "options": [
+        "He has to buy three pencils.",
+        "He has to leave his bag at home.",
+        "He doesn’t have to borrow any."
+      ],
+      "answer": "c",
+      "hint": "already = he has them now",
+      "explain": "He doesn’t have to borrow any."
+    },
+    {
+      "id": "w5-dont-situation-004",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The guide speaks Turkish and English. Dad doesn’t speak English.",
+      "options": [
+        "Dad doesn’t have to speak English to the guide.",
+        "Dad has to learn English today.",
+        "The guide doesn’t have to speak."
+      ],
+      "answer": "a",
+      "hint": "They can use Turkish.",
+      "explain": "Dad doesn’t have to speak English to the guide."
+    },
+    {
+      "id": "w5-dont-situation-005",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "“Answer three of the five questions.”",
+      "options": [
+        "We have to answer five questions.",
+        "We don’t have to answer all of them.",
+        "We don’t have to answer any questions."
+      ],
+      "answer": "b",
+      "hint": "3 of 5",
+      "explain": "We don’t have to answer all of them."
+    },
+    {
+      "id": "w5-dont-situation-006",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Grandma has a dishwasher now.",
+      "options": [
+        "She has to wash the dishes twice.",
+        "She doesn’t have to eat dinner.",
+        "She doesn’t have to wash the dishes by hand."
+      ],
+      "answer": "c",
+      "hint": "What does the machine do?",
+      "explain": "She doesn’t have to wash the dishes by hand."
+    },
+    {
+      "id": "w5-dont-situation-007",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The teacher says, “You can finish it at home or in class.”",
+      "options": [
+        "We don’t have to finish it in class.",
+        "We don’t have to finish it.",
+        "We have to finish it in class."
+      ],
+      "answer": "a",
+      "hint": "There are two OK places.",
+      "explain": "We don’t have to finish it in class."
+    },
+    {
+      "id": "w5-dont-situation-008",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It’s warm and sunny. Ana’s little brother is putting on his gloves.",
+      "options": [
+        "He has to wear two hats.",
+        "He doesn’t have to wear gloves today.",
+        "He doesn’t have to wear shoes in the street."
+      ],
+      "answer": "b",
+      "hint": "When do we need gloves?",
+      "explain": "He doesn’t have to wear gloves today."
+    },
+    {
+      "id": "w5-dont-situation-009",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The museum has big lockers, and they are free.",
+      "options": [
+        "Visitors have to carry their bags on their heads.",
+        "Visitors don’t have to look at the pictures.",
+        "Visitors don’t have to carry their bags."
+      ],
+      "answer": "c",
+      "hint": "What do you put in a locker?",
+      "explain": "Visitors don’t have to carry their bags."
+    },
+    {
+      "id": "w5-dont-situation-010",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo knows the song very well.",
+      "options": [
+        "He doesn’t have to look at the words.",
+        "He has to read every word.",
+        "He doesn’t have to open his mouth."
+      ],
+      "answer": "a",
+      "hint": "The words are in his head.",
+      "explain": "He doesn’t have to look at the words."
+    },
+    {
+      "id": "w5-dont-situation-011",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia’s big sister is eighteen and has finished school.",
+      "options": [
+        "She has to go to Mia’s class.",
+        "She doesn’t have to do homework any more.",
+        "She doesn’t have to eat or sleep."
+      ],
+      "answer": "b",
+      "hint": "What stops after school?",
+      "explain": "She doesn’t have to do homework any more."
+    },
+    {
+      "id": "w5-dont-situation-012",
+      "v": 1,
+      "bank": "dont-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "“Bring a friend if you want!” says the invitation.",
+      "options": [
+        "You have to bring a friend.",
+        "You don’t have to go with your shoes on.",
+        "You can go alone. You don’t have to bring a friend."
+      ],
+      "answer": "c",
+      "hint": "if you want = you can choose",
+      "explain": "You can go alone. You don’t have to bring a friend."
+    },
+    {
+      "id": "w5-dont-same-001",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It isn’t necessary to bring lunch.",
+      "options": [
+        "You don’t have to bring lunch.",
+        "You have to bring lunch.",
+        "You don’t like lunch."
+      ],
+      "answer": "a",
+      "hint": "not necessary = don’t have to",
+      "explain": "You don’t have to bring lunch."
+    },
+    {
+      "id": "w5-dont-same-002",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "A tie is optional for Leo.",
+      "options": [
+        "Leo has to wear a tie.",
+        "Leo doesn’t have to wear a tie.",
+        "Leo doesn’t have a tie."
+      ],
+      "answer": "b",
+      "hint": "optional = you can choose",
+      "explain": "Leo doesn’t have to wear a tie."
+    },
+    {
+      "id": "w5-dont-same-003",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "There is no need to shout.",
+      "options": [
+        "You have to shout.",
+        "You never shout.",
+        "You don’t have to shout."
+      ],
+      "answer": "c",
+      "hint": "no need = not necessary",
+      "explain": "You don’t have to shout."
+    },
+    {
+      "id": "w5-dont-same-004",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana can come, or she can stay at home. Both are fine.",
+      "options": [
+        "Ana doesn’t have to come.",
+        "Ana has to come.",
+        "Ana doesn’t want to come."
+      ],
+      "answer": "a",
+      "hint": "Two choices, both OK.",
+      "explain": "Ana doesn’t have to come."
+    },
+    {
+      "id": "w5-dont-same-005",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Is it OK if I don’t finish today?",
+      "options": [
+        "Can I finish yesterday?",
+        "Do I have to finish today?",
+        "Am I finishing now?"
+      ],
+      "answer": "b",
+      "hint": "Ask: is it necessary?",
+      "explain": "Do I have to finish today?"
+    },
+    {
+      "id": "w5-dont-same-006",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "My parents work from Monday to Friday. Today is Saturday.",
+      "options": [
+        "They have to work today.",
+        "They don’t have to work on Monday.",
+        "They don’t have to work today."
+      ],
+      "answer": "c",
+      "hint": "Is Saturday a work day for them?",
+      "explain": "They don’t have to work today."
+    },
+    {
+      "id": "w5-dont-same-007",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Children under six travel free.",
+      "options": [
+        "They don’t have to buy a ticket.",
+        "They have to buy two tickets.",
+        "They don’t have to sit on the bus."
+      ],
+      "answer": "a",
+      "hint": "free = no ticket money",
+      "explain": "They don’t have to buy a ticket."
+    },
+    {
+      "id": "w5-dont-same-008",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You are welcome to help, but it’s your choice.",
+      "options": [
+        "You have to help.",
+        "You don’t have to help.",
+        "You aren’t helpful."
+      ],
+      "answer": "b",
+      "hint": "your choice = not necessary",
+      "explain": "You don’t have to help."
+    },
+    {
+      "id": "w5-dont-same-009",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The robot cleans the floor for us.",
+      "options": [
+        "We have to clean the robot’s house.",
+        "The floor doesn’t have to be clean.",
+        "We don’t have to clean the floor."
+      ],
+      "answer": "c",
+      "hint": "Who does the job?",
+      "explain": "We don’t have to clean the floor."
+    },
+    {
+      "id": "w5-dont-same-010",
+      "v": 1,
+      "bank": "dont-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Write in blue or black. It doesn’t matter.",
+      "options": [
+        "You don’t have to write in blue.",
+        "You have to write in blue.",
+        "You don’t have to write."
+      ],
+      "answer": "a",
+      "hint": "Two colors are OK.",
+      "explain": "You don’t have to write in blue."
+    },
+    {
+      "id": "w5-mixed-sign-001",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "A sign at the zoo: “Do not feed the animals.”",
+      "options": [
+        "You don’t have to give the lions your sandwich, but it’s OK.",
+        "You can’t give the lions your sandwich.",
+        "You have to give the lions your sandwich."
+      ],
+      "answer": "b",
+      "hint": "Do not = not allowed",
+      "explain": "You can’t give the lions your sandwich."
+    },
+    {
+      "id": "w5-mixed-sign-002",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "A note on the fridge: “Eat the cake if you want. Love, Mom”",
+      "options": [
+        "You have to eat the cake.",
+        "You can’t eat the cake.",
+        "You can eat the cake, but you don’t have to."
+      ],
+      "answer": "c",
+      "hint": "if you want = your choice",
+      "explain": "You can eat the cake, but you don’t have to."
+    },
+    {
+      "id": "w5-mixed-sign-003",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "A sign on a door: “Staff only.” Leo is a pupil.",
+      "options": [
+        "Leo can’t go in.",
+        "Leo has to go in.",
+        "Leo doesn’t have to go in, but it’s OK."
+      ],
+      "answer": "a",
+      "hint": "only = just for them",
+      "explain": "Leo can’t go in."
+    },
+    {
+      "id": "w5-mixed-sign-004",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "A poster: “Costume party! No costume? No problem!”",
+      "options": [
+        "Guests can’t wear a costume.",
+        "Guests don’t have to wear a costume.",
+        "Guests have to wear a costume."
+      ],
+      "answer": "b",
+      "hint": "“No problem!”",
+      "explain": "Guests don’t have to wear a costume."
+    },
+    {
+      "id": "w5-mixed-sign-005",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "On the plane: “Fasten your seat belt.”",
+      "options": [
+        "Passengers don’t have to wear a seat belt.",
+        "Passengers can’t wear a seat belt.",
+        "Passengers have to wear a seat belt."
+      ],
+      "answer": "c",
+      "hint": "Is it a rule or a choice?",
+      "explain": "Passengers have to wear a seat belt."
+    },
+    {
+      "id": "w5-mixed-sign-006",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "At the pool: “Children under 10 only with an adult.” Sam is nine.",
+      "options": [
+        "Sam can’t swim here alone.",
+        "Sam doesn’t have to swim with an adult.",
+        "Sam has to swim alone."
+      ],
+      "answer": "a",
+      "hint": "9 is under 10.",
+      "explain": "Sam can’t swim here alone."
+    },
+    {
+      "id": "w5-mixed-sign-007",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "In class: “Work alone or with a partner.”",
+      "options": [
+        "You can’t work with a partner.",
+        "You don’t have to work with a partner.",
+        "You have to work alone."
+      ],
+      "answer": "b",
+      "hint": "or = two choices",
+      "explain": "You don’t have to work with a partner."
+    },
+    {
+      "id": "w5-mixed-sign-008",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "On a bottle: “Keep away from children.”",
+      "options": [
+        "Children have to open this bottle.",
+        "Children don’t have to drink it all.",
+        "Children can’t touch this bottle."
+      ],
+      "answer": "c",
+      "hint": "Is it safe for children?",
+      "explain": "Children can’t touch this bottle."
+    },
+    {
+      "id": "w5-mixed-sign-009",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "At the cinema: “Please turn off your phone.”",
+      "options": [
+        "You have to turn off your phone.",
+        "You don’t have to turn off your phone.",
+        "You can call your friends now."
+      ],
+      "answer": "a",
+      "hint": "It is a rule.",
+      "explain": "You have to turn off your phone."
+    },
+    {
+      "id": "w5-mixed-sign-010",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "On the test: “Use a pencil. No pens.”",
+      "options": [
+        "You can use a pencil or a pen.",
+        "You have to use a pencil, and you can’t use a pen.",
+        "You don’t have to use a pencil."
+      ],
+      "answer": "b",
+      "hint": "There are two rules here.",
+      "explain": "You have to use a pencil, and you can’t use a pen."
+    },
+    {
+      "id": "w5-mixed-sign-011",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "In the park: “Dogs welcome. Keep them on a lead.”",
+      "options": [
+        "You can’t bring a dog.",
+        "You have to bring a dog.",
+        "You can bring a dog, but it has to be on a lead."
+      ],
+      "answer": "c",
+      "hint": "welcome = OK",
+      "explain": "You can bring a dog, but it has to be on a lead."
+    },
+    {
+      "id": "w5-mixed-sign-012",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ms. Rosa: “The last question is a bonus.”",
+      "options": [
+        "We don’t have to answer it, but we can.",
+        "We can’t answer it.",
+        "We have to answer it first."
+      ],
+      "answer": "a",
+      "hint": "bonus = extra",
+      "explain": "We don’t have to answer it, but we can."
+    },
+    {
+      "id": "w5-mixed-sign-013",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo says: “I can’t come. I have to look after my brother.” What is the problem?",
+      "options": [
+        "He doesn’t have a brother.",
+        "He is not free.",
+        "He doesn’t want to help at home."
+      ],
+      "answer": "b",
+      "hint": "What is necessary for Leo?",
+      "explain": "He is not free."
+    },
+    {
+      "id": "w5-mixed-sign-014",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia says: “I don’t have to go, but I’m going!” How does she feel?",
+      "options": [
+        "She is angry because it’s a rule.",
+        "She can’t find the place.",
+        "She wants to go."
+      ],
+      "answer": "c",
+      "hint": "Nobody says she has to.",
+      "explain": "She wants to go."
+    },
+    {
+      "id": "w5-mixed-sign-015",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Which one is a rule for safety?",
+      "options": [
+        "You have to wear a helmet on a bike.",
+        "You can wear blue socks.",
+        "You don’t have to like football."
+      ],
+      "answer": "a",
+      "hint": "What protects you?",
+      "explain": "You have to wear a helmet on a bike."
+    },
+    {
+      "id": "w5-mixed-sign-016",
+      "v": 1,
+      "bank": "mixed-sign",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Which question asks for permission?",
+      "options": [
+        "Do I have to leave early today?",
+        "Can I leave early today?",
+        "Can you swim?"
+      ],
+      "answer": "b",
+      "hint": "permission = Is it OK?",
+      "explain": "Can I leave early today?"
+    },
+    {
+      "id": "w5-words-riddles-001",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You give something to a friend, and your friend gives it back later.",
+      "options": [
+        "throw away",
+        "check out",
+        "lend"
+      ],
+      "answer": "c",
+      "hint": "It is for a short time.",
+      "explain": "lend"
+    },
+    {
+      "id": "w5-words-riddles-002",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You stand behind other people and wait for your turn.",
+      "options": [
+        "wait in line",
+        "raise your hand",
+        "take a quiz"
+      ],
+      "answer": "a",
+      "hint": "You do this at the bus stop.",
+      "explain": "wait in line"
+    },
+    {
+      "id": "w5-words-riddles-003",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The floor is wet and the desks are dirty. What do you do?",
+      "options": [
+        "sit down",
+        "clean up",
+        "carry"
+      ],
+      "answer": "b",
+      "hint": "You need a cloth.",
+      "explain": "clean up"
+    },
+    {
+      "id": "w5-words-riddles-004",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "This person keeps the school clean and fixes small things.",
+      "options": [
+        "a librarian",
+        "a principal",
+        "a janitor"
+      ],
+      "answer": "c",
+      "hint": "He or she has a mop.",
+      "explain": "a janitor"
+    },
+    {
+      "id": "w5-words-riddles-005",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "This person is the head of the school.",
+      "options": [
+        "a principal",
+        "a cafeteria worker",
+        "a librarian"
+      ],
+      "answer": "a",
+      "hint": "He or she has an office.",
+      "explain": "a principal"
+    },
+    {
+      "id": "w5-words-riddles-006",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It is a big room with a stage and many seats.",
+      "options": [
+        "a hall",
+        "an auditorium",
+        "a cafeteria"
+      ],
+      "answer": "b",
+      "hint": "You watch a show here.",
+      "explain": "an auditorium"
+    },
+    {
+      "id": "w5-words-riddles-007",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You play basketball in this big room.",
+      "options": [
+        "a library",
+        "an office",
+        "a gym"
+      ],
+      "answer": "c",
+      "hint": "You wear sneakers here.",
+      "explain": "a gym"
+    },
+    {
+      "id": "w5-words-riddles-008",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You carry a tray here, and it smells good at noon.",
+      "options": [
+        "a cafeteria",
+        "an auditorium",
+        "a classroom"
+      ],
+      "answer": "a",
+      "hint": "You eat here.",
+      "explain": "a cafeteria"
+    },
+    {
+      "id": "w5-words-riddles-009",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It has two legs, but it can’t walk. You wear it in summer.",
+      "options": [
+        "a tie",
+        "shorts",
+        "socks"
+      ],
+      "answer": "b",
+      "hint": "It is not long.",
+      "explain": "shorts"
+    },
+    {
+      "id": "w5-words-riddles-010",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It goes round your neck, and it isn’t a scarf. Some uniforms have it.",
+      "options": [
+        "a skirt",
+        "a jacket",
+        "a tie"
+      ],
+      "answer": "c",
+      "hint": "It is long and thin.",
+      "explain": "a tie"
+    },
+    {
+      "id": "w5-words-riddles-011",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You put them on before your shoes.",
+      "options": [
+        "socks",
+        "a shirt",
+        "a jacket"
+      ],
+      "answer": "a",
+      "hint": "They keep your feet warm.",
+      "explain": "socks"
+    },
+    {
+      "id": "w5-words-riddles-012",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Every pupil in the school wears the same one.",
+      "options": [
+        "a T-shirt with your name",
+        "a uniform",
+        "a costume"
+      ],
+      "answer": "b",
+      "hint": "uni = one",
+      "explain": "a uniform"
+    },
+    {
+      "id": "w5-words-riddles-013",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Your parents sign this before a trip.",
+      "options": [
+        "a library card",
+        "a school bus",
+        "a permission form"
+      ],
+      "answer": "c",
+      "hint": "It says “Yes, my child can go.”",
+      "explain": "a permission form"
+    },
+    {
+      "id": "w5-words-riddles-014",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The class goes to a zoo or a museum to learn.",
+      "options": [
+        "a field trip",
+        "a quiz",
+        "a study goal"
+      ],
+      "answer": "a",
+      "hint": "You need a bus for it.",
+      "explain": "a field trip"
+    },
+    {
+      "id": "w5-words-riddles-015",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You do something again and again to get better at it.",
+      "options": [
+        "permission",
+        "practice",
+        "a roof"
+      ],
+      "answer": "b",
+      "hint": "… makes perfect.",
+      "explain": "practice"
+    },
+    {
+      "id": "w5-words-riddles-016",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Your friend is trying hard but is sad. What can you say?",
+      "options": [
+        "No, thank you.",
+        "Of course not.",
+        "Keep trying! You’re almost there!"
+      ],
+      "answer": "c",
+      "hint": "Encourage your friend.",
+      "explain": "Keep trying! You’re almost there!"
+    },
+    {
+      "id": "w5-words-riddles-017",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It has a roof and walls, and it can move on water.",
+      "options": [
+        "a boat school",
+        "a forest school",
+        "a gym"
+      ],
+      "answer": "a",
+      "hint": "Children learn on the river.",
+      "explain": "a boat school"
+    },
+    {
+      "id": "w5-words-riddles-018",
+      "v": 1,
+      "bank": "words-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It rains, and the ground gets like this.",
+      "options": [
+        "dry",
+        "muddy",
+        "heavy"
+      ],
+      "answer": "b",
+      "hint": "Your boots get dirty.",
+      "explain": "muddy"
+    },
+    {
+      "id": "w5-school-talk-001",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Leo",
+          "text": "Excuse me. Can I check out this book?"
+        },
+        {
+          "who": "Librarian",
+          "text": "Of course. Do you have your card?"
+        },
+        {
+          "who": "Leo",
+          "text": "___"
+        },
+        {
+          "who": "Librarian",
+          "text": "No problem. What’s your name?"
+        }
+      ],
+      "options": [
+        "Yes, here it is.",
+        "I don’t like cards.",
+        "Sorry, I left it at home."
+      ],
+      "answer": "c",
+      "hint": "She asks for his name. Why?",
+      "explain": "Sorry, I left it at home."
+    },
+    {
+      "id": "w5-school-talk-002",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Ana",
+          "text": "Do we have to dress up for the photo?"
+        },
+        {
+          "who": "Ms. Rosa",
+          "text": "Yes. A white shirt and dark pants or a skirt."
+        },
+        {
+          "who": "Ana",
+          "text": "___"
+        },
+        {
+          "who": "Ms. Rosa",
+          "text": "No, you don’t. Sneakers are fine."
+        }
+      ],
+      "options": [
+        "Do we have to wear black shoes?",
+        "Can I bring my cat?",
+        "Is it on Friday?"
+      ],
+      "answer": "a",
+      "hint": "Read the last answer.",
+      "explain": "Do we have to wear black shoes?"
+    },
+    {
+      "id": "w5-school-talk-003",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "Let me help you with those books."
+        },
+        {
+          "who": "Mia",
+          "text": "___"
+        },
+        {
+          "who": "Sam",
+          "text": "Are you sure? They look heavy."
+        },
+        {
+          "who": "Mia",
+          "text": "Well … OK. You can take two."
+        }
+      ],
+      "options": [
+        "Yes, please! Take them all.",
+        "No, thank you. I can do it.",
+        "You’re welcome."
+      ],
+      "answer": "b",
+      "hint": "“Are you sure?” → What did she say first?",
+      "explain": "No, thank you. I can do it."
+    },
+    {
+      "id": "w5-school-talk-004",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Mom",
+          "text": "Why are you still in bed?"
+        },
+        {
+          "who": "Leo",
+          "text": "I don’t have to go to school today."
+        },
+        {
+          "who": "Mom",
+          "text": "___"
+        },
+        {
+          "who": "Leo",
+          "text": "Oh no! I thought it was Sunday!"
+        }
+      ],
+      "options": [
+        "You’re right.",
+        "Good night.",
+        "It’s Monday!"
+      ],
+      "answer": "c",
+      "hint": "Which day is it?",
+      "explain": "It’s Monday!"
+    },
+    {
+      "id": "w5-school-talk-005",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Mia",
+          "text": "Can you come to my house after school?"
+        },
+        {
+          "who": "Ana",
+          "text": "Sorry, I can’t. I have to go to my piano lesson."
+        },
+        {
+          "who": "Mia",
+          "text": "___"
+        },
+        {
+          "who": "Ana",
+          "text": "Yes, I can. I don’t have a lesson on Wednesday."
+        }
+      ],
+      "options": [
+        "Can you come tomorrow?",
+        "Do you like the piano?",
+        "Why can’t I play?"
+      ],
+      "answer": "a",
+      "hint": "Ana says yes to another day.",
+      "explain": "Can you come tomorrow?"
+    },
+    {
+      "id": "w5-school-talk-006",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "I failed again. I can’t do this trick."
+        },
+        {
+          "who": "Leo",
+          "text": "___"
+        },
+        {
+          "who": "Sam",
+          "text": "Really? You think so?"
+        },
+        {
+          "who": "Leo",
+          "text": "Yes! You were much better this time."
+        }
+      ],
+      "options": [
+        "You’re right. Stop now.",
+        "Keep trying! You’re almost there.",
+        "Can I have your cards?"
+      ],
+      "answer": "b",
+      "hint": "Leo is encouraging him.",
+      "explain": "Keep trying! You’re almost there."
+    },
+    {
+      "id": "w5-school-talk-007",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Driver",
+          "text": "Good morning! Tickets, please."
+        },
+        {
+          "who": "Ana",
+          "text": "My brother is four. ___"
+        },
+        {
+          "who": "Driver",
+          "text": "No, he doesn’t. Children under six travel free."
+        },
+        {
+          "who": "Ana",
+          "text": "Great! Then one ticket, please."
+        }
+      ],
+      "options": [
+        "Can he drive the bus?",
+        "Do I have to sit down?",
+        "Does he have to have a ticket?"
+      ],
+      "answer": "c",
+      "hint": "The driver says “he doesn’t”.",
+      "explain": "My brother is four. Does he have to have a ticket?"
+    },
+    {
+      "id": "w5-school-talk-008",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Guide",
+          "text": "Welcome to the zoo! Any questions?"
+        },
+        {
+          "who": "Leo",
+          "text": "Can we feed the giraffes?"
+        },
+        {
+          "who": "Guide",
+          "text": "___ They have special food."
+        },
+        {
+          "who": "Leo",
+          "text": "OK. Can we take photos?"
+        }
+      ],
+      "options": [
+        "No, I’m sorry, you can’t.",
+        "Yes, you have to.",
+        "No, they don’t."
+      ],
+      "answer": "a",
+      "hint": "They have special food.",
+      "explain": "No, I’m sorry, you can’t. They have special food."
+    },
+    {
+      "id": "w5-school-talk-009",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Principal",
+          "text": "Come in, Sam. You aren’t in trouble."
+        },
+        {
+          "who": "Sam",
+          "text": "Oh, good! ___"
+        },
+        {
+          "who": "Principal",
+          "text": "I want to say thank you. You helped the new girl."
+        },
+        {
+          "who": "Sam",
+          "text": "It was easy. She’s really nice."
+        }
+      ],
+      "options": [
+        "Where is your office?",
+        "Why am I here?",
+        "Do I have to help her?"
+      ],
+      "answer": "b",
+      "hint": "The principal gives a reason.",
+      "explain": "Oh, good! Why am I here?"
+    },
+    {
+      "id": "w5-school-talk-010",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Ms. Rosa",
+          "text": "You finished early, Mia. Well done!"
+        },
+        {
+          "who": "Mia",
+          "text": "What do I have to do now?"
+        },
+        {
+          "who": "Ms. Rosa",
+          "text": "___ You can read or draw."
+        },
+        {
+          "who": "Mia",
+          "text": "Great! I have a new comic."
+        }
+      ],
+      "options": [
+        "You have to start again.",
+        "You can’t sit here.",
+        "You don’t have to do anything special."
+      ],
+      "answer": "c",
+      "hint": "She can choose.",
+      "explain": "You don’t have to do anything special. You can read or draw."
+    },
+    {
+      "id": "w5-school-talk-011",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Dad",
+          "text": "Do you have to take lunch on the trip?"
+        },
+        {
+          "who": "Leo",
+          "text": "Yes, and a bottle of water."
+        },
+        {
+          "who": "Dad",
+          "text": "And money?"
+        },
+        {
+          "who": "Leo",
+          "text": "___ The tickets are free."
+        }
+      ],
+      "options": [
+        "No, we don’t have to bring money.",
+        "Yes, a lot of money.",
+        "No, we can’t eat."
+      ],
+      "answer": "a",
+      "hint": "Free tickets!",
+      "explain": "No, we don’t have to bring money. The tickets are free."
+    },
+    {
+      "id": "w5-school-talk-012",
+      "v": 1,
+      "bank": "school-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Ana",
+          "text": "Can I borrow your ruler?"
+        },
+        {
+          "who": "Sam",
+          "text": "Sure. But I have to use it, too."
+        },
+        {
+          "who": "Ana",
+          "text": "___"
+        },
+        {
+          "who": "Sam",
+          "text": "OK. Here you are."
+        }
+      ],
+      "options": [
+        "I can keep it for a year.",
+        "I can give it back in a minute.",
+        "I don’t have to use it."
+      ],
+      "answer": "b",
+      "hint": "Sam needs it soon.",
+      "explain": "I can give it back in a minute."
     }
   ]
 }

@@ -11,14 +11,24 @@ import { resolve, join } from 'node:path';
 import { startServer } from '../../scripts/serve.mjs';
 
 const ROOT = resolve('.');
-const TMP = join(ROOT, 'tests/.tmp');
+// E2E_PART=2/6: one of six processes (run-parallel.mjs). Each block of tests goes to the first process that is free.
+const [PART, PARTS] = (process.env.E2E_PART || '1/1').split('/').map(Number);
+let block = 0;
+const mine = () => {
+  const n = block++;
+  if (PARTS === 1) return true;
+  try { mkdirSync(join(resolve('.'), `tests/.tmp/claims/${n}`)); } catch (e) { if (e.code === 'EEXIST') return false; throw e; }
+  console.log(`block ${n} at ${Math.round(performance.now() / 1000)} s`);
+  return true;
+};
+const TMP = join(ROOT, PARTS > 1 ? `tests/.tmp/part-${PART}` : 'tests/.tmp');
 const READY = join(TMP, 'ready');
 const WEEK2 = join(TMP, 'ready-week2');
 const SHOTS = join(ROOT, 'tests/e2e/screenshots');
 const BASE_PATH = '/test-repo/';
-const PORT_SUB = 8211;
-const PORT_ROOT = 8212;
-const PORT_W2 = 8213;
+const PORT_SUB = 8211 + (PART - 1) * 10;
+const PORT_ROOT = 8212 + (PART - 1) * 10;
+const PORT_W2 = 8213 + (PART - 1) * 10;
 const SUB = `http://127.0.0.1:${PORT_SUB}${BASE_PATH}`;
 const ROOTURL = `http://127.0.0.1:${PORT_ROOT}/`;
 const W2URL = `http://127.0.0.1:${PORT_W2}${BASE_PATH}`;
@@ -190,7 +200,7 @@ const feedbackText = (page) => page.locator('.question-card .feedback').innerTex
 // =====================================================================
 // 1–2. Navigation, deep links, reload, back/forward (sub path)
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'nav');
   await check('Navigation', 'Home → Week 1 → Words → Learn → Practise → Home', 'each screen opens with its heading', async () => {
     await open(page, SUB, '#/');
@@ -277,7 +287,7 @@ const feedbackText = (page) => page.locator('.question-card .feedback').innerTex
 // =====================================================================
 // 3. Errors: unknown week, bad hash, missing / broken content
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'errors');
   page.__expect404 = true;
   await check('Errors', 'Unknown week', 'friendly message + Home link', async () => {
@@ -335,7 +345,7 @@ const feedbackText = (page) => page.locator('.question-card .feedback').innerTex
 // 4–5, 10. Every question type: empty, wrong + hint, second try, show answer, double click
 // =====================================================================
 const TYPES = ['mcq', 'jumbled', 'fill', 'change', 'fix', 'decide', 'dialogue', 'reading'];
-{
+if (mine()) {
   const page = await newPage({}, 'types');
   await open(page, SUB, '#/');
   for (const type of TYPES) {
@@ -432,7 +442,7 @@ const TYPES = ['mcq', 'jumbled', 'fill', 'change', 'fix', 'decide', 'dialogue', 
 // =====================================================================
 // 6–9. Navigation limits, jumbled details, typed answers
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'details');
   await open(page, SUB, '#/');
   await check('Practise', 'First/last limits and skipping', 'Previous disabled on Q1; last shows Finish; skipped stays unanswered', async () => {
@@ -554,7 +564,7 @@ const TYPES = ['mcq', 'jumbled', 'fill', 'change', 'fix', 'decide', 'dialogue', 
 // =====================================================================
 // 11–12. New lesson, Resume, Restart, Retry mistakes; Classroom vs Practice
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'sessions');
   await open(page, SUB, '#/week/week-01/practise/mcq?n=5&target=negative');
   await check('Sessions', 'Settings from the link: 5 negative questions', '5 questions, all negative', async () => {
@@ -633,7 +643,7 @@ const TYPES = ['mcq', 'jumbled', 'fill', 'change', 'fix', 'decide', 'dialogue', 
 // =====================================================================
 // 13. Storage blocked / full / broken
 // =====================================================================
-{
+if (mine()) {
   const blocked = await newPage({}, 'storage-blocked');
   await blocked.addInitScript(() => {
     Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('blocked', 'SecurityError'); } });
@@ -688,7 +698,7 @@ const TYPES = ['mcq', 'jumbled', 'fill', 'change', 'fix', 'decide', 'dialogue', 
 // =====================================================================
 // 14. Adding Week 2 from the template keeps Week 1 + its progress
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'week2');
   await check('Week 2', 'A template week can be added without code changes; Week 1 progress stays', 'Week 2 opens; Week 1 saved session still there', async () => {
     await open(page, W2URL, '#/');
@@ -715,7 +725,7 @@ const TYPES = ['mcq', 'jumbled', 'fill', 'change', 'fix', 'decide', 'dialogue', 
 // =====================================================================
 // 15–16. Pictures, full screen, copy link, listen
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'media');
   await check('Pictures', 'Every picture used by Week 1 loads (all 21 week images + covers)', 'naturalWidth > 0 for each', async () => {
     const keys = Object.keys(WEEK.images);
@@ -770,6 +780,7 @@ const TYPES = ['mcq', 'jumbled', 'fill', 'change', 'fix', 'decide', 'dialogue', 
 const SIZES = [[1920, 1080], [1366, 768], [1024, 768], [768, 1024], [390, 844]];
 const SIZE_ROUTES = ['#/', '#/week/week-01/examples', '#/week/week-01/examples/ex-04/question', '#/week/week-01/challenge', '#/week/week-01/progress', '#/week/week-01/words?set=book', '#/week/week-01', '#/week/week-01/words/2', '#/week/week-01/learn/compare/2', '#/week/week-01/practise', '#/week/week-01/play', '#/week/week-01/play/sentence-switch', '#/week/week-01/play/question-door', '#/week/week-01/play/memory', '#/week/week-01/play/yes-or-no', '#/week/week-01/play/spin-and-say', '#/week/week-01/play/listen', '#/week/week-01/worksheet', '#/week/week-01/certificate', '#/week/week-01/speak/3'];
 for (const [w, hgt] of SIZES) {
+  if (!mine()) continue;
   const page = await newPage({ viewport: { width: w, height: hgt } }, `size-${w}`);
   await check('Screens', `${w}×${hgt}: no sideways scrolling on ${SIZE_ROUTES.length} screens + every question type`, 'scrollWidth ≤ width everywhere; Check button inside the screen width', async () => {
     const bad = [];
@@ -799,7 +810,7 @@ for (const [w, hgt] of SIZES) {
   });
   await page.context().close();
 }
-{
+if (mine()) {
   const page = await newPage({ viewport: { width: 1920, height: 1080 } }, 'classroom');
   await check('Modes', 'Classroom mode: example sentences 32–44 px on a 1920×1080 board', 'font-size between 32 and 44', async () => {
     await open(page, SUB, '#/week/week-01/learn/positive-he-she-it/5');
@@ -812,7 +823,7 @@ for (const [w, hgt] of SIZES) {
   });
   await page.context().close();
 }
-{
+if (mine()) {
   const page = await newPage({ reducedMotion: 'reduce' }, 'reduced-motion');
   await check('Games', 'Reduced motion: Question Door opens with the right question; wrong gives a hint', 'hint on wrong; door open + answer on right', async () => {
     await open(page, SUB, '#/week/week-01/play/question-door');
@@ -923,7 +934,7 @@ for (const [w, hgt] of SIZES) {
 // =====================================================================
 // Template sections: Change Machine, book words, Challenge, Progress, shell
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'template');
   await check('Examples', 'Week 1 Examples: + → − in ONE step (no small steps)', '2 rows, last “Sam doesn\'t play football.”, rule frame shown', async () => {
     await open(page, SUB, '#/week/week-01/examples/ex-01/negative');
@@ -999,7 +1010,7 @@ for (const [w, hgt] of SIZES) {
   });
   await page.context().close();
 }
-{
+if (mine()) {
   const page = await newPage({ viewport: { width: 390, height: 844 } }, 'mobile-menu');
   await check('Shell', 'Phone: menu button opens the sidebar; a link closes it and navigates', 'menu opens; Examples opens', async () => {
     await open(page, SUB, '#/');
@@ -1016,7 +1027,7 @@ for (const [w, hgt] of SIZES) {
 // =====================================================================
 // v2.1: badges + celebration, certificate, worksheet, Listen and Choose
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'extras');
   await check('Badges', 'Finishing a section shows one celebration with the badge; it does not repeat', 'Word Finder celebration once', async () => {
     await page.goto(`${SUB}#/`, { waitUntil: 'networkidle' });
@@ -1079,7 +1090,7 @@ for (const [w, hgt] of SIZES) {
 // =====================================================================
 // 18b. Week 2 — Present Continuous (same activities, its own grammar)
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'week2');
   const W2 = 'week-02';
   const key2 = (bank) => `eemc:v1:${W2}:practise:${bank}:practice`;
@@ -1158,7 +1169,7 @@ for (const [w, hgt] of SIZES) {
 // =====================================================================
 // 18c. Week 3 — Wh- questions and moving words
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'week3');
   const W3 = 'week-03';
   const key3 = (bank) => `eemc:v1:${W3}:practise:${bank}:practice`;
@@ -1264,7 +1275,7 @@ for (const [w, hgt] of SIZES) {
 // =====================================================================
 // 18d. Week 4 — should / shouldn't and How often …?
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'week4');
   const W4 = 'week-04';
   const key4 = (bank) => `eemc:v1:${W4}:practise:${bank}:practice`;
@@ -1287,14 +1298,14 @@ for (const [w, hgt] of SIZES) {
     return page.locator('.m-row .sr-only').allInnerTexts();
   };
 
-  await check('Week 4', 'Week 4 opens with its own title; 32 activities in 3 topics, should first', 'Should and How Often · 778 · 32 · 3 topics', async () => {
+  await check('Week 4', 'Week 4 opens with its own title; 42 activities in 3 topics, should first', 'Should and How Often · 932 · 42 · 3 topics', async () => {
     await open(page, SUB, `#/week/${W4}/practise`);
     const t = await page.locator('.section-head').innerText();
     const cards = await page.locator('.bank-card').count();
     const topics = await page.locator('.topic-group h2').allInnerTexts();
     await open(page, SUB, `#/week/${W4}`);
     const hero = await page.locator('.dash-hero').innerText();
-    return { ok: /778 questions/.test(t) && cards === 32 && topics.length === 3 && /^Should/.test(topics[0]) && /^How often/.test(topics[1]) && /Should and How Often/.test(hero), detail: `${topics.join(' / ')} · ${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
+    return { ok: /932 questions/.test(t) && cards === 42 && topics.length === 3 && /^Should/.test(topics[0]) && /^How often/.test(topics[1]) && /Should and How Often/.test(hero), detail: `${topics.join(' / ')} · ${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
   });
   await check('Week 4', 'Word sets: health problems first, then 8 more sets, every picture loads', '9 sets · no broken pictures', async () => {
     await open(page, SUB, `#/week/${W4}/words`);
@@ -1368,7 +1379,7 @@ for (const [w, hgt] of SIZES) {
 // =====================================================================
 // 18e. Week 5 — school actions, can and have to
 // =====================================================================
-{
+if (mine()) {
   const w5 = '#/week/week-05';
   const page = await newPage({}, 'week5');
   await check('Week 5', 'New visitors open School Rules and can see the five published weeks', 'School Rules; Week 5 selected; Week 6 disabled', async () => {
@@ -1422,7 +1433,7 @@ for (const [w, hgt] of SIZES) {
     const obligationAnswer = await page.locator('.switch-answers').innerText();
     return await buttons.count() === 6 && modal === 'Can Ana raise her hand?' && modalAnswer.includes('Yes, she can.') && obligation === 'Does Ana have to raise her hand?' && obligationAnswer.includes('Yes, she does.');
   });
-  await check('Week 5', 'Practice lists 41 banks in 5 topics (can and have to apart), with a scoreable activity', '41 banks, 939 questions, 5 topics, correct feedback', async () => {
+  await check('Week 5', 'Practice lists 54 banks in 5 topics (can and have to apart), with a scoreable activity', '54 banks, 1121 questions, 5 topics, correct feedback', async () => {
     await open(page, SUB, `${w5}/practise`);
     const count = await page.locator('.bank-card').count();
     const heading = await page.locator('.section-head').innerText();
@@ -1436,7 +1447,32 @@ for (const [w, hgt] of SIZES) {
     const q = q5.questions.find((item) => item.id === ids[0]);
     await card.getByRole('radio', { name: q.options[q.answer.charCodeAt(0) - 97], exact: true }).click();
     await card.getByRole('button', { name: 'Check', exact: true }).click();
-    return count === 41 && topics === 5 && heading.includes('939 questions') && await card.locator('.feedback.is-right').isVisible();
+    return count === 54 && topics === 5 && heading.includes('1121 questions') && await card.locator('.feedback.is-right').isVisible();
+  });
+  await check('Week 5', 'Learn opens a notebook page: rule, notes, table, examples and practice together', 'all parts on one page; key words hide and come back; notes stay after reload', async () => {
+    await open(page, SUB, `${w5}/learn`);
+    await page.locator('.topic-card').first().click();
+    await page.locator('.nb-spread').waitFor();
+    const parts = await page.evaluate(() => ['.nb-rule', '.nb-when', '.nb-table', '.nb-watch', '.nb-list', '.nb-more', '.nb-try'].every((x) => document.querySelector(x)));
+    await page.getByRole('button', { name: 'Hide the key words' }).click();
+    const hidden = await page.locator('.nb-right .hl.is-covered').count();
+    await page.locator('.nb-right .hl.is-covered').first().click();
+    const oneLess = await page.locator('.nb-right .hl.is-covered').count() === hidden - 1;
+    await page.getByRole('button', { name: 'Show the key words' }).click();
+    const back = await page.locator('.nb-right .hl.is-covered').count() === 0;
+    await page.locator('.nb-mine').fill('I can swim.');
+    await page.reload();
+    await page.locator('.nb-mine').waitFor();
+    const kept = await page.locator('.nb-mine').inputValue() === 'I can swim.';
+    await page.getByRole('button', { name: 'Next lesson' }).click();
+    await page.waitForFunction(() => /learn\/can-not\/notes/.test(location.hash));
+    return parts && hidden > 20 && oneLess && back && kept;
+  });
+  await check('Week 5', 'Long stories show paragraphs, and one text keeps its eight questions', '4 paragraphs, 8 questions', async () => {
+    await open(page, SUB, `${w5}/practise/mixed-story`);
+    await page.getByRole('button', { name: 'Start', exact: true }).click();
+    await page.locator('.passage.is-long').waitFor();
+    return await page.locator('.passage.is-long .passage-text').count() === 4 && (await page.locator('.practice-head').innerText()).includes('0 of 8');
   });
   await check('Week 5', 'Topic buttons are readable and go to their topic; text-only examples show their clue', 'light button, dark text; Have to in view; clue shown', async () => {
     await open(page, SUB, `${w5}/practise`);
@@ -1473,7 +1509,7 @@ for (const [w, hgt] of SIZES) {
 // =====================================================================
 // 19. Root address too
 // =====================================================================
-{
+if (mine()) {
   const page = await newPage({}, 'root');
   await check('Paths', 'Same package works at the domain root (/) as well as /test-repo/', 'home + week + practice question load at /', async () => {
     await open(page, ROOTURL, '#/');
@@ -1507,10 +1543,11 @@ servers.forEach((s) => s.close());
 const pass = results.filter((r) => r.status === 'pass').length;
 const fail = results.filter((r) => r.status === 'fail').length;
 const env = `Windows ${process.platform === 'win32' ? '' : process.platform}· Node ${process.version} · ${BROWSER_NAME} (headless, playwright-core) · package: release/READY_TO_UPLOAD.zip unzipped to tests/.tmp/ready · served at ${SUB} and ${ROOTURL} by scripts/serve.mjs`;
-writeFileSync('tests/e2e/results.json', JSON.stringify({ date: new Date().toISOString(), env, pass, fail, results }, null, 2));
+const OUT = PARTS > 1 ? TMP : 'tests/e2e';
+writeFileSync(join(OUT, 'results.json'), JSON.stringify({ date: new Date().toISOString(), env, pass, fail, results }, null, 2));
 const md = ['# E2E results (generated)', '', `Date: ${new Date().toISOString()}`, '', `Environment: ${env}`, '', `**${pass} passed, ${fail} failed, ${results.length - pass - fail} skipped**`, '',
   '| Area | Test | Expected | Actual | Result |', '|---|---|---|---|---|',
   ...results.map((r) => `| ${r.area} | ${r.name} | ${String(r.expected).replace(/\|/g, '/')} | ${String(r.actual).replace(/\|/g, '/').slice(0, 160)} | ${r.status.toUpperCase()} |`)].join('\n');
-writeFileSync('tests/e2e/E2E_RESULTS.md', md + '\n');
+writeFileSync(join(OUT, 'E2E_RESULTS.md'), md + '\n');
 console.log(`\n${pass} passed, ${fail} failed, ${results.length - pass - fail} skipped`);
 process.exit(fail ? 1 : 0);

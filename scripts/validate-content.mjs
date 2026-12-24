@@ -129,6 +129,7 @@ function checkWeek(entry) {
   (week.examples || []).forEach((x) => {
     needImage(x.image, `examples ${x.id}`);
     if (week.exampleGroups && !week.exampleGroups.some((g) => g.id === x.group)) err(`${entry.id} examples ${x.id}: unknown topic ${x.group}`);
+    if (x.text) return; // a free sentence: shown as it is, no Change Machine
     if (!hasS(x.subject) || !(x.action ? x.action.base && x.action.s : hasV(x.verb))) err(`${entry.id} examples ${x.id}: unknown subject/verb ${x.subject}/${x.verb}`);
   });
   out.examples = (week.examples || []).length;
@@ -146,6 +147,12 @@ function checkWeek(entry) {
       else if (!ex.text && !ex.q && !ex.rows) err(`${entry.id} learn ${t.id} example ${i + 1}: empty`);
       if (ex.calendar && ex.calendar.length !== 7) err(`${entry.id} learn ${t.id} example ${i + 1}: calendar needs 7 days`);
     });
+    if (t.notes) {
+      const { when, table, watch = [] } = t.notes;
+      if (!when?.length || !table?.rows?.length) err(`${entry.id} learn ${t.id}: notes need when + table`);
+      else if (table.rows.some((r) => r.length !== table.head.length)) err(`${entry.id} learn ${t.id}: a notes table row has the wrong number of cells`);
+      if (watch.some((w) => w.length !== 2)) err(`${entry.id} learn ${t.id}: watch needs [wrong, right]`);
+    }
     (t.practice || []).forEach((p, i) => {
       needImage(p.image, `learn ${t.id} practice ${i + 1}`);
       const idx = (p.answer || '').charCodeAt(0) - 97;
@@ -213,9 +220,10 @@ function checkWeek(entry) {
     if (p.image) needImage(p.image, `passage ${k}`);
     const n = words(p.text).length;
     out[`passage_${k}_words`] = n;
-    if (n < 30 || n > 45) err(`passage ${k}: ${n} words (needs 30–45)`);
+    const [min, max, need] = p.long ? [90, 150, 8] : [30, 45, 4];
+    if (n < min || n > max) err(`passage ${k}: ${n} words (needs ${min}–${max})`);
     const count = qs.filter((q) => q.passage === k).length;
-    if (count !== 4) err(`passage ${k}: ${count} questions (needs 4)`);
+    if (count !== need) err(`passage ${k}: ${count} questions (needs ${need})`);
   }
   out.unusedImages = Object.keys(images).filter((k) => !used.has(k));
   return out;

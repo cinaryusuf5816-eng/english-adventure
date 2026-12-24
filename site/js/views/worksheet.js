@@ -6,6 +6,15 @@ import { makeRng, newSeed, shuffled, shuffledNotSame, hashString } from '../core
 const LINE = '______________________________';
 const bankOf = (q) => q.bank || q.type;
 const isReading = (bank) => (bank.type || bank.id) === 'reading';
+/** Whole texts only: a text never comes with half of its questions. */
+function wholeTexts(pool, n) {
+  const out = [];
+  for (const pid of new Set(pool.map((q) => q.passage))) {
+    if (out.length >= Math.max(4, n)) break;
+    out.push(...pool.filter((q) => q.passage === pid));
+  }
+  return out;
+}
 
 function itemEl(ctx, q, n, opts, rng) {
   const parts = [];
@@ -74,7 +83,7 @@ export function renderWorksheet(ctx) {
     for (const b of banks) {
       if (!state.picked.has(b.id)) continue;
       const pool = ctx.week.questions.filter((q) => bankOf(q) === b.id);
-      const take = isReading(b) ? pool.slice(0, Math.min(pool.length, Math.max(4, Math.ceil(state.n / 4) * 4))) : shuffled(pool, rng).slice(0, state.n);
+      const take = isReading(b) ? wholeTexts(pool, state.n) : shuffled(pool, rng).slice(0, state.n);
       if (take.length) chosen.push({ bank: b, qs: take });
     }
     let n = 0;
@@ -84,7 +93,7 @@ export function renderWorksheet(ctx) {
         h('h3', { class: 'ws-sec-head' }, h('span', { class: 'ws-letter' }, ctx.week.groups.length ? 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[si] || String(si + 1) : bank.letter), h('span', { class: 'ws-sec-title' }, ctx.week.groups.length ? `${groupOf(bank)?.title || ''}: ${bank.title}` : bank.title), bank.instruction && bank.instruction !== bank.title ? h('span', { class: 'ws-sec-inst' }, bank.instruction) : null),
         passages.map((pid) => {
           const p = ctx.week.passages[pid];
-          return h('div', { class: 'ws-passage' }, h('strong', {}, p.title), h('p', {}, p.text),
+          return h('div', { class: 'ws-passage' }, h('strong', {}, p.title), p.text.split('\n\n').map((t) => h('p', {}, t)),
             h('ol', { class: 'ws-list', start: String(n + 1) }, qs.filter((q) => q.passage === pid).map((q) => itemEl(ctx, q, ++n, state, rng))));
         }),
         isReading(bank) ? null : h('ol', { class: 'ws-list' }, qs.map((q) => itemEl(ctx, q, ++n, state, rng))));
