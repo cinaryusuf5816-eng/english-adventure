@@ -63,3 +63,9 @@ test('Week grammar and answer checking', () => {
   assert.equal(checkText("Leo shouldn't shares a drink", ["Leo shouldn't share a drink."]).correct, false);
   assert.ok(checkText('Leo shouldnt share a drink', ["Leo shouldn't share a drink."]).notes.length > 0);
 });
+
+test('the “often” form puts the word before the verb', () => {
+  const brush = { base: 'brush', s: 'brushes', rest: '{poss} teeth', often: 'always' };
+  assert.equal(buildSentence(mia, brush, 'often').text, 'Mia always brushes her teeth.');
+  assert.equal(buildSentence(they, brush, 'often').text, 'They always brush their teeth.');
+});

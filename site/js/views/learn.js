@@ -1,7 +1,7 @@
 // Learn: teacher-led short steps. See → notice → watch → do together → try.
 import { h, picture, button, rich, plain, clock, calendar, icon, announce, openDialog, preloadImage } from '../ui.js';
 import { buildHash, go } from '../router.js';
-import { screen, weekBar, listenButton, progressText, progressBar } from './common.js';
+import { screen, weekBar, listenButton, progressText, progressBar, groupSections } from './common.js';
 import { machineView } from './machine.js';
 import { markDone } from '../progress.js';
 
@@ -76,11 +76,11 @@ function topicList(ctx, topics, note) {
   const { week } = ctx.week;
   return screen('Learn', weekBar(ctx, 'learn'),
     h('header', { class: 'section-head' }, h('h1', {}, 'Learn'), h('p', { class: 'lead' }, note || 'Choose a lesson. Each lesson has short steps.')),
-    h('ol', { class: 'topic-list' }, topics.map((t, i) => h('li', {},
+    groupSections(week.learnGroups, topics, (list) => h('ol', { class: 'topic-list' }, list.map((t) => h('li', {},
       h('a', { class: 'topic-card', href: buildHash(['week', week.id, 'learn', t.id, '1']) },
-        h('span', { class: 'topic-num', 'aria-hidden': 'true' }, String(i + 1)),
+        h('span', { class: 'topic-num', 'aria-hidden': 'true' }, String(topics.indexOf(t) + 1)),
         h('span', { class: 'topic-title' }, t.title),
-        h('span', { class: 'topic-rule' }, plain(t.rule)))))));
+        h('span', { class: 'topic-rule' }, plain(t.rule))))))));
 }
 
 function introStep(ctx, topic) {

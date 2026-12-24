@@ -24,15 +24,23 @@ function haveSentence(subject, verb, form) {
   return { ...sentence, parts: [...parts, ...action(subject, verb)] };
 }
 
+/** The plain sentence before can / have to: Leo wears a school uniform. */
+function simpleForm(subject, verb) {
+  const parts = [part(subject.text, 'subject'), part(subject.person === 'single' ? verb.s : verb.base, 'verb'), part(verb.rest.replace('{poss}', subject.poss), 'rest')].filter((p) => p.text);
+  return { parts, text: `${parts.map((p) => p.text).join(' ')}.` };
+}
+
 export function buildSentence(subject, verb, form) {
+  if (form === 'simple') return simpleForm(subject, verb);
   return form.startsWith('have-') ? haveSentence(subject, verb, form.slice(5)) : canSentence(subject, verb, form);
 }
 
-const labels = { positive: '+', negative: '−', question: '?', 'have-positive': '+', 'have-negative': '−', 'have-question': '?' };
+const labels = { simple: '+', positive: '+', negative: '−', question: '?', 'have-positive': '+', 'have-negative': '−', 'have-question': '?' };
 
 function caption(subject, form) {
   const single = subject.person === 'single';
   return {
+    simple: 'Every day, or right now.',
     positive: 'Use can + the base verb for an ability or permission.',
     negative: 'Use can’t + the base verb. Can’t can mean unable or not allowed.',
     question: 'Start with Can. Put the subject next, then the base verb.',
@@ -44,7 +52,8 @@ function caption(subject, form) {
 
 export function machineSteps(subject, verb, to) {
   const start = to.startsWith('have-') ? 'have-positive' : 'positive';
-  const forms = to === 'have-positive' ? ['positive', to] : [start, to];
+  // + can and + have to start from the plain sentence; − and ? start from their own + form.
+  const forms = to === start ? ['simple', to] : [start, to];
   return forms.map((form, index) => {
     const sentence = buildSentence(subject, verb, form);
     const label = labels[form];

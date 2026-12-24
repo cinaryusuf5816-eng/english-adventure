@@ -35,7 +35,8 @@ test('have to agrees in statements and returns to have after do or does', () => 
 test('Change Machine shows the resulting sentence and the obligation formula', () => {
   const ana = subject('ana');
   const action = verb('raise-hand');
-  assert.deepEqual(machineSteps(ana, action, 'have-positive').map(stepText), ['Ana can raise her hand.', 'Ana has to raise her hand.']);
+  assert.deepEqual(machineSteps(ana, action, 'have-positive').map(stepText), ['Ana raises her hand.', 'Ana has to raise her hand.']);
+  assert.deepEqual(machineSteps(ana, action, 'positive').map(stepText), ['Ana raises her hand.', 'Ana can raise her hand.']);
   assert.deepEqual(machineSteps(ana, action, 'have-negative').map(stepText), ['Ana has to raise her hand.', "Ana doesn't have to raise her hand."]);
   assert.deepEqual(machineSteps(ana, action, 'have-question').map(stepText), ['Ana has to raise her hand.', 'Does Ana have to raise her hand?']);
   assert.deepEqual(formula(ana, 'have-question').map(({ t }) => t), ['Does', 'who', 'have to', 'base verb', '…?']);

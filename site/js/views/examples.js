@@ -1,7 +1,7 @@
 // Examples: picture cards → the Change Machine shows + / − / ? step by step.
 import { h, picture, button, icon } from '../ui.js';
 import { buildHash, go } from '../router.js';
-import { screen, weekBar, progressText } from './common.js';
+import { screen, weekBar, progressText, groupSections } from './common.js';
 import { machineView, legend } from './machine.js';
 import { grammarOf } from '../core/tense.js';
 import { markDone } from '../progress.js';
@@ -12,7 +12,9 @@ export function renderExamples(ctx) {
   const sw = week.games.sentenceSwitch;
   const { buildSentence, modes: MODES, examplesLead } = grammarOf(week);
   const subjectOf = (id) => sw.subjects.find((s) => s.id === id);
-  const verbOf = (id) => sw.verbs.find((v) => v.id === id);
+  // An example can bring its own action, so it does not have to be in the Sentence Switch list.
+  const verbOf = (ex) => ex.action || sw.verbs.find((v) => v.id === ex.verb);
+  const groupOf = (ex) => (week.exampleGroups || []).find((g) => g.id === ex.group);
 
   if (!ctx.route.example) {
     return screen('Examples', weekBar(ctx, 'examples'),
@@ -20,22 +22,23 @@ export function renderExamples(ctx) {
         h('h1', {}, 'Examples'),
         h('p', { class: 'lead' }, examplesLead || 'Choose a picture. Watch the sentence change: + → − → ?'),
         legend(week)),
-      h('div', { class: 'example-grid' }, list.map((ex) => {
-        const s = buildSentence(subjectOf(ex.subject), verbOf(ex.verb), 'positive');
-        return h('a', { class: 'example-card', href: buildHash(['week', week.id, 'examples', ex.id]) },
-          picture(ctx.week.image(ex.image), { sizes: '(max-width: 760px) 46vw, 22vw' }),
+      groupSections(week.exampleGroups, list, (items) => h('div', { class: 'example-grid' }, items.map((ex) => {
+        const s = buildSentence(subjectOf(ex.subject), verbOf(ex), groupOf(ex)?.form || 'positive');
+        return h('a', { class: `example-card${ex.image ? '' : ' no-pic'}`, href: buildHash(['week', week.id, 'examples', ex.id]) },
+          ex.image ? picture(ctx.week.image(ex.image), { sizes: '(max-width: 760px) 46vw, 22vw' }) : null,
           h('span', { class: 'example-text' }, s.text),
           ex.note ? h('span', { class: 'example-note' }, ex.note) : null);
-      })));
+      }))));
   }
 
   const idx = list.findIndex((x) => x.id === ctx.route.example);
   if (idx < 0) return screen('Examples', weekBar(ctx, 'examples'), h('section', { class: 'panel message' }, h('h1', {}, 'We could not find that example.'), h('a', { class: 'btn btn-primary', href: buildHash(['week', week.id, 'examples']) }, 'All examples')));
   const ex = list[idx];
   const subject = subjectOf(ex.subject);
-  const verb = verbOf(ex.verb);
+  const verb = verbOf(ex);
+  const group = groupOf(ex);
   const single = subject.person === 'single';
-  const modes = MODES.filter((m) => (!m.singleOnly || single) && (!m.needs || verb[m.needs]));
+  const modes = MODES.filter((m) => (!group || group.modes.includes(m.id)) && (!m.singleOnly || single) && (!m.needs || verb[m.needs]));
   const mode = modes.find((m) => m.id === ctx.route.mode) || modes[0];
 
   const tabs = h('div', { class: 'mode-tabs', role: 'group', 'aria-label': 'Change' }, modes.map((m) =>
@@ -47,12 +50,12 @@ export function renderExamples(ctx) {
 
   return screen('Examples', weekBar(ctx, 'examples'),
     h('header', { class: 'section-head learn-head' },
-      h('p', { class: 'eyebrow' }, `Example ${idx + 1} of ${list.length}`),
+      h('p', { class: 'eyebrow' }, `${group ? `${group.title} · ` : ''}Example ${idx + 1} of ${list.length}`),
       h('h1', {}, 'Watch it change'),
       h('div', { class: 'head-tools' }, h('a', { class: 'btn btn-ghost', href: buildHash(['week', week.id, 'examples']) }, icon('grid'), h('span', { class: 'btn-label' }, 'All examples')))),
-    h('section', { class: 'lesson-stage machine-stage' },
-      picture(ctx.week.image(ex.image), { className: 'stage-pic', eager: true, sizes: '(max-width: 760px) 92vw, 40vw' }),
-      h('div', { class: 'stage-side' }, tabs, machine)),
+    h('section', { class: `lesson-stage machine-stage${ex.image ? '' : ' no-pic'}` },
+      ex.image ? picture(ctx.week.image(ex.image), { className: 'stage-pic', eager: true, sizes: '(max-width: 760px) 92vw, 40vw' }) : null,
+      h('div', { class: 'stage-side' }, tabs, ex.note ? h('p', { class: 'ex-note' }, ex.note) : null, machine)),
     h('div', { class: 'step-nav' },
       button('Previous', { icon: 'prev', onClick: () => go(['week', week.id, 'examples', list[idx - 1].id]), attrs: { disabled: idx === 0 } }),
       progressText(idx + 1, list.length, 'Example'),

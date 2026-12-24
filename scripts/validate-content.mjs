@@ -128,12 +128,14 @@ function checkWeek(entry) {
   const hasV = (id) => sw.verbs.some((x) => x.id === id);
   (week.examples || []).forEach((x) => {
     needImage(x.image, `examples ${x.id}`);
-    if (!hasS(x.subject) || !hasV(x.verb)) err(`${entry.id} examples ${x.id}: unknown subject/verb ${x.subject}/${x.verb}`);
+    if (week.exampleGroups && !week.exampleGroups.some((g) => g.id === x.group)) err(`${entry.id} examples ${x.id}: unknown topic ${x.group}`);
+    if (!hasS(x.subject) || !(x.action ? x.action.base && x.action.s : hasV(x.verb))) err(`${entry.id} examples ${x.id}: unknown subject/verb ${x.subject}/${x.verb}`);
   });
   out.examples = (week.examples || []).length;
   (week.missions || []).forEach((m) => { if (!m.text || !m.check) err(`${entry.id} mission ${m.id}: needs text + check`); });
 
   (week.learn || []).forEach((t, ti) => {
+    if (week.learnGroups && !week.learnGroups.some((g) => g.id === t.group)) err(`${entry.id} learn ${t.id}: unknown topic ${t.group}`);
     needImage(t.image, `learn ${t.id}`);
     if (!t.rule || !t.teacherNote) err(`${entry.id} learn ${t.id}: needs rule + teacherNote`);
     if ((t.examples || []).length < 6) err(`${entry.id} learn ${t.id}: needs at least 6 examples (has ${(t.examples || []).length})`);
@@ -195,17 +197,20 @@ function checkWeek(entry) {
     if (q.image) needImage(q.image, q.id);
     checkQuestion(q, bank, needImage);
   }
+  const bankIds = new Set((bank.banks || []).map((b) => b.id));
+  for (const k of Object.keys(byType)) if (!bankIds.has(k)) err(`${entry.id}: questions in an unknown bank: ${k}`);
   for (const b of bank.banks || []) {
+    if (bank.groups && !bank.groups.some((g) => g.id === b.group)) err(`${entry.id} bank ${b.id}: unknown topic ${b.group}`);
     const n = byType[b.id] || 0;
     out.counts[b.id] = n;
     if (b.expected !== undefined && n !== b.expected) err(`${entry.id} bank ${b.id}: ${n} questions, expected ${b.expected}`);
   }
   out.total = qs.length;
-  out.core = qs.filter((q) => !q.bank).length;
+  out.core = qs.filter((q) => !q.bank || q.core).length;
   out.extra = qs.length - out.core;
   for (const [k, c] of Object.entries(bank.cards || {})) if (c.image) needImage(c.image, `card ${k}`);
   for (const [k, p] of Object.entries(bank.passages || {})) {
-    needImage(p.image, `passage ${k}`);
+    if (p.image) needImage(p.image, `passage ${k}`);
     const n = words(p.text).length;
     out[`passage_${k}_words`] = n;
     if (n < 30 || n > 45) err(`passage ${k}: ${n} words (needs 30–45)`);
@@ -259,7 +264,7 @@ function checkQuestion(q, bank, needImage) {
       break;
     }
     case 'change': {
-      if (!['negative', 'question', 'advice'].includes(q.task)) err(`${q.id}: task must be negative, question or advice`);
+      if (!['negative', 'question', 'advice', 'person', 'adverb'].includes(q.task)) err(`${q.id}: task must be negative, question, advice, person or adverb`);
       if (!q.from || !q.answers?.length) err(`${q.id}: needs from + answers`);
       if (q.task === 'question' && !q.answers[0].endsWith('?')) err(`${q.id}: question answer must end with ?`);
       break;

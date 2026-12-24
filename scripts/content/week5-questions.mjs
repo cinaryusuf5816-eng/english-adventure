@@ -265,12 +265,12 @@ function wordBank(bank, words, prompt) {
     const excluded = nearSynonyms.find((pair) => pair.includes(phrase)) || [phrase];
     const alternatives = words.filter((word) => !excluded.includes(word.phrase));
     const wrong = [alternatives[i % alternatives.length].phrase, alternatives[(i + 1) % alternatives.length].phrase];
-    mc(bank, [image, image === 'cover' ? 'Look at Ana and Leo on the right. What is the action?' : prompt, [phrase, ...wrong], 'Look at the main object or action.', example]);
+    mc(bank, [image, prompt, [phrase, ...wrong], 'Look at the main object or action.', example]);
   });
 }
 const wordSet = (id) => EXTRA_WORD_SETS.find((set) => set.id === id).words;
 wordBank('school-actions', WORDS, 'Look. What is the action?');
-wordBank('school-places', wordSet('places'), 'Look. Where are they?');
+wordBank('school-places', wordSet('places'), 'Look. What place is this?');
 wordBank('school-places', wordSet('workers'), 'Who helps at school in this picture?');
 wordBank('clothes', wordSet('clothes'), 'Look. What is this?');
 wordBank('school-life', wordSet('different-schools'), 'Look. What can you see?');

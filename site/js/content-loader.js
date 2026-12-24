@@ -71,6 +71,7 @@ export async function loadWeek(curriculum, weekId) {
     entry,
     week,
     banks: bank.banks || [],
+    groups: bank.groups || [],
     questions,
     byId,
     cards: bank.cards || {},

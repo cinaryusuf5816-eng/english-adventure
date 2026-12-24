@@ -1,17 +1,17 @@
 // Compass Unit 4, pp. 62–79. Site characters and original illustrations.
-import { SUBJECTS, IMAGES as WEEK3 } from './week3-data.mjs';
+import { SUBJECTS } from './week3-data.mjs';
 export { SUBJECTS };
 
 const picture = (name, alt, h = 1050) => ({ src: `assets/images/week-05/${name}`, w: 1400, h, alt });
 export const IMAGES = {
-  cover: picture('week-05-cover', 'Mia offers Sam a pencil while Ana and Leo carry books to school.', 788),
+  cover: picture('week-05-cover', 'Mia offers Sam a pencil while Ana and Leo carry books.', 788),
   lend: picture('lend', 'Mia hands Sam a yellow pencil across their desk.'),
   'throw-away': picture('throw-away', 'Sam drops a paper ball into a classroom bin.'),
   quiz: picture('quiz', 'Ana works alone on a sheet at her desk.'),
   share: picture('share', 'Mia and Leo look at one open book together.'),
   'clean-up': picture('clean-up', 'Ana wipes a spill from her desk with a yellow cloth.'),
-  'sit-down': picture('sit-down', 'Leo is seated on a blue classroom chair.'),
-  'stand-up': picture('stand-up', 'Sam is on his feet beside his empty chair.'),
+  'sit-down': picture('sit-down', 'Leo sits down on a blue classroom chair.'),
+  'stand-up': picture('stand-up', 'Sam gets up from his blue chair.'),
   'check-out': picture('check-out', 'Mia shows her card as the librarian scans a book.'),
   'raise-hand': picture('raise-hand', 'Ana sits at a desk with one arm held up.'),
   'wait-line': picture('wait-line', 'The four friends stand one behind another by the bus door.'),
@@ -31,16 +31,33 @@ export const IMAGES = {
   'school-day': picture('school-day', 'Ms. Rosa talks to the four friends at their classroom desks.'),
   mud: picture('mud', 'A boot is beside a patch of wet soil and puddles.'),
   form: picture('form', 'A hand signs a form beside a backpack.'),
-  gym: { src: 'assets/images/week-02/gym', w: 1400, h: 1050, alt: 'A school gym with a basketball hoop.' },
-  run: WEEK3['r-track'],
-  swim: WEEK3['r-swim'],
-  'wash-hands': { src: 'assets/images/week-04/y-hands', w: 1400, h: 1050, alt: 'Ana washes her hands at the sink.' },
-  plan: WEEK3['w-plan'],
-  'help-friend': WEEK3['s-help'],
-  'try-again': WEEK3['s-try'],
-  'well-done': WEEK3['st-highfive'],
-  read: { src: 'assets/images/week-01/read-a-book', w: 1400, h: 1050, alt: 'Mia reads an open book.' },
-  sing: { src: 'assets/images/a1-verbs/sing', w: 1400, h: 1050, alt: 'A child sings.' }
+  gym: picture('gym', 'Leo and Sam play basketball in the school gym.'),
+  run: picture('run', 'Leo runs on a red running track.'),
+  swim: picture('swim', 'Children race in the pool while Mia cheers.'),
+  'wash-hands': picture('wash-hands', 'Ana washes her hands at the sink.'),
+  plan: picture('plan', 'Mia writes a plan on a big calendar.'),
+  'help-friend': picture('help-friend', 'Mia helps Ana hold the volleyball.'),
+  'try-again': picture('try-again', 'Sam, with skates and a helmet, gets up to try again.'),
+  'well-done': picture('well-done', 'Sam and Leo give each other a high five.'),
+  read: picture('read', 'Mia reads an open book.'),
+  sing: picture('sing', 'Mia and Sam sing together.'),
+  carry: picture('carry', 'Leo and Ana carry books to school.'),
+  library: picture('library', 'Leo and Ana choose books in the library.'),
+  librarian: picture('librarian', 'The librarian holds some books beside a bookshelf.'),
+  'can-i': picture('can-i', 'Ana holds up a book and asks the librarian a question.'),
+  'can-you': picture('can-you', 'Sam holds out an empty hand and Mia looks in her pencil case.'),
+  'let-me-help': picture('let-me-help', 'Mia reaches out to help Leo with a tall stack of books.'),
+  'yes-please': picture('yes-please', 'Sam nods as Ana points to a page in his book.'),
+  'of-course': picture('of-course', 'Leo smiles, holds a cloth and helps Ana with a messy desk.'),
+  'no-thank-you': picture('no-thank-you', 'Sam carries one small notebook and politely holds up his hand to Leo.'),
+  principal: picture('principal', 'The principal stands at the school door.'),
+  teacher: picture('teacher', 'Ms. Rosa stands beside a green board.'),
+  'cafeteria-worker': picture('cafeteria-worker', 'A cafeteria worker holds a tray of food.'),
+  'stay-together': picture('stay-together', 'The four friends walk close together behind Ms. Rosa.'),
+  'ask-question': picture('ask-question', 'Leo raises his hand and asks Ms. Rosa a question.'),
+  'school-bus': picture('school-bus', 'A yellow school bus.'),
+  practice: picture('practice', 'Mia practises her speech in front of a mirror.'),
+  'on-time': picture('on-time', 'Ana puts down her pencil beside a finished sheet and a clock.')
 };
 
 const word = ([id, phrase, image, example]) => ({ id, word: phrase, phrase, image, example });
@@ -58,7 +75,7 @@ export const WORDS = [
   ['raise-your-hand', 'raise your hand', 'raise-hand', 'Raise your hand if you have a question.'],
   ['wait-in-line', 'wait in line', 'wait-line', 'The children wait in line for the bus.'],
   ['help', 'help', 'help-books', 'Mia helps Leo carry his books.'],
-  ['carry', 'carry', 'cover', 'Leo and Ana carry books to school.']
+  ['carry', 'carry', 'carry', 'Leo and Ana carry books to school.']
 ].map(word);
 
 const clothes = [
@@ -80,7 +97,7 @@ for (const [id, , , alt] of clothes) IMAGES[`clothes-${id}`] = picture(`clothes-
 export const EXTRA_WORD_SETS = [
   set('places', 'Places at school', [
     ['classroom', 'a classroom', 'school-day', 'We have lessons in the classroom.'],
-    ['library', 'a library', 'check-out', 'You can borrow a book from the library.'],
+    ['library', 'a library', 'library', 'You can borrow a book from the library.'],
     ['gym', 'a gym', 'gym', 'We can play basketball in the gym.'],
     ['hall', 'a hall', 'hall', 'Walk in the hall.'],
     ['auditorium', 'an auditorium', 'auditorium', 'The talent show is in the auditorium.'],
@@ -88,21 +105,21 @@ export const EXTRA_WORD_SETS = [
     ['cafeteria', 'a cafeteria', 'cafeteria', 'We eat lunch in the cafeteria.']
   ]),
   set('workers', 'People who help at school', [
-    ['librarian', 'a librarian', 'check-out', 'The librarian helps us find books.'],
+    ['librarian', 'a librarian', 'librarian', 'The librarian helps us find books.'],
     ['janitor', 'a janitor', 'janitor', 'The janitor keeps the school clean.'],
-    ['cafeteria-worker', 'a cafeteria worker', 'cafeteria', 'A cafeteria worker serves lunch.'],
-    ['principal', 'a principal', 'principal-office', 'The principal leads the school.'],
-    ['teacher', 'a teacher', 'school-day', 'Ms. Rosa teaches our class.']
+    ['cafeteria-worker', 'a cafeteria worker', 'cafeteria-worker', 'A cafeteria worker serves lunch.'],
+    ['principal', 'a principal', 'principal', 'The principal leads the school.'],
+    ['teacher', 'a teacher', 'teacher', 'Ms. Rosa teaches our class.']
   ]),
   set('clothes', 'Clothes', clothes.map(([id, phrase, example]) => [id, phrase, `clothes-${id}`, example])),
   set('help', 'Ask for and offer help', [
-    ['can-i', 'Can I …, please?', 'check-out', 'Can I take this book home, please?'],
-    ['can-you', 'Can you …, please?', 'lend', 'Can you lend me a pencil, please?'],
+    ['can-i', 'Can I …, please?', 'can-i', 'Can I take this book home, please?'],
+    ['can-you', 'Can you …, please?', 'can-you', 'Can you lend me a pencil, please?'],
     ['can-i-help', 'Can I help you?', 'help-friend', 'Can I help you with the ball?'],
-    ['let-me-help', 'Let me help you.', 'help-books', 'Let me help you carry the books.'],
-    ['yes-please', 'Yes, please.', 'share', '“Can I help you read the story?” “Yes, please.”'],
-    ['of-course', 'Of course!', 'clean-up', '“Can you help me clean the desk?” “Of course!”'],
-    ['no-thank-you', 'No, thank you.', 'principal-office', '“Can I help you with that notebook?” “No, thank you. I’m fine.”']
+    ['let-me-help', 'Let me help you.', 'let-me-help', 'Let me help you carry the books.'],
+    ['yes-please', 'Yes, please.', 'yes-please', '“Can I help you read the story?” “Yes, please.”'],
+    ['of-course', 'Of course!', 'of-course', '“Can you help me clean the desk?” “Of course!”'],
+    ['no-thank-you', 'No, thank you.', 'no-thank-you', '“Can I help you with that notebook?” “No, thank you. I’m fine.”']
   ]),
   set('different-schools', 'Different schools', [
     ['boat', 'a boat', 'boat-school', 'The boat is a classroom on the water.'],
@@ -112,18 +129,18 @@ export const EXTRA_WORD_SETS = [
   ]),
   set('trip', 'On a field trip', [
     ['field-trip', 'a field trip', 'field-trip', 'We visit the zoo on a field trip.'],
-    ['school-bus', 'a school bus', 'wait-line', 'The school bus is at the gate.'],
+    ['school-bus', 'a school bus', 'school-bus', 'The school bus is at the gate.'],
     ['permission-form', 'a permission form', 'form', 'Bring the signed permission form for the trip.'],
-    ['stay-together', 'stay together', 'hall', 'Stay together when you walk with your class.'],
-    ['ask-a-question', 'ask a question', 'raise-hand', 'Raise your hand to ask your teacher a question.']
+    ['stay-together', 'stay together', 'stay-together', 'Stay together when you walk with your class.'],
+    ['ask-a-question', 'ask a question', 'ask-question', 'Raise your hand to ask your teacher a question.']
   ]),
   set('goals', 'Encouragement and study goals', [
     ['great-job', 'Great job!', 'well-done', '“That was a great pass. Great job!”'],
     ['keep-trying', 'Keep trying!', 'try-again', '“Try one more time. Keep trying!”'],
     ['almost-there', 'You’re almost there!', 'encourage', '“That dance step is hard, but you’re almost there!”'],
-    ['practice', 'practice', 'auditorium', 'Mia practises her speech before the show.'],
+    ['practice', 'practice', 'practice', 'Mia practises her speech before the show.'],
     ['goal', 'set a goal', 'plan', 'My goal is to read one page a day by Friday.'],
-    ['on-time', 'finish on time', 'quiz', 'Ana finishes her work before the bell.']
+    ['on-time', 'finish on time', 'on-time', 'Ana finishes her work before the bell.']
   ])
 ];
 

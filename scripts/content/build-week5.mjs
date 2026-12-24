@@ -1,19 +1,19 @@
 // Writes the Unit 4 content and registers Week 5 in the existing curriculum.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { SUBJECTS, VERBS, IMAGES, WORDS, EXTRA_WORD_SETS } from './week5-data.mjs';
-import { META, LEARN, SPEAKING, EXAMPLES, PICTURE_REVEAL, QUESTION_DOOR, YES_NO } from './week5-week.mjs';
-import { BANKS, QUESTIONS, CARDS, PASSAGES } from './week5-questions.mjs';
+import { META, SPEAKING, PICTURE_REVEAL, QUESTION_DOOR, YES_NO } from './week5-week.mjs';
+import { GROUPS, BANKS, QUESTIONS, ALL_CARDS as CARDS, ALL_PASSAGES as PASSAGES, EXAMPLE_GROUPS, EXAMPLES, LEARN } from './week5-topics.mjs';
 
 const dir = new URL('../../site/data/weeks/week-05/', import.meta.url);
 const curriculumFile = new URL('../../site/data/curriculum.json', import.meta.url);
 const write = (file, data) => writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
 mkdirSync(dir, { recursive: true });
 write(new URL('week.json', dir), {
-  ...META, images: IMAGES, words: WORDS, learn: LEARN, speaking: SPEAKING,
+  ...META, images: IMAGES, words: WORDS, learnGroups: GROUPS, learn: LEARN, speaking: SPEAKING,
   games: { pictureReveal: PICTURE_REVEAL, sentenceSwitch: { subjects: SUBJECTS, verbs: VERBS }, questionDoor: QUESTION_DOOR, yesNo: YES_NO, memory: { pairs: 6 } },
-  extraWordSets: EXTRA_WORD_SETS, examples: EXAMPLES
+  extraWordSets: EXTRA_WORD_SETS, exampleGroups: EXAMPLE_GROUPS, examples: EXAMPLES
 });
-write(new URL(META.questionsFile, dir), { weekId: META.id, contentVersion: META.contentVersion, banks: BANKS, cards: CARDS, passages: PASSAGES, questions: QUESTIONS });
+write(new URL(META.questionsFile, dir), { weekId: META.id, contentVersion: META.contentVersion, groups: GROUPS, banks: BANKS, cards: CARDS, passages: PASSAGES, questions: QUESTIONS });
 
 const curriculum = JSON.parse(readFileSync(curriculumFile, 'utf8'));
 const entry = {

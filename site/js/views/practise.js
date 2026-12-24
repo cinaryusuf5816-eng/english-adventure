@@ -1,7 +1,7 @@
 // Practise: choose a bank → settings → one question at a time → short results.
 import { h, button, icon, announce, confirmAction, link, picture } from '../ui.js';
 import { buildHash, go } from '../router.js';
-import { screen, weekBar, progressBar, TARGET_LABELS } from './common.js';
+import { screen, weekBar, progressBar, groupSections, TARGET_LABELS } from './common.js';
 import { readJSON, writeJSON, removeKey, storageKey, isAvailable } from '../storage.js';
 import { createSession, getState, recordCheck, recordHint, recordShowAnswer, clearCurrent, isFinal, summarize, retrySession, pruneSession, pickQuestions, mistakesOf } from '../core/session.js';
 import { makeRng, newSeed } from '../core/rng.js';
@@ -15,6 +15,8 @@ const bankOf = (q) => q.bank || q.type;
 
 const COUNTS = ['5', '10', '15', 'all'];
 const SUPPORT_TYPES = new Set(['fill', 'change']);
+// A bank of one topic ("can-fill") says its question type; the older banks are named after it.
+const typeOf = (bank) => bank.type || bank.id;
 
 function sessionKey(weekId, bank, mode) {
   return storageKey(weekId, 'practise', bank, mode);
@@ -23,7 +25,8 @@ function sessionKey(weekId, bank, mode) {
 function loadSession(ctx, bank) {
   const s = readJSON(sessionKey(ctx.week.week.id, bank, ctx.mode));
   if (!s || typeof s !== 'object' || !Array.isArray(s.questionIds) || typeof s.states !== 'object') return null;
-  return pruneSession(s, ctx.week.byId);
+  const pruned = pruneSession(s, ctx.week.byId);
+  return pruned.questionIds.length ? pruned : null;
 }
 
 function saveSession(ctx, session) {
@@ -33,6 +36,12 @@ function saveSession(ctx, session) {
 function bankById(ctx, id) {
   if (id === 'challenge') return CHALLENGE;
   return ctx.week.banks.find((b) => b.id === id);
+}
+
+/** "Can / Can’t · " for a bank that belongs to a topic. */
+function groupTitle(ctx, bank) {
+  const group = ctx.week.groups.find((g) => g.id === bank.group);
+  return group ? `${group.title} · ` : '';
 }
 
 function countsFor(ctx, bankId) {
@@ -46,7 +55,7 @@ function countsFor(ctx, bankId) {
 export function renderPractiseMenu(ctx) {
   const { week } = ctx.week;
   const total = ctx.week.questions.length;
-  const cards = ctx.week.banks.map((b) => {
+  const bankCard = (b) => {
     const c = countsFor(ctx, b.id);
     const saved = loadSession(ctx, b.id);
     const savedInfo = saved && !saved.finished ? h('span', { class: 'saved-pill' }, icon('note', { size: 16 }), `Saved: question ${saved.index + 1} of ${saved.questionIds.length}`) : null;
@@ -56,7 +65,7 @@ export function renderPractiseMenu(ctx) {
       h('span', { class: 'bank-text' }, b.description),
       h('span', { class: 'bank-count' }, `${c.all} questions`),
       savedInfo);
-  });
+  };
 
   const newLesson = button('New lesson (new class)', { icon: 'restart', onClick: async () => {
     const ok = await confirmAction({ title: 'Start a new lesson?', text: `This removes saved practice for Week ${ctx.week.entry.number} in ${ctx.mode === 'classroom' ? 'Classroom' : 'Practice'} mode on this device.`, ok: 'Yes, start new', cancel: 'Cancel' });
@@ -71,7 +80,7 @@ export function renderPractiseMenu(ctx) {
       h('h1', {}, 'Practise'),
       h('p', { class: 'lead' }, 'Choose an activity. Then choose 5, 10 or 15 questions.'),
       h('p', { class: 'muted small' }, `${total} questions in Week ${ctx.week.entry.number}. Progress is saved only in this browser${isAvailable() ? '' : ' (saving is off now)'}.`)),
-    h('div', { class: 'bank-grid' }, cards),
+    groupSections(ctx.week.groups, ctx.week.banks, (list) => h('div', { class: 'bank-grid' }, list.map(bankCard))),
     h('div', { class: 'actions end' },
       h('a', { class: 'btn btn-ghost', href: buildHash(['week', week.id, 'worksheet']) }, icon('note'), h('span', { class: 'btn-label' }, 'Printable worksheet')),
       newLesson));
@@ -96,8 +105,8 @@ export function renderPractiseSetup(ctx) {
 
   form.append(fieldset('Topic', 'target', targets, targets.includes(q.target) ? q.target : 'all', (t) => `${TARGET_LABELS[t]} · ${t === 'all' ? counts.all : counts[t]}`));
   form.append(fieldset('How many?', 'n', COUNTS, COUNTS.includes(q.n) ? q.n : '10', (n) => (n === 'all' ? 'All' : n)));
-  if (SUPPORT_TYPES.has(bank.id)) {
-    form.append(fieldset('Help', 'support', ['help', 'less'], q.support === 'less' ? 'less' : 'help', (s) => (s === 'help' ? (bank.id === 'fill' ? 'With a word box' : 'With word cards') : 'Less help: write it')));
+  if (SUPPORT_TYPES.has(typeOf(bank))) {
+    form.append(fieldset('Help', 'support', ['help', 'less'], q.support === 'less' ? 'less' : 'help', (s) => (s === 'help' ? (typeOf(bank) === 'fill' ? 'With a word box' : 'With word cards') : 'Less help: write it')));
   }
 
   const readSettings = () => {
@@ -122,7 +131,7 @@ export function renderPractiseSetup(ctx) {
   form.addEventListener('submit', (e) => { e.preventDefault(); startNew(); });
   form.addEventListener('change', () => {
     const s = readSettings();
-    window.history.replaceState(null, '', buildHash(['week', week.id, 'practise', bank.id], { target: s.target, n: s.n, support: SUPPORT_TYPES.has(bank.id) ? s.support : undefined }));
+    window.history.replaceState(null, '', buildHash(['week', week.id, 'practise', bank.id], { target: s.target, n: s.n, support: SUPPORT_TYPES.has(typeOf(bank)) ? s.support : undefined }));
   });
 
   const actions = h('div', { class: 'actions' },
@@ -132,7 +141,7 @@ export function renderPractiseSetup(ctx) {
 
   return screen(bank.title, weekBar(ctx, 'practise'),
     h('header', { class: 'section-head' },
-      h('p', { class: 'eyebrow' }, `Activity ${bank.letter}`),
+      h('p', { class: 'eyebrow' }, `${groupTitle(ctx, bank)}Activity ${bank.letter}`),
       h('h1', {}, bank.title),
       h('p', { class: 'lead' }, bank.description),
       h('a', { class: 'btn btn-ghost', href: buildHash(['week', week.id, 'practise']) }, icon('back'), h('span', { class: 'btn-label' }, 'All activities'))),
@@ -301,7 +310,7 @@ export function renderPractisePlay(ctx) {
 
   return screen(bank.title, weekBar(ctx, 'practise'),
     h('header', { class: 'practice-head' },
-      h('div', {}, h('p', { class: 'eyebrow' }, `${bank.letter} · ${bank.title}${session.round > 1 ? ` · Round ${session.round}` : ''}`), h('h1', { class: 'q-instruction' }, bank.instruction)),
+      h('div', {}, h('p', { class: 'eyebrow' }, `${groupTitle(ctx, bank)}${bank.letter} · ${bank.title}${session.round > 1 ? ` · Round ${session.round}` : ''}`), h('h1', { class: 'q-instruction' }, bank.instruction)),
       h('div', { class: 'head-tools' }, scoreEl, button('Restart activity', { icon: 'restart', kind: 'ghost', onClick: restart }))),
     progressBar(idx + 1, total),
     h('section', { class: `question-card type-${q.type}`, 'aria-label': `Question ${idx + 1}` },
@@ -330,7 +339,7 @@ function resultsView(ctx, bank, session) {
 
   return screen('Results', weekBar(ctx, 'practise'),
     h('section', { class: 'results panel' },
-      h('p', { class: 'eyebrow' }, `${bank.letter} · ${bank.title}${session.round > 1 ? ` · Round ${session.round}` : ''}`),
+      h('p', { class: 'eyebrow' }, `${groupTitle(ctx, bank)}${bank.letter} · ${bank.title}${session.round > 1 ? ` · Round ${session.round}` : ''}`),
       bank.id === 'challenge' ? h('div', { class: 'stars', 'aria-label': `${starsFor(sum)} of 3 stars` }, [1, 2, 3].map((n) => h('span', { class: n <= starsFor(sum) ? 'star on' : 'star' }, '★'))) : null,
       h('h1', {}, sum.done ? (bank.id === 'challenge' ? 'Challenge complete!' : 'Clue found!') : 'Let’s try again!'),
       h('p', { class: 'lead' }, `You finished ${sum.done} of ${sum.total} questions.`),
@@ -354,7 +363,7 @@ export function renderChallenge(ctx) {
       const ok = await confirmAction({ title: 'Start a new challenge?', text: 'Your saved place in the challenge will be removed.', ok: 'Start again', cancel: 'Cancel' });
       if (!ok) return;
     }
-    const core = ctx.week.questions.filter((q) => !q.bank);
+    const core = ctx.week.questions.filter((q) => !q.bank || q.core);
     const picked = pickQuestions(core, { bank: 'all-types', target: 'all', count: String(CHALLENGE_SIZE), rng: makeRng(newSeed()) });
     const session = createSession({ weekId: week.id, bank: 'challenge', questionIds: picked.map((x) => x.id), mode: ctx.mode, settings: { target: 'all', n: String(CHALLENGE_SIZE), support: 'help' } });
     saveSession(ctx, session);

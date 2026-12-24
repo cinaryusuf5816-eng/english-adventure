@@ -1287,13 +1287,14 @@ for (const [w, hgt] of SIZES) {
     return page.locator('.m-row .sr-only').allInnerTexts();
   };
 
-  await check('Week 4', 'Week 4 opens with its own title, 302 questions and 12 activities', 'Should and How Often · 302 · 12', async () => {
+  await check('Week 4', 'Week 4 opens with its own title; 32 activities in 3 topics, should first', 'Should and How Often · 778 · 32 · 3 topics', async () => {
     await open(page, SUB, `#/week/${W4}/practise`);
     const t = await page.locator('.section-head').innerText();
     const cards = await page.locator('.bank-card').count();
+    const topics = await page.locator('.topic-group h2').allInnerTexts();
     await open(page, SUB, `#/week/${W4}`);
     const hero = await page.locator('.dash-hero').innerText();
-    return { ok: /302 questions/.test(t) && cards === 12 && /Should and How Often/.test(hero), detail: `${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
+    return { ok: /778 questions/.test(t) && cards === 32 && topics.length === 3 && /^Should/.test(topics[0]) && /^How often/.test(topics[1]) && /Should and How Often/.test(hero), detail: `${topics.join(' / ')} · ${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
   });
   await check('Week 4', 'Word sets: health problems first, then 8 more sets, every picture loads', '9 sets · no broken pictures', async () => {
     await open(page, SUB, `#/week/${W4}/words`);
@@ -1311,7 +1312,7 @@ for (const [w, hgt] of SIZES) {
     const rows = await machineRows(`#/week/${W4}/examples/ex-12/should`);
     const tabs = await page.locator('.mode-tab').allInnerTexts();
     const gone = await page.locator('.blk.is-gone').count();
-    const ok = rows[0] === 'Ana washes her hands.' && rows[rows.length - 1] === 'Ana should wash her hands.' && gone >= 1 && tabs.length === 3 && !tabs.join(' ').includes("shouldn't");
+    const ok = rows[0] === 'Ana washes her hands.' && rows[rows.length - 1] === 'Ana should wash her hands.' && gone >= 1 && tabs.length === 2 && !tabs.join(' ').includes("shouldn't");
     return { ok, detail: `${rows.join(' | ')} · ${tabs.length} tabs · gone ${gone}` };
   });
   await check('Week 4', 'Change Machine: a bad idea → Should …? → No, he shouldn’t.', "Should Leo share a drink? No, he shouldn't.", async () => {
@@ -1320,7 +1321,7 @@ for (const [w, hgt] of SIZES) {
     return { ok, detail: rows.join(' | ') };
   });
   await check('Week 4', 'Change Machine: How often …? and the answer with always', 'Mia always brushes her teeth.', async () => {
-    const rows = await machineRows(`#/week/${W4}/examples/ex-13/often`);
+    const rows = await machineRows(`#/week/${W4}/examples/often-2/often`);
     const ok = rows[0] === 'Mia brushes her teeth.' && rows[1] === 'How often does Mia brush her teeth?' && rows[2] === 'Mia always brushes her teeth.';
     return { ok, detail: rows.join(' | ') };
   });
@@ -1340,15 +1341,15 @@ for (const [w, hgt] of SIZES) {
   });
   await check('Week 4', 'Change it: should not = shouldn’t; shouldn’t + -s is not accepted', 'correct · trying', async () => {
     const id = 'w4-cs-007';
-    await play4('change', [id]);
+    await play4('should-change', [id]);
     const cue = await page.locator('.q-kicker').first().innerText();
     await page.fill('.question-card .answer-input', 'leo should not share a drink');
     await page.click('.btn-check');
-    const a = await state4('change', id);
-    await play4('change', [id]);
+    const a = await state4('should-change', id);
+    await play4('should-change', [id]);
     await page.fill('.question-card .answer-input', "Leo shouldn't shares a drink.");
     await page.click('.btn-check');
-    const b = await state4('change', id);
+    const b = await state4('should-change', id);
     return { ok: /shouldn't/.test(cue) && a === 'correct-first' && b === 'trying', detail: `${cue} · ${a} · ${b}` };
   });
   await check('Week 4', 'Learn: “After should: no -s!” shows the Change Machine', 'machine on the page', async () => {
@@ -1403,7 +1404,7 @@ for (const [w, hgt] of SIZES) {
     return rows.length === 2 && rows.at(-1) === 'Ana has to raise her hand.' && rule.includes('has to');
   });
   await check('Week 5', 'Example mode changes has to into a Does question', 'Does Leo have to wear a school uniform?', async () => {
-    await open(page, SUB, `${w5}/examples/ex-12/have-question`);
+    await open(page, SUB, `${w5}/examples/have-1/have-question`);
     await page.getByRole('button', { name: 'Show the change', exact: true }).click();
     const rows = await page.locator('.m-row .sr-only').allTextContents();
     return rows.join(' | ') === 'Leo has to wear a school uniform. | Does Leo have to wear a school uniform?';
@@ -1421,10 +1422,11 @@ for (const [w, hgt] of SIZES) {
     const obligationAnswer = await page.locator('.switch-answers').innerText();
     return await buttons.count() === 6 && modal === 'Can Ana raise her hand?' && modalAnswer.includes('Yes, she can.') && obligation === 'Does Ana have to raise her hand?' && obligationAnswer.includes('Yes, she does.');
   });
-  await check('Week 5', 'Practice lists 12 banks and 300 questions, with a scoreable activity', '12 banks, 300 questions, correct feedback', async () => {
+  await check('Week 5', 'Practice lists 41 banks in 5 topics (can and have to apart), with a scoreable activity', '41 banks, 939 questions, 5 topics, correct feedback', async () => {
     await open(page, SUB, `${w5}/practise`);
     const count = await page.locator('.bank-card').count();
     const heading = await page.locator('.section-head').innerText();
+    const topics = await page.locator('.topic-group').count();
     await page.locator('.bank-card').last().click();
     await page.getByRole('button', { name: 'Start', exact: true }).click();
     const card = page.locator('.question-card');
@@ -1434,7 +1436,18 @@ for (const [w, hgt] of SIZES) {
     const q = q5.questions.find((item) => item.id === ids[0]);
     await card.getByRole('radio', { name: q.options[q.answer.charCodeAt(0) - 97], exact: true }).click();
     await card.getByRole('button', { name: 'Check', exact: true }).click();
-    return count === 12 && heading.includes('300 questions') && await card.locator('.feedback.is-right').isVisible();
+    return count === 41 && topics === 5 && heading.includes('939 questions') && await card.locator('.feedback.is-right').isVisible();
+  });
+  await check('Week 5', 'Topic buttons are readable and go to their topic; text-only examples show their clue', 'light button, dark text; Have to in view; clue shown', async () => {
+    await open(page, SUB, `${w5}/practise`);
+    const b = page.locator('.topic-jump button').nth(1);
+    const light = await b.evaluate((el) => (getComputedStyle(el).backgroundColor.match(/[\d.]+/g) || []).slice(0, 3).every((v) => Number(v) > 200));
+    await b.click();
+    await page.waitForTimeout(1200);
+    const top = await page.locator('#topic-have').evaluate((el) => el.getBoundingClientRect().top);
+    await open(page, SUB, `${w5}/examples/have-t2/have-positive`);
+    const clue = await page.locator('.ex-note').innerText();
+    return { ok: light && top >= 0 && top < 300 && /photo day/.test(clue), detail: `${light} · ${Math.round(top)} · ${clue}` };
   });
   await check('Week 5', 'Speaking, worksheet and Challenge use the Week 5 content', '22 cards, print options, 15 mixed questions', async () => {
     await open(page, SUB, `${w5}/speak`);

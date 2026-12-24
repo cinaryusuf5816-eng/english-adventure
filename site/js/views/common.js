@@ -18,6 +18,28 @@ export function screen(title, ...children) {
   return el;
 }
 
+/**
+ * One section for each topic (practice, examples, lessons). Items name their topic in `group`.
+ * A week without topics keeps the single list.
+ */
+export function groupSections(groups, items, renderList) {
+  if (!groups || !groups.length) return renderList(items);
+  const known = new Set(groups.map((g) => g.id));
+  const rest = items.filter((x) => !known.has(x.group));
+  const sections = groups.map((g) => ({ g, list: items.filter((x) => x.group === g.id) })).filter((s) => s.list.length);
+  return h('div', { class: 'topic-groups' },
+    sections.length > 1 ? h('div', { class: 'topic-jump', role: 'group', 'aria-label': 'Topics' }, sections.map(({ g }) => {
+      const b = button(g.title, { kind: 'ghost', onClick: () => document.getElementById(`topic-${g.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }) });
+      return b;
+    })) : null,
+    sections.map(({ g, list }, i) => h('section', { class: `topic-group tone-${i % 5}`, id: `topic-${g.id}`, 'aria-labelledby': `topic-${g.id}-title` },
+      h('header', { class: 'topic-group-head' },
+        h('h2', { id: `topic-${g.id}-title` }, g.title),
+        g.description ? h('p', {}, g.description) : null),
+      renderList(list))),
+    rest.length ? renderList(rest) : null);
+}
+
 /** Week top bar: link to the week home + section tabs. */
 export function weekBar(ctx, active) {
   const weekId = ctx.week.week.id;

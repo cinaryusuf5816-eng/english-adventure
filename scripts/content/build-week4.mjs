@@ -2,8 +2,8 @@
 import { fileURLToPath } from 'node:url';
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { SUBJECTS, VERBS, IMAGES } from './week4-data.mjs';
-import { META, WORDS, EXTRA_WORD_SETS, LEARN, SPEAKING, EXAMPLES, PICTURE_REVEAL, QUESTION_DOOR, YES_NO } from './week4-week.mjs';
-import { BANKS, QUESTIONS, CARDS, PASSAGES } from './week4-questions.mjs';
+import { META, WORDS, EXTRA_WORD_SETS, SPEAKING, PICTURE_REVEAL, QUESTION_DOOR, YES_NO } from './week4-week.mjs';
+import { GROUPS, BANKS, QUESTIONS, ALL_CARDS as CARDS, ALL_PASSAGES as PASSAGES, EXAMPLE_GROUPS, EXAMPLES, LEARN } from './week4-topics.mjs';
 
 const REPO = fileURLToPath(new URL('../..', import.meta.url)).replace(/[\/]$/, '');
 const dir = `${REPO}/site/data/weeks/week-04`;
@@ -13,6 +13,7 @@ const week = {
   ...META,
   images: IMAGES,
   words: WORDS,
+  learnGroups: GROUPS,
   learn: LEARN,
   speaking: SPEAKING,
   games: {
@@ -23,10 +24,11 @@ const week = {
     memory: { pairs: 6 }
   },
   extraWordSets: EXTRA_WORD_SETS,
+  exampleGroups: EXAMPLE_GROUPS,
   examples: EXAMPLES
 };
 writeFileSync(`${dir}/week.json`, JSON.stringify(week, null, 2) + '\n');
-writeFileSync(`${dir}/questions.json`, JSON.stringify({ weekId: 'week-04', contentVersion: '1.0.0', banks: BANKS, cards: CARDS, passages: PASSAGES, questions: QUESTIONS }, null, 2) + '\n');
+writeFileSync(`${dir}/questions.json`, JSON.stringify({ weekId: 'week-04', contentVersion: '1.0.0', groups: GROUPS, banks: BANKS, cards: CARDS, passages: PASSAGES, questions: QUESTIONS }, null, 2) + '\n');
 
 const cur = JSON.parse(readFileSync(`${REPO}/site/data/curriculum.json`, 'utf8'));
 const i = cur.weeks.findIndex((w) => w.id === 'week-04');

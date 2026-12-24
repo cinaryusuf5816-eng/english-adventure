@@ -5,6 +5,7 @@ import { makeRng, newSeed, shuffled, shuffledNotSame, hashString } from '../core
 
 const LINE = '______________________________';
 const bankOf = (q) => q.bank || q.type;
+const isReading = (bank) => (bank.type || bank.id) === 'reading';
 
 function itemEl(ctx, q, n, opts, rng) {
   const parts = [];
@@ -62,7 +63,8 @@ function answerOf(q) {
 export function renderWorksheet(ctx) {
   const { week, entry } = ctx.week;
   const banks = ctx.week.banks;
-  const state = { picked: new Set(['mcq', 'fill', 'jumbled', 'verbs']), n: 5, pictures: true, wordBox: true, key: true, seed: newSeed() };
+  const state = { picked: new Set(ctx.week.groups.length ? banks.filter((b) => b.group === ctx.week.groups[0].id).slice(0, 4).map((b) => b.id) : ['mcq', 'fill', 'jumbled', 'verbs']), n: 5, pictures: true, wordBox: true, key: true, seed: newSeed() };
+  const groupOf = (bank) => ctx.week.groups.find((g) => g.id === bank.group);
   const sheetWrap = h('div', { class: 'ws-output' });
 
   const form = h('form', { class: 'panel ws-controls no-print', 'aria-label': 'Worksheet settings' });
@@ -72,25 +74,25 @@ export function renderWorksheet(ctx) {
     for (const b of banks) {
       if (!state.picked.has(b.id)) continue;
       const pool = ctx.week.questions.filter((q) => bankOf(q) === b.id);
-      const take = b.id === 'reading' ? pool.slice(0, Math.min(pool.length, Math.max(4, Math.ceil(state.n / 4) * 4))) : shuffled(pool, rng).slice(0, state.n);
+      const take = isReading(b) ? pool.slice(0, Math.min(pool.length, Math.max(4, Math.ceil(state.n / 4) * 4))) : shuffled(pool, rng).slice(0, state.n);
       if (take.length) chosen.push({ bank: b, qs: take });
     }
     let n = 0;
     const sections = chosen.map(({ bank, qs }, si) => {
-      const passages = bank.id === 'reading' ? [...new Set(qs.map((q) => q.passage))] : [];
+      const passages = isReading(bank) ? [...new Set(qs.map((q) => q.passage))] : [];
       return h('section', { class: `ws-section ws-c${si % 6}` },
-        h('h3', { class: 'ws-sec-head' }, h('span', { class: 'ws-letter' }, bank.letter), h('span', { class: 'ws-sec-title' }, bank.title), bank.instruction && bank.instruction !== bank.title ? h('span', { class: 'ws-sec-inst' }, bank.instruction) : null),
+        h('h3', { class: 'ws-sec-head' }, h('span', { class: 'ws-letter' }, ctx.week.groups.length ? 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[si] || String(si + 1) : bank.letter), h('span', { class: 'ws-sec-title' }, ctx.week.groups.length ? `${groupOf(bank)?.title || ''}: ${bank.title}` : bank.title), bank.instruction && bank.instruction !== bank.title ? h('span', { class: 'ws-sec-inst' }, bank.instruction) : null),
         passages.map((pid) => {
           const p = ctx.week.passages[pid];
           return h('div', { class: 'ws-passage' }, h('strong', {}, p.title), h('p', {}, p.text),
             h('ol', { class: 'ws-list', start: String(n + 1) }, qs.filter((q) => q.passage === pid).map((q) => itemEl(ctx, q, ++n, state, rng))));
         }),
-        bank.id === 'reading' ? null : h('ol', { class: 'ws-list' }, qs.map((q) => itemEl(ctx, q, ++n, state, rng))));
+        isReading(bank) ? null : h('ol', { class: 'ws-list' }, qs.map((q) => itemEl(ctx, q, ++n, state, rng))));
     });
     let k = 0;
     const key = state.key ? h('section', { class: 'ws-key' },
       h('h2', {}, 'Answer key'),
-      h('ol', { class: 'ws-key-list' }, chosen.flatMap(({ qs, bank }) => (bank.id === 'reading' ? [...new Set(qs.map((q) => q.passage))].flatMap((pid) => qs.filter((q) => q.passage === pid)) : qs).map((q) => h('li', {}, h('span', {}, `${++k}. `), answerOf(q)))))) : null;
+      h('ol', { class: 'ws-key-list' }, chosen.flatMap(({ qs, bank }) => (isReading(bank) ? [...new Set(qs.map((q) => q.passage))].flatMap((pid) => qs.filter((q) => q.passage === pid)) : qs).map((q) => h('li', {}, h('span', {}, `${++k}. `), answerOf(q)))))) : null;
     sheetWrap.replaceChildren(
       h('article', { class: 'ws-sheet' },
         h('header', { class: 'ws-head' },
@@ -113,8 +115,8 @@ export function renderWorksheet(ctx) {
   form.append(
     h('h1', {}, 'Printable worksheet'),
     h('p', { class: 'lead' }, 'Choose activities. Print the worksheet and the answer key.'),
-    h('fieldset', { class: 'choice-set' }, h('legend', {}, 'Activities'),
-      h('div', { class: 'chips' }, banks.map((b) => chk(`${b.letter} ${b.title}`, state.picked.has(b.id), (on) => (on ? state.picked.add(b.id) : state.picked.delete(b.id)))))),
+    ...(ctx.week.groups.length ? ctx.week.groups : [null]).map((g) => h('fieldset', { class: 'choice-set' }, h('legend', {}, g ? g.title : 'Activities'),
+      h('div', { class: 'chips' }, banks.filter((b) => !g || b.group === g.id).map((b) => chk(`${b.letter} ${b.title}`, state.picked.has(b.id), (on) => (on ? state.picked.add(b.id) : state.picked.delete(b.id))))))),
     h('fieldset', { class: 'choice-set' }, h('legend', {}, 'Options'),
       h('div', { class: 'chips' }, countSel,
         chk('Pictures', state.pictures, (on) => { state.pictures = on; }),
