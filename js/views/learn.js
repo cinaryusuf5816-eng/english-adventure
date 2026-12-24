@@ -4,6 +4,7 @@ import { buildHash, go } from '../router.js';
 import { screen, weekBar, listenButton, progressText, progressBar, groupSections } from './common.js';
 import { machineView } from './machine.js';
 import { markDone } from '../progress.js';
+import { renderNotebookPage } from './notebook-page.js';
 
 function stepsOf(topic) {
   const steps = [{ kind: 'intro' }];
@@ -20,6 +21,7 @@ export function renderLearn(ctx) {
 
   const tIndex = topics.findIndex((t) => t.id === ctx.route.topic);
   if (tIndex < 0) return topicList(ctx, topics, 'We could not find that lesson. Choose one here.');
+  if (ctx.route.step === 'notes') return renderNotebookPage(ctx, topics, tIndex);
   const topic = topics[tIndex];
   const steps = stepsOf(topic);
   const sIndex = Math.min(Math.max(parseInt(ctx.route.step || '1', 10) || 1, 1), steps.length) - 1;
@@ -67,6 +69,7 @@ export function renderLearn(ctx) {
       h('h1', {}, topic.title),
       h('div', { class: 'head-tools' },
         h('a', { class: 'btn btn-ghost', href: buildHash(['week', week.id, 'learn']) }, icon('grid'), h('span', { class: 'btn-label' }, 'All lessons')),
+        h('a', { class: 'btn btn-ghost', href: buildHash(['week', week.id, 'learn', topic.id, 'notes']) }, icon('book'), h('span', { class: 'btn-label' }, 'Notebook page')),
         notesBtn)),
     progressBar(sIndex + 1, steps.length),
     body, nav);
@@ -75,12 +78,13 @@ export function renderLearn(ctx) {
 function topicList(ctx, topics, note) {
   const { week } = ctx.week;
   return screen('Learn', weekBar(ctx, 'learn'),
-    h('header', { class: 'section-head' }, h('h1', {}, 'Learn'), h('p', { class: 'lead' }, note || 'Choose a lesson. Each lesson has short steps.')),
-    groupSections(week.learnGroups, topics, (list) => h('ol', { class: 'topic-list' }, list.map((t) => h('li', {},
-      h('a', { class: 'topic-card', href: buildHash(['week', week.id, 'learn', t.id, '1']) },
+    h('header', { class: 'section-head' }, h('h1', {}, 'Learn'), h('p', { class: 'lead' }, note || 'Open a lesson. The rule, the notes and the examples are on one page.')),
+    groupSections(week.learnGroups, topics, (list) => h('ol', { class: 'topic-list' }, list.map((t) => h('li', { class: 'topic-item' },
+      h('a', { class: 'topic-card', href: buildHash(['week', week.id, 'learn', t.id, 'notes']) },
         h('span', { class: 'topic-num', 'aria-hidden': 'true' }, String(topics.indexOf(t) + 1)),
         h('span', { class: 'topic-title' }, t.title),
-        h('span', { class: 'topic-rule' }, plain(t.rule))))))));
+        h('span', { class: 'topic-rule' }, plain(t.rule))),
+      h('a', { class: 'topic-steps', href: buildHash(['week', week.id, 'learn', t.id, '1']), 'aria-label': `Step by step: ${t.title}` }, 'Step by step'))))));
 }
 
 function introStep(ctx, topic) {

@@ -107,9 +107,9 @@ function dialogue(ctx, q, session, data) {
 
 function reading(ctx, q, session, data) {
   const p = data.passages[q.passage];
-  const passage = h('article', { class: 'passage', 'aria-label': `Text: ${p.title}` },
+  const passage = h('article', { class: `passage${p.long ? ' is-long' : ''}`, 'aria-label': `Text: ${p.title}` },
     questionPicture(ctx, p.image),
-    h('div', {}, h('h3', {}, p.title), h('p', { class: 'passage-text' }, p.text)));
+    h('div', {}, h('h3', {}, p.title), p.text.split('\n\n').map((t) => h('p', { class: 'passage-text' }, t))));
   const header = h('div', { class: 'q-head reading-head' }, passage, h('div', { class: 'q-prompt' }, h('p', { class: 'q-sentence' }, q.prompt)));
   const r = choiceRenderer(ctx, q, session, { header, options: q.options });
   r.el.classList.add('is-reading');

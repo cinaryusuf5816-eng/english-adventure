@@ -96,8 +96,38 @@
       "expected": 20
     },
     {
-      "id": "should-decide",
+      "id": "should-situation",
       "letter": "I",
+      "title": "What should they do?",
+      "instruction": "Read. Choose the best idea.",
+      "description": "Real problems. Think first, then choose.",
+      "group": "should",
+      "type": "mcq",
+      "expected": 20
+    },
+    {
+      "id": "should-finish",
+      "letter": "J",
+      "title": "Finish the idea",
+      "instruction": "Choose the best ending.",
+      "description": "because, so, when, before … What comes next?",
+      "group": "should",
+      "type": "mcq",
+      "expected": 16
+    },
+    {
+      "id": "should-same",
+      "letter": "K",
+      "title": "Same meaning",
+      "instruction": "Which sentence means the same?",
+      "description": "It’s a good idea to rest. = You should rest.",
+      "group": "should",
+      "type": "mcq",
+      "expected": 12
+    },
+    {
+      "id": "should-decide",
+      "letter": "L",
       "title": "True or false?",
       "instruction": "Read. True or false?",
       "description": "Read the card. Is the sentence true or false?",
@@ -107,7 +137,7 @@
     },
     {
       "id": "should-dialogue",
-      "letter": "J",
+      "letter": "M",
       "title": "Dialogues",
       "instruction": "Complete the dialogue.",
       "description": "Ask for advice and give it.",
@@ -117,10 +147,20 @@
     },
     {
       "id": "should-reading",
-      "letter": "K",
+      "letter": "N",
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Read a short text and answer four questions.",
+      "group": "should",
+      "type": "reading",
+      "expected": 16
+    },
+    {
+      "id": "should-story",
+      "letter": "O",
+      "title": "Story time",
+      "instruction": "Read the story. Answer.",
+      "description": "Two long stories. Eight questions for each.",
       "group": "should",
       "type": "reading",
       "expected": 16
@@ -222,8 +262,28 @@
       "expected": 18
     },
     {
-      "id": "often-decide",
+      "id": "often-think",
       "letter": "K",
+      "title": "Work it out",
+      "instruction": "Read. Think. Choose.",
+      "description": "Count the days and the times. Then choose.",
+      "group": "often",
+      "type": "mcq",
+      "expected": 14
+    },
+    {
+      "id": "often-same",
+      "letter": "L",
+      "title": "Same meaning",
+      "instruction": "Which sentence means the same?",
+      "description": "Monday, Wednesday and Friday = three times a week",
+      "group": "often",
+      "type": "mcq",
+      "expected": 14
+    },
+    {
+      "id": "often-decide",
+      "letter": "M",
       "title": "True or false?",
       "instruction": "Read. True or false?",
       "description": "Read the card. Is the sentence true or false?",
@@ -233,7 +293,7 @@
     },
     {
       "id": "often-dialogue",
-      "letter": "L",
+      "letter": "N",
       "title": "Dialogues",
       "instruction": "Complete the dialogue.",
       "description": "Ask How often …? and answer.",
@@ -243,13 +303,23 @@
     },
     {
       "id": "often-reading",
-      "letter": "M",
+      "letter": "O",
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Read a short text and answer four questions.",
       "group": "often",
       "type": "reading",
       "expected": 12
+    },
+    {
+      "id": "often-story",
+      "letter": "P",
+      "title": "Story time",
+      "instruction": "Read the story. Answer.",
+      "description": "Two long stories. Eight questions for each.",
+      "group": "often",
+      "type": "reading",
+      "expected": 16
     },
     {
       "id": "health",
@@ -297,8 +367,18 @@
       "expected": 16
     },
     {
-      "id": "health-decide",
+      "id": "health-riddles",
       "letter": "F",
+      "title": "Riddles",
+      "instruction": "Read the clue. What is it?",
+      "description": "Which word is it? Read the clue.",
+      "group": "health",
+      "type": "mcq",
+      "expected": 18
+    },
+    {
+      "id": "health-decide",
+      "letter": "G",
       "title": "True or false?",
       "instruction": "Read. True or false?",
       "description": "Germs, the school nurse, a new tap.",
@@ -308,7 +388,7 @@
     },
     {
       "id": "health-dialogue",
-      "letter": "G",
+      "letter": "H",
       "title": "At the doctor’s",
       "instruction": "Complete the dialogue.",
       "description": "Say what is wrong. Be kind.",
@@ -317,14 +397,34 @@
       "expected": 5
     },
     {
+      "id": "health-talk",
+      "letter": "I",
+      "title": "Longer talks",
+      "instruction": "Read the talk. Choose the missing line.",
+      "description": "Four lines. One is missing.",
+      "group": "health",
+      "type": "dialogue",
+      "expected": 12
+    },
+    {
       "id": "health-reading",
-      "letter": "H",
+      "letter": "J",
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Clean water in the village.",
       "group": "health",
       "type": "reading",
       "expected": 4
+    },
+    {
+      "id": "health-story",
+      "letter": "K",
+      "title": "Story time",
+      "instruction": "Read the story. Answer.",
+      "description": "Two long stories. Eight questions for each.",
+      "group": "health",
+      "type": "reading",
+      "expected": 16
     }
   ],
   "cards": {
@@ -553,20 +653,57 @@
     "often-grandpa": {
       "title": "Healthy Grandpa",
       "text": "Grandpa is eighty and very healthy. He walks in the park every day. He usually eats fish and salad. He sometimes swims with his friends. He never eats fast food, and he always sleeps well."
+    },
+    "should-story-candy": {
+      "title": "Too Much Candy",
+      "image": "g-candy",
+      "text": "It is Friday night. Leo comes home from a party with a big bag of candy. “You should keep some for tomorrow,” says his sister. Leo laughs. He eats candy in the kitchen, on the sofa and even in bed. He doesn’t brush his teeth.\n\nOn Saturday morning, one side of Leo’s face hurts. He can’t eat his toast. “You should see the dentist,” says Mom.\n\nThe dentist looks at his teeth and finds a small hole. “You shouldn’t stop eating candy forever,” she says and smiles. “But you should eat it after a meal, not all day. And you should never go to bed without brushing!”\n\nAt home, Leo gives half of his candy to his sister. She doesn’t laugh. She hugs him.",
+      "long": true
+    },
+    "should-story-match": {
+      "title": "The Big Match",
+      "image": "h-leg",
+      "text": "Tomorrow is the big football match, and Sam is the best player on the team. But today he falls off his bike, and now his leg hurts. “Don’t tell the coach,” Sam says to Ana. “I want to play!”\n\nAna thinks for a minute. “You should be honest,” she says. “Your leg is red, and you can’t run. If you play, it can get worse.”\n\nSam is sad, but he calls the coach. “Thank you for telling me,” says the coach. “You shouldn’t run for a week. But you should come tomorrow. The team needs you.”\n\nThe next day, Sam sits next to the coach. He shouts, claps and gives water to his friends. The team wins, and everybody runs to Sam first.",
+      "long": true
+    },
+    "often-story-pepper": {
+      "title": "Who Eats the Fish?",
+      "image": "v-sleep",
+      "text": "Every Friday, Mia’s mom cooks fish. She always puts one small piece in the fridge for Saturday. But on Saturday mornings, the fish is never there!\n\nMia wants to find the answer, so she asks some questions. “Dad, how often do you eat fish at night?” “Never,” says Dad. “I sometimes have an apple.” Grandma usually goes to bed at nine, and she always sleeps well. Mom gets up once or twice a night, but she only drinks water.\n\n“And Pepper?” thinks Mia. Pepper usually sleeps on the blue cushion. But on Friday nights the cushion is empty!\n\nThis Friday, Mia waits in the dark kitchen. At eleven, a grey paw opens the fridge door. Now Mia always closes it with tape.",
+      "long": true
+    },
+    "often-story-habits": {
+      "title": "The Habit Chart",
+      "image": "f-how-often",
+      "text": "Ms. Rosa’s class has a new project. For one week, every pupil makes a habit chart. They write what they do and how often they do it.\n\nAna’s chart is full of ticks. She always washes her hands, and she usually goes to bed at nine. But there is a problem: she sometimes forgets to drink water. Sam’s chart is different. He drinks water six times a day, but he never makes his bed!\n\nOn Friday, they put the charts on the wall. Nobody has a perfect chart. “That’s good,” says Ms. Rosa. “A chart isn’t a test. It shows us one thing to change.”\n\nThe next week, Ana puts a bottle on her desk. And Sam? He makes his bed twice. It’s a start!",
+      "long": true
+    },
+    "health-story-water": {
+      "title": "A Tap for the Village",
+      "image": "c-carry",
+      "text": "Amina is ten. She lives in a small village, and there is no water in her house. Every morning, she walks to the river with a big bottle. The walk takes one hour. On the way back, the bottle is full and very heavy. Amina is often late for school.\n\nThe river isn’t clean. Cows drink there too, and sometimes the children get stomachaches.\n\nOne day, some workers come to the village. They dig a deep well and put a solar panel next to it. The sun makes the pump work, and clean water comes out of a tap!\n\nNow Amina fills her bottle in two minutes. She gets to school on time, and she has a new job there. She teaches the small children how to wash their hands.",
+      "long": true
+    },
+    "health-story-monday": {
+      "title": "A Strange Monday",
+      "image": "d-feeling",
+      "text": "On Monday morning, Mia says, “Mom, I feel sick. My head hurts, my throat hurts and my leg hurts too!” Mom takes her temperature. It is normal. “Hmm,” says Mom. “What’s the matter with your leg?” Mia looks at the floor. “It’s … a cold in my leg.”\n\nMom sits on the bed. “Is there a test today?” she asks in a soft voice. Mia is quiet. Then she says, “Yes. Math. I’m scared.”\n\n“Thank you for being honest,” says Mom. “Let’s look at your notes at breakfast.”\n\nAfter school, Mia runs into the house. “Seven out of ten!” she shouts. “And how is your leg?” asks Mom. They both laugh. It is the first cold in the world that goes away with math.",
+      "long": true
     }
   },
   "questions": [
     {
       "id": "w4-mc-001",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Ana ___ rest in bed.",
+      "prompt": "Ana ___ in bed.",
       "image": "a-rest",
       "options": [
-        "should",
-        "shouldn't"
+        "should rest",
+        "shouldn't rest",
+        "should rests"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -576,15 +713,16 @@
     },
     {
       "id": "w4-mc-002",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Sam ___ drink lots of water.",
+      "prompt": "Sam ___ lots of water.",
       "image": "a-water",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't drink",
+        "should drink",
+        "should drinks"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -594,15 +732,16 @@
     },
     {
       "id": "w4-mc-003",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Leo ___ go to the doctor.",
+      "prompt": "Leo ___ to the doctor.",
       "image": "a-doctor",
       "options": [
-        "should",
-        "shouldn't"
+        "should go",
+        "shouldn't go",
+        "should goes"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -612,15 +751,16 @@
     },
     {
       "id": "w4-mc-004",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Leo ___ go to the dentist.",
+      "prompt": "Leo ___ to the dentist.",
       "image": "a-dentist",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't go",
+        "should go",
+        "should goes"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -630,15 +770,16 @@
     },
     {
       "id": "w4-mc-005",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Mia ___ go to the school nurse.",
+      "prompt": "Mia ___ to the school nurse.",
       "image": "a-nurse",
       "options": [
-        "should",
-        "shouldn't"
+        "should go",
+        "shouldn't go",
+        "should goes"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -648,15 +789,16 @@
     },
     {
       "id": "w4-mc-006",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Ana ___ take some medicine.",
+      "prompt": "Ana ___ some medicine.",
       "image": "a-medicine",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't take",
+        "should take",
+        "should takes"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -666,15 +808,16 @@
     },
     {
       "id": "w4-mc-007",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Mia ___ use a tissue.",
+      "prompt": "Mia ___ a tissue.",
       "image": "a-tissue",
       "options": [
-        "should",
-        "shouldn't"
+        "should use",
+        "shouldn't use",
+        "should uses"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -684,15 +827,16 @@
     },
     {
       "id": "w4-mc-008",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Ana ___ cover her mouth.",
+      "prompt": "Ana ___ her mouth.",
       "image": "a-cover",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't cover",
+        "should cover",
+        "should covers"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -702,15 +846,16 @@
     },
     {
       "id": "w4-mc-009",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Sam ___ take his temperature.",
+      "prompt": "Sam ___ his temperature.",
       "image": "a-temperature",
       "options": [
-        "should",
-        "shouldn't"
+        "should take",
+        "shouldn't take",
+        "should takes"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -720,15 +865,16 @@
     },
     {
       "id": "w4-mc-010",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Leo ___ put on a bandage.",
+      "prompt": "Leo ___ on a bandage.",
       "image": "a-bandage",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't put",
+        "should put",
+        "should puts"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -738,15 +884,16 @@
     },
     {
       "id": "w4-mc-011",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Mia ___ stay at home.",
-      "image": "h-cold",
+      "prompt": "Mia ___ at home.",
+      "image": "s-home",
       "options": [
-        "should",
-        "shouldn't"
+        "should stay",
+        "shouldn't stay",
+        "should stays"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -756,15 +903,16 @@
     },
     {
       "id": "w4-mc-012",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Ana ___ wash her hands.",
+      "prompt": "Ana ___ her hands.",
       "image": "y-hands",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't wash",
+        "should wash",
+        "should washes"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -774,15 +922,16 @@
     },
     {
       "id": "w4-mc-013",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Mia ___ brush her teeth.",
+      "prompt": "Mia ___ her teeth.",
       "image": "y-teeth",
       "options": [
-        "should",
-        "shouldn't"
+        "should brush",
+        "shouldn't brush",
+        "should brushes"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -792,15 +941,16 @@
     },
     {
       "id": "w4-mc-014",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Sam ___ comb his hair.",
+      "prompt": "Sam ___ his hair.",
       "image": "y-hair",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't comb",
+        "should comb",
+        "should combs"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -810,15 +960,16 @@
     },
     {
       "id": "w4-mc-015",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Leo ___ wash his face.",
+      "prompt": "Leo ___ his face.",
       "image": "y-face",
       "options": [
-        "should",
-        "shouldn't"
+        "should wash",
+        "shouldn't wash",
+        "should washes"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -828,15 +979,16 @@
     },
     {
       "id": "w4-mc-016",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Ana ___ use hand gel.",
+      "prompt": "Ana ___ hand gel.",
       "image": "y-gel",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't use",
+        "should use",
+        "should uses"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -846,15 +998,16 @@
     },
     {
       "id": "w4-mc-017",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Leo ___ cut his nails.",
+      "prompt": "Leo ___ his nails.",
       "image": "y-nails",
       "options": [
-        "should",
-        "shouldn't"
+        "should cut",
+        "shouldn't cut",
+        "should cuts"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -864,15 +1017,16 @@
     },
     {
       "id": "w4-mc-018",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Sam ___ take a shower.",
+      "prompt": "Sam ___ a shower.",
       "image": "y-shower",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't take",
+        "should take",
+        "should takes"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -882,15 +1036,16 @@
     },
     {
       "id": "w4-mc-019",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Mia ___ wipe her mouth.",
+      "prompt": "Mia ___ her mouth.",
       "image": "y-wipe",
       "options": [
-        "should",
-        "shouldn't"
+        "should wipe",
+        "shouldn't wipe",
+        "should wipes"
       ],
       "answer": "a",
       "hint": "Is it a good idea? Yes!",
@@ -900,15 +1055,16 @@
     },
     {
       "id": "w4-mc-020",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
-      "prompt": "Ana ___ throw used tissues away.",
+      "prompt": "Ana ___ used tissues away.",
       "image": "g-bin",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't throw",
+        "should throw",
+        "should throws"
       ],
       "answer": "b",
       "hint": "Is it a good idea? Yes!",
@@ -918,15 +1074,16 @@
     },
     {
       "id": "w4-mc-021",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Leo ___ share a drink.",
-      "image": "s-share",
+      "prompt": "Leo ___ a drink.",
+      "image": "s-drink",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't share",
+        "should share",
+        "shouldn't shares"
       ],
       "answer": "a",
       "hint": "Is it a good idea? No!",
@@ -936,15 +1093,16 @@
     },
     {
       "id": "w4-mc-022",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Ana ___ go to school with a fever.",
+      "prompt": "Ana ___ to school with a fever.",
       "image": "h-fever",
       "options": [
-        "should",
-        "shouldn't"
+        "should go",
+        "shouldn't go",
+        "shouldn't goes"
       ],
       "answer": "b",
       "hint": "Is it a good idea? No!",
@@ -954,15 +1112,16 @@
     },
     {
       "id": "w4-mc-023",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Sam ___ play football today.",
+      "prompt": "Sam ___ football today.",
       "image": "h-leg",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't play",
+        "should play",
+        "shouldn't plays"
       ],
       "answer": "a",
       "hint": "Is it a good idea? No!",
@@ -972,15 +1131,16 @@
     },
     {
       "id": "w4-mc-024",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Leo ___ eat lots of candy.",
-      "image": "h-toothache",
+      "prompt": "Leo ___ lots of candy.",
+      "image": "g-candy",
       "options": [
-        "should",
-        "shouldn't"
+        "should eat",
+        "shouldn't eat",
+        "shouldn't eats"
       ],
       "answer": "b",
       "hint": "Is it a good idea? No!",
@@ -990,15 +1150,16 @@
     },
     {
       "id": "w4-mc-025",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Ana ___ sneeze on people.",
-      "image": "h-sneeze",
+      "prompt": "Ana ___ on people.",
+      "image": "g-spread",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't sneeze",
+        "should sneeze",
+        "shouldn't sneezes"
       ],
       "answer": "a",
       "hint": "Is it a good idea? No!",
@@ -1008,15 +1169,16 @@
     },
     {
       "id": "w4-mc-026",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Sam ___ eat with dirty hands.",
+      "prompt": "Sam ___ with dirty hands.",
       "image": "g-dirty",
       "options": [
-        "should",
-        "shouldn't"
+        "should eat",
+        "shouldn't eat",
+        "shouldn't eats"
       ],
       "answer": "b",
       "hint": "Is it a good idea? No!",
@@ -1026,15 +1188,16 @@
     },
     {
       "id": "w4-mc-027",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Ana ___ touch used tissues.",
-      "image": "g-everywhere",
+      "prompt": "Ana ___ used tissues.",
+      "image": "g-touch",
       "options": [
-        "shouldn't",
-        "should"
+        "shouldn't touch",
+        "should touch",
+        "shouldn't touches"
       ],
       "answer": "a",
       "hint": "Is it a good idea? No!",
@@ -1044,15 +1207,16 @@
     },
     {
       "id": "w4-mc-028",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Leo ___ bite his nails.",
-      "image": "y-nails",
+      "prompt": "Leo ___ his nails.",
+      "image": "y-bite",
       "options": [
-        "should",
-        "shouldn't"
+        "should bite",
+        "shouldn't bite",
+        "shouldn't bites"
       ],
       "answer": "b",
       "hint": "Is it a good idea? No!",
@@ -1371,7 +1535,7 @@
       "target": "negative",
       "level": 2,
       "prompt": "Which sentence is right?",
-      "image": "s-share",
+      "image": "s-drink",
       "options": [
         "You don't should share a drink.",
         "You shouldn't shares a drink.",
@@ -1485,7 +1649,7 @@
       "target": "mixed",
       "level": 1,
       "prompt": "Every time = ___",
-      "image": "y-teeth",
+      "image": "f-always",
       "options": [
         "sometimes",
         "never",
@@ -1504,7 +1668,7 @@
       "target": "mixed",
       "level": 1,
       "prompt": "Not one time = ___",
-      "image": "g-dirty",
+      "image": "f-never",
       "options": [
         "never",
         "usually",
@@ -1523,7 +1687,7 @@
       "target": "mixed",
       "level": 1,
       "prompt": "Most times = ___",
-      "image": "y-shower",
+      "image": "f-usually",
       "options": [
         "never",
         "usually",
@@ -1542,7 +1706,7 @@
       "target": "mixed",
       "level": 1,
       "prompt": "Some times, not always = ___",
-      "image": "y-gel",
+      "image": "f-sometimes",
       "options": [
         "always",
         "never",
@@ -1618,7 +1782,7 @@
       "target": "mixed",
       "level": 1,
       "prompt": "Leo cuts his nails ___ a week.",
-      "image": "y-nails",
+      "image": "f-once",
       "options": [
         "once",
         "always",
@@ -1656,7 +1820,7 @@
       "target": "mixed",
       "level": 1,
       "prompt": "The water bottle is ___.",
-      "image": "c-carry",
+      "image": "c-heavy",
       "options": [
         "tiny",
         "dirty",
@@ -1863,7 +2027,7 @@
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
-      "image": "h-cold",
+      "image": "s-home",
       "tokens": [
         "Mia",
         "should",
@@ -1909,7 +2073,7 @@
       "type": "jumbled",
       "target": "negative",
       "level": 1,
-      "image": "s-share",
+      "image": "s-drink",
       "tokens": [
         "Leo",
         "shouldn't",
@@ -1958,7 +2122,7 @@
       "type": "jumbled",
       "target": "negative",
       "level": 1,
-      "image": "h-toothache",
+      "image": "g-candy",
       "tokens": [
         "Leo",
         "shouldn't",
@@ -1982,7 +2146,7 @@
       "type": "jumbled",
       "target": "negative",
       "level": 1,
-      "image": "h-sneeze",
+      "image": "g-spread",
       "tokens": [
         "Ana",
         "shouldn't",
@@ -2029,7 +2193,7 @@
       "type": "jumbled",
       "target": "negative",
       "level": 1,
-      "image": "g-everywhere",
+      "image": "g-touch",
       "tokens": [
         "Ana",
         "shouldn't",
@@ -2149,7 +2313,7 @@
       "type": "jumbled",
       "target": "question",
       "level": 2,
-      "image": "s-share",
+      "image": "s-drink",
       "tokens": [
         "Should",
         "we",
@@ -2175,17 +2339,17 @@
       "image": "a-rest",
       "tokens": [
         "Should",
-        "Mia",
+        "Ana",
         "rest",
         "in",
         "bed"
       ],
       "end": "?",
       "answers": [
-        "Should Mia rest in bed"
+        "Should Ana rest in bed"
       ],
       "hint": "Start with Should.",
-      "explain": "Should Mia rest in bed? Yes, she should.",
+      "explain": "Should Ana rest in bed? Yes, she should.",
       "bank": "should-order",
       "core": true
     },
@@ -2198,7 +2362,7 @@
       "image": "a-bandage",
       "tokens": [
         "Should",
-        "Sam",
+        "Leo",
         "put",
         "on",
         "a",
@@ -2206,10 +2370,10 @@
       ],
       "end": "?",
       "answers": [
-        "Should Sam put on a bandage"
+        "Should Leo put on a bandage"
       ],
       "hint": "Start with Should.",
-      "explain": "Should Sam put on a bandage? Yes, he should.",
+      "explain": "Should Leo put on a bandage? Yes, he should.",
       "bank": "should-order",
       "core": true
     },
@@ -2488,7 +2652,7 @@
       "type": "jumbled",
       "target": "affirmative",
       "level": 2,
-      "image": "y-nails",
+      "image": "y-bite",
       "tokens": [
         "They",
         "never",
@@ -2530,203 +2694,223 @@
     },
     {
       "id": "w4-fb-001",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
-      "image": "a-rest",
-      "text": "Mia has a cold. She ___ rest.",
+      "image": "s-rest",
+      "text": "Mia has a cold. She ___.",
       "answers": [
-        "should"
+        "should rest"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should rest",
+        "shouldn't rest",
+        "should rests"
       ],
       "hint": "A good idea.",
       "explain": "Mia has a cold. She should rest.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "rest"
     },
     {
       "id": "w4-fb-002",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
       "image": "h-fever",
-      "text": "Ana has a fever. She ___ go to school.",
+      "text": "Ana has a fever. She ___ to school.",
       "answers": [
-        "shouldn't"
+        "shouldn't go"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should go",
+        "shouldn't go",
+        "shouldn't goes"
       ],
       "hint": "A bad idea.",
       "explain": "Ana has a fever. She shouldn't go to school.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "go"
     },
     {
       "id": "w4-fb-003",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
       "image": "a-dentist",
-      "text": "Leo has a toothache. He ___ go to the dentist.",
+      "text": "Leo has a toothache. He ___ to the dentist.",
       "answers": [
-        "should"
+        "should go"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should go",
+        "shouldn't go",
+        "should goes"
       ],
       "hint": "A good idea.",
       "explain": "Leo has a toothache. He should go to the dentist.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "go"
     },
     {
       "id": "w4-fb-004",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
-      "image": "h-toothache",
-      "text": "Leo has a toothache. He ___ eat candy.",
+      "image": "g-candy",
+      "text": "Leo has a toothache. He ___ candy.",
       "answers": [
-        "shouldn't"
+        "shouldn't eat"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should eat",
+        "shouldn't eat",
+        "shouldn't eats"
       ],
       "hint": "A bad idea.",
       "explain": "Leo has a toothache. He shouldn't eat candy.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "eat"
     },
     {
       "id": "w4-fb-005",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
       "image": "a-cover",
-      "text": "You ___ cover your mouth when you cough.",
+      "text": "You ___ your mouth when you cough.",
       "answers": [
-        "should"
+        "should cover"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should cover",
+        "shouldn't cover",
+        "should covers"
       ],
       "hint": "A good idea.",
       "explain": "You should cover your mouth when you cough.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "cover"
     },
     {
       "id": "w4-fb-006",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
-      "image": "s-share",
-      "text": "You ___ share a drink when you are sick.",
+      "image": "s-drink",
+      "text": "You ___ a drink when you are sick.",
       "answers": [
-        "shouldn't"
+        "shouldn't share"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should share",
+        "shouldn't share",
+        "shouldn't shares"
       ],
       "hint": "A bad idea.",
       "explain": "You shouldn't share a drink when you are sick.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "share"
     },
     {
       "id": "w4-fb-007",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
       "image": "a-tissue",
-      "text": "You ___ use a tissue when you sneeze.",
+      "text": "You ___ a tissue when you sneeze.",
       "answers": [
-        "should"
+        "should use"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should use",
+        "shouldn't use",
+        "should uses"
       ],
       "hint": "A good idea.",
       "explain": "You should use a tissue when you sneeze.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "use"
     },
     {
       "id": "w4-fb-008",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
-      "image": "h-sneeze",
-      "text": "You ___ sneeze on your friends.",
+      "image": "g-spread",
+      "text": "You ___ on your friends.",
       "answers": [
-        "shouldn't"
+        "shouldn't sneeze"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should sneeze",
+        "shouldn't sneeze",
+        "shouldn't sneezes"
       ],
       "hint": "A bad idea.",
       "explain": "You shouldn't sneeze on your friends.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "sneeze"
     },
     {
       "id": "w4-fb-009",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
       "image": "g-dirty",
-      "text": "We ___ eat with dirty hands.",
+      "text": "We ___ with dirty hands.",
       "answers": [
-        "shouldn't"
+        "shouldn't eat"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should eat",
+        "shouldn't eat",
+        "shouldn't eats"
       ],
       "hint": "A bad idea.",
       "explain": "We shouldn't eat with dirty hands.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "eat"
     },
     {
       "id": "w4-fb-010",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
       "image": "a-water",
-      "text": "You ___ drink lots of water.",
+      "text": "You ___ lots of water.",
       "answers": [
-        "should"
+        "should drink"
       ],
       "pool": [
-        "should",
-        "shouldn't"
+        "should drink",
+        "shouldn't drink",
+        "should drinks"
       ],
       "hint": "A good idea.",
       "explain": "You should drink lots of water.",
       "bank": "should-fill",
-      "core": true
+      "core": true,
+      "base": "drink"
     },
     {
       "id": "w4-fb-011",
@@ -2734,7 +2918,7 @@
       "type": "fill",
       "target": "affirmative",
       "level": 2,
-      "image": "y-teeth",
+      "image": "f-always",
       "text": "Mia brushes her teeth every morning and every night. She ___ brushes her teeth.",
       "answers": [
         "always"
@@ -2756,7 +2940,7 @@
       "type": "fill",
       "target": "affirmative",
       "level": 2,
-      "image": "g-dirty",
+      "image": "f-never",
       "text": "We ___ eat with dirty hands. Not one time!",
       "answers": [
         "never"
@@ -2778,7 +2962,7 @@
       "type": "fill",
       "target": "affirmative",
       "level": 2,
-      "image": "y-shower",
+      "image": "f-usually",
       "text": "Sam takes a shower most evenings. He ___ takes a shower in the evening.",
       "answers": [
         "usually"
@@ -2800,7 +2984,7 @@
       "type": "fill",
       "target": "affirmative",
       "level": 2,
-      "image": "y-gel",
+      "image": "f-sometimes",
       "text": "Ana uses hand gel two or three days a week. She ___ uses hand gel.",
       "answers": [
         "sometimes"
@@ -2822,7 +3006,7 @@
       "type": "fill",
       "target": "affirmative",
       "level": 2,
-      "image": "y-hands",
+      "image": "f-every-day",
       "text": "Ana washes her hands before every meal. She ___ washes her hands before meals.",
       "answers": [
         "always"
@@ -2844,7 +3028,7 @@
       "type": "fill",
       "target": "affirmative",
       "level": 2,
-      "image": "y-nails",
+      "image": "y-bite",
       "text": "Leo doesn’t bite his nails. Not one time! He ___ bites his nails.",
       "answers": [
         "never"
@@ -2906,7 +3090,7 @@
     },
     {
       "id": "w4-fb-019",
-      "v": 2,
+      "v": 3,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2917,7 +3101,8 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "you / they → do.",
       "explain": "How often do you brush your teeth?",
@@ -2926,7 +3111,7 @@
     },
     {
       "id": "w4-fb-020",
-      "v": 2,
+      "v": 3,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2937,7 +3122,8 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she → does.",
       "explain": "How often does Sam take a shower?",
@@ -2946,7 +3132,7 @@
     },
     {
       "id": "w4-fb-021",
-      "v": 2,
+      "v": 3,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2957,7 +3143,8 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she → does.",
       "explain": "How often does Ana use hand gel?",
@@ -2966,7 +3153,7 @@
     },
     {
       "id": "w4-fb-022",
-      "v": 2,
+      "v": 3,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2977,7 +3164,8 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "you / they → do.",
       "explain": "How often do they wash their hands?",
@@ -3028,7 +3216,7 @@
     },
     {
       "id": "w4-fb-025",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "vocabulary",
       "level": 1,
@@ -3039,7 +3227,8 @@
       ],
       "pool": [
         "a",
-        "an"
+        "an",
+        "some"
       ],
       "hint": "a e i o u → an.",
       "explain": "Mia has an earache.",
@@ -3048,7 +3237,7 @@
     },
     {
       "id": "w4-fb-026",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "vocabulary",
       "level": 1,
@@ -3059,7 +3248,8 @@
       ],
       "pool": [
         "a",
-        "an"
+        "an",
+        "some"
       ],
       "hint": "a e i o u → an.",
       "explain": "Sam has a headache.",
@@ -3068,7 +3258,7 @@
     },
     {
       "id": "w4-fb-027",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "vocabulary",
       "level": 1,
@@ -3079,7 +3269,8 @@
       ],
       "pool": [
         "a",
-        "an"
+        "an",
+        "some"
       ],
       "hint": "a e i o u → an.",
       "explain": "Mia has a cold.",
@@ -3088,7 +3279,7 @@
     },
     {
       "id": "w4-fb-028",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "vocabulary",
       "level": 1,
@@ -3099,7 +3290,8 @@
       ],
       "pool": [
         "a",
-        "an"
+        "an",
+        "some"
       ],
       "hint": "a e i o u → an.",
       "explain": "Leo has a toothache.",
@@ -3112,7 +3304,7 @@
       "type": "fill",
       "target": "mixed",
       "level": 1,
-      "image": "a-nurse",
+      "image": "d-feeling",
       "text": "How are you feeling___",
       "answers": [
         "?"
@@ -3306,7 +3498,7 @@
       "task": "negative",
       "cue": "A bad idea! Give advice with shouldn't.",
       "level": 1,
-      "image": "s-share",
+      "image": "s-drink",
       "from": "Leo shares a drink.",
       "answers": [
         "Leo shouldn't share a drink.",
@@ -3344,7 +3536,7 @@
       "task": "negative",
       "cue": "A bad idea! Give advice with shouldn't.",
       "level": 1,
-      "image": "h-toothache",
+      "image": "g-candy",
       "from": "Leo eats lots of candy.",
       "answers": [
         "Leo shouldn't eat lots of candy.",
@@ -3363,7 +3555,7 @@
       "task": "negative",
       "cue": "A bad idea! Give advice with shouldn't.",
       "level": 1,
-      "image": "h-sneeze",
+      "image": "g-spread",
       "from": "Ana sneezes on people.",
       "answers": [
         "Ana shouldn't sneeze on people.",
@@ -3402,12 +3594,12 @@
       "cue": "Ask for advice. Start with Should.",
       "level": 2,
       "image": "a-rest",
-      "from": "Mia should rest in bed.",
+      "from": "Ana should rest in bed.",
       "answers": [
-        "Should Mia rest in bed?"
+        "Should Ana rest in bed?"
       ],
       "hint": "Should + who + verb?",
-      "explain": "Should Mia rest in bed? Yes, she should.",
+      "explain": "Should Ana rest in bed? Yes, she should.",
       "bank": "should-change",
       "core": true
     },
@@ -3525,7 +3717,7 @@
       "type": "fix",
       "target": "affirmative",
       "level": 1,
-      "image": "a-rest",
+      "image": "s-rest",
       "words": [
         "Mia",
         "should",
@@ -3626,7 +3818,7 @@
       "type": "fix",
       "target": "negative",
       "level": 1,
-      "image": "s-share",
+      "image": "s-drink",
       "words": [
         "You",
         "should",
@@ -3679,7 +3871,7 @@
       "type": "fix",
       "target": "negative",
       "level": 1,
-      "image": "h-toothache",
+      "image": "g-candy",
       "words": [
         "Leo",
         "shouldn't",
@@ -3703,7 +3895,7 @@
       "type": "fix",
       "target": "negative",
       "level": 1,
-      "image": "h-sneeze",
+      "image": "g-spread",
       "words": [
         "We",
         "don't",
@@ -3886,7 +4078,7 @@
       "type": "fix",
       "target": "affirmative",
       "level": 1,
-      "image": "y-teeth",
+      "image": "f-always",
       "words": [
         "Mia",
         "never",
@@ -3913,7 +4105,7 @@
       "type": "fix",
       "target": "negative",
       "level": 1,
-      "image": "g-dirty",
+      "image": "f-never",
       "words": [
         "We",
         "always",
@@ -4407,7 +4599,7 @@
       "type": "dialogue",
       "target": "question",
       "level": 1,
-      "image": "a-nurse",
+      "image": "d-feeling",
       "lines": [
         {
           "who": "Nurse",
@@ -4491,14 +4683,14 @@
       "type": "dialogue",
       "target": "negative",
       "level": 1,
-      "image": "s-share",
+      "image": "s-drink",
       "lines": [
         {
-          "who": "Leo",
+          "who": "Ana",
           "text": "Can I have some of your juice?"
         },
         {
-          "who": "Mia",
+          "who": "Leo",
           "text": "Sorry, I have a cold. We ___ share drinks."
         }
       ],
@@ -4571,7 +4763,7 @@
     },
     {
       "id": "w4-rd-001",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
@@ -4580,7 +4772,8 @@
       "prompt": "What is the matter with Mia?",
       "options": [
         "She has a cold.",
-        "She has a toothache."
+        "She has a toothache.",
+        "She has an earache."
       ],
       "answer": "a",
       "hint": "Read the first sentence.",
@@ -4590,7 +4783,7 @@
     },
     {
       "id": "w4-rd-002",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
@@ -4599,7 +4792,8 @@
       "prompt": "Who takes her temperature?",
       "options": [
         "The dentist.",
-        "Dad."
+        "Dad.",
+        "The school nurse."
       ],
       "answer": "b",
       "hint": "Read the third sentence.",
@@ -4609,7 +4803,7 @@
     },
     {
       "id": "w4-rd-003",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "affirmative",
@@ -4617,7 +4811,8 @@
       "prompt": "What should Mia do?",
       "options": [
         "Stay in bed.",
-        "Go to school."
+        "Go to school.",
+        "Eat candy."
       ],
       "answer": "a",
       "hint": "Read what Dad says.",
@@ -4627,7 +4822,7 @@
     },
     {
       "id": "w4-rd-004",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
@@ -4636,7 +4831,8 @@
       "prompt": "When does Mia feel better?",
       "options": [
         "On Monday.",
-        "On Wednesday."
+        "On Wednesday.",
+        "On Sunday."
       ],
       "answer": "b",
       "hint": "Read the last sentence.",
@@ -4646,7 +4842,7 @@
     },
     {
       "id": "w4-rd-005",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
@@ -4655,7 +4851,8 @@
       "prompt": "Where do some children walk?",
       "options": [
         "To a river.",
-        "To a shop."
+        "To a shop.",
+        "To a park."
       ],
       "answer": "a",
       "hint": "Read the first sentence.",
@@ -4701,7 +4898,7 @@
     },
     {
       "id": "w4-rd-008",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
@@ -4710,7 +4907,8 @@
       "prompt": "Where does clean water come out?",
       "options": [
         "Out of a bottle.",
-        "Out of a tap."
+        "Out of a tap.",
+        "Out of the river."
       ],
       "answer": "b",
       "hint": "Read the last sentence.",
@@ -4720,7 +4918,7 @@
     },
     {
       "id": "w4-rd-009",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "negative",
@@ -4728,7 +4926,8 @@
       "prompt": "Can we see germs?",
       "options": [
         "No, we can't.",
-        "Yes, we can."
+        "Yes, we can.",
+        "Only at night."
       ],
       "answer": "a",
       "hint": "Read the second sentence.",
@@ -4738,7 +4937,7 @@
     },
     {
       "id": "w4-rd-010",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
@@ -4747,7 +4946,8 @@
       "prompt": "Where are germs?",
       "options": [
         "Only in the park.",
-        "Everywhere."
+        "Everywhere.",
+        "Only on people."
       ],
       "answer": "b",
       "hint": "Read the second sentence.",
@@ -4757,7 +4957,7 @@
     },
     {
       "id": "w4-rd-011",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "affirmative",
@@ -4765,7 +4965,8 @@
       "prompt": "When should we wash our hands?",
       "options": [
         "Before we eat.",
-        "After we sleep."
+        "After we sleep.",
+        "Only on Sundays."
       ],
       "answer": "a",
       "hint": "Read the last sentence.",
@@ -4775,7 +4976,7 @@
     },
     {
       "id": "w4-rd-012",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "affirmative",
@@ -4783,7 +4984,8 @@
       "prompt": "What should we do when we cough?",
       "options": [
         "Share a drink.",
-        "Cover our mouth."
+        "Cover our mouth.",
+        "Open the window."
       ],
       "answer": "b",
       "hint": "Read the last sentence.",
@@ -4793,7 +4995,7 @@
     },
     {
       "id": "w4-rd-013",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -4802,7 +5004,8 @@
       "prompt": "How often does Leo brush his teeth?",
       "options": [
         "Always, in the morning and at night.",
-        "Never."
+        "Never.",
+        "Once a week."
       ],
       "answer": "a",
       "hint": "Read the first sentence.",
@@ -4812,7 +5015,7 @@
     },
     {
       "id": "w4-rd-014",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -4821,7 +5024,8 @@
       "prompt": "When does Leo usually take a shower?",
       "options": [
         "Before school.",
-        "After football."
+        "After football.",
+        "On Sunday."
       ],
       "answer": "b",
       "hint": "Read the second sentence.",
@@ -4831,7 +5035,7 @@
     },
     {
       "id": "w4-rd-015",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -4840,7 +5044,8 @@
       "prompt": "How often does Leo cut his nails?",
       "options": [
         "Once a week.",
-        "Every day."
+        "Every day.",
+        "Never."
       ],
       "answer": "a",
       "hint": "Read the fourth sentence.",
@@ -5048,7 +5253,7 @@
     },
     {
       "id": "w4-hp-011",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5057,7 +5262,8 @@
       "prompt": "head + ache = ___",
       "options": [
         "headache",
-        "earache"
+        "earache",
+        "stomachache"
       ],
       "answer": "a",
       "hint": "head → headache.",
@@ -5065,7 +5271,7 @@
     },
     {
       "id": "w4-hp-012",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5074,7 +5280,8 @@
       "prompt": "ear + ache = ___",
       "options": [
         "stomachache",
-        "earache"
+        "earache",
+        "toothache"
       ],
       "answer": "b",
       "hint": "ear → earache.",
@@ -5082,7 +5289,7 @@
     },
     {
       "id": "w4-hp-013",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5091,7 +5298,8 @@
       "prompt": "tooth + ache = ___",
       "options": [
         "toothache",
-        "headache"
+        "headache",
+        "earache"
       ],
       "answer": "a",
       "hint": "tooth → toothache.",
@@ -5099,7 +5307,7 @@
     },
     {
       "id": "w4-hp-014",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5108,7 +5316,8 @@
       "prompt": "stomach + ache = ___",
       "options": [
         "toothache",
-        "stomachache"
+        "stomachache",
+        "headache"
       ],
       "answer": "b",
       "hint": "stomach → stomachache.",
@@ -5116,7 +5325,7 @@
     },
     {
       "id": "w4-hp-015",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5125,7 +5334,8 @@
       "prompt": "My throat hurts. I have a sore ___.",
       "options": [
         "throat",
-        "leg"
+        "leg",
+        "ear"
       ],
       "answer": "a",
       "hint": "a sore throat.",
@@ -5133,7 +5343,7 @@
     },
     {
       "id": "w4-hp-016",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5142,7 +5352,8 @@
       "prompt": "Ouch! My ___ hurts.",
       "options": [
         "hair",
-        "leg"
+        "leg",
+        "shirt"
       ],
       "answer": "b",
       "hint": "Look at Sam’s knee.",
@@ -5150,7 +5361,7 @@
     },
     {
       "id": "w4-hp-017",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5159,7 +5370,8 @@
       "prompt": "Mia’s nose is red. She has a ___.",
       "options": [
         "cold",
-        "remote"
+        "remote",
+        "village"
       ],
       "answer": "a",
       "hint": "a cold.",
@@ -5167,7 +5379,7 @@
     },
     {
       "id": "w4-hp-018",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5176,7 +5388,8 @@
       "prompt": "Ana is very hot. She has a ___.",
       "options": [
         "bandage",
-        "fever"
+        "fever",
+        "tissue"
       ],
       "answer": "b",
       "hint": "a fever.",
@@ -5184,7 +5397,7 @@
     },
     {
       "id": "w4-hp-019",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5193,7 +5406,8 @@
       "prompt": "Achoo! Ana is ___.",
       "options": [
         "sneezing",
-        "combing"
+        "combing",
+        "drinking"
       ],
       "answer": "a",
       "hint": "She is sneezing.",
@@ -5201,7 +5415,7 @@
     },
     {
       "id": "w4-hp-020",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5210,7 +5424,8 @@
       "prompt": "Sam is ___ into his elbow.",
       "options": [
         "washing",
-        "coughing"
+        "coughing",
+        "cutting"
       ],
       "answer": "b",
       "hint": "He is coughing.",
@@ -5218,7 +5433,7 @@
     },
     {
       "id": "w4-hp-021",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5227,7 +5442,8 @@
       "prompt": "Mia has ___ earache.",
       "options": [
         "an",
-        "a"
+        "a",
+        "some"
       ],
       "answer": "a",
       "hint": "an + earache.",
@@ -5235,7 +5451,7 @@
     },
     {
       "id": "w4-hp-022",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5244,7 +5460,8 @@
       "prompt": "Leo ___ a stomachache.",
       "options": [
         "have",
-        "has"
+        "has",
+        "having"
       ],
       "answer": "b",
       "hint": "Leo = he → has.",
@@ -5252,7 +5469,7 @@
     },
     {
       "id": "w4-hp-023",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5261,7 +5478,8 @@
       "prompt": "The doctor asks: What’s ___?",
       "options": [
         "wrong",
-        "right"
+        "right",
+        "matter"
       ],
       "answer": "a",
       "hint": "What’s wrong? = What’s the matter?",
@@ -5269,7 +5487,7 @@
     },
     {
       "id": "w4-hp-024",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5278,7 +5496,8 @@
       "prompt": "Which one is a health problem?",
       "options": [
         "a hairbrush",
-        "a headache"
+        "a headache",
+        "a toothbrush"
       ],
       "answer": "b",
       "hint": "A headache hurts.",
@@ -5286,7 +5505,7 @@
     },
     {
       "id": "w4-hp-025",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5295,7 +5514,8 @@
       "prompt": "Too much candy can give you a ___.",
       "options": [
         "toothache",
-        "earache"
+        "earache",
+        "runny nose"
       ],
       "answer": "a",
       "hint": "Candy is bad for teeth.",
@@ -5303,7 +5523,7 @@
     },
     {
       "id": "w4-hp-026",
-      "v": 1,
+      "v": 2,
       "bank": "health",
       "type": "mcq",
       "target": "vocabulary",
@@ -5312,7 +5532,8 @@
       "prompt": "When you have a cold, you ___ a lot.",
       "options": [
         "swim",
-        "sneeze"
+        "sneeze",
+        "comb"
       ],
       "answer": "b",
       "hint": "Achoo!",
@@ -5577,7 +5798,7 @@
       "type": "mcq",
       "target": "vocabulary",
       "level": 2,
-      "image": "y-teeth",
+      "image": "f-always",
       "prompt": "Mia brushes her teeth every morning and every night. How often?",
       "options": [
         "never",
@@ -5596,7 +5817,7 @@
       "type": "mcq",
       "target": "vocabulary",
       "level": 2,
-      "image": "g-dirty",
+      "image": "f-never",
       "prompt": "We don’t eat with dirty hands. Not one time. How often?",
       "options": [
         "never",
@@ -5615,7 +5836,7 @@
       "type": "mcq",
       "target": "vocabulary",
       "level": 2,
-      "image": "y-shower",
+      "image": "f-usually",
       "prompt": "Sam takes a shower five evenings a week. How often?",
       "options": [
         "never",
@@ -5634,7 +5855,7 @@
       "type": "mcq",
       "target": "vocabulary",
       "level": 2,
-      "image": "y-gel",
+      "image": "f-sometimes",
       "prompt": "Ana uses hand gel two days a week. How often?",
       "options": [
         "always",
@@ -5653,7 +5874,7 @@
       "type": "mcq",
       "target": "vocabulary",
       "level": 2,
-      "image": "y-nails",
+      "image": "f-once",
       "prompt": "Leo cuts his nails one time every week. How often?",
       "options": [
         "once a week",
@@ -5748,7 +5969,7 @@
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
-      "image": "y-nails",
+      "image": "y-bite",
       "prompt": "Which sentence is right?",
       "options": [
         "They bite never their nails.",
@@ -6003,7 +6224,7 @@
       "type": "mcq",
       "target": "mixed",
       "level": 1,
-      "image": "a-nurse",
+      "image": "d-feeling",
       "prompt": "You want to know how a sick friend is. You ask:",
       "options": [
         "How old are you?",
@@ -6021,7 +6242,7 @@
       "type": "mcq",
       "target": "mixed",
       "level": 1,
-      "image": "a-doctor",
+      "image": "d-wrong",
       "prompt": "Another way to say “What’s the matter?”:",
       "options": [
         "What's right?",
@@ -6129,7 +6350,7 @@
       "type": "mcq",
       "target": "mixed",
       "level": 1,
-      "image": "a-doctor",
+      "image": "d-patient",
       "prompt": "Leo is with the doctor. Leo is the ___.",
       "options": [
         "nurse",
@@ -6165,7 +6386,7 @@
       "type": "mcq",
       "target": "mixed",
       "level": 1,
-      "image": "h-cold",
+      "image": "s-home",
       "prompt": "Mia has a cold. She shouldn’t go to school. She should stay ___.",
       "options": [
         "at the pool",
@@ -6232,7 +6453,7 @@
     },
     {
       "id": "w4-wv-001",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6241,7 +6462,8 @@
       "prompt": "Germs are very small. We ___ see them.",
       "options": [
         "can’t",
-        "can"
+        "can",
+        "should"
       ],
       "answer": "a",
       "hint": "They are too small.",
@@ -6249,7 +6471,7 @@
     },
     {
       "id": "w4-wv-002",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6258,7 +6480,8 @@
       "prompt": "Germs are ___.",
       "options": [
         "only at home",
-        "everywhere"
+        "everywhere",
+        "very big"
       ],
       "answer": "b",
       "hint": "On doors, desks, pencils …",
@@ -6266,16 +6489,17 @@
     },
     {
       "id": "w4-wv-003",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
-      "image": "h-sneeze",
+      "image": "g-spread",
       "prompt": "Germs ___ when we sneeze.",
       "options": [
         "spread",
-        "sleep"
+        "sleep",
+        "drink"
       ],
       "answer": "a",
       "hint": "They go from person to person.",
@@ -6283,7 +6507,7 @@
     },
     {
       "id": "w4-wv-004",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6292,7 +6516,8 @@
       "prompt": "Ana throws her used tissue ___.",
       "options": [
         "on the desk",
-        "away"
+        "away",
+        "in her bag"
       ],
       "answer": "b",
       "hint": "Into the bin.",
@@ -6300,7 +6525,7 @@
     },
     {
       "id": "w4-wv-005",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6309,7 +6534,8 @@
       "prompt": "Sam has dirty hands. He should ___ them.",
       "options": [
         "wash",
-        "eat"
+        "eat",
+        "bite"
       ],
       "answer": "a",
       "hint": "Wash your hands before you eat.",
@@ -6317,7 +6543,7 @@
     },
     {
       "id": "w4-wv-006",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6326,7 +6552,8 @@
       "prompt": "A small town in the country is a ___.",
       "options": [
         "river",
-        "village"
+        "village",
+        "bottle"
       ],
       "answer": "b",
       "hint": "Look at the round houses.",
@@ -6334,7 +6561,7 @@
     },
     {
       "id": "w4-wv-007",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6343,7 +6570,8 @@
       "prompt": "The children fill bottles at the ___.",
       "options": [
         "river",
-        "school"
+        "school",
+        "roof"
       ],
       "answer": "a",
       "hint": "Water from the river.",
@@ -6351,7 +6579,7 @@
     },
     {
       "id": "w4-wv-008",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6360,7 +6588,8 @@
       "prompt": "She is ___ a heavy bottle.",
       "options": [
         "eating",
-        "carrying"
+        "carrying",
+        "wearing"
       ],
       "answer": "b",
       "hint": "carry = take in your arms.",
@@ -6368,7 +6597,7 @@
     },
     {
       "id": "w4-wv-009",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6377,7 +6606,8 @@
       "prompt": "A ___ takes water from deep under the ground.",
       "options": [
         "well",
-        "tap"
+        "tap",
+        "bottle"
       ],
       "answer": "a",
       "hint": "Look at the old well.",
@@ -6385,16 +6615,17 @@
     },
     {
       "id": "w4-wv-010",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
-      "image": "c-tap",
+      "image": "c-solar",
       "prompt": "A solar panel uses the ___ to make power.",
       "options": [
         "river",
-        "sun"
+        "sun",
+        "moon"
       ],
       "answer": "b",
       "hint": "solar = the sun.",
@@ -6402,16 +6633,17 @@
     },
     {
       "id": "w4-wv-011",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
-      "image": "c-tap",
+      "image": "c-clean",
       "prompt": "Clean water keeps us ___.",
       "options": [
         "healthy",
-        "sick"
+        "sick",
+        "dirty"
       ],
       "answer": "a",
       "hint": "Clean water is good for us.",
@@ -6419,7 +6651,7 @@
     },
     {
       "id": "w4-wv-012",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6428,7 +6660,8 @@
       "prompt": "Sam tells his mom the truth. That is ___.",
       "options": [
         "kindness",
-        "honesty"
+        "honesty",
+        "gratefulness"
       ],
       "answer": "b",
       "hint": "The truth.",
@@ -6436,7 +6669,7 @@
     },
     {
       "id": "w4-wv-013",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6445,7 +6678,8 @@
       "prompt": "Mia makes a card for her sick friend. That is ___.",
       "options": [
         "kindness",
-        "responsibility"
+        "responsibility",
+        "honesty"
       ],
       "answer": "a",
       "hint": "Being nice.",
@@ -6453,7 +6687,7 @@
     },
     {
       "id": "w4-wv-014",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6462,7 +6696,8 @@
       "prompt": "Leo says “Thank you!” That is ___.",
       "options": [
         "honesty",
-        "gratefulness"
+        "gratefulness",
+        "responsibility"
       ],
       "answer": "b",
       "hint": "Thank you.",
@@ -6470,7 +6705,7 @@
     },
     {
       "id": "w4-wv-015",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6479,7 +6714,8 @@
       "prompt": "Ana washes the dishes after lunch. That is ___.",
       "options": [
         "responsibility",
-        "gratefulness"
+        "gratefulness",
+        "honesty"
       ],
       "answer": "a",
       "hint": "Doing your job.",
@@ -6487,7 +6723,7 @@
     },
     {
       "id": "w4-wv-016",
-      "v": 1,
+      "v": 2,
       "bank": "world",
       "type": "mcq",
       "target": "vocabulary",
@@ -6496,7 +6732,8 @@
       "prompt": "Leo shares his crayons. He is being ___.",
       "options": [
         "sick",
-        "kind"
+        "kind",
+        "scared"
       ],
       "answer": "b",
       "hint": "Sharing toys is kind.",
@@ -6504,16 +6741,17 @@
     },
     {
       "id": "w4-should-gap-001",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "I am thirsty. I ___ drink some water.",
+      "prompt": "I am thirsty. I ___ some water.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should drink",
+        "shouldn’t drink",
+        "should drinks"
       ],
       "answer": "a",
       "hint": "A good idea → should.",
@@ -6521,50 +6759,53 @@
     },
     {
       "id": "w4-should-gap-002",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Leo’s tooth hurts. Leo ___ go to the dentist.",
+      "prompt": "Leo’s tooth hurts. He ___ to the dentist.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t go",
+        "should go",
+        "should goes"
       ],
       "answer": "b",
       "hint": "A good idea → should.",
-      "explain": "Leo’s tooth hurts. Leo should go to the dentist."
+      "explain": "Leo’s tooth hurts. He should go to the dentist."
     },
     {
       "id": "w4-should-gap-003",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Mia has a fever. Mia ___ stay in bed.",
+      "prompt": "Mia has a fever. She ___ in bed.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should stay",
+        "shouldn’t stay",
+        "should stays"
       ],
       "answer": "a",
       "hint": "A good idea → should.",
-      "explain": "Mia has a fever. Mia should stay in bed."
+      "explain": "Mia has a fever. She should stay in bed."
     },
     {
       "id": "w4-should-gap-004",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "We are going to eat lunch. We ___ wash our hands.",
+      "prompt": "We are going to eat lunch. We ___ our hands.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t wash",
+        "should wash",
+        "should washes"
       ],
       "answer": "b",
       "hint": "A good idea → should.",
@@ -6572,50 +6813,53 @@
     },
     {
       "id": "w4-should-gap-005",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Ana has a bad cough. Ana ___ take some medicine.",
+      "prompt": "Ana has a bad cough. She ___ some medicine.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should take",
+        "shouldn’t take",
+        "should takes"
       ],
       "answer": "a",
       "hint": "A good idea → should.",
-      "explain": "Ana has a bad cough. Ana should take some medicine."
+      "explain": "Ana has a bad cough. She should take some medicine."
     },
     {
       "id": "w4-should-gap-006",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "There is a cut on Sam’s finger. Sam ___ put on a bandage.",
+      "prompt": "There is a cut on Sam’s finger. He ___ on a bandage.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t put",
+        "should put",
+        "should puts"
       ],
       "answer": "b",
       "hint": "A good idea → should.",
-      "explain": "There is a cut on Sam’s finger. Sam should put on a bandage."
+      "explain": "There is a cut on Sam’s finger. He should put on a bandage."
     },
     {
       "id": "w4-should-gap-007",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "You are sneezing. You ___ use a tissue.",
+      "prompt": "You are sneezing. You ___ a tissue.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should use",
+        "shouldn’t use",
+        "should uses"
       ],
       "answer": "a",
       "hint": "A good idea → should.",
@@ -6623,16 +6867,17 @@
     },
     {
       "id": "w4-should-gap-008",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "It is very cold outside. They ___ wear warm clothes.",
+      "prompt": "It is very cold outside. They ___ warm clothes.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t wear",
+        "should wear",
+        "should wears"
       ],
       "answer": "b",
       "hint": "A good idea → should.",
@@ -6640,67 +6885,71 @@
     },
     {
       "id": "w4-should-gap-009",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "My brother is always tired. My brother ___ go to bed early.",
+      "prompt": "My brother is always tired. He ___ to bed early.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should go",
+        "shouldn’t go",
+        "should goes"
       ],
       "answer": "a",
       "hint": "A good idea → should.",
-      "explain": "My brother is always tired. My brother should go to bed early."
+      "explain": "My brother is always tired. He should go to bed early."
     },
     {
       "id": "w4-should-gap-010",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "My sister only eats candy. My sister ___ eat more fruit.",
+      "prompt": "My sister only eats candy. She ___ more fruit.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t eat",
+        "should eat",
+        "should eats"
       ],
       "answer": "b",
       "hint": "A good idea → should.",
-      "explain": "My sister only eats candy. My sister should eat more fruit."
+      "explain": "My sister only eats candy. She should eat more fruit."
     },
     {
       "id": "w4-should-gap-011",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Dad’s back hurts a lot. Dad ___ see a doctor.",
+      "prompt": "Dad’s back hurts a lot. He ___ a doctor.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should see",
+        "shouldn’t see",
+        "should sees"
       ],
       "answer": "a",
       "hint": "A good idea → should.",
-      "explain": "Dad’s back hurts a lot. Dad should see a doctor."
+      "explain": "Dad’s back hurts a lot. He should see a doctor."
     },
     {
       "id": "w4-should-gap-012",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "You are coughing. You ___ cover your mouth.",
+      "prompt": "You are coughing. You ___ your mouth.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t cover",
+        "should cover",
+        "should covers"
       ],
       "answer": "b",
       "hint": "A good idea → should.",
@@ -6708,16 +6957,17 @@
     },
     {
       "id": "w4-should-gap-013",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "The sun is very hot. The children ___ wear hats.",
+      "prompt": "The sun is very hot. The children ___ hats.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should wear",
+        "shouldn’t wear",
+        "should wears"
       ],
       "answer": "a",
       "hint": "A good idea → should.",
@@ -6725,16 +6975,17 @@
     },
     {
       "id": "w4-should-gap-014",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "It is bedtime. I ___ brush my teeth.",
+      "prompt": "It is bedtime. I ___ my teeth.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t brush",
+        "should brush",
+        "should brushes"
       ],
       "answer": "b",
       "hint": "A good idea → should.",
@@ -7000,13 +7251,13 @@
     },
     {
       "id": "w4-should-fill-003",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "My brother is always tired. My brother ___ to bed early.",
+      "text": "My brother is always tired. He ___ to bed early.",
       "answers": [
         "should go"
       ],
@@ -7016,18 +7267,18 @@
         "should to go"
       ],
       "hint": "A good idea → should. Then the base verb.",
-      "explain": "My brother is always tired. My brother should go to bed early.",
+      "explain": "My brother is always tired. He should go to bed early.",
       "base": "go"
     },
     {
       "id": "w4-should-fill-004",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "My sister only eats candy. My sister ___ more fruit.",
+      "text": "My sister only eats candy. She ___ more fruit.",
       "answers": [
         "should eat"
       ],
@@ -7037,18 +7288,18 @@
         "should to eat"
       ],
       "hint": "A good idea → should. Then the base verb.",
-      "explain": "My sister only eats candy. My sister should eat more fruit.",
+      "explain": "My sister only eats candy. She should eat more fruit.",
       "base": "eat"
     },
     {
       "id": "w4-should-fill-005",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Dad’s back hurts a lot. Dad ___ a doctor.",
+      "text": "Dad’s back hurts a lot. He ___ a doctor.",
       "answers": [
         "should see"
       ],
@@ -7058,7 +7309,7 @@
         "should to see"
       ],
       "hint": "A good idea → should. Then the base verb.",
-      "explain": "Dad’s back hurts a lot. Dad should see a doctor.",
+      "explain": "Dad’s back hurts a lot. He should see a doctor.",
       "base": "see"
     },
     {
@@ -7126,13 +7377,13 @@
     },
     {
       "id": "w4-should-fill-009",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Leo feels sick. Leo ___ for an hour.",
+      "text": "Leo feels sick. He ___ for an hour.",
       "answers": [
         "should rest"
       ],
@@ -7142,18 +7393,18 @@
         "should to rest"
       ],
       "hint": "A good idea → should. Then the base verb.",
-      "explain": "Leo feels sick. Leo should rest for an hour.",
+      "explain": "Leo feels sick. He should rest for an hour.",
       "base": "rest"
     },
     {
       "id": "w4-should-fill-010",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "Mia feels sick in class. Mia ___ the teacher.",
+      "text": "Mia feels sick in class. She ___ the teacher.",
       "answers": [
         "should tell"
       ],
@@ -7163,7 +7414,7 @@
         "should to tell"
       ],
       "hint": "A good idea → should. Then the base verb.",
-      "explain": "Mia feels sick in class. Mia should tell the teacher.",
+      "explain": "Mia feels sick in class. She should tell the teacher.",
       "base": "tell"
     },
     {
@@ -7189,13 +7440,13 @@
     },
     {
       "id": "w4-should-fill-012",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "affirmative",
-      "text": "My friends sit on the sofa all day. My friends ___ outside.",
+      "text": "My friends sit on the sofa all day. They ___ outside.",
       "answers": [
         "should play"
       ],
@@ -7205,7 +7456,7 @@
         "should to play"
       ],
       "hint": "A good idea → should. Then the base verb.",
-      "explain": "My friends sit on the sofa all day. My friends should play outside.",
+      "explain": "My friends sit on the sofa all day. They should play outside.",
       "base": "play"
     },
     {
@@ -7749,50 +8000,53 @@
     },
     {
       "id": "w4-should-gap-015",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Leo’s tooth hurts. Leo ___ eat more candy.",
+      "prompt": "Leo’s tooth hurts. He ___ more candy.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t eat",
+        "should eat",
+        "shouldn’t eats"
       ],
       "answer": "a",
       "hint": "A bad idea → shouldn’t.",
-      "explain": "Leo’s tooth hurts. Leo shouldn’t eat more candy."
+      "explain": "Leo’s tooth hurts. He shouldn’t eat more candy."
     },
     {
       "id": "w4-should-gap-016",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Ana has a fever. Ana ___ go to school today.",
+      "prompt": "Ana has a fever. She ___ to school today.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should go",
+        "shouldn’t go",
+        "shouldn’t goes"
       ],
       "answer": "b",
       "hint": "A bad idea → shouldn’t.",
-      "explain": "Ana has a fever. Ana shouldn’t go to school today."
+      "explain": "Ana has a fever. She shouldn’t go to school today."
     },
     {
       "id": "w4-should-gap-017",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Our hands are full of mud. We ___ eat with dirty hands.",
+      "prompt": "Our hands are full of mud. We ___ with dirty hands.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t eat",
+        "should eat",
+        "shouldn’t eats"
       ],
       "answer": "a",
       "hint": "A bad idea → shouldn’t.",
@@ -7800,16 +8054,17 @@
     },
     {
       "id": "w4-should-gap-018",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Sneezing sends germs everywhere. You ___ sneeze on people.",
+      "prompt": "Sneezing sends germs everywhere. You ___ on people.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should sneeze",
+        "shouldn’t sneeze",
+        "shouldn’t sneezes"
       ],
       "answer": "b",
       "hint": "A bad idea → shouldn’t.",
@@ -7817,50 +8072,53 @@
     },
     {
       "id": "w4-should-gap-019",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Sam’s leg hurts. Sam ___ run today.",
+      "prompt": "Sam’s leg hurts. He ___ today.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t run",
+        "should run",
+        "shouldn’t runs"
       ],
       "answer": "a",
       "hint": "A bad idea → shouldn’t.",
-      "explain": "Sam’s leg hurts. Sam shouldn’t run today."
+      "explain": "Sam’s leg hurts. He shouldn’t run today."
     },
     {
       "id": "w4-should-gap-020",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Mia has a sore throat. Mia ___ shout.",
+      "prompt": "Mia has a sore throat. She ___.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should shout",
+        "shouldn’t shout",
+        "shouldn’t shouts"
       ],
       "answer": "b",
       "hint": "A bad idea → shouldn’t.",
-      "explain": "Mia has a sore throat. Mia shouldn’t shout."
+      "explain": "Mia has a sore throat. She shouldn’t shout."
     },
     {
       "id": "w4-should-gap-021",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "One of them has a cold. They ___ share a bottle.",
+      "prompt": "One of them has a cold. They ___ a bottle.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t share",
+        "should share",
+        "shouldn’t shares"
       ],
       "answer": "a",
       "hint": "A bad idea → shouldn’t.",
@@ -7868,16 +8126,17 @@
     },
     {
       "id": "w4-should-gap-022",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "I have school in the morning. I ___ watch TV all night.",
+      "prompt": "I have school in the morning. I ___ TV all night.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should watch",
+        "shouldn’t watch",
+        "shouldn’t watches"
       ],
       "answer": "b",
       "hint": "A bad idea → shouldn’t.",
@@ -7885,33 +8144,35 @@
     },
     {
       "id": "w4-should-gap-023",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "My brother can’t sleep. My brother ___ drink cola at night.",
+      "prompt": "My brother can’t sleep. He ___ cola at night.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t drink",
+        "should drink",
+        "shouldn’t drinks"
       ],
       "answer": "a",
       "hint": "A bad idea → shouldn’t.",
-      "explain": "My brother can’t sleep. My brother shouldn’t drink cola at night."
+      "explain": "My brother can’t sleep. He shouldn’t drink cola at night."
     },
     {
       "id": "w4-should-gap-024",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "The pan is very hot! My sister ___ touch the pan.",
+      "prompt": "The pan is very hot! My sister ___ the pan.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should touch",
+        "shouldn’t touch",
+        "shouldn’t touches"
       ],
       "answer": "b",
       "hint": "A bad idea → shouldn’t.",
@@ -7919,16 +8180,17 @@
     },
     {
       "id": "w4-should-gap-025",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "There are lots of cars. The children ___ play in the road.",
+      "prompt": "There are lots of cars. The children ___ in the road.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t play",
+        "should play",
+        "shouldn’t plays"
       ],
       "answer": "a",
       "hint": "A bad idea → shouldn’t.",
@@ -7936,33 +8198,35 @@
     },
     {
       "id": "w4-should-gap-026",
-      "v": 1,
+      "v": 3,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Dad’s back hurts. Dad ___ lift heavy boxes.",
+      "prompt": "Dad’s back hurts. He ___ heavy boxes.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should lift",
+        "shouldn’t lift",
+        "shouldn’t lifts"
       ],
       "answer": "b",
       "hint": "A bad idea → shouldn’t.",
-      "explain": "Dad’s back hurts. Dad shouldn’t lift heavy boxes."
+      "explain": "Dad’s back hurts. He shouldn’t lift heavy boxes."
     },
     {
       "id": "w4-should-gap-027",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "There are germs under your nails. You ___ bite your nails.",
+      "prompt": "There are germs under your nails. You ___ your nails.",
       "options": [
-        "shouldn’t",
-        "should"
+        "shouldn’t bite",
+        "should bite",
+        "shouldn’t bites"
       ],
       "answer": "a",
       "hint": "A bad idea → shouldn’t.",
@@ -7970,16 +8234,17 @@
     },
     {
       "id": "w4-should-gap-028",
-      "v": 1,
+      "v": 2,
       "bank": "should-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "negative",
-      "prompt": "Clean water is important. We ___ leave the tap open.",
+      "prompt": "Clean water is important. We ___ the tap open.",
       "options": [
-        "should",
-        "shouldn’t"
+        "should leave",
+        "shouldn’t leave",
+        "shouldn’t leaves"
       ],
       "answer": "b",
       "hint": "A bad idea → shouldn’t.",
@@ -8245,13 +8510,13 @@
     },
     {
       "id": "w4-should-fill-015",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "My brother can’t sleep. My brother ___ cola at night.",
+      "text": "My brother can’t sleep. He ___ cola at night.",
       "answers": [
         "shouldn’t drink"
       ],
@@ -8261,7 +8526,7 @@
         "shouldn’t to drink"
       ],
       "hint": "A bad idea → shouldn’t. Then the base verb.",
-      "explain": "My brother can’t sleep. My brother shouldn’t drink cola at night.",
+      "explain": "My brother can’t sleep. He shouldn’t drink cola at night.",
       "base": "drink"
     },
     {
@@ -8308,13 +8573,13 @@
     },
     {
       "id": "w4-should-fill-018",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "Dad’s back hurts. Dad ___ heavy boxes.",
+      "text": "Dad’s back hurts. He ___ heavy boxes.",
       "answers": [
         "shouldn’t lift"
       ],
@@ -8324,7 +8589,7 @@
         "shouldn’t to lift"
       ],
       "hint": "A bad idea → shouldn’t. Then the base verb.",
-      "explain": "Dad’s back hurts. Dad shouldn’t lift heavy boxes.",
+      "explain": "Dad’s back hurts. He shouldn’t lift heavy boxes.",
       "base": "lift"
     },
     {
@@ -8392,13 +8657,13 @@
     },
     {
       "id": "w4-should-fill-022",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "Ana has an earache. Ana ___ to loud music.",
+      "text": "Ana has an earache. She ___ to loud music.",
       "answers": [
         "shouldn’t listen"
       ],
@@ -8408,18 +8673,18 @@
         "shouldn’t to listen"
       ],
       "hint": "A bad idea → shouldn’t. Then the base verb.",
-      "explain": "Ana has an earache. Ana shouldn’t listen to loud music.",
+      "explain": "Ana has an earache. She shouldn’t listen to loud music.",
       "base": "listen"
     },
     {
       "id": "w4-should-fill-023",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "Sam feels hot and his head hurts. Sam ___ in the hot sun.",
+      "text": "Sam feels hot and his head hurts. He ___ in the hot sun.",
       "answers": [
         "shouldn’t sit"
       ],
@@ -8429,18 +8694,18 @@
         "shouldn’t to sit"
       ],
       "hint": "A bad idea → shouldn’t. Then the base verb.",
-      "explain": "Sam feels hot and his head hurts. Sam shouldn’t sit in the hot sun.",
+      "explain": "Sam feels hot and his head hurts. He shouldn’t sit in the hot sun.",
       "base": "sit"
     },
     {
       "id": "w4-should-fill-024",
-      "v": 1,
+      "v": 2,
       "bank": "should-fill",
       "core": true,
       "level": 1,
       "type": "fill",
       "target": "negative",
-      "text": "Mia has a bad cold. Mia ___ today.",
+      "text": "Mia has a bad cold. She ___ today.",
       "answers": [
         "shouldn’t swim"
       ],
@@ -8450,7 +8715,7 @@
         "shouldn’t to swim"
       ],
       "hint": "A bad idea → shouldn’t. Then the base verb.",
-      "explain": "Mia has a bad cold. Mia shouldn’t swim today.",
+      "explain": "Mia has a bad cold. She shouldn’t swim today.",
       "base": "swim"
     },
     {
@@ -10953,13 +11218,13 @@
     },
     {
       "id": "w4-often-gap-012",
-      "v": 1,
+      "v": 2,
       "bank": "often-gap",
       "core": true,
       "level": 1,
       "type": "mcq",
       "target": "affirmative",
-      "prompt": "Pepper is a cat! Zero times. Pepper ___ drinks cola.",
+      "prompt": "Pepper is a cat! Zero times. It ___ drinks cola.",
       "options": [
         "never",
         "usually",
@@ -10967,7 +11232,7 @@
       ],
       "answer": "a",
       "hint": "always 100% · usually 80% · sometimes 50% · never 0%",
-      "explain": "Pepper is a cat! Zero times. Pepper never drinks cola."
+      "explain": "Pepper is a cat! Zero times. It never drinks cola."
     },
     {
       "id": "w4-often-gap-013",
@@ -12267,7 +12532,7 @@
     },
     {
       "id": "w4-often-do-001",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12279,14 +12544,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Mia brush her teeth?"
     },
     {
       "id": "w4-often-do-002",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12298,14 +12564,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Sam walk to school?"
     },
     {
       "id": "w4-often-do-003",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12317,14 +12584,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Ana use hand gel?"
     },
     {
       "id": "w4-often-do-004",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12336,14 +12604,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Leo bite his nails?"
     },
     {
       "id": "w4-often-do-005",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12355,14 +12624,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "I / you / we / they → do",
       "explain": "How often do I wash my hands?"
     },
     {
       "id": "w4-often-do-006",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12374,14 +12644,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "I / you / we / they → do",
       "explain": "How often do we have dinner at seven?"
     },
     {
       "id": "w4-often-do-007",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12393,14 +12664,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "I / you / we / they → do",
       "explain": "How often do they ride bikes to school?"
     },
     {
       "id": "w4-often-do-008",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12412,14 +12684,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "I / you / we / they → do",
       "explain": "How often do we eat with dirty hands?"
     },
     {
       "id": "w4-often-do-009",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12431,14 +12704,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Dad make breakfast?"
     },
     {
       "id": "w4-often-do-010",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12450,14 +12724,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Mia read in bed?"
     },
     {
       "id": "w4-often-do-011",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12469,14 +12744,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Sam play chess?"
     },
     {
       "id": "w4-often-do-012",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12488,14 +12764,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Pepper drink cola?"
     },
     {
       "id": "w4-often-do-013",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12507,14 +12784,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Leo wear a helmet?"
     },
     {
       "id": "w4-often-do-014",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12526,14 +12804,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does my sister comb her hair?"
     },
     {
       "id": "w4-often-do-015",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12545,14 +12824,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Mom cook fish?"
     },
     {
       "id": "w4-often-do-016",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12564,14 +12844,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "I / you / we / they → do",
       "explain": "How often do they share toothbrushes?"
     },
     {
       "id": "w4-often-do-017",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12583,14 +12864,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Ana make her bed?"
     },
     {
       "id": "w4-often-do-018",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12602,14 +12884,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "I / you / we / they → do",
       "explain": "How often do my friends play in the park?"
     },
     {
       "id": "w4-often-do-019",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12621,14 +12904,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "I / you / we / they → do",
       "explain": "How often do I help in the kitchen?"
     },
     {
       "id": "w4-often-do-020",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12640,14 +12924,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does my brother go to bed late?"
     },
     {
       "id": "w4-often-do-021",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12659,14 +12944,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
       "hint": "I / you / we / they → do",
       "explain": "How often do we say thank you?"
     },
     {
       "id": "w4-often-do-022",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12678,14 +12964,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Leo take a shower?"
     },
     {
       "id": "w4-often-do-023",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12697,14 +12984,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Grandpa watch TV?"
     },
     {
       "id": "w4-often-do-024",
-      "v": 1,
+      "v": 2,
       "bank": "often-do",
       "core": true,
       "level": 1,
@@ -12716,7 +13004,8 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "is"
       ],
       "hint": "he / she / it → does",
       "explain": "How often does Sam throw paper on the floor?"
@@ -15824,6 +16113,3030 @@
       "answer": "a",
       "hint": "Read the last sentence.",
       "explain": "Never."
+    },
+    {
+      "id": "w4-should-story-001",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-candy",
+      "prompt": "What is the story about?",
+      "options": [
+        "A girl who works as a dentist.",
+        "A boy who eats too much candy.",
+        "A family that goes to a party."
+      ],
+      "answer": "b",
+      "hint": "Think about the whole story, not one line.",
+      "explain": "A boy who eats too much candy."
+    },
+    {
+      "id": "w4-should-story-002",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-candy",
+      "prompt": "What is his sister’s advice on Friday?",
+      "options": [
+        "He should give her all the candy.",
+        "He should go to the dentist.",
+        "He should keep some candy for the next day."
+      ],
+      "answer": "c",
+      "hint": "Read what she says in the first part.",
+      "explain": "He should keep some candy for the next day."
+    },
+    {
+      "id": "w4-should-story-003",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-candy",
+      "prompt": "Why can’t Leo eat his toast?",
+      "options": [
+        "He has a toothache.",
+        "The toast is too hot.",
+        "He is late for school."
+      ],
+      "answer": "a",
+      "hint": "One side of his face hurts.",
+      "explain": "He has a toothache."
+    },
+    {
+      "id": "w4-should-story-004",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-candy",
+      "prompt": "What does the dentist find?",
+      "options": [
+        "A candy in his mouth.",
+        "A small hole in a tooth.",
+        "A broken tooth."
+      ],
+      "answer": "b",
+      "hint": "Read the third part.",
+      "explain": "A small hole in a tooth."
+    },
+    {
+      "id": "w4-should-story-005",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-candy",
+      "prompt": "Can Leo eat candy again?",
+      "options": [
+        "No, never again.",
+        "Yes, all day.",
+        "Yes, but after a meal."
+      ],
+      "answer": "c",
+      "hint": "Read the dentist’s words again.",
+      "explain": "Yes, but after a meal."
+    },
+    {
+      "id": "w4-should-story-006",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-candy",
+      "prompt": "What was Leo’s biggest mistake at night?",
+      "options": [
+        "He went to bed without brushing his teeth.",
+        "He came home from a party.",
+        "He sat in the kitchen."
+      ],
+      "answer": "a",
+      "hint": "The dentist says “never”.",
+      "explain": "He went to bed without brushing his teeth."
+    },
+    {
+      "id": "w4-should-story-007",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-candy",
+      "prompt": "“She hugs him.” Who is “she”?",
+      "options": [
+        "The dentist.",
+        "Leo’s sister.",
+        "Leo’s mom."
+      ],
+      "answer": "b",
+      "hint": "Read the sentence before it.",
+      "explain": "Leo’s sister."
+    },
+    {
+      "id": "w4-should-story-008",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-candy",
+      "prompt": "Which sentence is true about Leo at the end?",
+      "options": [
+        "He is angry with his sister.",
+        "He wants more candy.",
+        "He listens to good advice now."
+      ],
+      "answer": "c",
+      "hint": "What does he do with his candy?",
+      "explain": "He listens to good advice now."
+    },
+    {
+      "id": "w4-should-story-009",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-match",
+      "prompt": "What is Sam’s problem?",
+      "options": [
+        "His leg hurts before a big match.",
+        "He can’t find his bike.",
+        "He doesn’t like football."
+      ],
+      "answer": "a",
+      "hint": "Read the first part.",
+      "explain": "His leg hurts before a big match."
+    },
+    {
+      "id": "w4-should-story-010",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-match",
+      "prompt": "What does Sam want at first?",
+      "options": [
+        "To go to the doctor.",
+        "To keep it a secret.",
+        "To stay at home."
+      ],
+      "answer": "b",
+      "hint": "“Don’t tell the coach.”",
+      "explain": "To keep it a secret."
+    },
+    {
+      "id": "w4-should-story-011",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-match",
+      "prompt": "What does Ana think Sam should do?",
+      "options": [
+        "Play for ten minutes.",
+        "Buy a new bike.",
+        "Tell the truth."
+      ],
+      "answer": "c",
+      "hint": "Look for the word honest.",
+      "explain": "Tell the truth."
+    },
+    {
+      "id": "w4-should-story-012",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-match",
+      "prompt": "“It can get worse.” What is “it”?",
+      "options": [
+        "Sam’s leg.",
+        "The match.",
+        "The bike."
+      ],
+      "answer": "a",
+      "hint": "Read the sentence before it.",
+      "explain": "Sam’s leg."
+    },
+    {
+      "id": "w4-should-story-013",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-match",
+      "prompt": "How long should Sam rest his leg?",
+      "options": [
+        "For a day.",
+        "For a week.",
+        "For a month."
+      ],
+      "answer": "b",
+      "hint": "Read the coach’s words.",
+      "explain": "For a week."
+    },
+    {
+      "id": "w4-should-story-014",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-match",
+      "prompt": "Why should Sam come to the match?",
+      "options": [
+        "He should run in the second half.",
+        "The coach needs a new bike.",
+        "He can help the team in other ways."
+      ],
+      "answer": "c",
+      "hint": "What does he do the next day?",
+      "explain": "He can help the team in other ways."
+    },
+    {
+      "id": "w4-should-story-015",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-match",
+      "prompt": "What does Sam do at the match?",
+      "options": [
+        "He cheers and gives out water.",
+        "He scores a goal.",
+        "He sleeps on a chair."
+      ],
+      "answer": "a",
+      "hint": "Read the last part.",
+      "explain": "He cheers and gives out water."
+    },
+    {
+      "id": "w4-should-story-016",
+      "v": 1,
+      "bank": "should-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "should-story-match",
+      "prompt": "What can we learn from this story?",
+      "options": [
+        "We shouldn’t ride a bike.",
+        "We should be honest when we are hurt.",
+        "We should always win."
+      ],
+      "answer": "b",
+      "hint": "Think about Ana’s advice.",
+      "explain": "We should be honest when we are hurt."
+    },
+    {
+      "id": "w4-often-story-001",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-pepper",
+      "prompt": "What is Mia’s mystery?",
+      "options": [
+        "Pepper never comes home.",
+        "Nobody cooks on Friday.",
+        "The fish always goes away on Friday night."
+      ],
+      "answer": "c",
+      "hint": "Read the first part.",
+      "explain": "The fish always goes away on Friday night."
+    },
+    {
+      "id": "w4-often-story-002",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-pepper",
+      "prompt": "How often does Mom cook fish?",
+      "options": [
+        "Once a week.",
+        "Every day.",
+        "Twice a week."
+      ],
+      "answer": "a",
+      "hint": "Every Friday = …",
+      "explain": "Once a week."
+    },
+    {
+      "id": "w4-often-story-003",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-pepper",
+      "prompt": "What does Dad sometimes have at night?",
+      "options": [
+        "Fish.",
+        "An apple.",
+        "A glass of milk."
+      ],
+      "answer": "b",
+      "hint": "Read Dad’s answer.",
+      "explain": "An apple."
+    },
+    {
+      "id": "w4-often-story-004",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-pepper",
+      "prompt": "Why isn’t it Grandma?",
+      "options": [
+        "She doesn’t like Mia.",
+        "She lives in another house.",
+        "She sleeps well all night."
+      ],
+      "answer": "c",
+      "hint": "Read about nine o’clock.",
+      "explain": "She sleeps well all night."
+    },
+    {
+      "id": "w4-often-story-005",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-pepper",
+      "prompt": "How often does Mom get up at night?",
+      "options": [
+        "Once or twice.",
+        "Never.",
+        "Five times."
+      ],
+      "answer": "a",
+      "hint": "Find gets up.",
+      "explain": "Once or twice."
+    },
+    {
+      "id": "w4-often-story-006",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-pepper",
+      "prompt": "What is different on Friday nights?",
+      "options": [
+        "Dad cooks dinner.",
+        "Pepper isn’t on the cushion.",
+        "The fridge is empty."
+      ],
+      "answer": "b",
+      "hint": "Read the third part.",
+      "explain": "Pepper isn’t on the cushion."
+    },
+    {
+      "id": "w4-often-story-007",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-pepper",
+      "prompt": "Who opens the fridge?",
+      "options": [
+        "Grandma.",
+        "Mia.",
+        "The cat."
+      ],
+      "answer": "c",
+      "hint": "Who has a grey paw?",
+      "explain": "The cat."
+    },
+    {
+      "id": "w4-often-story-008",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-pepper",
+      "prompt": "Why does Mia use tape?",
+      "options": [
+        "So Pepper can’t open the door.",
+        "Because the fridge is broken.",
+        "So Dad can’t find an apple."
+      ],
+      "answer": "a",
+      "hint": "Think about the paw.",
+      "explain": "So Pepper can’t open the door."
+    },
+    {
+      "id": "w4-often-story-009",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-habits",
+      "prompt": "What do the pupils write on their charts?",
+      "options": [
+        "Their marks and tests.",
+        "Their habits and how often they do them.",
+        "Their names and birthdays."
+      ],
+      "answer": "b",
+      "hint": "Read the first part.",
+      "explain": "Their habits and how often they do them."
+    },
+    {
+      "id": "w4-often-story-010",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-habits",
+      "prompt": "What does Ana usually do?",
+      "options": [
+        "She drinks six glasses of water.",
+        "She makes a test.",
+        "She goes to bed at nine."
+      ],
+      "answer": "c",
+      "hint": "Find usually.",
+      "explain": "She goes to bed at nine."
+    },
+    {
+      "id": "w4-often-story-011",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-habits",
+      "prompt": "What is Ana’s problem?",
+      "options": [
+        "She doesn’t always drink water.",
+        "She goes to bed late.",
+        "She never washes her hands."
+      ],
+      "answer": "a",
+      "hint": "Find the word problem.",
+      "explain": "She doesn’t always drink water."
+    },
+    {
+      "id": "w4-often-story-012",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-habits",
+      "prompt": "How often does Sam make his bed in the first week?",
+      "options": [
+        "Twice.",
+        "Never.",
+        "Every day."
+      ],
+      "answer": "b",
+      "hint": "Read about Sam’s chart.",
+      "explain": "Never."
+    },
+    {
+      "id": "w4-often-story-013",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-habits",
+      "prompt": "How many pupils have a perfect chart?",
+      "options": [
+        "One of them.",
+        "All of them.",
+        "None of them."
+      ],
+      "answer": "c",
+      "hint": "“Nobody has …”",
+      "explain": "None of them."
+    },
+    {
+      "id": "w4-often-story-014",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-habits",
+      "prompt": "What does Ms. Rosa think about the charts?",
+      "options": [
+        "They help us to change one thing.",
+        "They are a difficult test.",
+        "They are bad for the wall."
+      ],
+      "answer": "a",
+      "hint": "Read her words again.",
+      "explain": "They help us to change one thing."
+    },
+    {
+      "id": "w4-often-story-015",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-habits",
+      "prompt": "Why does Ana put a bottle on her desk?",
+      "options": [
+        "She wants to clean the desk.",
+        "She wants to remember to drink.",
+        "It is a present for Sam."
+      ],
+      "answer": "b",
+      "hint": "Think about her problem.",
+      "explain": "She wants to remember to drink."
+    },
+    {
+      "id": "w4-often-story-016",
+      "v": 1,
+      "bank": "often-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "often-story-habits",
+      "prompt": "“It’s a start!” What does the writer mean?",
+      "options": [
+        "Sam should start again on Monday.",
+        "The project starts today.",
+        "Twice is not perfect, but it is better than before."
+      ],
+      "answer": "c",
+      "hint": "Before: never. Now: twice.",
+      "explain": "Twice is not perfect, but it is better than before."
+    },
+    {
+      "id": "w4-health-story-001",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-water",
+      "prompt": "What is the best new title for this story?",
+      "options": [
+        "Clean Water Changes a Day",
+        "Amina’s Cows",
+        "A Walk in the City"
+      ],
+      "answer": "a",
+      "hint": "Think about the whole story.",
+      "explain": "Clean Water Changes a Day"
+    },
+    {
+      "id": "w4-health-story-002",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-water",
+      "prompt": "Why is Amina often late for school?",
+      "options": [
+        "She gets up at ten.",
+        "She walks a long way for water.",
+        "She plays at the river."
+      ],
+      "answer": "b",
+      "hint": "The walk takes one hour.",
+      "explain": "She walks a long way for water."
+    },
+    {
+      "id": "w4-health-story-003",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-water",
+      "prompt": "Why is the walk home harder?",
+      "options": [
+        "The river is deep.",
+        "The sun is hot.",
+        "The bottle is full."
+      ],
+      "answer": "c",
+      "hint": "Find the word heavy.",
+      "explain": "The bottle is full."
+    },
+    {
+      "id": "w4-health-story-004",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-water",
+      "prompt": "Why do some children get stomachaches?",
+      "options": [
+        "They drink water that isn’t clean.",
+        "They eat too much candy.",
+        "They walk too fast."
+      ],
+      "answer": "a",
+      "hint": "Who else drinks there?",
+      "explain": "They drink water that isn’t clean."
+    },
+    {
+      "id": "w4-health-story-005",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-water",
+      "prompt": "What do the workers do first?",
+      "options": [
+        "They build a school.",
+        "They dig a well.",
+        "They clean the river."
+      ],
+      "answer": "b",
+      "hint": "Read the third part.",
+      "explain": "They dig a well."
+    },
+    {
+      "id": "w4-health-story-006",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-water",
+      "prompt": "What makes the pump work?",
+      "options": [
+        "The river.",
+        "The children.",
+        "The sun."
+      ],
+      "answer": "c",
+      "hint": "There is a solar panel.",
+      "explain": "The sun."
+    },
+    {
+      "id": "w4-health-story-007",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-water",
+      "prompt": "How long does it take Amina to get water now?",
+      "options": [
+        "Two minutes.",
+        "One hour.",
+        "Ten minutes."
+      ],
+      "answer": "a",
+      "hint": "Read the last part.",
+      "explain": "Two minutes."
+    },
+    {
+      "id": "w4-health-story-008",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-water",
+      "prompt": "What does Amina do at school now?",
+      "options": [
+        "She sells bottles of water.",
+        "She teaches children to wash their hands.",
+        "She works on the solar panel."
+      ],
+      "answer": "b",
+      "hint": "Read the last sentence.",
+      "explain": "She teaches children to wash their hands."
+    },
+    {
+      "id": "w4-health-story-009",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-monday",
+      "prompt": "What does Mia say in the morning?",
+      "options": [
+        "She has a fever.",
+        "She wants breakfast in bed.",
+        "Three parts of her body hurt."
+      ],
+      "answer": "c",
+      "hint": "Count: head, throat, …",
+      "explain": "Three parts of her body hurt."
+    },
+    {
+      "id": "w4-health-story-010",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-monday",
+      "prompt": "What does the thermometer show?",
+      "options": [
+        "Mia hasn’t got a fever.",
+        "Mia is very hot.",
+        "Mia should see a doctor."
+      ],
+      "answer": "a",
+      "hint": "“It is normal.”",
+      "explain": "Mia hasn’t got a fever."
+    },
+    {
+      "id": "w4-health-story-011",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-monday",
+      "prompt": "Why does Mom think something is strange?",
+      "options": [
+        "Mia is very noisy.",
+        "You can’t have a cold in your leg.",
+        "It is Sunday."
+      ],
+      "answer": "b",
+      "hint": "What does Mia say about her leg?",
+      "explain": "You can’t have a cold in your leg."
+    },
+    {
+      "id": "w4-health-story-012",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-monday",
+      "prompt": "What is the real problem?",
+      "options": [
+        "Mia has a sore throat.",
+        "Mia lost her notes.",
+        "Mia is scared of a test."
+      ],
+      "answer": "c",
+      "hint": "Read the second part.",
+      "explain": "Mia is scared of a test."
+    },
+    {
+      "id": "w4-health-story-013",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-monday",
+      "prompt": "How does Mom feel about Mia’s answer?",
+      "options": [
+        "She is happy that Mia tells the truth.",
+        "She is very angry.",
+        "She doesn’t believe her."
+      ],
+      "answer": "a",
+      "hint": "“Thank you for being honest.”",
+      "explain": "She is happy that Mia tells the truth."
+    },
+    {
+      "id": "w4-health-story-014",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-monday",
+      "prompt": "What do they do at breakfast?",
+      "options": [
+        "They call the doctor.",
+        "They study together.",
+        "They watch TV."
+      ],
+      "answer": "b",
+      "hint": "“Let’s look at your notes.”",
+      "explain": "They study together."
+    },
+    {
+      "id": "w4-health-story-015",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-monday",
+      "prompt": "How is the test?",
+      "options": [
+        "Very bad.",
+        "There is no test.",
+        "Quite good."
+      ],
+      "answer": "c",
+      "hint": "Seven out of ten.",
+      "explain": "Quite good."
+    },
+    {
+      "id": "w4-health-story-016",
+      "v": 1,
+      "bank": "health-story",
+      "core": true,
+      "level": 2,
+      "type": "reading",
+      "target": "mixed",
+      "passage": "health-story-monday",
+      "prompt": "Why do they laugh at the end?",
+      "options": [
+        "Because the “cold” in her leg wasn’t real.",
+        "Because Mia falls on the stairs.",
+        "Because math is easy."
+      ],
+      "answer": "a",
+      "hint": "Read the last sentence again.",
+      "explain": "Because the “cold” in her leg wasn’t real."
+    },
+    {
+      "id": "w4-should-situation-001",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo wants to help a friend who fell down and is crying. What should he do first?",
+      "options": [
+        "He should take a photo.",
+        "He should ask, “Are you OK?”",
+        "He should run home and sleep."
+      ],
+      "answer": "b",
+      "hint": "What is kind and helpful?",
+      "explain": "He should ask, “Are you OK?”"
+    },
+    {
+      "id": "w4-should-situation-002",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It is 11 p.m. Mia is reading in bed, and there is a test at nine in the morning.",
+      "options": [
+        "She should start a new book.",
+        "She should call Ana now.",
+        "She should turn off the light."
+      ],
+      "answer": "c",
+      "hint": "What does she need before a test?",
+      "explain": "She should turn off the light."
+    },
+    {
+      "id": "w4-should-situation-003",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam finds a phone on a bench in the park.",
+      "options": [
+        "He should look for the owner or tell an adult.",
+        "He should keep it.",
+        "He should put it in the bin."
+      ],
+      "answer": "a",
+      "hint": "Think about honesty.",
+      "explain": "He should look for the owner or tell an adult."
+    },
+    {
+      "id": "w4-should-situation-004",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana’s eyes hurt. She is on her tablet for four hours every day.",
+      "options": [
+        "She should sit closer to the screen.",
+        "She shouldn’t look at a screen for so long.",
+        "She should play in the dark."
+      ],
+      "answer": "b",
+      "hint": "What makes her eyes tired?",
+      "explain": "She shouldn’t look at a screen for so long."
+    },
+    {
+      "id": "w4-should-situation-005",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The soup is boiling hot, and Leo’s little brother wants to eat it now.",
+      "options": [
+        "He should eat it very fast.",
+        "He should put his hand in it.",
+        "He should wait a few minutes."
+      ],
+      "answer": "c",
+      "hint": "Hot soup can hurt.",
+      "explain": "He should wait a few minutes."
+    },
+    {
+      "id": "w4-should-situation-006",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia has a cold, but her best friend’s party is today.",
+      "options": [
+        "She should stay at home and send a nice message.",
+        "She should go and share a cup.",
+        "She should go and not tell anyone."
+      ],
+      "answer": "a",
+      "hint": "Think about the other children.",
+      "explain": "She should stay at home and send a nice message."
+    },
+    {
+      "id": "w4-should-situation-007",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Dad is driving, and his phone rings.",
+      "options": [
+        "He should write a message.",
+        "He shouldn’t answer it while he is driving.",
+        "He should close his eyes."
+      ],
+      "answer": "b",
+      "hint": "Is it safe?",
+      "explain": "He shouldn’t answer it while he is driving."
+    },
+    {
+      "id": "w4-should-situation-008",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "A new boy in class doesn’t speak much, and he sits alone at lunch.",
+      "options": [
+        "You should laugh at him.",
+        "You shouldn’t say hello.",
+        "You should invite him to your table."
+      ],
+      "answer": "c",
+      "hint": "Think about kindness.",
+      "explain": "You should invite him to your table."
+    },
+    {
+      "id": "w4-should-situation-009",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Grandpa can’t find his glasses, and he wants to take his medicine.",
+      "options": [
+        "He should ask someone to read the label.",
+        "He should take any bottle.",
+        "He should drink all of it."
+      ],
+      "answer": "a",
+      "hint": "You need to know what is in the bottle.",
+      "explain": "He should ask someone to read the label."
+    },
+    {
+      "id": "w4-should-situation-010",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam eats only chips at lunch, and he is hungry again at two.",
+      "options": [
+        "He should eat only chips, but more of them.",
+        "He should have something like an egg, rice or a sandwich.",
+        "He should skip lunch."
+      ],
+      "answer": "b",
+      "hint": "Which food gives energy for longer?",
+      "explain": "He should have something like an egg, rice or a sandwich."
+    },
+    {
+      "id": "w4-should-situation-011",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "There is a lot of snow, and Ana wants to walk to school in sandals.",
+      "options": [
+        "She should take off her socks.",
+        "She shouldn’t wear a coat.",
+        "She should wear boots."
+      ],
+      "answer": "c",
+      "hint": "What does snow do to your feet?",
+      "explain": "She should wear boots."
+    },
+    {
+      "id": "w4-should-situation-012",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Your friend tells you a secret. She isn’t in danger.",
+      "options": [
+        "You shouldn’t tell the class.",
+        "You should write it on the board.",
+        "You should tell everybody quietly."
+      ],
+      "answer": "a",
+      "hint": "What does a good friend do?",
+      "explain": "You shouldn’t tell the class."
+    },
+    {
+      "id": "w4-should-situation-013",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo cuts his finger on some paper. There is a little blood.",
+      "options": [
+        "He should put it in the mud.",
+        "He should wash it and put on a bandage.",
+        "He should lick a dirty tissue."
+      ],
+      "answer": "b",
+      "hint": "Clean first!",
+      "explain": "He should wash it and put on a bandage."
+    },
+    {
+      "id": "w4-should-situation-014",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia wants to pet a big dog she doesn’t know.",
+      "options": [
+        "She should pull its tail.",
+        "She should run at it.",
+        "She should ask the owner first."
+      ],
+      "answer": "c",
+      "hint": "Some dogs are scared of people.",
+      "explain": "She should ask the owner first."
+    },
+    {
+      "id": "w4-should-situation-015",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It is hot, and the class is on a long walk. Sam’s bottle is empty.",
+      "options": [
+        "He should fill it at a clean tap.",
+        "He should drink from a puddle.",
+        "He should throw it on the ground."
+      ],
+      "answer": "a",
+      "hint": "Which water is clean?",
+      "explain": "He should fill it at a clean tap."
+    },
+    {
+      "id": "w4-should-situation-016",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana is angry with her brother and wants to shout.",
+      "options": [
+        "She should break his toy.",
+        "She should stop, breathe and then talk.",
+        "She should shout louder than he does."
+      ],
+      "answer": "b",
+      "hint": "What helps when you are angry?",
+      "explain": "She should stop, breathe and then talk."
+    },
+    {
+      "id": "w4-should-situation-017",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The team is losing 3–0, and one player wants to go home.",
+      "options": [
+        "He should take the ball home.",
+        "He should shout at his friends.",
+        "He should stay and play until the end."
+      ],
+      "answer": "c",
+      "hint": "Think about the team.",
+      "explain": "He should stay and play until the end."
+    },
+    {
+      "id": "w4-should-situation-018",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo spills juice on Mia’s drawing. She doesn’t see it.",
+      "options": [
+        "He should tell her and say sorry.",
+        "He should say that Sam did it.",
+        "He should hide the drawing."
+      ],
+      "answer": "a",
+      "hint": "Honesty!",
+      "explain": "He should tell her and say sorry."
+    },
+    {
+      "id": "w4-should-situation-019",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Your nose is running, and there is no tissue in your bag.",
+      "options": [
+        "You should use your sleeve.",
+        "You should ask someone for a tissue.",
+        "You should use a friend’s scarf."
+      ],
+      "answer": "b",
+      "hint": "Be clean and polite.",
+      "explain": "You should ask someone for a tissue."
+    },
+    {
+      "id": "w4-should-situation-020",
+      "v": 1,
+      "bank": "should-situation",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mom has a headache, and Sam wants to practise the drums.",
+      "options": [
+        "He should play next to her bed.",
+        "He should play faster.",
+        "He should play later."
+      ],
+      "answer": "c",
+      "hint": "What does Mom need now?",
+      "explain": "He should play later."
+    },
+    {
+      "id": "w4-should-finish-001",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You should take an umbrella because ___.",
+      "options": [
+        "it’s going to rain",
+        "the sun is shining",
+        "you are at home"
+      ],
+      "answer": "a",
+      "hint": "When do we use an umbrella?",
+      "explain": "You should take an umbrella because it’s going to rain."
+    },
+    {
+      "id": "w4-should-finish-002",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo’s back hurts, so ___.",
+      "options": [
+        "he should carry my bag too",
+        "he shouldn’t carry heavy bags",
+        "he should jump on the bed"
+      ],
+      "answer": "b",
+      "hint": "so + the advice",
+      "explain": "Leo’s back hurts, so he shouldn’t carry heavy bags."
+    },
+    {
+      "id": "w4-should-finish-003",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "We should be quiet because ___.",
+      "options": [
+        "nobody is at home",
+        "the music is loud",
+        "the baby is sleeping"
+      ],
+      "answer": "c",
+      "hint": "Who needs quiet?",
+      "explain": "We should be quiet because the baby is sleeping."
+    },
+    {
+      "id": "w4-should-finish-004",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "I want to say sorry, but I don’t know how. What ___?",
+      "options": [
+        "should I say",
+        "I should say",
+        "do I should say"
+      ],
+      "answer": "a",
+      "hint": "What + should + I + verb",
+      "explain": "I want to say sorry, but I don’t know how. What should I say?"
+    },
+    {
+      "id": "w4-should-finish-005",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "When you have a fever, ___.",
+      "options": [
+        "you should run in the sun",
+        "you should drink a lot of water",
+        "you shouldn’t rest"
+      ],
+      "answer": "b",
+      "hint": "What helps with a fever?",
+      "explain": "When you have a fever, you should drink a lot of water."
+    },
+    {
+      "id": "w4-should-finish-006",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana should eat something before school. If she doesn’t, ___.",
+      "options": [
+        "she can fly",
+        "she is never hungry",
+        "she can’t think well"
+      ],
+      "answer": "c",
+      "hint": "Breakfast gives energy.",
+      "explain": "Ana should eat something before school. If she doesn’t, she can’t think well."
+    },
+    {
+      "id": "w4-should-finish-007",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You shouldn’t wake Dad up. He ___.",
+      "options": [
+        "works at night",
+        "is in the kitchen",
+        "is playing with us"
+      ],
+      "answer": "a",
+      "hint": "Why is he sleeping now?",
+      "explain": "You shouldn’t wake Dad up. He works at night."
+    },
+    {
+      "id": "w4-should-finish-008",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia’s shoes are too small. She should ___.",
+      "options": [
+        "buy smaller ones",
+        "buy bigger ones",
+        "wear them all night"
+      ],
+      "answer": "b",
+      "hint": "too small → …",
+      "explain": "Mia’s shoes are too small. She should buy bigger ones."
+    },
+    {
+      "id": "w4-should-finish-009",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "We shouldn’t feed the ducks bread because ___.",
+      "options": [
+        "they like water",
+        "they are yellow",
+        "it is bad for them"
+      ],
+      "answer": "c",
+      "hint": "Give a reason.",
+      "explain": "We shouldn’t feed the ducks bread because it is bad for them."
+    },
+    {
+      "id": "w4-should-finish-010",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Before you cross the road, ___.",
+      "options": [
+        "you should look both ways",
+        "you should close your eyes",
+        "you shouldn’t stop"
+      ],
+      "answer": "a",
+      "hint": "Be safe!",
+      "explain": "Before you cross the road, you should look both ways."
+    },
+    {
+      "id": "w4-should-finish-011",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam should practise more, but he ___.",
+      "options": [
+        "should practise",
+        "shouldn’t play when his arm hurts",
+        "likes football"
+      ],
+      "answer": "b",
+      "hint": "but + a different idea",
+      "explain": "Sam should practise more, but he shouldn’t play when his arm hurts."
+    },
+    {
+      "id": "w4-should-finish-012",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Grandma lives alone. We ___.",
+      "options": [
+        "shouldn’t ever visit her",
+        "should calls her",
+        "should call her more often"
+      ],
+      "answer": "c",
+      "hint": "A kind idea in the right form.",
+      "explain": "Grandma lives alone. We should call her more often."
+    },
+    {
+      "id": "w4-should-finish-013",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You should put the milk in the fridge, or ___.",
+      "options": [
+        "it goes bad",
+        "it gets better",
+        "it is cold"
+      ],
+      "answer": "a",
+      "hint": "or = if you don’t",
+      "explain": "You should put the milk in the fridge, or it goes bad."
+    },
+    {
+      "id": "w4-should-finish-014",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Where should we meet? — ___",
+      "options": [
+        "At four o’clock.",
+        "In front of the library.",
+        "Yes, we should."
+      ],
+      "answer": "b",
+      "hint": "Where? → a place",
+      "explain": "In front of the library."
+    },
+    {
+      "id": "w4-should-finish-015",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Who should we ask? — ___",
+      "options": [
+        "On Monday.",
+        "Because it hurts.",
+        "The school nurse."
+      ],
+      "answer": "c",
+      "hint": "Who? → a person",
+      "explain": "The school nurse."
+    },
+    {
+      "id": "w4-should-finish-016",
+      "v": 1,
+      "bank": "should-finish",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Why shouldn’t I touch it? — ___",
+      "options": [
+        "It’s very hot.",
+        "No, you shouldn’t.",
+        "In the oven."
+      ],
+      "answer": "a",
+      "hint": "Why? → a reason",
+      "explain": "It’s very hot."
+    },
+    {
+      "id": "w4-should-same-001",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It’s a good idea to rest.",
+      "options": [
+        "You shouldn’t rest.",
+        "You should rest.",
+        "You are resting."
+      ],
+      "answer": "b",
+      "hint": "good idea = should",
+      "explain": "You should rest."
+    },
+    {
+      "id": "w4-should-same-002",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It’s a bad idea to swim after a big lunch.",
+      "options": [
+        "You should swim after a big lunch.",
+        "You can’t eat lunch.",
+        "You shouldn’t swim after a big lunch."
+      ],
+      "answer": "c",
+      "hint": "bad idea = shouldn’t",
+      "explain": "You shouldn’t swim after a big lunch."
+    },
+    {
+      "id": "w4-should-same-003",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "My advice for Leo: more sleep!",
+      "options": [
+        "Leo should sleep more.",
+        "Leo sleeps a lot.",
+        "Leo shouldn’t sleep."
+      ],
+      "answer": "a",
+      "hint": "advice = should",
+      "explain": "Leo should sleep more."
+    },
+    {
+      "id": "w4-should-same-004",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Don’t drink that. It’s dirty.",
+      "options": [
+        "You should drink that.",
+        "You shouldn’t drink that.",
+        "You don’t like that."
+      ],
+      "answer": "b",
+      "hint": "Don’t … = shouldn’t",
+      "explain": "You shouldn’t drink that."
+    },
+    {
+      "id": "w4-should-same-005",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Is it a good idea for me to call her?",
+      "options": [
+        "Do I call her every day?",
+        "Can she call me?",
+        "Should I call her?"
+      ],
+      "answer": "c",
+      "hint": "Ask for advice with Should I …?",
+      "explain": "Should I call her?"
+    },
+    {
+      "id": "w4-should-same-006",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "What is your advice for me?",
+      "options": [
+        "What should I do?",
+        "What do I do every day?",
+        "What are you doing?"
+      ],
+      "answer": "a",
+      "hint": "advice → should",
+      "explain": "What should I do?"
+    },
+    {
+      "id": "w4-should-same-007",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Go to the dentist, Sam!",
+      "options": [
+        "Sam goes to the dentist every day.",
+        "Sam should go to the dentist.",
+        "Sam shouldn’t go to the dentist."
+      ],
+      "answer": "b",
+      "hint": "An order can be advice.",
+      "explain": "Sam should go to the dentist."
+    },
+    {
+      "id": "w4-should-same-008",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Too much candy is bad for Mia.",
+      "options": [
+        "Mia should buy more candy.",
+        "Mia never eats candy.",
+        "Mia shouldn’t eat so much candy."
+      ],
+      "answer": "c",
+      "hint": "bad for her → shouldn’t",
+      "explain": "Mia shouldn’t eat so much candy."
+    },
+    {
+      "id": "w4-should-same-009",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Wash your hands, and then eat.",
+      "options": [
+        "You should wash your hands before you eat.",
+        "You should eat before you wash your hands.",
+        "You shouldn’t wash your hands."
+      ],
+      "answer": "a",
+      "hint": "Which one is first?",
+      "explain": "You should wash your hands before you eat."
+    },
+    {
+      "id": "w4-should-same-010",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana needs a warm coat today.",
+      "options": [
+        "Ana should take off her coat.",
+        "Ana should wear a warm coat.",
+        "Ana shouldn’t go near a coat."
+      ],
+      "answer": "b",
+      "hint": "What does she need?",
+      "explain": "Ana should wear a warm coat."
+    },
+    {
+      "id": "w4-should-same-011",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It isn’t kind to laugh at people.",
+      "options": [
+        "We should laugh at people.",
+        "People never laugh.",
+        "We shouldn’t laugh at people."
+      ],
+      "answer": "c",
+      "hint": "not kind → shouldn’t",
+      "explain": "We shouldn’t laugh at people."
+    },
+    {
+      "id": "w4-should-same-012",
+      "v": 1,
+      "bank": "should-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Why don’t you ask the teacher?",
+      "options": [
+        "You should ask the teacher.",
+        "You shouldn’t ask the teacher.",
+        "You ask the teacher every day."
+      ],
+      "answer": "a",
+      "hint": "“Why don’t you …?” gives advice.",
+      "explain": "You should ask the teacher."
+    },
+    {
+      "id": "w4-often-same-001",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana swims on Monday, Wednesday and Friday.",
+      "options": [
+        "Ana swims every day.",
+        "Ana swims three times a week.",
+        "Ana swims once a week."
+      ],
+      "answer": "b",
+      "hint": "Count the days.",
+      "explain": "Ana swims three times a week."
+    },
+    {
+      "id": "w4-often-same-002",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo is on time every single day.",
+      "options": [
+        "Leo is always late.",
+        "Leo is sometimes late.",
+        "Leo is never late."
+      ],
+      "answer": "c",
+      "hint": "on time ↔ late",
+      "explain": "Leo is never late."
+    },
+    {
+      "id": "w4-often-same-003",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Grandpa doesn’t eat meat at all.",
+      "options": [
+        "Grandpa never eats meat.",
+        "Grandpa sometimes eats meat.",
+        "Grandpa usually eats meat."
+      ],
+      "answer": "a",
+      "hint": "not … at all = 0%",
+      "explain": "Grandpa never eats meat."
+    },
+    {
+      "id": "w4-often-same-004",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam walks to school four days a week. On Friday he takes the bus.",
+      "options": [
+        "Sam always walks to school.",
+        "Sam usually walks to school.",
+        "Sam never takes the bus."
+      ],
+      "answer": "b",
+      "hint": "Four of five days.",
+      "explain": "Sam usually walks to school."
+    },
+    {
+      "id": "w4-often-same-005",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia brushes her teeth in the morning and at night.",
+      "options": [
+        "She brushes her teeth twice a week.",
+        "She brushes her teeth once a day.",
+        "She brushes her teeth twice a day."
+      ],
+      "answer": "c",
+      "hint": "Two times in one day.",
+      "explain": "She brushes her teeth twice a day."
+    },
+    {
+      "id": "w4-often-same-006",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "We visit our cousins in July every year. We don’t see them in other months.",
+      "options": [
+        "We visit them once a year.",
+        "We visit them once a month.",
+        "We visit them every week."
+      ],
+      "answer": "a",
+      "hint": "One month in the year.",
+      "explain": "We visit them once a year."
+    },
+    {
+      "id": "w4-often-same-007",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Dad cooks on Saturday and Sunday. Mom cooks on the other days.",
+      "options": [
+        "Dad usually cooks.",
+        "Mom usually cooks.",
+        "Mom never cooks."
+      ],
+      "answer": "b",
+      "hint": "Two days or five days?",
+      "explain": "Mom usually cooks."
+    },
+    {
+      "id": "w4-often-same-008",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "There is no day without a story before bed.",
+      "options": [
+        "We never read a story.",
+        "We sometimes read a story.",
+        "We read a story every night."
+      ],
+      "answer": "c",
+      "hint": "no day without = every day",
+      "explain": "We read a story every night."
+    },
+    {
+      "id": "w4-often-same-009",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Some days Ana takes an apple to school, and some days she doesn’t.",
+      "options": [
+        "Ana sometimes takes an apple.",
+        "Ana always takes an apple.",
+        "Ana never takes an apple."
+      ],
+      "answer": "a",
+      "hint": "Some days yes, some days no.",
+      "explain": "Ana sometimes takes an apple."
+    },
+    {
+      "id": "w4-often-same-010",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Pepper is asleep at two o’clock almost every day.",
+      "options": [
+        "Pepper never sleeps at two.",
+        "Pepper usually sleeps at two.",
+        "Pepper sleeps twice a day."
+      ],
+      "answer": "b",
+      "hint": "almost every day = about 80%",
+      "explain": "Pepper usually sleeps at two."
+    },
+    {
+      "id": "w4-often-same-011",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The doctor visits our school in September and in March.",
+      "options": [
+        "The doctor comes twice a month.",
+        "The doctor comes every month.",
+        "The doctor comes twice a year."
+      ],
+      "answer": "c",
+      "hint": "Two months in one year.",
+      "explain": "The doctor comes twice a year."
+    },
+    {
+      "id": "w4-often-same-012",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "How many times a week do you play chess?",
+      "options": [
+        "How often do you play chess?",
+        "How long do you play chess?",
+        "How well do you play chess?"
+      ],
+      "answer": "a",
+      "hint": "how many times = how often",
+      "explain": "How often do you play chess?"
+    },
+    {
+      "id": "w4-often-same-013",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo’s room is clean only when Grandma visits.",
+      "options": [
+        "Leo cleans his room every day.",
+        "Leo doesn’t often clean his room.",
+        "Grandma never visits."
+      ],
+      "answer": "b",
+      "hint": "only when … = not many times",
+      "explain": "Leo doesn’t often clean his room."
+    },
+    {
+      "id": "w4-often-same-014",
+      "v": 1,
+      "bank": "often-same",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It’s Sunday again, and Mia is calling Grandma. She does it every Sunday.",
+      "options": [
+        "Mia calls Grandma once a month.",
+        "Grandma never calls Mia.",
+        "Mia calls Grandma once a week."
+      ],
+      "answer": "c",
+      "hint": "Sunday comes once a week.",
+      "explain": "Mia calls Grandma once a week."
+    },
+    {
+      "id": "w4-often-think-001",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam has football on Tuesday and Thursday, and a match every Saturday. How often does he play?",
+      "options": [
+        "Three times a week.",
+        "Twice a week.",
+        "Every day."
+      ],
+      "answer": "a",
+      "hint": "Tuesday, Thursday and …",
+      "explain": "Three times a week."
+    },
+    {
+      "id": "w4-often-think-002",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia takes medicine at 8:00, 14:00 and 20:00. How often does she take it?",
+      "options": [
+        "Once a day.",
+        "Three times a day.",
+        "Three times a week."
+      ],
+      "answer": "b",
+      "hint": "Count the times in one day.",
+      "explain": "Three times a day."
+    },
+    {
+      "id": "w4-often-think-003",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "The bus comes at 7:00, 7:20, 7:40 and 8:00. How often does it come?",
+      "options": [
+        "Every hour.",
+        "Twice an hour.",
+        "Every twenty minutes."
+      ],
+      "answer": "c",
+      "hint": "From 7:00 to 7:20 = …",
+      "explain": "Every twenty minutes."
+    },
+    {
+      "id": "w4-often-think-004",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Ana waters her plant on the 1st and the 15th of every month.",
+      "options": [
+        "She waters it twice a month.",
+        "She waters it twice a week.",
+        "She waters it every day."
+      ],
+      "answer": "a",
+      "hint": "Two days in a month.",
+      "explain": "She waters it twice a month."
+    },
+    {
+      "id": "w4-often-think-005",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Leo drinks milk 7 days a week, juice 3 days a week and cola 0 days a week. Which sentence is wrong?",
+      "options": [
+        "Leo always drinks milk.",
+        "Leo sometimes drinks cola.",
+        "Leo sometimes drinks juice."
+      ],
+      "answer": "b",
+      "hint": "One sentence doesn’t match the numbers.",
+      "explain": "Leo sometimes drinks cola."
+    },
+    {
+      "id": "w4-often-think-006",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Mia: “I usually take the bus.” Sam: “I always walk.” It is raining. Who is on foot?",
+      "options": [
+        "Mia.",
+        "Nobody.",
+        "Sam."
+      ],
+      "answer": "c",
+      "hint": "always = every day, rain or sun",
+      "explain": "Sam."
+    },
+    {
+      "id": "w4-often-think-007",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Dad never works on Sunday. Today he is at work. What day is it NOT?",
+      "options": [
+        "Sunday.",
+        "Monday.",
+        "Friday."
+      ],
+      "answer": "a",
+      "hint": "never on Sunday",
+      "explain": "Sunday."
+    },
+    {
+      "id": "w4-often-think-008",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Who has the best habit?",
+      "options": [
+        "Leo never washes his hands before lunch.",
+        "Ana always washes her hands before lunch.",
+        "Sam sometimes washes his hands before lunch."
+      ],
+      "answer": "b",
+      "hint": "Which one is healthy?",
+      "explain": "Ana always washes her hands before lunch."
+    },
+    {
+      "id": "w4-often-think-009",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Which habit should Leo change first?",
+      "options": [
+        "He always drinks water at lunch.",
+        "He usually walks to school.",
+        "He never brushes his teeth at night."
+      ],
+      "answer": "c",
+      "hint": "Which habit is bad for him?",
+      "explain": "He never brushes his teeth at night."
+    },
+    {
+      "id": "w4-often-think-010",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Library books are for two weeks. Mia takes a new book each time. How many books does she read in four weeks?",
+      "options": [
+        "Two.",
+        "Four.",
+        "One."
+      ],
+      "answer": "a",
+      "hint": "One book = two weeks.",
+      "explain": "Two."
+    },
+    {
+      "id": "w4-often-think-011",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Put them in order from 0% to 100%.",
+      "options": [
+        "never – usually – sometimes – always",
+        "never – sometimes – usually – always",
+        "always – usually – sometimes – never"
+      ],
+      "answer": "b",
+      "hint": "never = 0%, always = 100%",
+      "explain": "never – sometimes – usually – always"
+    },
+    {
+      "id": "w4-often-think-012",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Sam cuts his nails every Sunday. Today is Wednesday, and they are long. What does Sam say?",
+      "options": [
+        "“I never cut my nails.”",
+        "“I cut them three times a day.”",
+        "“I usually cut them on Sunday, but I forgot.”"
+      ],
+      "answer": "c",
+      "hint": "What happened last Sunday?",
+      "explain": "“I usually cut them on Sunday, but I forgot.”"
+    },
+    {
+      "id": "w4-often-think-013",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Which question goes with this answer? “Only on my birthday!”",
+      "options": [
+        "How often do you eat cake?",
+        "How old are you?",
+        "Where is the cake?"
+      ],
+      "answer": "a",
+      "hint": "The answer tells us how many times.",
+      "explain": "How often do you eat cake?"
+    },
+    {
+      "id": "w4-often-think-014",
+      "v": 1,
+      "bank": "often-think",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Which answer does NOT fit? “How often do you see your cousins?”",
+      "options": [
+        "Every weekend.",
+        "At my cousins’ house.",
+        "Not very often."
+      ],
+      "answer": "b",
+      "hint": "How often? → not a place",
+      "explain": "At my cousins’ house."
+    },
+    {
+      "id": "w4-health-riddles-001",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It hurts when you chew an apple or drink cold water.",
+      "options": [
+        "an earache",
+        "a cough",
+        "a toothache"
+      ],
+      "answer": "c",
+      "hint": "What do you chew with?",
+      "explain": "a toothache"
+    },
+    {
+      "id": "w4-health-riddles-002",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Your body is very hot, and the thermometer shows 39.",
+      "options": [
+        "a fever",
+        "a headache",
+        "a bandage"
+      ],
+      "answer": "a",
+      "hint": "A high temperature is …",
+      "explain": "a fever"
+    },
+    {
+      "id": "w4-health-riddles-003",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It is hard to talk or eat, and warm tea helps.",
+      "options": [
+        "a stomachache",
+        "a sore throat",
+        "a sore leg"
+      ],
+      "answer": "b",
+      "hint": "Where does food go first?",
+      "explain": "a sore throat"
+    },
+    {
+      "id": "w4-health-riddles-004",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "Loud music makes this problem much worse, and you put your hand on the side of your head.",
+      "options": [
+        "a toothache",
+        "a runny nose",
+        "an earache"
+      ],
+      "answer": "c",
+      "hint": "What do you hear with?",
+      "explain": "an earache"
+    },
+    {
+      "id": "w4-health-riddles-005",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You need tissues again and again.",
+      "options": [
+        "a runny nose",
+        "a headache",
+        "an earache"
+      ],
+      "answer": "a",
+      "hint": "Where do you use a tissue?",
+      "explain": "a runny nose"
+    },
+    {
+      "id": "w4-health-riddles-006",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You put it on a small cut to keep it clean.",
+      "options": [
+        "a thermometer",
+        "a bandage",
+        "a tap"
+      ],
+      "answer": "b",
+      "hint": "It goes on your skin.",
+      "explain": "a bandage"
+    },
+    {
+      "id": "w4-health-riddles-007",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "This person is sick and is waiting for the doctor.",
+      "options": [
+        "a dentist",
+        "a nurse",
+        "a patient"
+      ],
+      "answer": "c",
+      "hint": "Not the person who helps.",
+      "explain": "a patient"
+    },
+    {
+      "id": "w4-health-riddles-008",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "They are too small to see, but they can make you sick.",
+      "options": [
+        "germs",
+        "nails",
+        "wells"
+      ],
+      "answer": "a",
+      "hint": "Soap kills them.",
+      "explain": "germs"
+    },
+    {
+      "id": "w4-health-riddles-009",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It changes sunlight into energy.",
+      "options": [
+        "a well",
+        "a solar panel",
+        "a remote"
+      ],
+      "answer": "b",
+      "hint": "solar = of the sun",
+      "explain": "a solar panel"
+    },
+    {
+      "id": "w4-health-riddles-010",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It is a deep hole with water at the bottom.",
+      "options": [
+        "a river",
+        "a bottle",
+        "a well"
+      ],
+      "answer": "c",
+      "hint": "People dig it.",
+      "explain": "a well"
+    },
+    {
+      "id": "w4-health-riddles-011",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "It is the opposite of light. A full water bottle can be like this.",
+      "options": [
+        "heavy",
+        "clean",
+        "tiny"
+      ],
+      "answer": "a",
+      "hint": "You need strong arms.",
+      "explain": "heavy"
+    },
+    {
+      "id": "w4-health-riddles-012",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "When you do this, air comes out of your nose very fast. Achoo!",
+      "options": [
+        "chew",
+        "sneeze",
+        "comb"
+      ],
+      "answer": "b",
+      "hint": "Someone may say “Bless you!”",
+      "explain": "sneeze"
+    },
+    {
+      "id": "w4-health-riddles-013",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You find something that isn’t yours, and you give it back.",
+      "options": [
+        "a hygiene habit",
+        "a temperature",
+        "honesty"
+      ],
+      "answer": "c",
+      "hint": "You tell the truth.",
+      "explain": "honesty"
+    },
+    {
+      "id": "w4-health-riddles-014",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You do your jobs at home, and nobody has to remind you.",
+      "options": [
+        "responsibility",
+        "gratefulness",
+        "a fever"
+      ],
+      "answer": "a",
+      "hint": "People can trust you.",
+      "explain": "responsibility"
+    },
+    {
+      "id": "w4-health-riddles-015",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You say thank you, and you really mean it.",
+      "options": [
+        "honesty",
+        "gratefulness",
+        "hygiene"
+      ],
+      "answer": "b",
+      "hint": "grateful = thankful",
+      "explain": "gratefulness"
+    },
+    {
+      "id": "w4-health-riddles-016",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You write this on a card for a friend in the hospital.",
+      "options": [
+        "Happy birthday!",
+        "What’s wrong?",
+        "Get well soon!"
+      ],
+      "answer": "c",
+      "hint": "You want your friend to feel better.",
+      "explain": "Get well soon!"
+    },
+    {
+      "id": "w4-health-riddles-017",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "You do this when you put used tissues in the bin.",
+      "options": [
+        "throw them away",
+        "share them",
+        "take their temperature"
+      ],
+      "answer": "a",
+      "hint": "You don’t keep them.",
+      "explain": "throw them away"
+    },
+    {
+      "id": "w4-health-riddles-018",
+      "v": 1,
+      "bank": "health-riddles",
+      "core": true,
+      "level": 2,
+      "type": "mcq",
+      "target": "mixed",
+      "prompt": "One child coughs, and the next day five children are sick. What did the germs do?",
+      "options": [
+        "They slept.",
+        "They spread.",
+        "They got clean."
+      ],
+      "answer": "b",
+      "hint": "They went from one person to another.",
+      "explain": "They spread."
+    },
+    {
+      "id": "w4-health-talk-001",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Doctor",
+          "text": "Good morning, Leo. What’s the matter?"
+        },
+        {
+          "who": "Leo",
+          "text": "___"
+        },
+        {
+          "who": "Doctor",
+          "text": "Since when?"
+        },
+        {
+          "who": "Leo",
+          "text": "Since last night. I ate a lot of cake."
+        }
+      ],
+      "options": [
+        "I have a new bike.",
+        "I’m fine, thank you.",
+        "I have a stomachache."
+      ],
+      "answer": "c",
+      "hint": "He ate a lot of cake.",
+      "explain": "I have a stomachache."
+    },
+    {
+      "id": "w4-health-talk-002",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Nurse",
+          "text": "You look pale, Ana. How are you feeling?"
+        },
+        {
+          "who": "Ana",
+          "text": "Not very well. I feel hot."
+        },
+        {
+          "who": "Nurse",
+          "text": "___"
+        },
+        {
+          "who": "Ana",
+          "text": "OK. Is it high?"
+        }
+      ],
+      "options": [
+        "Let me take your temperature.",
+        "Let me cut your nails.",
+        "You should go and run."
+      ],
+      "answer": "a",
+      "hint": "“Is it high?” What is she asking about?",
+      "explain": "Let me take your temperature."
+    },
+    {
+      "id": "w4-health-talk-003",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "I can’t come to your party."
+        },
+        {
+          "who": "Mia",
+          "text": "Oh no! What’s wrong?"
+        },
+        {
+          "who": "Sam",
+          "text": "I have a bad cold."
+        },
+        {
+          "who": "Mia",
+          "text": "___ I can bring you some cake tomorrow."
+        }
+      ],
+      "options": [
+        "That’s great!",
+        "That’s too bad.",
+        "You’re welcome."
+      ],
+      "answer": "b",
+      "hint": "Mia is sorry.",
+      "explain": "That’s too bad. I can bring you some cake tomorrow."
+    },
+    {
+      "id": "w4-health-talk-004",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Dentist",
+          "text": "How often do you brush your teeth?"
+        },
+        {
+          "who": "Leo",
+          "text": "Once a day, in the morning."
+        },
+        {
+          "who": "Dentist",
+          "text": "___"
+        },
+        {
+          "who": "Leo",
+          "text": "OK. I can do it before bed, too."
+        }
+      ],
+      "options": [
+        "That’s perfect.",
+        "You should do it once a week.",
+        "You should do it twice a day."
+      ],
+      "answer": "c",
+      "hint": "What does Leo change?",
+      "explain": "You should do it twice a day."
+    },
+    {
+      "id": "w4-health-talk-005",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Ana",
+          "text": "Leo broke his arm."
+        },
+        {
+          "who": "Sam",
+          "text": "___ How is he?"
+        },
+        {
+          "who": "Ana",
+          "text": "He’s at home. He’s bored."
+        },
+        {
+          "who": "Sam",
+          "text": "We should visit him."
+        }
+      ],
+      "options": [
+        "That’s terrible!",
+        "That’s funny!",
+        "Good for him!"
+      ],
+      "answer": "a",
+      "hint": "A broken arm is bad news.",
+      "explain": "That’s terrible! How is he?"
+    },
+    {
+      "id": "w4-health-talk-006",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Dad",
+          "text": "Why is your light on?"
+        },
+        {
+          "who": "Mia",
+          "text": "I can’t sleep. My ear hurts."
+        },
+        {
+          "who": "Dad",
+          "text": "___"
+        },
+        {
+          "who": "Mia",
+          "text": "It’s the left one. Ouch!"
+        }
+      ],
+      "options": [
+        "How often do you sleep?",
+        "Which ear is it?",
+        "Is it time for breakfast?"
+      ],
+      "answer": "b",
+      "hint": "Read the last line.",
+      "explain": "Which ear is it?"
+    },
+    {
+      "id": "w4-health-talk-007",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Mom",
+          "text": "Did you wash your hands?"
+        },
+        {
+          "who": "Sam",
+          "text": "Yes, but only with water."
+        },
+        {
+          "who": "Mom",
+          "text": "___ Water alone doesn’t take the germs away."
+        },
+        {
+          "who": "Sam",
+          "text": "OK, one more time!"
+        }
+      ],
+      "options": [
+        "You should use mud.",
+        "You shouldn’t wash them.",
+        "You should use soap."
+      ],
+      "answer": "c",
+      "hint": "Water alone isn’t enough.",
+      "explain": "You should use soap. Water alone doesn’t take the germs away."
+    },
+    {
+      "id": "w4-health-talk-008",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Leo",
+          "text": "Can I have some of your juice?"
+        },
+        {
+          "who": "Ana",
+          "text": "___"
+        },
+        {
+          "who": "Leo",
+          "text": "Why not?"
+        },
+        {
+          "who": "Ana",
+          "text": "I have a cold. I don’t want to make you sick."
+        }
+      ],
+      "options": [
+        "Sorry, we shouldn’t share today.",
+        "Sure, take my cup.",
+        "Yes, I always share."
+      ],
+      "answer": "a",
+      "hint": "“Why not?” → Ana says no.",
+      "explain": "Sorry, we shouldn’t share today."
+    },
+    {
+      "id": "w4-health-talk-009",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Ms. Rosa",
+          "text": "Mia, are you all right?"
+        },
+        {
+          "who": "Mia",
+          "text": "My head hurts, and the room is moving."
+        },
+        {
+          "who": "Ms. Rosa",
+          "text": "Sit down, please. Sam, ___"
+        },
+        {
+          "who": "Sam",
+          "text": "Yes, Ms. Rosa. I’m going now."
+        }
+      ],
+      "options": [
+        "can you open your book?",
+        "can you call the nurse?",
+        "how often do you sit?"
+      ],
+      "answer": "b",
+      "hint": "Sam goes to get help.",
+      "explain": "Sit down, please. Sam, can you call the nurse?"
+    },
+    {
+      "id": "w4-health-talk-010",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Grandma",
+          "text": "Thank you for the flowers, Ana!"
+        },
+        {
+          "who": "Ana",
+          "text": "You’re welcome. How is your leg?"
+        },
+        {
+          "who": "Grandma",
+          "text": "___ I can walk again."
+        },
+        {
+          "who": "Ana",
+          "text": "I’m so happy!"
+        }
+      ],
+      "options": [
+        "It’s worse.",
+        "It’s in the kitchen.",
+        "It’s much better."
+      ],
+      "answer": "c",
+      "hint": "She can walk again.",
+      "explain": "It’s much better. I can walk again."
+    },
+    {
+      "id": "w4-health-talk-011",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "I found ten dollars in the hall."
+        },
+        {
+          "who": "Ana",
+          "text": "___"
+        },
+        {
+          "who": "Sam",
+          "text": "You’re right. Someone is looking for it."
+        },
+        {
+          "who": "Ana",
+          "text": "I can go with you."
+        }
+      ],
+      "options": [
+        "You should take it to the office.",
+        "You should buy candy with it.",
+        "You should hide it."
+      ],
+      "answer": "a",
+      "hint": "What is honest?",
+      "explain": "You should take it to the office."
+    },
+    {
+      "id": "w4-health-talk-012",
+      "v": 1,
+      "bank": "health-talk",
+      "core": true,
+      "level": 2,
+      "type": "dialogue",
+      "target": "mixed",
+      "lines": [
+        {
+          "who": "Doctor",
+          "text": "Take this medicine after meals."
+        },
+        {
+          "who": "Mom",
+          "text": "How often should he take it?"
+        },
+        {
+          "who": "Doctor",
+          "text": "___"
+        },
+        {
+          "who": "Mom",
+          "text": "After breakfast, lunch and dinner. OK."
+        }
+      ],
+      "options": [
+        "Once a week.",
+        "Three times a day.",
+        "With a spoon."
+      ],
+      "answer": "b",
+      "hint": "Count the meals.",
+      "explain": "Three times a day."
     }
   ]
 }

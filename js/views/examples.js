@@ -1,5 +1,5 @@
 // Examples: picture cards → the Change Machine shows + / − / ? step by step.
-import { h, picture, button, icon } from '../ui.js';
+import { h, picture, button, icon, rich } from '../ui.js';
 import { buildHash, go } from '../router.js';
 import { screen, weekBar, progressText, groupSections } from './common.js';
 import { machineView, legend } from './machine.js';
@@ -8,7 +8,8 @@ import { markDone } from '../progress.js';
 
 export function renderExamples(ctx) {
   const { week } = ctx.week;
-  const list = week.examples || [];
+  const all = week.examples || [];
+  const list = all.filter((ex) => !ex.text); // cards: these can change in the Change Machine
   const sw = week.games.sentenceSwitch;
   const { buildSentence, modes: MODES, examplesLead } = grammarOf(week);
   const subjectOf = (id) => sw.subjects.find((s) => s.id === id);
@@ -22,13 +23,13 @@ export function renderExamples(ctx) {
         h('h1', {}, 'Examples'),
         h('p', { class: 'lead' }, examplesLead || 'Choose a picture. Watch the sentence change: + → − → ?'),
         legend(week)),
-      groupSections(week.exampleGroups, list, (items) => h('div', { class: 'example-grid' }, items.map((ex) => {
+      groupSections(week.exampleGroups, all, (items) => [h('div', { class: 'example-grid' }, items.filter((ex) => !ex.text).map((ex) => {
         const s = buildSentence(subjectOf(ex.subject), verbOf(ex), groupOf(ex)?.form || 'positive');
         return h('a', { class: `example-card${ex.image ? '' : ' no-pic'}`, href: buildHash(['week', week.id, 'examples', ex.id]) },
           ex.image ? picture(ctx.week.image(ex.image), { sizes: '(max-width: 760px) 46vw, 22vw' }) : null,
           h('span', { class: 'example-text' }, s.text),
           ex.note ? h('span', { class: 'example-note' }, ex.note) : null);
-      }))));
+      })), sayList(items.filter((ex) => ex.text))]));
   }
 
   const idx = list.findIndex((x) => x.id === ctx.route.example);
@@ -60,4 +61,10 @@ export function renderExamples(ctx) {
       button('Previous', { icon: 'prev', onClick: () => go(['week', week.id, 'examples', list[idx - 1].id]), attrs: { disabled: idx === 0 } }),
       progressText(idx + 1, list.length, 'Example'),
       button('Next example', { icon: 'next', kind: 'primary', onClick: () => go(['week', week.id, 'examples', list[idx + 1].id]), attrs: { disabled: idx === list.length - 1 } })));
+}
+
+/** Free sentences with many different patterns, to read aloud and copy. */
+function sayList(items) {
+  if (!items.length) return null;
+  return h('section', { class: 'say-list' }, h('h3', { class: 'nb-h' }, 'More ways to say it'), h('ul', {}, items.map((ex) => h('li', {}, rich(ex.text)))));
 }

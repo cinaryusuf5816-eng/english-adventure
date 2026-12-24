@@ -124,7 +124,7 @@
       "src": "assets/images/week-04/week-04-cover",
       "w": 1400,
       "h": 788,
-      "alt": "A school nurse's room: Ana is sneezing, Sam is washing his hands, Leo has a thermometer and Mia has a get-well card."
+      "alt": "The school nurse is with the children: Ana is sneezing, Sam is washing his hands, Leo has a bandage and Mia has a get-well card."
     },
     "h-sore-throat": {
       "src": "assets/images/week-04/h-sore-throat",
@@ -154,7 +154,7 @@
       "src": "assets/images/week-04/h-leg",
       "w": 1400,
       "h": 1050,
-      "alt": "Sam is sitting on the path and holding his leg. His leg hurts."
+      "alt": "Sam is sitting next to his bike and holding his leg. His leg hurts."
     },
     "h-sneeze": {
       "src": "assets/images/week-04/h-sneeze",
@@ -328,7 +328,7 @@
       "src": "assets/images/week-04/c-well",
       "w": 1400,
       "h": 1050,
-      "alt": "An old well with a bucket in a sunny village."
+      "alt": "A well with a bucket."
     },
     "c-village": {
       "src": "assets/images/week-04/c-village",
@@ -415,10 +415,178 @@
       "alt": "Mia is giving Sam a get-well card."
     },
     "v-sleep": {
-      "src": "assets/images/a1-verbs/sleep",
+      "src": "assets/images/week-04/v-sleep",
       "w": 1400,
       "h": 1050,
-      "alt": "Pepper the cat is sleeping on a cushion."
+      "alt": "Pepper the cat is sleeping on a blue cushion."
+    },
+    "h-runny-nose": {
+      "src": "assets/images/week-04/h-runny-nose",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Sam has a red, runny nose."
+    },
+    "h-sick": {
+      "src": "assets/images/week-04/h-sick",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Sam is sitting on his bed in pyjamas. He feels sick."
+    },
+    "s-home": {
+      "src": "assets/images/week-04/s-home",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Mia is at home in her pyjamas. The other children are going to school."
+    },
+    "s-temperature": {
+      "src": "assets/images/week-04/s-temperature",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Mia is in bed. Her dad is taking her temperature."
+    },
+    "s-rest": {
+      "src": "assets/images/week-04/s-rest",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Mia is resting in bed. There is a glass of water next to her."
+    },
+    "s-drink": {
+      "src": "assets/images/week-04/s-drink",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo is sick. He is giving his drink to Ana."
+    },
+    "y-bite": {
+      "src": "assets/images/week-04/y-bite",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo is biting his nails."
+    },
+    "f-always": {
+      "src": "assets/images/week-04/f-always",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Mia is brushing her teeth. All seven days on the chart have a tick."
+    },
+    "f-usually": {
+      "src": "assets/images/week-04/f-usually",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Sam is ready for a shower. Five of seven days on the chart have a tick."
+    },
+    "f-sometimes": {
+      "src": "assets/images/week-04/f-sometimes",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ana is using hand gel. Two of seven days on the chart have a tick."
+    },
+    "f-never": {
+      "src": "assets/images/week-04/f-never",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Sam and Leo show their clean hands before they eat. There are no ticks on the chart."
+    },
+    "f-every-day": {
+      "src": "assets/images/week-04/f-every-day",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ana is washing her hands. There are seven suns above her, one for every day."
+    },
+    "f-once": {
+      "src": "assets/images/week-04/f-once",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo is cutting his nails. One of seven days on the chart has a tick."
+    },
+    "f-how-often": {
+      "src": "assets/images/week-04/f-how-often",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ana is asking Leo a question. She has an empty week chart."
+    },
+    "g-candy": {
+      "src": "assets/images/week-04/g-candy",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo has a big pile of candy."
+    },
+    "g-touch": {
+      "src": "assets/images/week-04/g-touch",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ana wants to touch used tissues. Mia says stop."
+    },
+    "g-spread": {
+      "src": "assets/images/week-04/g-spread",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ana is sneezing without a tissue. Germs are flying to Leo."
+    },
+    "g-healthy": {
+      "src": "assets/images/week-04/g-healthy",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo is running and Ana is jumping. They are healthy."
+    },
+    "d-wrong": {
+      "src": "assets/images/week-04/d-wrong",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo is holding his chest. The doctor is asking what is wrong."
+    },
+    "d-patient": {
+      "src": "assets/images/week-04/d-patient",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo is a patient. He is sitting on the doctor's bed."
+    },
+    "d-feeling": {
+      "src": "assets/images/week-04/d-feeling",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Mia is in bed. The school nurse is asking how she feels."
+    },
+    "d-too-bad": {
+      "src": "assets/images/week-04/d-too-bad",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo has a hurt arm. Mia is being kind."
+    },
+    "d-terrible": {
+      "src": "assets/images/week-04/d-terrible",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ana has a broken leg. Sam is very surprised and sorry."
+    },
+    "d-get-well": {
+      "src": "assets/images/week-04/d-get-well",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo is in bed. Ana is giving him flowers."
+    },
+    "c-bottle": {
+      "src": "assets/images/week-04/c-bottle",
+      "w": 1400,
+      "h": 1050,
+      "alt": "A big bottle of water."
+    },
+    "c-heavy": {
+      "src": "assets/images/week-04/c-heavy",
+      "w": 1400,
+      "h": 1050,
+      "alt": "A boy is trying to lift a big bottle of water. It is heavy."
+    },
+    "c-solar": {
+      "src": "assets/images/week-04/c-solar",
+      "w": 1400,
+      "h": 1050,
+      "alt": "A solar panel in the sun."
+    },
+    "c-clean": {
+      "src": "assets/images/week-04/c-clean",
+      "w": 1400,
+      "h": 1050,
+      "alt": "A girl is drinking a glass of clean water."
     }
   },
   "words": [
@@ -496,15 +664,15 @@
       "id": "runny-nose",
       "word": "a runny nose",
       "phrase": "a runny nose",
-      "image": "a-tissue",
-      "example": "Mia has a runny nose. She needs a tissue."
+      "image": "h-runny-nose",
+      "example": "Sam has a runny nose. He needs a tissue."
     },
     {
       "id": "feel-sick",
       "word": "feel sick",
       "phrase": "feel sick",
-      "image": "v-honest",
-      "example": "Sam feels sick. He tells his mom."
+      "image": "h-sick",
+      "example": "Sam feels sick. He can’t go to school today."
     }
   ],
   "learnGroups": [
@@ -562,13 +730,13 @@
           "text": "It is very cold outside. They **should** wear warm clothes."
         },
         {
-          "text": "My brother is always tired. My brother **should** go to bed early."
+          "text": "My brother is always tired. He **should** go to bed early."
         },
         {
-          "text": "My sister only eats candy. My sister **should** eat more fruit."
+          "text": "My sister only eats candy. She **should** eat more fruit."
         },
         {
-          "text": "Dad’s back hurts a lot. Dad **should** see a doctor."
+          "text": "Dad’s back hurts a lot. He **should** see a doctor."
         },
         {
           "text": "You are coughing. You **should** cover your mouth."
@@ -580,7 +748,7 @@
           "text": "It is bedtime. I **should** brush my teeth."
         },
         {
-          "text": "Leo feels sick. Leo **should** rest for an hour."
+          "text": "Leo feels sick. He **should** rest for an hour."
         }
       ],
       "practice": [
@@ -608,13 +776,73 @@
         }
       ],
       "teacherNote": "Should gives advice. Pupils say a problem; a friend gives advice with should. Keep the advice short: You should rest.",
-      "group": "should"
+      "group": "should",
+      "notes": {
+        "when": [
+          "to give a friend **advice**",
+          "to say something is **a good idea**",
+          "to say what is **healthy, safe or kind**"
+        ],
+        "table": {
+          "head": [
+            "who",
+            "should",
+            "verb"
+          ],
+          "rows": [
+            [
+              "I / You",
+              "**should**",
+              "rest."
+            ],
+            [
+              "He / She / It",
+              "**should**",
+              "rest."
+            ],
+            [
+              "We / They",
+              "**should**",
+              "rest."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "She should **to** rest.",
+            "She should **rest**."
+          ],
+          [
+            "He should**s** rest.",
+            "He **should** rest."
+          ]
+        ],
+        "tip": "I think you **should** … sounds kind and polite.",
+        "more": [
+          "You look tired. I think you **should** go home.",
+          "What **should** I do? I can’t find my key.",
+          "When it is cold, you **should** wear a hat.",
+          "If your eyes hurt, you **should** turn off the screen.",
+          "We **should** leave now, or we’ll miss the bus.",
+          "**Maybe** you **should** ask your teacher.",
+          "You **should** always look before you cross the road.",
+          "Where **should** we put these boxes?",
+          "He **should** say sorry because he was rude.",
+          "Before you cook, you **should** wash the vegetables.",
+          "You **should** try this soup. It’s delicious!",
+          "Everybody **should** learn to swim.",
+          "Dogs **should** go for a walk every day.",
+          "The room is a mess. Someone **should** clean it!",
+          "My friend is sad. **Should** I call her or visit her?",
+          "You **should** drink water, not cola, after sport."
+        ]
+      }
     },
     {
       "id": "shouldnt",
       "title": "shouldn’t = a bad idea",
       "rule": "**shouldn’t** + verb = **a bad idea**. should + not = shouldn’t.",
-      "image": "s-share",
+      "image": "s-drink",
       "examples": [
         {
           "machine": {
@@ -625,7 +853,7 @@
         },
         {
           "text": "You are sick. You **shouldn’t** share a drink.",
-          "image": "s-share",
+          "image": "s-drink",
           "label": "Germs go from cup to cup."
         },
         {
@@ -634,21 +862,21 @@
         },
         {
           "text": "You have a toothache. You **shouldn’t** eat lots of candy.",
-          "image": "h-toothache"
+          "image": "g-candy"
         },
         {
           "text": "You **shouldn’t** sneeze on people.",
-          "image": "h-sneeze"
+          "image": "g-spread"
         },
         {
           "text": "You **shouldn’t** eat with dirty hands.",
           "image": "g-dirty"
         },
         {
-          "text": "Sam’s leg hurts. Sam **shouldn’t** run today."
+          "text": "Sam’s leg hurts. He **shouldn’t** run today."
         },
         {
-          "text": "Mia has a sore throat. Mia **shouldn’t** shout."
+          "text": "Mia has a sore throat. She **shouldn’t** shout."
         },
         {
           "text": "One of them has a cold. They **shouldn’t** share a bottle."
@@ -657,7 +885,7 @@
           "text": "I have school in the morning. I **shouldn’t** watch TV all night."
         },
         {
-          "text": "My brother can’t sleep. My brother **shouldn’t** drink cola at night."
+          "text": "My brother can’t sleep. He **shouldn’t** drink cola at night."
         },
         {
           "text": "The pan is very hot! My sister **shouldn’t** touch the pan."
@@ -666,7 +894,7 @@
           "text": "There are lots of cars. The children **shouldn’t** play in the road."
         },
         {
-          "text": "Dad’s back hurts. Dad **shouldn’t** lift heavy boxes."
+          "text": "Dad’s back hurts. He **shouldn’t** lift heavy boxes."
         }
       ],
       "groups": [
@@ -712,7 +940,67 @@
         }
       ],
       "teacherNote": "Thumbs up for should, thumbs down for shouldn’t. Read a piece of advice; pupils show the thumb.",
-      "group": "should"
+      "group": "should",
+      "notes": {
+        "when": [
+          "to say something is **a bad idea**",
+          "to warn a friend",
+          "should + not = **shouldn’t**"
+        ],
+        "table": {
+          "head": [
+            "who",
+            "shouldn’t",
+            "verb"
+          ],
+          "rows": [
+            [
+              "I / You",
+              "**shouldn’t**",
+              "run."
+            ],
+            [
+              "He / She / It",
+              "**shouldn’t**",
+              "run."
+            ],
+            [
+              "We / They",
+              "**shouldn’t**",
+              "run."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "You **don’t should** run.",
+            "You **shouldn’t** run."
+          ],
+          [
+            "You shouldn’t **running**.",
+            "You shouldn’t **run**."
+          ]
+        ],
+        "tip": "Give a reason: You shouldn’t run **because** the floor is wet.",
+        "more": [
+          "You **shouldn’t** laugh. It isn’t funny for him.",
+          "We **shouldn’t** waste water.",
+          "It’s late. You **shouldn’t** call her now.",
+          "Why **shouldn’t** I open it? Is it a surprise?",
+          "Children **shouldn’t** stay alone near a river.",
+          "I **shouldn’t** eat more pizza. I’m full!",
+          "You **shouldn’t** believe everything online.",
+          "If the dog is eating, you **shouldn’t** touch it.",
+          "He **shouldn’t** drive when he is tired.",
+          "You **shouldn’t** put glass bottles in that bin.",
+          "We **shouldn’t** talk while the actor is speaking.",
+          "Mia **shouldn’t** carry that box. It’s too heavy for her.",
+          "You **shouldn’t** be angry. It was an accident.",
+          "You **shouldn’t** take photos here. Look at the sign.",
+          "Plants **shouldn’t** stand in the dark for days.",
+          "You **shouldn’t** use a phone in the bath!"
+        ]
+      }
     },
     {
       "id": "no-s",
@@ -750,7 +1038,7 @@
           "label": "should + drink"
         },
         {
-          "text": "Leo **should brush** his teeth.",
+          "text": "Mia **should brush** her teeth.",
           "image": "y-teeth",
           "label": "not: should brushes"
         }
@@ -780,7 +1068,58 @@
         }
       ],
       "teacherNote": "This is the most common mistake: *He should goes*. In Week 1 he → -s. With should, the -s goes away for everybody.",
-      "group": "should"
+      "group": "should",
+      "notes": {
+        "when": [
+          "After **should**, the verb is always the base verb.",
+          "It is the same for **he, she** and **it**."
+        ],
+        "table": {
+          "head": [
+            "every day",
+            "advice"
+          ],
+          "rows": [
+            [
+              "He rest**s**.",
+              "He should **rest**."
+            ],
+            [
+              "She go**es** to bed.",
+              "She should **go** to bed."
+            ],
+            [
+              "It drink**s** water.",
+              "It should **drink** water."
+            ],
+            [
+              "Leo **has** breakfast.",
+              "Leo should **have** breakfast."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "Mia should rest**s**.",
+            "Mia should **rest**."
+          ],
+          [
+            "He should **has** lunch.",
+            "He should **have** lunch."
+          ]
+        ],
+        "tip": "Should takes the -s away!",
+        "more": [
+          "Leo **goes** to bed late. → He **should go** to bed early.",
+          "She **has** a fever. → She **should have** a rest.",
+          "**Should** Mom **buy** more fruit?",
+          "My brother **shouldn’t watch** TV all day.",
+          "Everyone **should try** this soup. It’s so good!",
+          "Where **should** Ana **sit**?",
+          "He **should study** more, and he **should play** less.",
+          "The cat **shouldn’t eat** chocolate."
+        ]
+      }
     },
     {
       "id": "should-question",
@@ -820,14 +1159,14 @@
         {
           "q": "**Should** we share our drinks?",
           "a": "No, we shouldn’t.",
-          "image": "s-share"
+          "image": "s-drink"
         },
         {
           "q": "My ear hurts a lot. **Should** I see a doctor?",
           "a": "Yes, you should."
         },
         {
-          "q": "Leo has a toothache. **Should** Leo eat candy now?",
+          "q": "Leo has a toothache. **Should** he eat candy now?",
           "a": "No, he shouldn’t."
         },
         {
@@ -839,11 +1178,11 @@
           "a": "No, they shouldn’t."
         },
         {
-          "q": "Sam is very tired. **Should** Sam rest?",
+          "q": "Sam is very tired. **Should** he rest?",
           "a": "Yes, he should."
         },
         {
-          "q": "My brother has school tomorrow. **Should** my brother stay up late?",
+          "q": "My brother has school tomorrow. **Should** he stay up late?",
           "a": "No, he shouldn’t."
         }
       ],
@@ -861,18 +1200,69 @@
         },
         {
           "mode": "try",
-          "prompt": "Should Sam sneeze on people?",
-          "image": "h-sneeze",
+          "prompt": "Should Ana sneeze on people?",
+          "image": "g-spread",
           "options": [
-            "Yes, he should.",
-            "No, he shouldn’t."
+            "Yes, she should.",
+            "No, she shouldn’t."
           ],
           "answer": "b",
-          "explain": "A bad idea → No, he shouldn’t."
+          "explain": "A bad idea → No, she shouldn’t."
         }
       ],
       "teacherNote": "Should jumps to the front, like is / are in Week 2. The short answer repeats should: Yes, you should.",
-      "group": "should"
+      "group": "should",
+      "notes": {
+        "when": [
+          "to **ask for advice**",
+          "Should jumps to the front: You should … → **Should you …?**"
+        ],
+        "table": {
+          "head": [
+            "question",
+            "yes",
+            "no"
+          ],
+          "rows": [
+            [
+              "**Should** I go?",
+              "Yes, you **should**.",
+              "No, you **shouldn’t**."
+            ],
+            [
+              "**Should** she go?",
+              "Yes, she **should**.",
+              "No, she **shouldn’t**."
+            ],
+            [
+              "**What should** I do?",
+              "You should rest.",
+              "—"
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "**Do** I should go?",
+            "**Should** I go?"
+          ],
+          [
+            "Yes, you **do**.",
+            "Yes, you **should**."
+          ]
+        ],
+        "tip": "Add a question word: **What / Where / Who / When** should I …?",
+        "more": [
+          "It’s raining. **Should** we go by bus?",
+          "**What should** I wear to the party?",
+          "**Who should** I ask?",
+          "There are two doors. **Which one should** we open?",
+          "**When should** we leave? — Before eight.",
+          "**Should** I say sorry? — I think you should.",
+          "My phone is wet! **What should** I do?",
+          "**Should** we wait or go in? — Let’s wait."
+        ]
+      }
     },
     {
       "id": "advice",
@@ -936,32 +1326,74 @@
         }
       ],
       "teacherNote": "Play “Doctor, doctor!”: one pupil says a problem, another gives advice. Swap roles.",
-      "group": "should"
+      "group": "should",
+      "notes": {
+        "when": [
+          "First listen to the problem.",
+          "Then give advice with **should** or **shouldn’t**.",
+          "Say why: **because …**"
+        ],
+        "table": {
+          "head": [
+            "problem",
+            "advice"
+          ],
+          "rows": [
+            [
+              "I have a toothache.",
+              "You **should** see a dentist."
+            ],
+            [
+              "I’m always tired.",
+              "You **should** go to bed early."
+            ],
+            [
+              "My throat hurts.",
+              "You **shouldn’t** shout."
+            ],
+            [
+              "I’m scared of the test.",
+              "You **should** ask for help."
+            ]
+          ]
+        },
+        "tip": "Three ways: You should … · Why don’t you …? · I think you should …",
+        "more": [
+          "I can’t sleep. — **You should** read a book in bed.",
+          "My eyes hurt. — **You shouldn’t** look at your phone so much.",
+          "I lost my jacket. — **Why don’t you** ask the janitor?",
+          "I’m bored. — **Let’s** play a game!",
+          "My hands are cold. — **You should** put on your gloves.",
+          "I broke Mom’s cup. — **I think you should** tell her.",
+          "I have a test tomorrow. — Then **you shouldn’t** go to bed late.",
+          "I’m really hungry. — **How about** a sandwich?"
+        ]
+      }
     },
     {
       "id": "often-words",
       "title": "always, usually, sometimes, never",
       "rule": "**always** 100% · **usually** 80% · **sometimes** 50% · **never** 0%",
-      "image": "y-teeth",
+      "image": "f-always",
       "examples": [
         {
           "text": "Mia **always** brushes her teeth before bed.",
-          "image": "y-teeth",
+          "image": "f-always",
           "label": "always = every time"
         },
         {
           "text": "Sam **usually** takes a shower in the evening.",
-          "image": "y-shower",
+          "image": "f-usually",
           "label": "usually = most times"
         },
         {
           "text": "Ana **sometimes** uses hand gel.",
-          "image": "y-gel",
+          "image": "f-sometimes",
           "label": "sometimes = some times"
         },
         {
           "text": "We **never** eat with dirty hands.",
-          "image": "g-dirty",
+          "image": "f-never",
           "label": "never = not one time"
         },
         {
@@ -1029,7 +1461,7 @@
         {
           "mode": "together",
           "prompt": "Every time = ___",
-          "image": "y-teeth",
+          "image": "f-always",
           "options": [
             "always",
             "never"
@@ -1040,7 +1472,7 @@
         {
           "mode": "try",
           "prompt": "Not one time = ___",
-          "image": "g-dirty",
+          "image": "f-never",
           "options": [
             "sometimes",
             "never"
@@ -1050,7 +1482,67 @@
         }
       ],
       "teacherNote": "Draw a line from 0% to 100% on the board. Pupils stand at the place that is true for them: I always / usually / sometimes / never …",
-      "group": "often"
+      "group": "often",
+      "notes": {
+        "when": [
+          "to say **how many times** we do something",
+          "**often** = many times (about 60–70%)"
+        ],
+        "table": {
+          "head": [
+            "word",
+            "how much",
+            "example"
+          ],
+          "rows": [
+            [
+              "**always**",
+              "100% ●●●●●●●",
+              "I always brush my teeth."
+            ],
+            [
+              "**usually**",
+              "80% ●●●●●○○",
+              "I usually walk to school."
+            ],
+            [
+              "**sometimes**",
+              "50% ●●●○○○○",
+              "I sometimes play chess."
+            ],
+            [
+              "**never**",
+              "0% ○○○○○○○",
+              "I never drink cola."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "I **don’t never** eat fish.",
+            "I **never** eat fish."
+          ]
+        ],
+        "tip": "Never is already negative. Don’t add don’t!",
+        "more": [
+          "I **never** drink coffee, but Mom drinks it **twice a day**.",
+          "**How often** does it rain here? — Not very **often**.",
+          "We have pizza **once a month**, and it’s a party!",
+          "Leo **usually** forgets his umbrella when it rains.",
+          "Do you **always** get up so early?",
+          "She doesn’t **often** watch TV. She prefers books.",
+          "My dad runs **three times a week**.",
+          "**Sometimes** I help Grandma in the garden.",
+          "The shop is **usually** open, but not on Sunday.",
+          "He is **always** hungry after swimming.",
+          "They are **never** late for football.",
+          "**How often** should you change your toothbrush? — **Every three months**.",
+          "I check my bag **every evening** before bed.",
+          "It **sometimes** snows in April!",
+          "Who **always** arrives first? — Ms. Rosa.",
+          "We see the dentist **twice a year**."
+        ]
+      }
     },
     {
       "id": "often-place",
@@ -1081,7 +1573,7 @@
         },
         {
           "text": "They **never** bite their nails.",
-          "image": "y-nails"
+          "image": "y-bite"
         },
         {
           "text": "We **always** throw used tissues away.",
@@ -1137,13 +1629,74 @@
         }
       ],
       "teacherNote": "The adverb sits between who and the verb. The verb keeps its Week 1 form: he always washes.",
-      "group": "often"
+      "group": "often",
+      "notes": {
+        "when": [
+          "The word goes **before** the verb.",
+          "With am / is / are, it goes **after**: He **is always** late."
+        ],
+        "table": {
+          "head": [
+            "who",
+            "how often",
+            "verb",
+            ""
+          ],
+          "rows": [
+            [
+              "I",
+              "**always**",
+              "wash",
+              "my hands."
+            ],
+            [
+              "Leo",
+              "**usually**",
+              "walk**s**",
+              "to school."
+            ],
+            [
+              "They",
+              "**never**",
+              "eat",
+              "fish."
+            ],
+            [
+              "She",
+              "is **always**",
+              "—",
+              "happy."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "Leo walks **always** to school.",
+            "Leo **always** walks to school."
+          ],
+          [
+            "He **always is** late.",
+            "He is **always** late."
+          ]
+        ],
+        "tip": "Sometimes can also come first: **Sometimes** I play chess.",
+        "more": [
+          "Leo is **never** late for school.",
+          "Are you **always** this happy?",
+          "It is **usually** cold in January.",
+          "We don’t **usually** eat in front of the TV.",
+          "Do you **ever** forget your homework? — **Sometimes!**",
+          "**Sometimes** I help Dad in the kitchen.",
+          "My grandparents **always** call us on Sunday.",
+          "I am **sometimes** sleepy in the first lesson."
+        ]
+      }
     },
     {
       "id": "how-often",
       "title": "How often …?",
       "rule": "**How often do** you …? **How often does** he / she …?",
-      "image": "y-shower",
+      "image": "f-how-often",
       "examples": [
         {
           "machine": {
@@ -1172,7 +1725,7 @@
         {
           "q": "**How often does** Leo cut his nails?",
           "a": "Once a week.",
-          "image": "y-nails"
+          "image": "f-once"
         },
         {
           "q": "**How often do** they wash their hands?",
@@ -1237,17 +1790,72 @@
         }
       ],
       "teacherNote": "This uses do / does from Week 1. After does the verb has no -s: How often does he wash …?",
-      "group": "often"
+      "group": "often",
+      "notes": {
+        "when": [
+          "to ask **how many times**",
+          "The answer can be one word: **Never!** **Every day.**"
+        ],
+        "table": {
+          "head": [
+            "How often",
+            "do / does",
+            "who",
+            "verb"
+          ],
+          "rows": [
+            [
+              "How often",
+              "**do**",
+              "you",
+              "swim?"
+            ],
+            [
+              "How often",
+              "**do**",
+              "they",
+              "swim?"
+            ],
+            [
+              "How often",
+              "**does**",
+              "he / she",
+              "swim?"
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "How often **do** she swim?",
+            "How often **does** she swim?"
+          ],
+          [
+            "How often does she swim**s**?",
+            "How often does she **swim**?"
+          ]
+        ],
+        "tip": "Does takes the -s away from the verb.",
+        "more": [
+          "**How often** do you see your cousins? — Once a month.",
+          "**How often** does it snow here? — Hardly ever.",
+          "**How often** should we change our toothbrush? — Every three months.",
+          "**How often** is there a school trip? — Twice a year.",
+          "**How often** do you drink water? — All day long!",
+          "**How many times a week** do you do sport? — Three times.",
+          "**How often** does the bus come? — Every ten minutes.",
+          "I visit the dentist **twice a year**. **How about you?**"
+        ]
+      }
     },
     {
       "id": "every",
       "title": "every day, once a week",
       "rule": "At the end: **every day · every morning · once a week · twice a day**.",
-      "image": "y-nails",
+      "image": "f-every-day",
       "examples": [
         {
           "text": "Ana washes her hands **every day**.",
-          "image": "y-hands"
+          "image": "f-every-day"
         },
         {
           "text": "Mia brushes her teeth **twice a day**.",
@@ -1256,7 +1864,7 @@
         },
         {
           "text": "Leo cuts his nails **once a week**.",
-          "image": "y-nails",
+          "image": "f-once",
           "label": "once = one time"
         },
         {
@@ -1296,7 +1904,7 @@
         {
           "mode": "together",
           "prompt": "One time a week = ___",
-          "image": "y-nails",
+          "image": "f-once",
           "options": [
             "once a week",
             "twice a week"
@@ -1317,7 +1925,57 @@
         }
       ],
       "teacherNote": "Phrases with every / once / twice usually go at the end of the sentence, not before the verb.",
-      "group": "often"
+      "group": "often",
+      "notes": {
+        "when": [
+          "These words usually go **at the end** of the sentence.",
+          "**once** = 1 time · **twice** = 2 times · **three times** = 3 times"
+        ],
+        "table": {
+          "head": [
+            "how often",
+            "example"
+          ],
+          "rows": [
+            [
+              "**every day**",
+              "I read every day."
+            ],
+            [
+              "**once a week**",
+              "I swim once a week."
+            ],
+            [
+              "**twice a day**",
+              "I brush my teeth twice a day."
+            ],
+            [
+              "**three times a month**",
+              "We eat out three times a month."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "I swim **two times in** week.",
+            "I swim **twice a** week."
+          ],
+          [
+            "I **every day** read.",
+            "I read **every day**."
+          ]
+        ],
+        "more": [
+          "We have English **four times a week**.",
+          "My dad runs **every other day**.",
+          "**Once a month**, we clean the whole house.",
+          "The school nurse comes **on Mondays and Thursdays**.",
+          "I feed my fish **twice a day**, but only a little.",
+          "**Every summer**, they go to the sea.",
+          "She practises the piano for ten minutes **every evening**.",
+          "**How many times a day** do you wash your hands?"
+        ]
+      }
     },
     {
       "id": "problems",
@@ -1381,7 +2039,62 @@
         }
       ],
       "teacherNote": "Pupils act out a problem; the class guesses. Point to the body part: head → headache, tooth → toothache, ear → earache, stomach → stomachache.",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "to tell someone **what is wrong**",
+          "Use **I have a …** for a cold, a fever, a cough.",
+          "Use **My … hurts** for a part of your body."
+        ],
+        "table": {
+          "head": [
+            "who",
+            "problem"
+          ],
+          "rows": [
+            [
+              "I / You / We / They",
+              "**have** a cold."
+            ],
+            [
+              "He / She",
+              "**has** a cold."
+            ],
+            [
+              "My leg",
+              "**hurts**."
+            ],
+            [
+              "My legs",
+              "**hurt**."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "I **am** a cold.",
+            "I **have** a cold."
+          ],
+          [
+            "My leg **hurt**.",
+            "My leg **hurts**."
+          ]
+        ],
+        "more": [
+          "**What’s the matter?** — My tooth hurts when I eat.",
+          "I have **a cold**, so I can’t smell the flowers.",
+          "Her head hurts because she didn’t sleep.",
+          "Cover your mouth when you **cough**, please.",
+          "He feels better today, but he is still tired.",
+          "My brother has **an earache** and **a fever**.",
+          "Germs **spread** when we share a bottle.",
+          "Get well soon! We miss you at school.",
+          "I’m sorry to hear that. Can I help?",
+          "The nurse cleaned the cut and put on **a bandage**.",
+          "They carry water home because there is no **tap**.",
+          "Thank you for telling the truth. That was honest."
+        ]
+      }
     },
     {
       "id": "have-a",
@@ -1473,7 +2186,59 @@
         }
       ],
       "teacherNote": "Show that the -ache words are two small words together. A or an depends on the first sound: an earache.",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "**a** before most words: a cold, a fever",
+          "**an** before a, e, i, o, u: an earache"
+        ],
+        "table": {
+          "head": [
+            "part",
+            "+ ache",
+            "say it"
+          ],
+          "rows": [
+            [
+              "head",
+              "ache",
+              "**a** headache"
+            ],
+            [
+              "tooth",
+              "ache",
+              "**a** toothache"
+            ],
+            [
+              "stomach",
+              "ache",
+              "**a** stomachache"
+            ],
+            [
+              "ear",
+              "ache",
+              "**an** earache"
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "I have **a** earache.",
+            "I have **an** earache."
+          ]
+        ],
+        "tip": "ache sounds like “cake” without the c.",
+        "more": [
+          "Do you **have a headache**? — Yes, it’s too noisy here.",
+          "I don’t **have a fever**, but I feel cold.",
+          "My little sister **has a runny nose**.",
+          "Ouch! My **knees hurt**.",
+          "Does your **back hurt**? You should sit up straight.",
+          "Dad **has a sore throat**, so he is speaking very quietly.",
+          "We both **have a cold**. Achoo!",
+          "My **ear hurts** when I fly."
+        ]
+      }
     },
     {
       "id": "hygiene",
@@ -1547,7 +2312,49 @@
         }
       ],
       "teacherNote": "Sing the actions: This is the way I brush my teeth … Pupils mime each habit. Talk about when: in the morning, before lunch, at night.",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "**before** you eat",
+          "**after** the bathroom, the garden or the bus",
+          "when you **cough** or **sneeze**"
+        ],
+        "table": {
+          "head": [
+            "when",
+            "habit"
+          ],
+          "rows": [
+            [
+              "in the morning",
+              "wash my face, comb my hair"
+            ],
+            [
+              "before lunch",
+              "wash my hands with soap"
+            ],
+            [
+              "at night",
+              "brush my teeth, take a shower"
+            ],
+            [
+              "once a week",
+              "cut my nails"
+            ]
+          ]
+        },
+        "tip": "Wash your hands for 20 seconds. Sing “Happy Birthday” twice!",
+        "more": [
+          "Don’t forget to **brush your teeth**!",
+          "Leo is **combing his hair** in front of the mirror.",
+          "We **wash our hands** before lunch and after the toilet.",
+          "**Cut your nails**, please. They are too long.",
+          "She can’t come to the phone. She is **taking a shower**.",
+          "Is there any **hand gel** in your bag?",
+          "First I **wash my face**, and then I get dressed.",
+          "There is jam on your chin. Here, **wipe your mouth**."
+        ]
+      }
     },
     {
       "id": "doctor-talk",
@@ -1629,7 +2436,54 @@
         }
       ],
       "teacherNote": "Role-play: patient says how they feel and what hurts; doctor asks, shows sympathy, names the problem and gives advice.",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "The doctor **asks**. The patient **answers**.",
+          "A friend says something **kind**."
+        ],
+        "table": {
+          "head": [
+            "ask",
+            "answer",
+            "be kind"
+          ],
+          "rows": [
+            [
+              "What’s the matter?",
+              "I have a fever.",
+              "I’m sorry."
+            ],
+            [
+              "What’s wrong?",
+              "My arm hurts.",
+              "That’s too bad."
+            ],
+            [
+              "How are you feeling?",
+              "I feel better.",
+              "I’m happy to hear that!"
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "What’s **matter**?",
+            "What’s **the matter**?"
+          ]
+        ],
+        "tip": "Say That’s terrible! only for very bad news.",
+        "more": [
+          "“**Where does it hurt?**” — “Right here.”",
+          "“**How long** have you felt like this?” — “Since Monday.”",
+          "“**Open your mouth**, please. Say ‘Aaah!’”",
+          "“Can you **take a deep breath**?”",
+          "“You have a little fever, but **don’t worry**.”",
+          "“**Take this medicine** twice a day, after meals.”",
+          "“When can I play football again?” — “**In a week.**”",
+          "“Thank you, doctor.” — “**Get well soon!**”"
+        ]
+      }
     },
     {
       "id": "germs",
@@ -1647,7 +2501,7 @@
         },
         {
           "text": "Germs **spread** when we sneeze and cough.",
-          "image": "h-sneeze"
+          "image": "g-spread"
         },
         {
           "text": "Sam has **dirty hands**. He should wash them before he eats.",
@@ -1687,7 +2541,48 @@
         }
       ],
       "teacherNote": "Put a little glitter on a pupil’s hand and shake hands around the class: the “germs” spread. Then wash hands.",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "Germs **spread** when we cough, sneeze or share a cup.",
+          "We can’t see them, but we can stop them."
+        ],
+        "table": {
+          "head": [
+            "stop germs",
+            "don’t help germs"
+          ],
+          "rows": [
+            [
+              "wash your hands",
+              "eat with dirty hands"
+            ],
+            [
+              "use a tissue",
+              "sneeze on people"
+            ],
+            [
+              "throw the tissue away",
+              "leave it on the desk"
+            ],
+            [
+              "open the window",
+              "share a bottle"
+            ]
+          ]
+        },
+        "tip": "No tissue? Use your **elbow**, not your hand.",
+        "more": [
+          "Germs can live on a door for **many hours**.",
+          "Your phone has more **germs** than you think!",
+          "Soap and water send germs **down the drain**.",
+          "Count to **twenty** when you wash your hands.",
+          "If you don’t have a tissue, sneeze **into your elbow**.",
+          "Some germs make us **sick**, but some are good for us.",
+          "Don’t touch your **eyes, nose or mouth** with dirty hands.",
+          "Open the **windows**. Fresh air helps, too."
+        ]
+      }
     },
     {
       "id": "story-order",
@@ -1701,12 +2596,11 @@
         },
         {
           "text": "**Next**, Dad takes her temperature.",
-          "image": "a-temperature",
-          "label": "Dad helps Mia too."
+          "image": "s-temperature"
         },
         {
           "text": "**After that**, she rests in bed and drinks water.",
-          "image": "a-rest"
+          "image": "s-rest"
         },
         {
           "text": "**Last**, Mia feels better!",
@@ -1747,7 +2641,48 @@
         }
       ],
       "teacherNote": "Cut a short story into four strips. Pupils put them in order and read them with First, Next, After that, Last.",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "to tell a story **step by step**",
+          "Put a comma after the word: **First, …**"
+        ],
+        "table": {
+          "head": [
+            "word",
+            "Mia’s cold"
+          ],
+          "rows": [
+            [
+              "**First,**",
+              "Mia wakes up with a cold."
+            ],
+            [
+              "**Next,**",
+              "Dad takes her temperature."
+            ],
+            [
+              "**After that,**",
+              "she rests in bed."
+            ],
+            [
+              "**Last,**",
+              "she feels better."
+            ]
+          ]
+        },
+        "tip": "Then is another word for Next.",
+        "more": [
+          "**First**, wet your hands. **Then** use soap.",
+          "**Before** she sleeps, Mia drinks some warm milk.",
+          "**After** two days in bed, she feels stronger.",
+          "**Finally**, she opens her eyes and smiles.",
+          "**In the beginning**, nobody knows what is wrong.",
+          "**A few minutes later**, the doctor arrives.",
+          "**At the end** of the story, everyone is healthy.",
+          "What happens **next**? Can you guess?"
+        ]
+      }
     },
     {
       "id": "clean-water",
@@ -1773,7 +2708,7 @@
         },
         {
           "text": "A **solar panel** gives power to the pump. Clean water comes out of the **tap**.",
-          "image": "c-tap"
+          "image": "c-solar"
         },
         {
           "text": "Now the children can wash their hands with clean water.",
@@ -1785,7 +2720,7 @@
         {
           "mode": "together",
           "prompt": "The bottle is full of water. It is ___.",
-          "image": "c-carry",
+          "image": "c-heavy",
           "options": [
             "heavy",
             "tiny"
@@ -1806,7 +2741,48 @@
         }
       ],
       "teacherNote": "Talk about where our water comes from. How far do you walk to get water? (Only to the tap!)",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "We drink it, cook with it and wash with it.",
+          "Dirty water can make us **sick**."
+        ],
+        "table": {
+          "head": [
+            "before the tap",
+            "after the tap"
+          ],
+          "rows": [
+            [
+              "walk to the **river**",
+              "open the **tap**"
+            ],
+            [
+              "carry a **heavy** bottle",
+              "fill a cup at home"
+            ],
+            [
+              "get **sick** more often",
+              "stay **healthy**"
+            ],
+            [
+              "late for school",
+              "on time for school"
+            ]
+          ]
+        },
+        "tip": "Close the tap while you brush your teeth.",
+        "more": [
+          "Some children walk for an hour to find **water**.",
+          "A full bucket is as **heavy** as a big dog!",
+          "You shouldn’t drink water from a **river**.",
+          "Turn off the **tap** when you brush your teeth.",
+          "The new **well** is close to the school.",
+          "When the sun shines, the **pump** works.",
+          "Now the girls have more **time** to study and play.",
+          "Every person in the **village** helps to build it."
+        ]
+      }
     },
     {
       "id": "punctuation",
@@ -1821,7 +2797,7 @@
         },
         {
           "text": "How are you feeling**?**",
-          "image": "a-nurse",
+          "image": "d-feeling",
           "label": "question → ?"
         },
         {
@@ -1831,12 +2807,12 @@
         },
         {
           "text": "Dear Sam, I’m sorry you have a cold. You should rest. Get well soon! From Mia",
-          "image": "s-card",
+          "image": "v-kind",
           "label": "A get-well note"
         },
         {
           "text": "That’s terrible**!**",
-          "image": "h-toothache",
+          "image": "d-terrible",
           "label": "strong feeling → !"
         },
         {
@@ -1870,7 +2846,55 @@
         }
       ],
       "teacherNote": "Pupils write a short get-well note to a friend: Dear …, I’m sorry …, You should …, Get well soon! From …",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "**.** ends a sentence.",
+          "**?** ends a question.",
+          "**!** shows a strong feeling."
+        ],
+        "table": {
+          "head": [
+            "mark",
+            "example"
+          ],
+          "rows": [
+            [
+              "**.**",
+              "I have a cold."
+            ],
+            [
+              "**?**",
+              "What’s the matter?"
+            ],
+            [
+              "**!**",
+              "Get well soon!"
+            ],
+            [
+              "**,**",
+              "First, wash your hands."
+            ]
+          ]
+        },
+        "watch": [
+          [
+            "how are you feeling",
+            "**H**ow are you feeling**?**"
+          ]
+        ],
+        "tip": "Start with a capital letter. End with a mark.",
+        "more": [
+          "What a beautiful card**!**",
+          "Do you need a tissue**?**",
+          "Ana**,** Leo and Mia are in the kitchen**.**",
+          "Watch out**!** The floor is wet**.**",
+          "How often do you see the dentist**?**",
+          "I bought apples**,** bananas**,** eggs and milk**.**",
+          "“I feel much better today**,**” says Sam**.**",
+          "**I**t’s **M**onday**.** **M**y friend **L**eo is at home**.**"
+        ]
+      }
     },
     {
       "id": "values",
@@ -1930,7 +2954,48 @@
         }
       ],
       "teacherNote": "Pupils finish the sentence: When I …, I am being kind / honest / grateful / responsible.",
-      "group": "health"
+      "group": "health",
+      "notes": {
+        "when": [
+          "Values help us choose what to do.",
+          "We show them with **actions**, not only words."
+        ],
+        "table": {
+          "head": [
+            "value",
+            "what it looks like"
+          ],
+          "rows": [
+            [
+              "**honesty**",
+              "I tell the truth."
+            ],
+            [
+              "**kindness**",
+              "I help and I listen."
+            ],
+            [
+              "**gratefulness**",
+              "I say thank you."
+            ],
+            [
+              "**responsibility**",
+              "I do my jobs."
+            ]
+          ]
+        },
+        "tip": "Ask: Which value do you see in this story?",
+        "more": [
+          "Leo finds some money and gives it back. He is **honest**.",
+          "Mia waits for her slow friend. She is **kind**.",
+          "“It was my mistake. I’m sorry.” It is **honest** to say this.",
+          "Sam feeds his fish every morning. He is **responsible**.",
+          "Ana writes a thank-you card to the nurse. She is **grateful**.",
+          "A **kind** word can change somebody’s day.",
+          "**Responsible** people keep their promises.",
+          "What are you **grateful** for today?"
+        ]
+      }
     }
   ],
   "speaking": [
@@ -1977,7 +3042,7 @@
     {
       "id": "w4-sp-05",
       "question": "What shouldn’t you do when you are sick?",
-      "image": "s-share",
+      "image": "s-drink",
       "help": [
         "I shouldn’t …"
       ],
@@ -2007,7 +3072,7 @@
     {
       "id": "w4-sp-08",
       "question": "How is your day different when you are sick?",
-      "image": "a-rest",
+      "image": "s-home",
       "help": [
         "I stay …",
         "I don’t …"
@@ -2124,7 +3189,7 @@
     {
       "id": "w4-sp-19",
       "question": "Why is clean water important?",
-      "image": "c-tap",
+      "image": "c-clean",
       "help": [
         "Because …"
       ],
@@ -2580,7 +3645,7 @@
       {
         "id": "door-01",
         "who": "Mia",
-        "image": "a-rest",
+        "image": "s-rest",
         "clue": "Mia has a cold. Resting is a good idea.",
         "options": [
           "Mia should rest.",
@@ -2594,7 +3659,7 @@
       {
         "id": "door-02",
         "who": "Leo",
-        "image": "s-share",
+        "image": "s-drink",
         "clue": "Leo is sick. Sharing a drink is a bad idea.",
         "options": [
           "Leo should share a drink.",
@@ -2719,17 +3784,17 @@
       },
       {
         "id": "door-11",
-        "who": "Leo",
+        "who": "Mia",
         "image": "h-earache",
-        "clue": "Leo has an earache.",
+        "clue": "Mia has an earache.",
         "options": [
-          "Leo has a earache.",
-          "Leo has an earache.",
-          "Leo have an earache."
+          "Mia has a earache.",
+          "Mia has an earache.",
+          "Mia have an earache."
         ],
         "answer": "b",
-        "reveal": "Leo has an earache.",
-        "hint": "an + earache · Leo has."
+        "reveal": "Mia has an earache.",
+        "hint": "an + earache · Mia has."
       },
       {
         "id": "door-12",
@@ -2749,7 +3814,7 @@
     "yesNo": [
       {
         "id": "yn-01",
-        "image": "a-rest",
+        "image": "s-rest",
         "clue": "Mia has a cold.",
         "question": "Should Mia rest?",
         "options": [
@@ -2785,7 +3850,7 @@
       },
       {
         "id": "yn-04",
-        "image": "h-toothache",
+        "image": "g-candy",
         "clue": "Leo has a toothache.",
         "question": "Should Leo eat lots of candy?",
         "options": [
@@ -2809,7 +3874,7 @@
       },
       {
         "id": "yn-06",
-        "image": "s-share",
+        "image": "s-drink",
         "clue": "Leo has a cold.",
         "question": "Should Leo share his drink?",
         "options": [
@@ -2857,7 +3922,7 @@
       },
       {
         "id": "yn-10",
-        "image": "h-sneeze",
+        "image": "g-spread",
         "clue": "Ana is sneezing.",
         "question": "Should Ana sneeze on her friends?",
         "options": [
@@ -2869,7 +3934,7 @@
       },
       {
         "id": "yn-11",
-        "image": "y-teeth",
+        "image": "f-always",
         "clue": "Mia brushes her teeth every morning and every night.",
         "question": "Does Mia always brush her teeth?",
         "options": [
@@ -2881,7 +3946,7 @@
       },
       {
         "id": "yn-12",
-        "image": "g-dirty",
+        "image": "f-never",
         "clue": "We don’t eat with dirty hands. Not one time.",
         "question": "Do we sometimes eat with dirty hands?",
         "options": [
@@ -2893,7 +3958,7 @@
       },
       {
         "id": "yn-13",
-        "image": "y-shower",
+        "image": "f-usually",
         "clue": "Sam takes a shower most evenings.",
         "question": "Does Sam usually take a shower in the evening?",
         "options": [
@@ -2905,7 +3970,7 @@
       },
       {
         "id": "yn-14",
-        "image": "y-nails",
+        "image": "f-once",
         "clue": "Leo cuts his nails once a week.",
         "question": "Does Leo cut his nails every day?",
         "options": [
@@ -2917,7 +3982,7 @@
       },
       {
         "id": "yn-15",
-        "image": "y-gel",
+        "image": "f-sometimes",
         "clue": "Ana uses hand gel at school, but not every day.",
         "question": "Does Ana always use hand gel?",
         "options": [
@@ -2965,7 +4030,7 @@
       },
       {
         "id": "yn-19",
-        "image": "c-carry",
+        "image": "c-heavy",
         "clue": "The bottle is big and full of water.",
         "question": "Is the bottle heavy?",
         "options": [
@@ -3139,49 +4204,49 @@
           "id": "always",
           "word": "always",
           "phrase": "always",
-          "image": "y-teeth",
+          "image": "f-always",
           "example": "Mia always brushes her teeth before bed. (every time)"
         },
         {
           "id": "usually",
           "word": "usually",
           "phrase": "usually",
-          "image": "y-shower",
+          "image": "f-usually",
           "example": "Sam usually takes a shower in the evening. (most times)"
         },
         {
           "id": "sometimes",
           "word": "sometimes",
           "phrase": "sometimes",
-          "image": "y-gel",
+          "image": "f-sometimes",
           "example": "Ana sometimes uses hand gel. (some times)"
         },
         {
           "id": "never",
           "word": "never",
           "phrase": "never",
-          "image": "g-dirty",
+          "image": "f-never",
           "example": "We never eat with dirty hands! (not one time)"
         },
         {
           "id": "every-day",
           "word": "every day",
           "phrase": "every day",
-          "image": "y-hands",
+          "image": "f-every-day",
           "example": "Ana washes her hands every day."
         },
         {
           "id": "once-a-week",
           "word": "once a week",
           "phrase": "once a week",
-          "image": "y-nails",
+          "image": "f-once",
           "example": "Leo cuts his nails once a week."
         },
         {
           "id": "how-often",
           "word": "How often …?",
           "phrase": "How often …?",
-          "image": "y-face",
+          "image": "f-how-often",
           "example": "How often do you wash your face?"
         }
       ]
@@ -3229,7 +4294,7 @@
           "id": "stay-at-home",
           "word": "stay at home",
           "phrase": "stay at home",
-          "image": "h-cold",
+          "image": "s-home",
           "example": "Mia has a cold. She is staying at home."
         }
       ]
@@ -3263,7 +4328,7 @@
           "id": "bottle",
           "word": "a bottle",
           "phrase": "a bottle",
-          "image": "c-carry",
+          "image": "c-bottle",
           "example": "The bottle is big and full of water."
         },
         {
@@ -3277,7 +4342,7 @@
           "id": "heavy",
           "word": "heavy",
           "phrase": "heavy",
-          "image": "c-carry",
+          "image": "c-heavy",
           "example": "A bottle of water is heavy."
         },
         {
@@ -3291,14 +4356,14 @@
           "id": "solar-panel",
           "word": "a solar panel",
           "phrase": "a solar panel",
-          "image": "c-tap",
+          "image": "c-solar",
           "example": "The solar panel uses the sun to make power."
         },
         {
           "id": "clean-water",
           "word": "clean water",
           "phrase": "clean water",
-          "image": "c-tap",
+          "image": "c-clean",
           "example": "Clean water keeps us healthy."
         }
       ]
@@ -3339,15 +4404,15 @@
           "id": "spread",
           "word": "spread",
           "phrase": "spread",
-          "image": "h-sneeze",
+          "image": "g-spread",
           "example": "Germs spread when we sneeze. Use a tissue!"
         },
         {
           "id": "healthy",
           "word": "healthy",
           "phrase": "healthy",
-          "image": "s-better",
-          "example": "Mia is healthy again."
+          "image": "g-healthy",
+          "example": "Leo and Ana are healthy and strong."
         }
       ]
     },
@@ -3366,14 +4431,14 @@
           "id": "whats-wrong",
           "word": "What’s wrong?",
           "phrase": "What’s wrong?",
-          "image": "a-doctor",
+          "image": "d-wrong",
           "example": "“What’s wrong, Leo?” “My chest hurts.”"
         },
         {
           "id": "how-are-you-feeling",
           "word": "How are you feeling?",
           "phrase": "How are you feeling?",
-          "image": "a-nurse",
+          "image": "d-feeling",
           "example": "“How are you feeling?” “Not very good.”"
         },
         {
@@ -3387,29 +4452,29 @@
           "id": "too-bad",
           "word": "That’s too bad.",
           "phrase": "That’s too bad.",
-          "image": "h-leg",
-          "example": "“Your leg hurts? That’s too bad.”"
+          "image": "d-too-bad",
+          "example": "“Your arm hurts? That’s too bad.”"
         },
         {
           "id": "terrible",
           "word": "That’s terrible!",
           "phrase": "That’s terrible!",
-          "image": "h-toothache",
-          "example": "“A big toothache? That’s terrible!”"
+          "image": "d-terrible",
+          "example": "“Your leg is broken? That’s terrible!”"
         },
         {
           "id": "patient",
           "word": "a patient",
           "phrase": "a patient",
-          "image": "a-doctor",
+          "image": "d-patient",
           "example": "Leo is the patient. The doctor helps him."
         },
         {
           "id": "get-well-soon",
           "word": "Get well soon!",
           "phrase": "Get well soon!",
-          "image": "v-kind",
-          "example": "“Get well soon, Sam!” says Mia."
+          "image": "d-get-well",
+          "example": "“Get well soon, Leo!” says Ana."
         }
       ]
     },
@@ -3477,6 +4542,13 @@
       "modes": [
         "often"
       ]
+    },
+    {
+      "id": "health",
+      "title": "Talking about health",
+      "description": "What people really say when somebody is sick.",
+      "form": "positive",
+      "modes": []
     }
   ],
   "examples": [
@@ -3552,7 +4624,7 @@
     },
     {
       "id": "ex-11",
-      "image": "h-cold",
+      "image": "s-home",
       "subject": "mia",
       "verb": "stay-home",
       "group": "should"
@@ -3622,7 +4694,7 @@
     },
     {
       "id": "ex-21",
-      "image": "s-share",
+      "image": "s-drink",
       "subject": "leo",
       "verb": "share-drink",
       "group": "shouldnt"
@@ -3643,14 +4715,14 @@
     },
     {
       "id": "ex-24",
-      "image": "h-toothache",
+      "image": "g-candy",
       "subject": "leo",
       "verb": "eat-candy",
       "group": "shouldnt"
     },
     {
       "id": "ex-25",
-      "image": "h-sneeze",
+      "image": "g-spread",
       "subject": "ana",
       "verb": "sneeze-on",
       "group": "shouldnt"
@@ -3664,14 +4736,14 @@
     },
     {
       "id": "ex-27",
-      "image": "g-everywhere",
+      "image": "g-touch",
       "subject": "they",
       "verb": "touch-tissues",
       "group": "shouldnt"
     },
     {
       "id": "ex-28",
-      "image": "y-nails",
+      "image": "y-bite",
       "subject": "they",
       "verb": "bite-nails",
       "group": "shouldnt"
@@ -4084,14 +5156,14 @@
     },
     {
       "id": "often-11",
-      "image": "g-everywhere",
+      "image": "g-touch",
       "subject": "they",
       "verb": "touch-tissues",
       "group": "often"
     },
     {
       "id": "often-12",
-      "image": "y-nails",
+      "image": "y-bite",
       "subject": "they",
       "verb": "bite-nails",
       "group": "often"
@@ -4287,6 +5359,306 @@
         "often": "usually"
       },
       "note": "Five or six evenings a week."
+    },
+    {
+      "id": "should-s1",
+      "group": "should",
+      "text": "You look tired. I think you **should** go home."
+    },
+    {
+      "id": "should-s2",
+      "group": "should",
+      "text": "What **should** I do? I can’t find my key."
+    },
+    {
+      "id": "should-s3",
+      "group": "should",
+      "text": "When it is cold, you **should** wear a hat."
+    },
+    {
+      "id": "should-s4",
+      "group": "should",
+      "text": "If your eyes hurt, you **should** turn off the screen."
+    },
+    {
+      "id": "should-s5",
+      "group": "should",
+      "text": "We **should** leave now, or we’ll miss the bus."
+    },
+    {
+      "id": "should-s6",
+      "group": "should",
+      "text": "**Maybe** you **should** ask your teacher."
+    },
+    {
+      "id": "should-s7",
+      "group": "should",
+      "text": "You **should** always look before you cross the road."
+    },
+    {
+      "id": "should-s8",
+      "group": "should",
+      "text": "Where **should** we put these boxes?"
+    },
+    {
+      "id": "should-s9",
+      "group": "should",
+      "text": "He **should** say sorry because he was rude."
+    },
+    {
+      "id": "should-s10",
+      "group": "should",
+      "text": "Before you cook, you **should** wash the vegetables."
+    },
+    {
+      "id": "should-s11",
+      "group": "should",
+      "text": "You **should** try this soup. It’s delicious!"
+    },
+    {
+      "id": "should-s12",
+      "group": "should",
+      "text": "Everybody **should** learn to swim."
+    },
+    {
+      "id": "should-s13",
+      "group": "should",
+      "text": "Dogs **should** go for a walk every day."
+    },
+    {
+      "id": "should-s14",
+      "group": "should",
+      "text": "The room is a mess. Someone **should** clean it!"
+    },
+    {
+      "id": "should-s15",
+      "group": "should",
+      "text": "My friend is sad. **Should** I call her or visit her?"
+    },
+    {
+      "id": "should-s16",
+      "group": "should",
+      "text": "You **should** drink water, not cola, after sport."
+    },
+    {
+      "id": "shouldnt-s1",
+      "group": "shouldnt",
+      "text": "You **shouldn’t** laugh. It isn’t funny for him."
+    },
+    {
+      "id": "shouldnt-s2",
+      "group": "shouldnt",
+      "text": "We **shouldn’t** waste water."
+    },
+    {
+      "id": "shouldnt-s3",
+      "group": "shouldnt",
+      "text": "It’s late. You **shouldn’t** call her now."
+    },
+    {
+      "id": "shouldnt-s4",
+      "group": "shouldnt",
+      "text": "Why **shouldn’t** I open it? Is it a surprise?"
+    },
+    {
+      "id": "shouldnt-s5",
+      "group": "shouldnt",
+      "text": "Children **shouldn’t** stay alone near a river."
+    },
+    {
+      "id": "shouldnt-s6",
+      "group": "shouldnt",
+      "text": "I **shouldn’t** eat more pizza. I’m full!"
+    },
+    {
+      "id": "shouldnt-s7",
+      "group": "shouldnt",
+      "text": "You **shouldn’t** believe everything online."
+    },
+    {
+      "id": "shouldnt-s8",
+      "group": "shouldnt",
+      "text": "If the dog is eating, you **shouldn’t** touch it."
+    },
+    {
+      "id": "shouldnt-s9",
+      "group": "shouldnt",
+      "text": "He **shouldn’t** drive when he is tired."
+    },
+    {
+      "id": "shouldnt-s10",
+      "group": "shouldnt",
+      "text": "You **shouldn’t** put glass bottles in that bin."
+    },
+    {
+      "id": "shouldnt-s11",
+      "group": "shouldnt",
+      "text": "We **shouldn’t** talk while the actor is speaking."
+    },
+    {
+      "id": "shouldnt-s12",
+      "group": "shouldnt",
+      "text": "Mia **shouldn’t** carry that box. It’s too heavy for her."
+    },
+    {
+      "id": "shouldnt-s13",
+      "group": "shouldnt",
+      "text": "You **shouldn’t** be angry. It was an accident."
+    },
+    {
+      "id": "shouldnt-s14",
+      "group": "shouldnt",
+      "text": "You **shouldn’t** take photos here. Look at the sign."
+    },
+    {
+      "id": "shouldnt-s15",
+      "group": "shouldnt",
+      "text": "Plants **shouldn’t** stand in the dark for days."
+    },
+    {
+      "id": "shouldnt-s16",
+      "group": "shouldnt",
+      "text": "You **shouldn’t** use a phone in the bath!"
+    },
+    {
+      "id": "often-s1",
+      "group": "often",
+      "text": "I **never** drink coffee, but Mom drinks it **twice a day**."
+    },
+    {
+      "id": "often-s2",
+      "group": "often",
+      "text": "**How often** does it rain here? — Not very **often**."
+    },
+    {
+      "id": "often-s3",
+      "group": "often",
+      "text": "We have pizza **once a month**, and it’s a party!"
+    },
+    {
+      "id": "often-s4",
+      "group": "often",
+      "text": "Leo **usually** forgets his umbrella when it rains."
+    },
+    {
+      "id": "often-s5",
+      "group": "often",
+      "text": "Do you **always** get up so early?"
+    },
+    {
+      "id": "often-s6",
+      "group": "often",
+      "text": "She doesn’t **often** watch TV. She prefers books."
+    },
+    {
+      "id": "often-s7",
+      "group": "often",
+      "text": "My dad runs **three times a week**."
+    },
+    {
+      "id": "often-s8",
+      "group": "often",
+      "text": "**Sometimes** I help Grandma in the garden."
+    },
+    {
+      "id": "often-s9",
+      "group": "often",
+      "text": "The shop is **usually** open, but not on Sunday."
+    },
+    {
+      "id": "often-s10",
+      "group": "often",
+      "text": "He is **always** hungry after swimming."
+    },
+    {
+      "id": "often-s11",
+      "group": "often",
+      "text": "They are **never** late for football."
+    },
+    {
+      "id": "often-s12",
+      "group": "often",
+      "text": "**How often** should you change your toothbrush? — **Every three months**."
+    },
+    {
+      "id": "often-s13",
+      "group": "often",
+      "text": "I check my bag **every evening** before bed."
+    },
+    {
+      "id": "often-s14",
+      "group": "often",
+      "text": "It **sometimes** snows in April!"
+    },
+    {
+      "id": "often-s15",
+      "group": "often",
+      "text": "Who **always** arrives first? — Ms. Rosa."
+    },
+    {
+      "id": "often-s16",
+      "group": "often",
+      "text": "We see the dentist **twice a year**."
+    },
+    {
+      "id": "health-s1",
+      "group": "health",
+      "text": "**What’s the matter?** — My tooth hurts when I eat."
+    },
+    {
+      "id": "health-s2",
+      "group": "health",
+      "text": "I have **a cold**, so I can’t smell the flowers."
+    },
+    {
+      "id": "health-s3",
+      "group": "health",
+      "text": "Her head hurts because she didn’t sleep."
+    },
+    {
+      "id": "health-s4",
+      "group": "health",
+      "text": "Cover your mouth when you **cough**, please."
+    },
+    {
+      "id": "health-s5",
+      "group": "health",
+      "text": "He feels better today, but he is still tired."
+    },
+    {
+      "id": "health-s6",
+      "group": "health",
+      "text": "My brother has **an earache** and **a fever**."
+    },
+    {
+      "id": "health-s7",
+      "group": "health",
+      "text": "Germs **spread** when we share a bottle."
+    },
+    {
+      "id": "health-s8",
+      "group": "health",
+      "text": "Get well soon! We miss you at school."
+    },
+    {
+      "id": "health-s9",
+      "group": "health",
+      "text": "I’m sorry to hear that. Can I help?"
+    },
+    {
+      "id": "health-s10",
+      "group": "health",
+      "text": "The nurse cleaned the cut and put on **a bandage**."
+    },
+    {
+      "id": "health-s11",
+      "group": "health",
+      "text": "They carry water home because there is no **tap**."
+    },
+    {
+      "id": "health-s12",
+      "group": "health",
+      "text": "Thank you for telling the truth. That was honest."
     }
   ]
 }
