@@ -74,7 +74,7 @@ const SHOULD = {
   formula: should.formula,
   legend: [['subject', 'who'], ['helper', "should / shouldn't"], ['verb', 'verb (no -s)'], ['end', '-s goes'], ['often', 'always … never']],
   switchLegend: [['part-helper', "helper: should / shouldn't"], ['part-verb', 'verb (no -s): rest']],
-  examplesLead: 'Choose a picture. Is it a good idea or a bad idea? Watch: should, shouldn’t, Should …?, How often …?',
+  examplesLead: 'Choose an example. Is it a good idea or a bad idea? Watch: should, shouldn’t, Should …?, How often …?',
   modes: [
     { id: 'should', label: '+ should', name: 'A good idea', needs: 'good' },
     { id: 'shouldnt', label: "− shouldn't", name: 'A bad idea', needs: 'bad' },
@@ -93,7 +93,7 @@ const SCHOOL = {
   legend: [['subject', 'who'], ['helper', 'can / can’t / have to / has to'], ['verb', 'base verb']],
   switchLegend: [['part-helper', 'can / can’t · have to / has to'], ['part-verb', 'base verb: wear']],
   switchLead: 'Choose who and what. Use can for ability or permission, and have to for a rule.',
-  examplesLead: 'Choose a picture. Watch how can and have to change in statements and questions.',
+  examplesLead: 'Choose an example. Watch how can and have to change in statements and questions.',
   forms: [
     { id: 'positive', label: '+ can', name: 'can statement' },
     { id: 'negative', label: '− can’t', name: 'can’t statement' },
@@ -103,6 +103,7 @@ const SCHOOL = {
     { id: 'have-question', label: '? Do … have to?', name: 'rule question' }
   ],
   modes: [
+    { id: 'positive', label: '+ can', name: 'Able or allowed' },
     { id: 'negative', label: 'can → can’t', name: 'Unable or not allowed' },
     { id: 'question', label: 'Can …?', name: 'Ask with can' },
     { id: 'have-positive', label: 'have to / has to', name: 'Say what is required' },

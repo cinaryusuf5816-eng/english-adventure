@@ -107,7 +107,7 @@
       "src": "assets/images/week-05/week-05-cover",
       "w": 1400,
       "h": 788,
-      "alt": "Mia offers Sam a pencil while Ana and Leo carry books to school."
+      "alt": "Mia offers Sam a pencil while Ana and Leo carry books."
     },
     "lend": {
       "src": "assets/images/week-05/lend",
@@ -143,13 +143,13 @@
       "src": "assets/images/week-05/sit-down",
       "w": 1400,
       "h": 1050,
-      "alt": "Leo is seated on a blue classroom chair."
+      "alt": "Leo sits down on a blue classroom chair."
     },
     "stand-up": {
       "src": "assets/images/week-05/stand-up",
       "w": 1400,
       "h": 1050,
-      "alt": "Sam is on his feet beside his empty chair."
+      "alt": "Sam gets up from his blue chair."
     },
     "check-out": {
       "src": "assets/images/week-05/check-out",
@@ -266,64 +266,166 @@
       "alt": "A hand signs a form beside a backpack."
     },
     "gym": {
-      "src": "assets/images/week-02/gym",
+      "src": "assets/images/week-05/gym",
       "w": 1400,
       "h": 1050,
-      "alt": "A school gym with a basketball hoop."
+      "alt": "Leo and Sam play basketball in the school gym."
     },
     "run": {
-      "src": "assets/images/week-03/track",
+      "src": "assets/images/week-05/run",
       "w": 1400,
       "h": 1050,
-      "alt": "Leo is running on a red running track."
+      "alt": "Leo runs on a red running track."
     },
     "swim": {
-      "src": "assets/images/week-03/swim-race",
+      "src": "assets/images/week-05/swim",
       "w": 1400,
       "h": 1050,
-      "alt": "Children are racing in the pool. Mia is cheering."
+      "alt": "Children race in the pool while Mia cheers."
     },
     "wash-hands": {
-      "src": "assets/images/week-04/y-hands",
+      "src": "assets/images/week-05/wash-hands",
       "w": 1400,
       "h": 1050,
       "alt": "Ana washes her hands at the sink."
     },
     "plan": {
-      "src": "assets/images/week-03/plan",
+      "src": "assets/images/week-05/plan",
       "w": 1400,
       "h": 1050,
-      "alt": "Mia is writing an exercise plan on a big calendar."
+      "alt": "Mia writes a plan on a big calendar."
     },
     "help-friend": {
-      "src": "assets/images/week-03/help-friend",
+      "src": "assets/images/week-05/help-friend",
       "w": 1400,
       "h": 1050,
-      "alt": "Mia is helping Ana to hold the volleyball."
+      "alt": "Mia helps Ana hold the volleyball."
     },
     "try-again": {
-      "src": "assets/images/week-03/keep-trying",
+      "src": "assets/images/week-05/try-again",
       "w": 1400,
       "h": 1050,
-      "alt": "Sam has skates and a helmet. He is getting up to try again."
+      "alt": "Sam, with skates and a helmet, gets up to try again."
     },
     "well-done": {
-      "src": "assets/images/week-02/high-five",
+      "src": "assets/images/week-05/well-done",
       "w": 1400,
       "h": 1050,
-      "alt": "Sam and Leo are giving high fives after the game."
+      "alt": "Sam and Leo give each other a high five."
     },
     "read": {
-      "src": "assets/images/week-01/read-a-book",
+      "src": "assets/images/week-05/read",
       "w": 1400,
       "h": 1050,
       "alt": "Mia reads an open book."
     },
     "sing": {
-      "src": "assets/images/a1-verbs/sing",
+      "src": "assets/images/week-05/sing",
       "w": 1400,
       "h": 1050,
-      "alt": "A child sings."
+      "alt": "Mia and Sam sing together."
+    },
+    "carry": {
+      "src": "assets/images/week-05/carry",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo and Ana carry books to school."
+    },
+    "library": {
+      "src": "assets/images/week-05/library",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo and Ana choose books in the library."
+    },
+    "librarian": {
+      "src": "assets/images/week-05/librarian",
+      "w": 1400,
+      "h": 1050,
+      "alt": "The librarian holds some books beside a bookshelf."
+    },
+    "can-i": {
+      "src": "assets/images/week-05/can-i",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ana holds up a book and asks the librarian a question."
+    },
+    "can-you": {
+      "src": "assets/images/week-05/can-you",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Sam holds out an empty hand and Mia looks in her pencil case."
+    },
+    "let-me-help": {
+      "src": "assets/images/week-05/let-me-help",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Mia reaches out to help Leo with a tall stack of books."
+    },
+    "yes-please": {
+      "src": "assets/images/week-05/yes-please",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Sam nods as Ana points to a page in his book."
+    },
+    "of-course": {
+      "src": "assets/images/week-05/of-course",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo smiles, holds a cloth and helps Ana with a messy desk."
+    },
+    "no-thank-you": {
+      "src": "assets/images/week-05/no-thank-you",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Sam carries one small notebook and politely holds up his hand to Leo."
+    },
+    "principal": {
+      "src": "assets/images/week-05/principal",
+      "w": 1400,
+      "h": 1050,
+      "alt": "The principal stands at the school door."
+    },
+    "teacher": {
+      "src": "assets/images/week-05/teacher",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ms. Rosa stands beside a green board."
+    },
+    "cafeteria-worker": {
+      "src": "assets/images/week-05/cafeteria-worker",
+      "w": 1400,
+      "h": 1050,
+      "alt": "A cafeteria worker holds a tray of food."
+    },
+    "stay-together": {
+      "src": "assets/images/week-05/stay-together",
+      "w": 1400,
+      "h": 1050,
+      "alt": "The four friends walk close together behind Ms. Rosa."
+    },
+    "ask-question": {
+      "src": "assets/images/week-05/ask-question",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Leo raises his hand and asks Ms. Rosa a question."
+    },
+    "school-bus": {
+      "src": "assets/images/week-05/school-bus",
+      "w": 1400,
+      "h": 1050,
+      "alt": "A yellow school bus."
+    },
+    "practice": {
+      "src": "assets/images/week-05/practice",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Mia practises her speech in front of a mirror."
+    },
+    "on-time": {
+      "src": "assets/images/week-05/on-time",
+      "w": 1400,
+      "h": 1050,
+      "alt": "Ana puts down her pencil beside a finished sheet and a clock."
     },
     "clothes-jeans": {
       "src": "assets/images/week-05/clothes-jeans",
@@ -480,11 +582,964 @@
       "id": "carry",
       "word": "carry",
       "phrase": "carry",
-      "image": "cover",
+      "image": "carry",
       "example": "Leo and Ana carry books to school."
     }
   ],
+  "learnGroups": [
+    {
+      "id": "can",
+      "title": "Can / Can’t",
+      "description": "What you are able to do, and what is OK or not OK."
+    },
+    {
+      "id": "have",
+      "title": "Have to / Has to",
+      "description": "Rules and jobs: it is necessary. I have to … · He has to …"
+    },
+    {
+      "id": "dont",
+      "title": "Don’t have to / Doesn’t have to",
+      "description": "It is not necessary. You can choose."
+    },
+    {
+      "id": "mixed",
+      "title": "Mixed review",
+      "description": "All the rules together. Do this after the three topics."
+    },
+    {
+      "id": "words",
+      "title": "Words and school life",
+      "description": "Actions, places, people, clothes and kind words."
+    }
+  ],
   "learn": [
+    {
+      "id": "ability",
+      "title": "Can for ability",
+      "rule": "Use **can + base verb** to say what someone is able to do.",
+      "image": "run",
+      "examples": [
+        {
+          "text": "Leo **can run** around the track.",
+          "image": "run"
+        },
+        {
+          "text": "They **can swim** in the pool.",
+          "image": "swim"
+        },
+        {
+          "text": "Mia **can read** a picture book.",
+          "image": "read"
+        },
+        {
+          "text": "Ana **can dance** on the stage.",
+          "image": "encourage"
+        },
+        {
+          "text": "Mia **can give** a short speech.",
+          "image": "auditorium"
+        },
+        {
+          "text": "I **can make** a study plan.",
+          "image": "plan"
+        },
+        {
+          "text": "Sam doesn’t need help on two wheels. Sam **can** ride a bike."
+        },
+        {
+          "text": "Ana has music lessons every Monday. Ana **can** play the piano."
+        },
+        {
+          "text": "They use English at school and Turkish at home. They **can** speak two languages."
+        },
+        {
+          "text": "Pepper the cat has sharp claws. Pepper **can** climb trees."
+        },
+        {
+          "text": "Everyone loves Dad’s food. Dad **can** cook very well."
+        },
+        {
+          "text": "This chair is free. You **can** sit here."
+        },
+        {
+          "text": "It is hot, and the teacher says OK. You **can** open the window."
+        },
+        {
+          "text": "It is sunny, and Mom says yes. We **can** play in the garden."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "Leo is a good runner. He can ___ fast.",
+          "image": "run",
+          "options": [
+            "runs",
+            "run"
+          ],
+          "answer": "b",
+          "explain": "Can + run. The verb keeps its base form."
+        },
+        {
+          "mode": "try",
+          "prompt": "Choose the sentence about ability.",
+          "image": "read",
+          "options": [
+            "Mia can read a book.",
+            "Can I take this book home?"
+          ],
+          "answer": "a",
+          "explain": "Mia is able to read the book."
+        }
+      ],
+      "teacherNote": "Ask pupils to share one ability. A partner says the same sentence using he or she.",
+      "group": "can"
+    },
+    {
+      "id": "can-not",
+      "title": "Can’t and the base verb",
+      "rule": "Use **can’t + base verb** for something you are unable or not allowed to do.",
+      "image": "hall",
+      "examples": [
+        {
+          "image": "swim",
+          "machine": {
+            "subject": "leo",
+            "verb": "swim",
+            "to": "negative"
+          }
+        },
+        {
+          "image": "stand-up",
+          "machine": {
+            "subject": "sam",
+            "verb": "stand-up",
+            "to": "negative"
+          }
+        },
+        {
+          "image": "run",
+          "machine": {
+            "subject": "they",
+            "verb": "run",
+            "to": "negative"
+          }
+        },
+        {
+          "text": "The bus is moving. You **can’t stand up** now.",
+          "image": "wait-line"
+        },
+        {
+          "text": "We **can’t run** in the hall.",
+          "image": "hall"
+        },
+        {
+          "text": "Leo **can’t take** a library book home without checking it out.",
+          "image": "check-out"
+        },
+        {
+          "text": "The baby is three months old. The baby **can’t** talk yet."
+        },
+        {
+          "text": "The sign says “No food.” You **can’t** eat in the library."
+        },
+        {
+          "text": "I am too short. I **can’t** reach the top shelf."
+        },
+        {
+          "text": "It is raining hard, and Mom says no. Sam **can’t** play outside."
+        },
+        {
+          "text": "The class is very noisy. Ana **can’t** hear the teacher."
+        },
+        {
+          "text": "The school rule says “No phones.” They **can’t** use their phones."
+        },
+        {
+          "text": "The door is locked. Mia **can’t** open the door."
+        },
+        {
+          "text": "The keys are not in Dad’s bag or on the table. Dad **can’t** find his keys."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "The sign says “Walk.” We ___ run in the hall.",
+          "image": "hall",
+          "options": [
+            "can",
+            "can’t"
+          ],
+          "answer": "b",
+          "explain": "The rule does not allow running."
+        },
+        {
+          "mode": "try",
+          "prompt": "Leo can’t ___ today.",
+          "image": "swim",
+          "options": [
+            "swim",
+            "swims"
+          ],
+          "answer": "a",
+          "explain": "Use the base verb swim after can’t."
+        }
+      ],
+      "teacherNote": "Explain that a person may be able to stand up but still not be allowed to do it on a moving bus.",
+      "group": "can"
+    },
+    {
+      "id": "ability-question",
+      "title": "Can …? Short answers",
+      "rule": "Ask **Can + who + base verb?** Answer **Yes, … can.** or **No, … can’t.**",
+      "image": "swim",
+      "examples": [
+        {
+          "image": "swim",
+          "machine": {
+            "subject": "leo",
+            "verb": "swim",
+            "to": "question"
+          }
+        },
+        {
+          "image": "encourage",
+          "machine": {
+            "subject": "ana",
+            "verb": "encourage",
+            "to": "question"
+          }
+        },
+        {
+          "image": "read",
+          "machine": {
+            "subject": "mia",
+            "verb": "read",
+            "to": "question"
+          }
+        },
+        {
+          "q": "Can you run fast?",
+          "a": "Yes, I can.",
+          "image": "run"
+        },
+        {
+          "q": "Can they sing?",
+          "a": "Yes, they can.",
+          "image": "sing"
+        },
+        {
+          "q": "Can Sam dance this new step?",
+          "a": "No, he can’t.",
+          "image": "encourage"
+        },
+        {
+          "q": "**Can** you ride a horse?",
+          "a": "No, I can’t."
+        },
+        {
+          "q": "**Can** Leo play the guitar?",
+          "a": "No, he can’t."
+        },
+        {
+          "q": "**Can** Ana speak French?",
+          "a": "Yes, she can."
+        },
+        {
+          "q": "**Can** a penguin fly?",
+          "a": "No, it can’t."
+        },
+        {
+          "q": "**Can** Sam cook pasta?",
+          "a": "Yes, he can."
+        },
+        {
+          "q": "**Can** Mia skate?",
+          "a": "No, she can’t."
+        },
+        {
+          "q": "**Can** you see the moon?",
+          "a": "No, I can’t."
+        },
+        {
+          "q": "**Can** Pepper swim?",
+          "a": "No, it can’t."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "___ Mia read this book?",
+          "image": "read",
+          "options": [
+            "Does",
+            "Can"
+          ],
+          "answer": "b",
+          "explain": "Can asks about Mia’s ability."
+        },
+        {
+          "mode": "try",
+          "prompt": "Can you swim? Choose a possible short answer.",
+          "image": "swim",
+          "options": [
+            "Yes, I can.",
+            "Yes, you can."
+          ],
+          "answer": "a",
+          "explain": "Use I when you answer about yourself."
+        }
+      ],
+      "teacherNote": "Use both short answers in a class survey. A learner can say “No, I can’t yet.”",
+      "group": "can"
+    },
+    {
+      "id": "permission",
+      "title": "Can I …? Permission",
+      "rule": "When you want to do something, ask **Can I …, please?** Ask **Can we …?** for your group.",
+      "image": "check-out",
+      "examples": [
+        {
+          "q": "Can I check out this book, please?",
+          "a": "Yes, you can.",
+          "image": "check-out"
+        },
+        {
+          "q": "Can we sit here, please?",
+          "a": "Of course.",
+          "image": "sit-down"
+        },
+        {
+          "q": "Can I ask a question?",
+          "a": "Yes, you can.",
+          "image": "raise-hand"
+        },
+        {
+          "q": "Can we go into the gym now?",
+          "a": "Sorry, you can’t. It is closed.",
+          "image": "gym"
+        },
+        {
+          "q": "Can I have some rice, please?",
+          "a": "Sure.",
+          "image": "cafeteria"
+        },
+        {
+          "q": "Can we stand up now?",
+          "a": "Yes, you can.",
+          "image": "stand-up"
+        },
+        {
+          "q": "**Can** I open the window?",
+          "a": "Yes, you can."
+        },
+        {
+          "q": "**Can** we play outside?",
+          "a": "No, you can’t."
+        },
+        {
+          "q": "**Can** we use our books?",
+          "a": "No, you can’t."
+        },
+        {
+          "q": "**Can** I have some water?",
+          "a": "Yes, you can."
+        },
+        {
+          "q": "**Can** we sit together?",
+          "a": "Yes, you can."
+        },
+        {
+          "q": "**Can** I go home now?",
+          "a": "Yes, you can."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "You want to borrow a library book. Ask the librarian.",
+          "image": "check-out",
+          "options": [
+            "Can I check out this book, please?",
+            "Can you read fast?"
+          ],
+          "answer": "a",
+          "explain": "You are asking if you may do it."
+        },
+        {
+          "mode": "try",
+          "prompt": "Mia and Sam want to use the gym. They ask: Can ___ use the gym?",
+          "image": "gym",
+          "options": [
+            "you",
+            "we"
+          ],
+          "answer": "b",
+          "explain": "Use we when speaking for yourself and a friend."
+        }
+      ],
+      "teacherNote": "Give the learner a place and a goal. Ask whom they should speak to before they ask.",
+      "group": "can"
+    },
+    {
+      "id": "requests",
+      "title": "Can you …? Requests",
+      "rule": "To ask someone to do something for you, say **Can you …, please?**",
+      "image": "lend",
+      "examples": [
+        {
+          "q": "Can you lend me a pencil, please?",
+          "a": "Of course!",
+          "image": "lend"
+        },
+        {
+          "q": "Can you help me carry these books?",
+          "a": "Sure!",
+          "image": "help-books"
+        },
+        {
+          "q": "Can you please help me clean the desk?",
+          "a": "No problem.",
+          "image": "clean-up"
+        },
+        {
+          "q": "Can you show me where the hall is?",
+          "a": "Yes. Come with me.",
+          "image": "hall"
+        },
+        {
+          "q": "Can you share your book with me?",
+          "a": "Sure. Sit here.",
+          "image": "share"
+        },
+        {
+          "q": "Can you give me a spoon, please?",
+          "a": "Of course.",
+          "image": "cafeteria"
+        },
+        {
+          "q": "Can you open the door, please?",
+          "a": "Of course."
+        },
+        {
+          "q": "Can you say that again, please?",
+          "a": "Sure."
+        },
+        {
+          "q": "Can you wait for me?",
+          "a": "OK!"
+        },
+        {
+          "q": "Can you turn on the light, please?",
+          "a": "No problem."
+        },
+        {
+          "q": "Can you hold my bag for a minute?",
+          "a": "Yes, of course."
+        },
+        {
+          "q": "Can you help me with this sum?",
+          "a": "Sorry, I can’t. I’m busy."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "You need another person’s help. Which one is a request?",
+          "image": "help-books",
+          "options": [
+            "Can I carry these books?",
+            "Can you help me carry these books, please?"
+          ],
+          "answer": "b",
+          "explain": "Can you …? asks the other person to do something."
+        },
+        {
+          "mode": "try",
+          "prompt": "Can you ___ me a pencil, please?",
+          "image": "lend",
+          "options": [
+            "lend",
+            "lends"
+          ],
+          "answer": "a",
+          "explain": "Use lend after Can you."
+        }
+      ],
+      "teacherNote": "Model the request as a question, at a clear pace. Partners swap roles.",
+      "group": "can"
+    },
+    {
+      "id": "have-to",
+      "title": "Have to and has to",
+      "rule": "A rule tells us what we **have to** do. With **he / she / it**, say **has to**.",
+      "image": "uniform",
+      "examples": [
+        {
+          "image": "uniform",
+          "machine": {
+            "subject": "leo",
+            "verb": "uniform",
+            "to": "have-positive"
+          }
+        },
+        {
+          "image": "wait-line",
+          "machine": {
+            "subject": "they",
+            "verb": "wait-line",
+            "to": "have-positive"
+          }
+        },
+        {
+          "image": "raise-hand",
+          "machine": {
+            "subject": "ana",
+            "verb": "raise-hand",
+            "to": "have-positive"
+          }
+        },
+        {
+          "text": "I **have to** bring a pencil for the quiz.",
+          "image": "quiz"
+        },
+        {
+          "text": "Mia **has to** show her card at this library.",
+          "image": "check-out"
+        },
+        {
+          "text": "We **have to** stay with the group at the zoo.",
+          "image": "field-trip"
+        },
+        {
+          "text": "It is a school rule. I **have to** wear a uniform."
+        },
+        {
+          "text": "It is a rule for photo day. Leo **has to** wear a tie."
+        },
+        {
+          "text": "School starts at eight. I **have to** get up at seven."
+        },
+        {
+          "text": "Mia lives far from school. Mia **has to** take the bus."
+        },
+        {
+          "text": "We are riding our bikes. We **have to** wear helmets."
+        },
+        {
+          "text": "The homework is for tomorrow. Ana **has to** finish her homework."
+        },
+        {
+          "text": "The baby is sleeping. We **have to** be quiet."
+        },
+        {
+          "text": "There are toys everywhere! Sam **has to** clean his room."
+        },
+        {
+          "text": "There are many people at the bus stop. They **have to** wait in line."
+        },
+        {
+          "text": "My brother has a match in the morning. My brother **has to** go to bed early."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "The school rule says so. Leo ___ wear a uniform.",
+          "image": "uniform",
+          "options": [
+            "have to",
+            "has to"
+          ],
+          "answer": "b",
+          "explain": "Leo = he. Use has to."
+        },
+        {
+          "mode": "try",
+          "prompt": "We ___ wait in line for the bus.",
+          "image": "wait-line",
+          "options": [
+            "have to",
+            "has to"
+          ],
+          "answer": "a",
+          "explain": "We + have to."
+        }
+      ],
+      "teacherNote": "Name the rule as a fact about the school in the example. Invite pupils to compare it to their own rules.",
+      "group": "have"
+    },
+    {
+      "id": "do-we-have-to",
+      "title": "Do we have to …?",
+      "rule": "Ask **Do / Does + who + have to + base verb?** After **Does**, use **have to**.",
+      "image": "uniform",
+      "examples": [
+        {
+          "image": "uniform",
+          "machine": {
+            "subject": "leo",
+            "verb": "uniform",
+            "to": "have-question"
+          }
+        },
+        {
+          "image": "wait-line",
+          "machine": {
+            "subject": "they",
+            "verb": "wait-line",
+            "to": "have-question"
+          }
+        },
+        {
+          "image": "quiz",
+          "machine": {
+            "subject": "ana",
+            "verb": "quiz",
+            "to": "have-question"
+          }
+        },
+        {
+          "q": "Do I have to show my library card?",
+          "a": "Yes, you do.",
+          "image": "check-out"
+        },
+        {
+          "q": "Do we have to wear ties?",
+          "a": "No, we don’t.",
+          "image": "clothes-tie"
+        },
+        {
+          "q": "Does Mia have to stay with the group?",
+          "a": "Yes, she does.",
+          "image": "field-trip"
+        },
+        {
+          "q": "**Do** you have to wear a uniform?",
+          "a": "Yes, I do."
+        },
+        {
+          "q": "**Does** Leo have to wear glasses?",
+          "a": "Yes, he does."
+        },
+        {
+          "q": "**Does** Ana have to walk to school?",
+          "a": "No, she doesn’t."
+        },
+        {
+          "q": "**Do** I have to finish this today?",
+          "a": "Yes, you do."
+        },
+        {
+          "q": "**Do** they have to take a test?",
+          "a": "Yes, they do."
+        },
+        {
+          "q": "**Does** Sam have to help at home?",
+          "a": "Yes, he does."
+        },
+        {
+          "q": "**Does** Dad have to work today?",
+          "a": "No, he doesn’t."
+        },
+        {
+          "q": "**Do** the children have to wait outside?",
+          "a": "Yes, they do."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "Does Leo ___ wear a tie?",
+          "image": "clothes-tie",
+          "options": [
+            "has to",
+            "have to"
+          ],
+          "answer": "b",
+          "explain": "Does + Leo + have to."
+        },
+        {
+          "mode": "try",
+          "prompt": "Do I have to bring a form? The form is required.",
+          "image": "form",
+          "options": [
+            "Yes, you do.",
+            "Yes, you can."
+          ],
+          "answer": "a",
+          "explain": "Answer Do I …? with Yes, you do."
+        }
+      ],
+      "teacherNote": "Have pupils ask three questions about real or invented field trip rules and respond with short answers.",
+      "group": "have"
+    },
+    {
+      "id": "optional",
+      "title": "Don’t have to and doesn’t have to",
+      "rule": "**Don’t have to** = it is not necessary. You can choose. With **he / she / it**, say **doesn’t have to**.",
+      "image": "casual-clothes",
+      "examples": [
+        {
+          "image": "uniform",
+          "machine": {
+            "subject": "sam",
+            "verb": "uniform",
+            "to": "have-negative"
+          }
+        },
+        {
+          "image": "wait-line",
+          "machine": {
+            "subject": "we",
+            "verb": "wait-line",
+            "to": "have-negative"
+          }
+        },
+        {
+          "text": "It is Sunday. I **don’t have to** get up early."
+        },
+        {
+          "text": "A tie is optional at Sam’s school. Sam **doesn’t have to** wear a tie."
+        },
+        {
+          "text": "My school has no uniform. I **don’t have to** wear a uniform."
+        },
+        {
+          "text": "It is Saturday. Leo **doesn’t have to** go to school today."
+        },
+        {
+          "text": "We are eating at a restaurant. I **don’t have to** cook tonight."
+        },
+        {
+          "text": "It is sunny. Mia **doesn’t have to** take an umbrella."
+        },
+        {
+          "text": "The teacher has pencils for everyone. We **don’t have to** bring pencils."
+        },
+        {
+          "text": "Dad is coming by car. Ana **doesn’t have to** walk home."
+        },
+        {
+          "text": "It is the first day of the holiday. We **don’t have to** do homework today."
+        },
+        {
+          "text": "There is a room for everyone in our house. My brother **doesn’t have to** share his room."
+        },
+        {
+          "q": "**Do** you have to wear a tie?",
+          "a": "No, I don’t."
+        },
+        {
+          "q": "**Does** Leo have to work on Sunday?",
+          "a": "No, he doesn’t."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "Sam may wear a uniform, but he can choose. He ___ wear one.",
+          "image": "casual-clothes",
+          "options": [
+            "doesn’t have to",
+            "don’t have to"
+          ],
+          "answer": "a",
+          "explain": "Sam = he. Use doesn’t have to."
+        },
+        {
+          "mode": "try",
+          "prompt": "It is Sunday. I ___ get up early.",
+          "image": "read",
+          "options": [
+            "don’t have to",
+            "doesn’t have to"
+          ],
+          "answer": "a",
+          "explain": "I / you / we / they → don’t have to."
+        }
+      ],
+      "teacherNote": "Teach the meaning first: it is fine to do it, and fine not to do it. Leave the contrast with can’t for the lesson “Can’t or don’t have to?”.",
+      "group": "dont"
+    },
+    {
+      "id": "cant-or-dont",
+      "title": "Can’t or don’t have to?",
+      "rule": "**Can’t** = no, it is not allowed. **Don’t have to** = it is not necessary, but you can.",
+      "image": "casual-clothes",
+      "examples": [
+        {
+          "text": "The rule says walk. You **can’t** run in the hall.",
+          "image": "hall"
+        },
+        {
+          "text": "A uniform is optional. You **don’t have to** wear one.",
+          "image": "casual-clothes"
+        },
+        {
+          "text": "The sign says “No food.” We **can’t** eat here."
+        },
+        {
+          "text": "Lunch is free. We **don’t have to** pay."
+        },
+        {
+          "text": "The light is red. You **can’t** cross the road."
+        },
+        {
+          "text": "We have lots of time. You **don’t have to** hurry."
+        },
+        {
+          "text": "It is a test. We **can’t** look at our books."
+        },
+        {
+          "text": "It is Sunday. We **don’t have to** go to school."
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "The rule says “No running here.” We ___ run here.",
+          "image": "hall",
+          "options": [
+            "don’t have to",
+            "can’t"
+          ],
+          "answer": "b",
+          "explain": "Can’t means it is not allowed."
+        },
+        {
+          "mode": "try",
+          "prompt": "You can sing or read a poem in the show. You ___ sing.",
+          "image": "auditorium",
+          "options": [
+            "don’t have to",
+            "can’t"
+          ],
+          "answer": "a",
+          "explain": "You can choose, so it is not necessary."
+        }
+      ],
+      "teacherNote": "Teach this only after both topics are safe. After each example ask “Can I do it if I want?” Yes → don’t have to. No → can’t.",
+      "group": "mixed"
+    },
+    {
+      "id": "connectors",
+      "title": "And, but, or",
+      "rule": "Use **and** to add, **but** to contrast, and **or** for a choice.",
+      "image": "hall",
+      "examples": [
+        {
+          "text": "We read **and** write in class.",
+          "image": "school-day"
+        },
+        {
+          "text": "You can walk in the hall, **but** you can’t run there.",
+          "image": "hall"
+        },
+        {
+          "text": "You can read a story **or** a comic. Pick one.",
+          "image": "check-out"
+        },
+        {
+          "text": "I have to bring my bag **and** a pencil.",
+          "image": "cover"
+        },
+        {
+          "text": "Leo can sing, **but** he can’t dance this step yet.",
+          "image": "encourage"
+        },
+        {
+          "text": "On the moving bus, don’t run **or** stand up.",
+          "image": "wait-line"
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "We can borrow a comic ___ a story. Pick one.",
+          "image": "check-out",
+          "options": [
+            "and",
+            "or"
+          ],
+          "answer": "b",
+          "explain": "Or shows a choice."
+        },
+        {
+          "mode": "try",
+          "prompt": "We can talk in the hall, ___ we have to be quiet in the library.",
+          "image": "hall",
+          "options": [
+            "but",
+            "and"
+          ],
+          "answer": "a",
+          "explain": "But links two different rules."
+        }
+      ],
+      "teacherNote": "Let pairs write three rules for a place. Ask them to join two of the ideas using the correct connector.",
+      "group": "mixed"
+    },
+    {
+      "id": "trip-rules",
+      "title": "Bus and field trip rules",
+      "rule": "A trip rule can say **what is required**, **what is optional** or **what is not allowed**.",
+      "image": "field-trip",
+      "examples": [
+        {
+          "text": "You **have to** bring your signed form.",
+          "image": "form"
+        },
+        {
+          "text": "You **have to** wait in line before you get on the bus.",
+          "image": "wait-line"
+        },
+        {
+          "text": "You **can’t** stand up while the bus is moving.",
+          "image": "wait-line"
+        },
+        {
+          "text": "You **have to** stay with the group at the zoo.",
+          "image": "field-trip"
+        },
+        {
+          "text": "You **don’t have to** bring a notebook. We have extras.",
+          "image": "quiz"
+        },
+        {
+          "text": "You **can** ask the guide a question.",
+          "image": "raise-hand"
+        }
+      ],
+      "practice": [
+        {
+          "mode": "together",
+          "prompt": "The teacher has extra notebooks. Bringing one is optional. You ___ bring one.",
+          "image": "quiz",
+          "options": [
+            "can’t",
+            "don’t have to"
+          ],
+          "answer": "b",
+          "explain": "Don’t have to explains that bringing one is a choice."
+        },
+        {
+          "mode": "try",
+          "prompt": "The trip form is required. We ___ bring it.",
+          "image": "form",
+          "options": [
+            "have to",
+            "don’t have to"
+          ],
+          "answer": "a",
+          "explain": "Have to means it is required."
+        }
+      ],
+      "teacherNote": "Read an original list of trip rules aloud. Ask pupils to retell one required, one optional and one forbidden action.",
+      "group": "mixed"
+    },
     {
       "id": "school-actions",
       "title": "Actions at school",
@@ -540,331 +1595,8 @@
           "explain": "Throw away = put something you no longer need in a bin."
         }
       ],
-      "teacherNote": "Mime sit down, stand up and raise your hand. Let a pupil give each instruction."
-    },
-    {
-      "id": "ability",
-      "title": "Can for ability",
-      "rule": "Use **can + base verb** to say what someone is able to do.",
-      "image": "run",
-      "examples": [
-        {
-          "text": "Leo **can run** around the track.",
-          "image": "run"
-        },
-        {
-          "text": "They **can swim** in the pool.",
-          "image": "swim"
-        },
-        {
-          "text": "Mia **can read** a picture book.",
-          "image": "read"
-        },
-        {
-          "text": "Ana **can dance** on the stage.",
-          "image": "encourage"
-        },
-        {
-          "text": "Mia **can give** a short speech.",
-          "image": "auditorium"
-        },
-        {
-          "text": "I **can make** a study plan.",
-          "image": "plan"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "Leo is a good runner. He can ___ fast.",
-          "image": "run",
-          "options": [
-            "runs",
-            "run"
-          ],
-          "answer": "b",
-          "explain": "Can + run. The verb keeps its base form."
-        },
-        {
-          "mode": "try",
-          "prompt": "Choose the sentence about ability.",
-          "image": "read",
-          "options": [
-            "Mia can read a book.",
-            "Can I take this book home?"
-          ],
-          "answer": "a",
-          "explain": "Mia is able to read the book."
-        }
-      ],
-      "teacherNote": "Ask pupils to share one ability. A partner says the same sentence using he or she."
-    },
-    {
-      "id": "can-not",
-      "title": "Can’t and the base verb",
-      "rule": "Use **can’t + base verb** for something you are unable or not allowed to do.",
-      "image": "hall",
-      "examples": [
-        {
-          "image": "swim",
-          "machine": {
-            "subject": "leo",
-            "verb": "swim",
-            "to": "negative"
-          }
-        },
-        {
-          "image": "stand-up",
-          "machine": {
-            "subject": "sam",
-            "verb": "stand-up",
-            "to": "negative"
-          }
-        },
-        {
-          "image": "run",
-          "machine": {
-            "subject": "they",
-            "verb": "run",
-            "to": "negative"
-          }
-        },
-        {
-          "text": "The bus is moving. You **can’t stand up** now.",
-          "image": "wait-line"
-        },
-        {
-          "text": "We **can’t run** in the hall.",
-          "image": "hall"
-        },
-        {
-          "text": "Leo **can’t take** a library book home without checking it out.",
-          "image": "check-out"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "The sign says “Walk.” We ___ run in the hall.",
-          "image": "hall",
-          "options": [
-            "can",
-            "can’t"
-          ],
-          "answer": "b",
-          "explain": "The rule does not allow running."
-        },
-        {
-          "mode": "try",
-          "prompt": "Leo can’t ___ today.",
-          "image": "swim",
-          "options": [
-            "swim",
-            "swims"
-          ],
-          "answer": "a",
-          "explain": "Use the base verb swim after can’t."
-        }
-      ],
-      "teacherNote": "Explain that a person may be able to stand up but still not be allowed to do it on a moving bus."
-    },
-    {
-      "id": "ability-question",
-      "title": "Can …? Short answers",
-      "rule": "Ask **Can + who + base verb?** Answer **Yes, … can.** or **No, … can’t.**",
-      "image": "swim",
-      "examples": [
-        {
-          "image": "swim",
-          "machine": {
-            "subject": "leo",
-            "verb": "swim",
-            "to": "question"
-          }
-        },
-        {
-          "image": "encourage",
-          "machine": {
-            "subject": "ana",
-            "verb": "encourage",
-            "to": "question"
-          }
-        },
-        {
-          "image": "read",
-          "machine": {
-            "subject": "mia",
-            "verb": "read",
-            "to": "question"
-          }
-        },
-        {
-          "q": "Can you run fast?",
-          "a": "Yes, I can.",
-          "image": "run"
-        },
-        {
-          "q": "Can they sing?",
-          "a": "Yes, they can.",
-          "image": "sing"
-        },
-        {
-          "q": "Can Sam dance this new step?",
-          "a": "No, he can’t.",
-          "image": "encourage"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "___ Mia read this book?",
-          "image": "read",
-          "options": [
-            "Does",
-            "Can"
-          ],
-          "answer": "b",
-          "explain": "Can asks about Mia’s ability."
-        },
-        {
-          "mode": "try",
-          "prompt": "Can you swim? Choose a possible short answer.",
-          "image": "swim",
-          "options": [
-            "Yes, I can.",
-            "Yes, you can."
-          ],
-          "answer": "a",
-          "explain": "Use I when you answer about yourself."
-        }
-      ],
-      "teacherNote": "Use both short answers in a class survey. A learner can say “No, I can’t yet.”"
-    },
-    {
-      "id": "permission",
-      "title": "Can I …? Permission",
-      "rule": "When you want to do something, ask **Can I …, please?** Ask **Can we …?** for your group.",
-      "image": "check-out",
-      "examples": [
-        {
-          "q": "Can I check out this book, please?",
-          "a": "Yes, you can.",
-          "image": "check-out"
-        },
-        {
-          "q": "Can we sit here, please?",
-          "a": "Of course.",
-          "image": "sit-down"
-        },
-        {
-          "q": "Can I ask a question?",
-          "a": "Yes, you can.",
-          "image": "raise-hand"
-        },
-        {
-          "q": "Can we go into the gym now?",
-          "a": "Sorry, you can’t. It is closed.",
-          "image": "gym"
-        },
-        {
-          "q": "Can I have some rice, please?",
-          "a": "Sure.",
-          "image": "cafeteria"
-        },
-        {
-          "q": "Can we stand up now?",
-          "a": "Yes, you can.",
-          "image": "stand-up"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "You want to borrow a library book. Ask the librarian.",
-          "image": "check-out",
-          "options": [
-            "Can I check out this book, please?",
-            "Can you read fast?"
-          ],
-          "answer": "a",
-          "explain": "You are asking if you may do it."
-        },
-        {
-          "mode": "try",
-          "prompt": "Mia and Sam want to use the gym. They ask: Can ___ use the gym?",
-          "image": "gym",
-          "options": [
-            "you",
-            "we"
-          ],
-          "answer": "b",
-          "explain": "Use we when speaking for yourself and a friend."
-        }
-      ],
-      "teacherNote": "Give the learner a place and a goal. Ask whom they should speak to before they ask."
-    },
-    {
-      "id": "requests",
-      "title": "Can you …? Requests",
-      "rule": "To ask someone to do something for you, say **Can you …, please?**",
-      "image": "lend",
-      "examples": [
-        {
-          "q": "Can you lend me a pencil, please?",
-          "a": "Of course!",
-          "image": "lend"
-        },
-        {
-          "q": "Can you help me carry these books?",
-          "a": "Sure!",
-          "image": "help-books"
-        },
-        {
-          "q": "Can you please help me clean the desk?",
-          "a": "No problem.",
-          "image": "clean-up"
-        },
-        {
-          "q": "Can you show me where the hall is?",
-          "a": "Yes. Come with me.",
-          "image": "hall"
-        },
-        {
-          "q": "Can you share your book with me?",
-          "a": "Sure. Sit here.",
-          "image": "share"
-        },
-        {
-          "q": "Can you give me a spoon, please?",
-          "a": "Of course.",
-          "image": "cafeteria"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "You need another person’s help. Which one is a request?",
-          "image": "help-books",
-          "options": [
-            "Can I carry these books?",
-            "Can you help me carry these books, please?"
-          ],
-          "answer": "b",
-          "explain": "Can you …? asks the other person to do something."
-        },
-        {
-          "mode": "try",
-          "prompt": "Can you ___ me a pencil, please?",
-          "image": "lend",
-          "options": [
-            "lend",
-            "lends"
-          ],
-          "answer": "a",
-          "explain": "Use lend after Can you."
-        }
-      ],
-      "teacherNote": "Model the request as a question, at a clear pace. Partners swap roles."
+      "teacherNote": "Mime sit down, stand up and raise your hand. Let a pupil give each instruction.",
+      "group": "words"
     },
     {
       "id": "offer-help",
@@ -927,7 +1659,8 @@
           "explain": "No, thank you is a polite way to say no."
         }
       ],
-      "teacherNote": "Show that either accepting or declining help can be polite when it fits the situation."
+      "teacherNote": "Show that either accepting or declining help can be polite when it fits the situation.",
+      "group": "words"
     },
     {
       "id": "places-and-people",
@@ -984,7 +1717,8 @@
           "explain": "A librarian works in a library."
         }
       ],
-      "teacherNote": "Name the adults who help at your school. Have children use Can you …, please? to ask one of them for help."
+      "teacherNote": "Name the adults who help at your school. Have children use Can you …, please? to ask one of them for help.",
+      "group": "words"
     },
     {
       "id": "describe-character",
@@ -1041,64 +1775,8 @@
           "explain": "Finishing first in the race is a clue that Leo is fast."
         }
       ],
-      "teacherNote": "Ask which action or words support each description. Different adjectives can work if students explain their evidence."
-    },
-    {
-      "id": "connectors",
-      "title": "And, but, or",
-      "rule": "Use **and** to add, **but** to contrast, and **or** for a choice.",
-      "image": "hall",
-      "examples": [
-        {
-          "text": "We read **and** write in class.",
-          "image": "school-day"
-        },
-        {
-          "text": "You can walk in the hall, **but** you can’t run there.",
-          "image": "hall"
-        },
-        {
-          "text": "You can read a story **or** a comic. Pick one.",
-          "image": "check-out"
-        },
-        {
-          "text": "I have to bring my bag **and** a pencil.",
-          "image": "cover"
-        },
-        {
-          "text": "Leo can sing, **but** he can’t dance this step yet.",
-          "image": "encourage"
-        },
-        {
-          "text": "On the moving bus, don’t run **or** stand up.",
-          "image": "wait-line"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "We can borrow a comic ___ a story. Pick one.",
-          "image": "check-out",
-          "options": [
-            "and",
-            "or"
-          ],
-          "answer": "b",
-          "explain": "Or shows a choice."
-        },
-        {
-          "mode": "try",
-          "prompt": "We can talk in the hall, ___ we have to be quiet in the library.",
-          "image": "hall",
-          "options": [
-            "but",
-            "and"
-          ],
-          "answer": "a",
-          "explain": "But links two different rules."
-        }
-      ],
-      "teacherNote": "Let pairs write three rules for a place. Ask them to join two of the ideas using the correct connector."
+      "teacherNote": "Ask which action or words support each description. Different adjectives can work if students explain their evidence.",
+      "group": "words"
     },
     {
       "id": "clothes",
@@ -1155,213 +1833,8 @@
           "explain": "Socks go inside your shoes."
         }
       ],
-      "teacherNote": "Compare the school outfit and the casual outfit. Let pupils use pants or trousers and sneakers or trainers in speaking."
-    },
-    {
-      "id": "have-to",
-      "title": "Have to and has to",
-      "rule": "A rule tells us what we **have to** do. With **he / she / it**, say **has to**.",
-      "image": "uniform",
-      "examples": [
-        {
-          "image": "uniform",
-          "machine": {
-            "subject": "leo",
-            "verb": "uniform",
-            "to": "have-positive"
-          }
-        },
-        {
-          "image": "wait-line",
-          "machine": {
-            "subject": "they",
-            "verb": "wait-line",
-            "to": "have-positive"
-          }
-        },
-        {
-          "image": "raise-hand",
-          "machine": {
-            "subject": "ana",
-            "verb": "raise-hand",
-            "to": "have-positive"
-          }
-        },
-        {
-          "text": "I **have to** bring a pencil for the quiz.",
-          "image": "quiz"
-        },
-        {
-          "text": "Mia **has to** show her card at this library.",
-          "image": "check-out"
-        },
-        {
-          "text": "We **have to** stay with the group at the zoo.",
-          "image": "field-trip"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "The school rule says so. Leo ___ wear a uniform.",
-          "image": "uniform",
-          "options": [
-            "have to",
-            "has to"
-          ],
-          "answer": "b",
-          "explain": "Leo = he. Use has to."
-        },
-        {
-          "mode": "try",
-          "prompt": "We ___ wait in line for the bus.",
-          "image": "wait-line",
-          "options": [
-            "have to",
-            "has to"
-          ],
-          "answer": "a",
-          "explain": "We + have to."
-        }
-      ],
-      "teacherNote": "Name the rule as a fact about the school in the example. Invite pupils to compare it to their own rules."
-    },
-    {
-      "id": "optional",
-      "title": "Don’t have to or can’t?",
-      "rule": "**Don’t have to** means you can choose. **Can’t** means the rule says no, or you are unable.",
-      "image": "casual-clothes",
-      "examples": [
-        {
-          "image": "uniform",
-          "machine": {
-            "subject": "sam",
-            "verb": "uniform",
-            "to": "have-negative"
-          }
-        },
-        {
-          "image": "wait-line",
-          "machine": {
-            "subject": "we",
-            "verb": "wait-line",
-            "to": "have-negative"
-          }
-        },
-        {
-          "text": "A uniform is optional. You **don’t have to** wear one.",
-          "image": "casual-clothes"
-        },
-        {
-          "text": "Ana **doesn’t have to** wear a tie. It is her choice.",
-          "image": "clothes-tie"
-        },
-        {
-          "text": "You **can’t** run in the hall. The rule says walk.",
-          "image": "hall"
-        },
-        {
-          "text": "You **don’t have to** sing in the show. You can read a poem instead.",
-          "image": "auditorium"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "Sam may wear a uniform, but he can choose. He ___ wear one.",
-          "image": "casual-clothes",
-          "options": [
-            "doesn’t have to",
-            "can’t"
-          ],
-          "answer": "a",
-          "explain": "Optional means it is allowed, but not required."
-        },
-        {
-          "mode": "try",
-          "prompt": "The rule says “No running here.” We ___ run here.",
-          "image": "hall",
-          "options": [
-            "don’t have to",
-            "can’t"
-          ],
-          "answer": "b",
-          "explain": "Can’t means it is not allowed."
-        }
-      ],
-      "teacherNote": "Ask “Can I do it if I want?” after each example to check the difference between optional and not allowed."
-    },
-    {
-      "id": "do-we-have-to",
-      "title": "Do we have to …?",
-      "rule": "Ask **Do / Does + who + have to + base verb?** After **Does**, use **have to**.",
-      "image": "uniform",
-      "examples": [
-        {
-          "image": "uniform",
-          "machine": {
-            "subject": "leo",
-            "verb": "uniform",
-            "to": "have-question"
-          }
-        },
-        {
-          "image": "wait-line",
-          "machine": {
-            "subject": "they",
-            "verb": "wait-line",
-            "to": "have-question"
-          }
-        },
-        {
-          "image": "quiz",
-          "machine": {
-            "subject": "ana",
-            "verb": "quiz",
-            "to": "have-question"
-          }
-        },
-        {
-          "q": "Do I have to show my library card?",
-          "a": "Yes, you do.",
-          "image": "check-out"
-        },
-        {
-          "q": "Do we have to wear ties?",
-          "a": "No, we don’t.",
-          "image": "clothes-tie"
-        },
-        {
-          "q": "Does Mia have to stay with the group?",
-          "a": "Yes, she does.",
-          "image": "field-trip"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "Does Leo ___ wear a tie?",
-          "image": "clothes-tie",
-          "options": [
-            "has to",
-            "have to"
-          ],
-          "answer": "b",
-          "explain": "Does + Leo + have to."
-        },
-        {
-          "mode": "try",
-          "prompt": "Do I have to bring a form? The form is required.",
-          "image": "form",
-          "options": [
-            "Yes, you do.",
-            "Yes, you can."
-          ],
-          "answer": "a",
-          "explain": "Answer Do I …? with Yes, you do."
-        }
-      ],
-      "teacherNote": "Have pupils ask three questions about real or invented field trip rules and respond with short answers."
+      "teacherNote": "Compare the school outfit and the casual outfit. Let pupils use pants or trousers and sneakers or trainers in speaking.",
+      "group": "words"
     },
     {
       "id": "different-schools",
@@ -1418,64 +1891,8 @@
           "explain": "Both schools share that feature."
         }
       ],
-      "teacherNote": "Use original Mini reading passages and invite pupils to connect one detail to a place or an experience they know."
-    },
-    {
-      "id": "trip-rules",
-      "title": "Bus and field trip rules",
-      "rule": "A trip rule can say **what is required**, **what is optional** or **what is not allowed**.",
-      "image": "field-trip",
-      "examples": [
-        {
-          "text": "You **have to** bring your signed form.",
-          "image": "form"
-        },
-        {
-          "text": "You **have to** wait in line before you get on the bus.",
-          "image": "wait-line"
-        },
-        {
-          "text": "You **can’t** stand up while the bus is moving.",
-          "image": "wait-line"
-        },
-        {
-          "text": "You **have to** stay with the group at the zoo.",
-          "image": "field-trip"
-        },
-        {
-          "text": "You **don’t have to** bring a notebook. We have extras.",
-          "image": "quiz"
-        },
-        {
-          "text": "You **can** ask the guide a question.",
-          "image": "raise-hand"
-        }
-      ],
-      "practice": [
-        {
-          "mode": "together",
-          "prompt": "The teacher has extra notebooks. Bringing one is optional. You ___ bring one.",
-          "image": "quiz",
-          "options": [
-            "can’t",
-            "don’t have to"
-          ],
-          "answer": "b",
-          "explain": "Don’t have to explains that bringing one is a choice."
-        },
-        {
-          "mode": "try",
-          "prompt": "The trip form is required. We ___ bring it.",
-          "image": "form",
-          "options": [
-            "have to",
-            "don’t have to"
-          ],
-          "answer": "a",
-          "explain": "Have to means it is required."
-        }
-      ],
-      "teacherNote": "Read an original list of trip rules aloud. Ask pupils to retell one required, one optional and one forbidden action."
+      "teacherNote": "Use original Mini reading passages and invite pupils to connect one detail to a place or an experience they know.",
+      "group": "words"
     },
     {
       "id": "encouragement",
@@ -1532,7 +1949,8 @@
           "explain": "Say what the friend did well."
         }
       ],
-      "teacherNote": "Practise a short performance or reading in pairs. Each pupil gives one specific piece of positive feedback."
+      "teacherNote": "Practise a short performance or reading in pairs. Each pupil gives one specific piece of positive feedback.",
+      "group": "words"
     },
     {
       "id": "study-goals",
@@ -1589,7 +2007,8 @@
           "explain": "It gives a clear action you can practise."
         }
       ],
-      "teacherNote": "Give learners time to choose a small study goal, a date and one action. End by asking what they can do at school now."
+      "teacherNote": "Give learners time to choose a small study goal, a date and one action. End by asking what they can do at school now.",
+      "group": "words"
     }
   ],
   "speaking": [
@@ -1898,7 +2317,7 @@
         "sentence": "Mia can help Leo carry his books."
       },
       {
-        "image": "cover",
+        "image": "carry",
         "word": "carry",
         "subject": "Leo and Ana",
         "sentence": "They have to carry their books to school."
@@ -2472,7 +2891,7 @@
           "id": "library",
           "word": "a library",
           "phrase": "a library",
-          "image": "check-out",
+          "image": "library",
           "example": "You can borrow a book from the library."
         },
         {
@@ -2520,7 +2939,7 @@
           "id": "librarian",
           "word": "a librarian",
           "phrase": "a librarian",
-          "image": "check-out",
+          "image": "librarian",
           "example": "The librarian helps us find books."
         },
         {
@@ -2534,21 +2953,21 @@
           "id": "cafeteria-worker",
           "word": "a cafeteria worker",
           "phrase": "a cafeteria worker",
-          "image": "cafeteria",
+          "image": "cafeteria-worker",
           "example": "A cafeteria worker serves lunch."
         },
         {
           "id": "principal",
           "word": "a principal",
           "phrase": "a principal",
-          "image": "principal-office",
+          "image": "principal",
           "example": "The principal leads the school."
         },
         {
           "id": "teacher",
           "word": "a teacher",
           "phrase": "a teacher",
-          "image": "school-day",
+          "image": "teacher",
           "example": "Ms. Rosa teaches our class."
         }
       ]
@@ -2651,14 +3070,14 @@
           "id": "can-i",
           "word": "Can I …, please?",
           "phrase": "Can I …, please?",
-          "image": "check-out",
+          "image": "can-i",
           "example": "Can I take this book home, please?"
         },
         {
           "id": "can-you",
           "word": "Can you …, please?",
           "phrase": "Can you …, please?",
-          "image": "lend",
+          "image": "can-you",
           "example": "Can you lend me a pencil, please?"
         },
         {
@@ -2672,28 +3091,28 @@
           "id": "let-me-help",
           "word": "Let me help you.",
           "phrase": "Let me help you.",
-          "image": "help-books",
+          "image": "let-me-help",
           "example": "Let me help you carry the books."
         },
         {
           "id": "yes-please",
           "word": "Yes, please.",
           "phrase": "Yes, please.",
-          "image": "share",
+          "image": "yes-please",
           "example": "“Can I help you read the story?” “Yes, please.”"
         },
         {
           "id": "of-course",
           "word": "Of course!",
           "phrase": "Of course!",
-          "image": "clean-up",
+          "image": "of-course",
           "example": "“Can you help me clean the desk?” “Of course!”"
         },
         {
           "id": "no-thank-you",
           "word": "No, thank you.",
           "phrase": "No, thank you.",
-          "image": "principal-office",
+          "image": "no-thank-you",
           "example": "“Can I help you with that notebook?” “No, thank you. I’m fine.”"
         }
       ]
@@ -2747,7 +3166,7 @@
           "id": "school-bus",
           "word": "a school bus",
           "phrase": "a school bus",
-          "image": "wait-line",
+          "image": "school-bus",
           "example": "The school bus is at the gate."
         },
         {
@@ -2761,14 +3180,14 @@
           "id": "stay-together",
           "word": "stay together",
           "phrase": "stay together",
-          "image": "hall",
+          "image": "stay-together",
           "example": "Stay together when you walk with your class."
         },
         {
           "id": "ask-a-question",
           "word": "ask a question",
           "phrase": "ask a question",
-          "image": "raise-hand",
+          "image": "ask-question",
           "example": "Raise your hand to ask your teacher a question."
         }
       ]
@@ -2802,7 +3221,7 @@
           "id": "practice",
           "word": "practice",
           "phrase": "practice",
-          "image": "auditorium",
+          "image": "practice",
           "example": "Mia practises her speech before the show."
         },
         {
@@ -2816,9 +3235,41 @@
           "id": "on-time",
           "word": "finish on time",
           "phrase": "finish on time",
-          "image": "quiz",
+          "image": "on-time",
           "example": "Ana finishes her work before the bell."
         }
+      ]
+    }
+  ],
+  "exampleGroups": [
+    {
+      "id": "can",
+      "title": "Can / Can’t",
+      "description": "What you are able to do, and what is OK or not OK.",
+      "form": "positive",
+      "modes": [
+        "positive",
+        "negative",
+        "question"
+      ]
+    },
+    {
+      "id": "have",
+      "title": "Have to / Has to",
+      "description": "Rules and jobs: it is necessary. I have to … · He has to …",
+      "form": "have-positive",
+      "modes": [
+        "have-positive",
+        "have-question"
+      ]
+    },
+    {
+      "id": "dont",
+      "title": "Don’t have to / Doesn’t have to",
+      "description": "It is not necessary. You can choose.",
+      "form": "have-negative",
+      "modes": [
+        "have-negative"
       ]
     }
   ],
@@ -2827,157 +3278,1051 @@
       "id": "ex-1",
       "subject": "mia",
       "verb": "lend",
-      "image": "lend"
+      "image": "lend",
+      "group": "can"
     },
     {
       "id": "ex-2",
       "subject": "sam",
       "verb": "throw-away",
-      "image": "throw-away"
+      "image": "throw-away",
+      "group": "can"
     },
     {
       "id": "ex-3",
       "subject": "ana",
       "verb": "quiz",
-      "image": "quiz"
+      "image": "quiz",
+      "group": "can"
     },
     {
       "id": "ex-4",
       "subject": "they",
       "verb": "share",
-      "image": "share"
+      "image": "share",
+      "group": "can"
     },
     {
       "id": "ex-5",
       "subject": "ana",
       "verb": "clean-up",
-      "image": "clean-up"
+      "image": "clean-up",
+      "group": "can"
     },
     {
       "id": "ex-6",
       "subject": "leo",
       "verb": "sit-down",
-      "image": "sit-down"
+      "image": "sit-down",
+      "group": "can"
     },
     {
       "id": "ex-7",
       "subject": "sam",
       "verb": "stand-up",
-      "image": "stand-up"
+      "image": "stand-up",
+      "group": "can"
     },
     {
       "id": "ex-8",
       "subject": "mia",
       "verb": "check-out",
-      "image": "check-out"
+      "image": "check-out",
+      "group": "can"
     },
     {
       "id": "ex-9",
       "subject": "ana",
       "verb": "raise-hand",
-      "image": "raise-hand"
+      "image": "raise-hand",
+      "group": "can"
     },
     {
       "id": "ex-10",
       "subject": "they",
       "verb": "wait-line",
-      "image": "wait-line"
+      "image": "wait-line",
+      "group": "can"
     },
     {
       "id": "ex-11",
       "subject": "mia",
       "verb": "help-books",
-      "image": "help-books"
+      "image": "help-books",
+      "group": "can"
     },
     {
       "id": "ex-12",
       "subject": "leo",
       "verb": "uniform",
-      "image": "uniform"
+      "image": "uniform",
+      "group": "can"
     },
     {
       "id": "ex-13",
       "subject": "sam",
       "verb": "casual-clothes",
-      "image": "casual-clothes"
+      "image": "casual-clothes",
+      "group": "can"
     },
     {
       "id": "ex-14",
       "subject": "mia",
       "verb": "auditorium",
-      "image": "auditorium"
+      "image": "auditorium",
+      "group": "can"
     },
     {
       "id": "ex-15",
       "subject": "they",
       "verb": "hall",
-      "image": "hall"
+      "image": "hall",
+      "group": "can"
     },
     {
       "id": "ex-16",
       "subject": "ana",
       "verb": "principal-office",
-      "image": "principal-office"
+      "image": "principal-office",
+      "group": "can"
     },
     {
       "id": "ex-17",
       "subject": "leo",
       "verb": "cafeteria",
-      "image": "cafeteria"
+      "image": "cafeteria",
+      "group": "can"
     },
     {
       "id": "ex-18",
       "subject": "sam",
       "verb": "boat-school",
-      "image": "boat-school"
+      "image": "boat-school",
+      "group": "can"
     },
     {
       "id": "ex-19",
       "subject": "they",
       "verb": "forest-school",
-      "image": "forest-school"
+      "image": "forest-school",
+      "group": "can"
     },
     {
       "id": "ex-20",
       "subject": "leo",
       "verb": "run",
-      "image": "run"
+      "image": "run",
+      "group": "can"
     },
     {
       "id": "ex-21",
       "subject": "they",
       "verb": "swim",
-      "image": "swim"
+      "image": "swim",
+      "group": "can"
     },
     {
       "id": "ex-22",
       "subject": "ana",
       "verb": "wash-hands",
-      "image": "wash-hands"
+      "image": "wash-hands",
+      "group": "can"
     },
     {
       "id": "ex-23",
       "subject": "mia",
       "verb": "plan",
-      "image": "plan"
+      "image": "plan",
+      "group": "can"
     },
     {
       "id": "ex-24",
       "subject": "ana",
       "verb": "encourage",
-      "image": "encourage"
+      "image": "encourage",
+      "group": "can"
     },
     {
       "id": "ex-25",
       "subject": "they",
       "verb": "field-trip",
-      "image": "field-trip"
+      "image": "field-trip",
+      "group": "can"
     },
     {
       "id": "ex-26",
       "subject": "mia",
       "verb": "read",
+      "image": "read",
+      "group": "can"
+    },
+    {
+      "id": "can-t1",
+      "group": "can",
+      "subject": "leo",
+      "action": {
+        "base": "run",
+        "s": "runs",
+        "rest": "very fast"
+      },
+      "note": "Leo wins every race."
+    },
+    {
+      "id": "can-t2",
+      "group": "can",
+      "subject": "mia",
+      "action": {
+        "base": "swim",
+        "s": "swims",
+        "rest": "well"
+      },
+      "note": "Mia is on the swimming team."
+    },
+    {
+      "id": "can-t3",
+      "group": "can",
+      "subject": "I",
+      "action": {
+        "base": "count",
+        "s": "counts",
+        "rest": "to one hundred"
+      },
+      "note": "I know all the numbers in English."
+    },
+    {
+      "id": "can-t4",
+      "group": "can",
+      "subject": "we",
+      "action": {
+        "base": "use",
+        "s": "uses",
+        "rest": "our tablets"
+      },
+      "note": "The teacher says yes to tablets today."
+    },
+    {
+      "id": "can-t5",
+      "group": "can",
+      "subject": "sam",
+      "action": {
+        "base": "ride",
+        "s": "rides",
+        "rest": "a bike"
+      },
+      "note": "Sam doesn’t need help on two wheels."
+    },
+    {
+      "id": "can-t6",
+      "group": "can",
+      "subject": "ana",
+      "action": {
+        "base": "play",
+        "s": "plays",
+        "rest": "the piano"
+      },
+      "note": "Ana has music lessons every Monday."
+    },
+    {
+      "id": "can-t7",
+      "group": "can",
+      "subject": "they",
+      "action": {
+        "base": "speak",
+        "s": "speaks",
+        "rest": "two languages"
+      },
+      "note": "They use English at school and Turkish at home."
+    },
+    {
+      "id": "can-t8",
+      "group": "can",
+      "subject": "you",
+      "action": {
+        "base": "sit",
+        "s": "sits",
+        "rest": "here"
+      },
+      "note": "This chair is free."
+    },
+    {
+      "id": "can-t9",
+      "group": "can",
+      "subject": "you",
+      "action": {
+        "base": "open",
+        "s": "opens",
+        "rest": "the window"
+      },
+      "note": "It is hot, and the teacher says OK."
+    },
+    {
+      "id": "can-t10",
+      "group": "can",
+      "subject": "we",
+      "action": {
+        "base": "play",
+        "s": "plays",
+        "rest": "in the garden"
+      },
+      "note": "It is sunny, and Mom says yes."
+    },
+    {
+      "id": "can-t11",
+      "group": "can",
+      "subject": "I",
+      "action": {
+        "base": "see",
+        "s": "sees",
+        "rest": "the board"
+      },
+      "note": "I have my new glasses."
+    },
+    {
+      "id": "can-t12",
+      "group": "can",
+      "subject": "we",
+      "action": {
+        "base": "borrow",
+        "s": "borrows",
+        "rest": "two books"
+      },
+      "note": "The library rule says “Two books each.”"
+    },
+    {
+      "id": "can-t13",
+      "group": "can",
+      "subject": "leo",
+      "action": {
+        "base": "jump",
+        "s": "jumps",
+        "rest": "over the box"
+      },
+      "note": "The box is small, and Leo is good at sports."
+    },
+    {
+      "id": "can-t14",
+      "group": "can",
+      "subject": "ana",
+      "action": {
+        "base": "draw",
+        "s": "draws",
+        "rest": "a horse"
+      },
+      "note": "Ana’s pictures look real."
+    },
+    {
+      "id": "can-t15",
+      "group": "can",
+      "subject": "you",
+      "action": {
+        "base": "have",
+        "s": "has",
+        "rest": "some cake"
+      },
+      "note": "There is birthday cake for everyone."
+    },
+    {
+      "id": "have-1",
+      "group": "have",
+      "subject": "leo",
+      "verb": "uniform",
+      "image": "uniform"
+    },
+    {
+      "id": "have-2",
+      "group": "have",
+      "subject": "they",
+      "verb": "wait-line",
+      "image": "wait-line"
+    },
+    {
+      "id": "have-3",
+      "group": "have",
+      "subject": "ana",
+      "verb": "raise-hand",
+      "image": "raise-hand"
+    },
+    {
+      "id": "have-4",
+      "group": "have",
+      "subject": "ana",
+      "verb": "quiz",
+      "image": "quiz"
+    },
+    {
+      "id": "have-5",
+      "group": "have",
+      "subject": "sam",
+      "verb": "throw-away",
+      "image": "throw-away"
+    },
+    {
+      "id": "have-6",
+      "group": "have",
+      "subject": "ana",
+      "verb": "clean-up",
+      "image": "clean-up"
+    },
+    {
+      "id": "have-7",
+      "group": "have",
+      "subject": "we",
+      "verb": "sit-down",
+      "image": "sit-down"
+    },
+    {
+      "id": "have-8",
+      "group": "have",
+      "subject": "mia",
+      "verb": "check-out",
+      "image": "check-out"
+    },
+    {
+      "id": "have-9",
+      "group": "have",
+      "subject": "they",
+      "verb": "field-trip",
+      "image": "field-trip"
+    },
+    {
+      "id": "have-10",
+      "group": "have",
+      "subject": "ana",
+      "verb": "wash-hands",
+      "image": "wash-hands"
+    },
+    {
+      "id": "have-11",
+      "group": "have",
+      "subject": "we",
+      "verb": "hall",
+      "image": "hall"
+    },
+    {
+      "id": "have-12",
+      "group": "have",
+      "subject": "you",
+      "verb": "share",
+      "image": "share"
+    },
+    {
+      "id": "have-13",
+      "group": "have",
+      "subject": "I",
+      "verb": "plan",
+      "image": "plan"
+    },
+    {
+      "id": "have-t1",
+      "group": "have",
+      "subject": "I",
+      "action": {
+        "base": "wear",
+        "s": "wears",
+        "rest": "a uniform"
+      },
+      "note": "It is a school rule."
+    },
+    {
+      "id": "have-t2",
+      "group": "have",
+      "subject": "leo",
+      "action": {
+        "base": "wear",
+        "s": "wears",
+        "rest": "a tie"
+      },
+      "note": "It is a rule for photo day."
+    },
+    {
+      "id": "have-t3",
+      "group": "have",
+      "subject": "I",
+      "action": {
+        "base": "get",
+        "s": "gets",
+        "rest": "up at seven"
+      },
+      "note": "School starts at eight."
+    },
+    {
+      "id": "have-t4",
+      "group": "have",
+      "subject": "mia",
+      "action": {
+        "base": "take",
+        "s": "takes",
+        "rest": "the bus"
+      },
+      "note": "Mia lives far from school."
+    },
+    {
+      "id": "have-t5",
+      "group": "have",
+      "subject": "we",
+      "action": {
+        "base": "wear",
+        "s": "wears",
+        "rest": "helmets"
+      },
+      "note": "We are riding our bikes."
+    },
+    {
+      "id": "have-t6",
+      "group": "have",
+      "subject": "ana",
+      "action": {
+        "base": "finish",
+        "s": "finishes",
+        "rest": "her homework"
+      },
+      "note": "The homework is for tomorrow."
+    },
+    {
+      "id": "have-t7",
+      "group": "have",
+      "subject": "we",
+      "action": {
+        "base": "be",
+        "s": "is",
+        "rest": "quiet"
+      },
+      "note": "The baby is sleeping."
+    },
+    {
+      "id": "have-t8",
+      "group": "have",
+      "subject": "sam",
+      "action": {
+        "base": "clean",
+        "s": "cleans",
+        "rest": "his room"
+      },
+      "note": "There are toys everywhere!"
+    },
+    {
+      "id": "have-t9",
+      "group": "have",
+      "subject": "they",
+      "action": {
+        "base": "wait",
+        "s": "waits",
+        "rest": "in line"
+      },
+      "note": "There are many people at the bus stop."
+    },
+    {
+      "id": "have-t10",
+      "group": "have",
+      "subject": "you",
+      "action": {
+        "base": "turn",
+        "s": "turns",
+        "rest": "off your phone"
+      },
+      "note": "The film is starting."
+    },
+    {
+      "id": "have-t11",
+      "group": "have",
+      "subject": "you",
+      "action": {
+        "base": "brush",
+        "s": "brushes",
+        "rest": "your teeth"
+      },
+      "note": "It is bedtime."
+    },
+    {
+      "id": "have-t12",
+      "group": "have",
+      "subject": "I",
+      "action": {
+        "base": "feed",
+        "s": "feeds",
+        "rest": "the cat"
+      },
+      "note": "Pepper is hungry."
+    },
+    {
+      "id": "have-t13",
+      "group": "have",
+      "subject": "I",
+      "action": {
+        "base": "study",
+        "s": "studies",
+        "rest": "tonight"
+      },
+      "note": "There is a test tomorrow."
+    },
+    {
+      "id": "have-t14",
+      "group": "have",
+      "subject": "leo",
+      "action": {
+        "base": "raise",
+        "s": "raises",
+        "rest": "his hand"
+      },
+      "note": "Leo wants to ask a question in class."
+    },
+    {
+      "id": "have-t15",
+      "group": "have",
+      "subject": "we",
+      "action": {
+        "base": "take",
+        "s": "takes",
+        "rest": "off our shoes"
+      },
+      "note": "Our shoes are full of mud."
+    },
+    {
+      "id": "have-t16",
+      "group": "have",
+      "subject": "mia",
+      "action": {
+        "base": "return",
+        "s": "returns",
+        "rest": "her library book"
+      },
+      "note": "Today is the last day."
+    },
+    {
+      "id": "have-t17",
+      "group": "have",
+      "subject": "we",
+      "action": {
+        "base": "leave",
+        "s": "leaves",
+        "rest": "now"
+      },
+      "note": "The bus comes in two minutes."
+    },
+    {
+      "id": "have-t18",
+      "group": "have",
+      "subject": "ana",
+      "action": {
+        "base": "wear",
+        "s": "wears",
+        "rest": "a coat"
+      },
+      "note": "It is snowing."
+    },
+    {
+      "id": "have-t19",
+      "group": "have",
+      "subject": "they",
+      "action": {
+        "base": "buy",
+        "s": "buys",
+        "rest": "some milk"
+      },
+      "note": "There is no milk at home."
+    },
+    {
+      "id": "have-t20",
+      "group": "have",
+      "subject": "sam",
+      "action": {
+        "base": "share",
+        "s": "shares",
+        "rest": "a book"
+      },
+      "note": "There aren’t enough books today."
+    },
+    {
+      "id": "have-t21",
+      "group": "have",
+      "subject": "they",
+      "action": {
+        "base": "listen",
+        "s": "listens",
+        "rest": "to the coach"
+      },
+      "note": "They want to learn the game."
+    },
+    {
+      "id": "have-t22",
+      "group": "have",
+      "subject": "you",
+      "action": {
+        "base": "stop",
+        "s": "stops",
+        "rest": "here"
+      },
+      "note": "The traffic light is red."
+    },
+    {
+      "id": "have-t23",
+      "group": "have",
+      "subject": "you",
+      "action": {
+        "base": "return",
+        "s": "returns",
+        "rest": "this book"
+      },
+      "note": "The library needs it today."
+    },
+    {
+      "id": "have-t24",
+      "group": "have",
+      "subject": "leo",
+      "action": {
+        "base": "drink",
+        "s": "drinks",
+        "rest": "more water"
+      },
+      "note": "It is very hot today."
+    },
+    {
+      "id": "dont-1",
+      "group": "dont",
+      "subject": "sam",
+      "verb": "uniform",
+      "image": "uniform"
+    },
+    {
+      "id": "dont-2",
+      "group": "dont",
+      "subject": "mia",
+      "verb": "auditorium",
+      "image": "auditorium"
+    },
+    {
+      "id": "dont-3",
+      "group": "dont",
+      "subject": "we",
+      "verb": "boat-school",
+      "image": "boat-school"
+    },
+    {
+      "id": "dont-4",
+      "group": "dont",
+      "subject": "ana",
+      "verb": "principal-office",
+      "image": "principal-office"
+    },
+    {
+      "id": "dont-5",
+      "group": "dont",
+      "subject": "they",
+      "verb": "cafeteria",
+      "image": "cafeteria"
+    },
+    {
+      "id": "dont-6",
+      "group": "dont",
+      "subject": "sam",
+      "verb": "stand-up",
+      "image": "stand-up"
+    },
+    {
+      "id": "dont-7",
+      "group": "dont",
+      "subject": "leo",
+      "verb": "run",
+      "image": "run"
+    },
+    {
+      "id": "dont-8",
+      "group": "dont",
+      "subject": "they",
+      "verb": "swim",
+      "image": "swim"
+    },
+    {
+      "id": "dont-9",
+      "group": "dont",
+      "subject": "ana",
+      "verb": "encourage",
+      "image": "encourage"
+    },
+    {
+      "id": "dont-10",
+      "group": "dont",
+      "subject": "I",
+      "verb": "read",
       "image": "read"
+    },
+    {
+      "id": "dont-11",
+      "group": "dont",
+      "subject": "mia",
+      "verb": "lend",
+      "image": "lend"
+    },
+    {
+      "id": "dont-12",
+      "group": "dont",
+      "subject": "you",
+      "verb": "help-books",
+      "image": "help-books"
+    },
+    {
+      "id": "dont-t1",
+      "group": "dont",
+      "subject": "I",
+      "action": {
+        "base": "get",
+        "s": "gets",
+        "rest": "up early"
+      },
+      "note": "It is Sunday."
+    },
+    {
+      "id": "dont-t2",
+      "group": "dont",
+      "subject": "sam",
+      "action": {
+        "base": "wear",
+        "s": "wears",
+        "rest": "a tie"
+      },
+      "note": "A tie is optional at Sam’s school."
+    },
+    {
+      "id": "dont-t3",
+      "group": "dont",
+      "subject": "I",
+      "action": {
+        "base": "wear",
+        "s": "wears",
+        "rest": "a uniform"
+      },
+      "note": "My school has no uniform."
+    },
+    {
+      "id": "dont-t4",
+      "group": "dont",
+      "subject": "leo",
+      "action": {
+        "base": "go",
+        "s": "goes",
+        "rest": "to school today"
+      },
+      "note": "It is Saturday."
+    },
+    {
+      "id": "dont-t5",
+      "group": "dont",
+      "subject": "I",
+      "action": {
+        "base": "cook",
+        "s": "cooks",
+        "rest": "tonight"
+      },
+      "note": "We are eating at a restaurant."
+    },
+    {
+      "id": "dont-t6",
+      "group": "dont",
+      "subject": "mia",
+      "action": {
+        "base": "take",
+        "s": "takes",
+        "rest": "an umbrella"
+      },
+      "note": "It is sunny."
+    },
+    {
+      "id": "dont-t7",
+      "group": "dont",
+      "subject": "we",
+      "action": {
+        "base": "bring",
+        "s": "brings",
+        "rest": "pencils"
+      },
+      "note": "The teacher has pencils for everyone."
+    },
+    {
+      "id": "dont-t8",
+      "group": "dont",
+      "subject": "ana",
+      "action": {
+        "base": "walk",
+        "s": "walks",
+        "rest": "home"
+      },
+      "note": "Dad is coming by car."
+    },
+    {
+      "id": "dont-t9",
+      "group": "dont",
+      "subject": "we",
+      "action": {
+        "base": "do",
+        "s": "does",
+        "rest": "homework today"
+      },
+      "note": "It is the first day of the holiday."
+    },
+    {
+      "id": "dont-t10",
+      "group": "dont",
+      "subject": "we",
+      "action": {
+        "base": "hurry",
+        "s": "hurries",
+        "rest": ""
+      },
+      "note": "We have lots of time."
+    },
+    {
+      "id": "dont-t11",
+      "group": "dont",
+      "subject": "they",
+      "action": {
+        "base": "take",
+        "s": "takes",
+        "rest": "the bus"
+      },
+      "note": "They live next to the school."
+    },
+    {
+      "id": "dont-t12",
+      "group": "dont",
+      "subject": "they",
+      "action": {
+        "base": "buy",
+        "s": "buys",
+        "rest": "tickets"
+      },
+      "note": "The museum is free."
+    },
+    {
+      "id": "dont-t13",
+      "group": "dont",
+      "subject": "they",
+      "action": {
+        "base": "pay",
+        "s": "pays",
+        "rest": "for lunch"
+      },
+      "note": "Lunch is free at their school."
+    },
+    {
+      "id": "dont-t14",
+      "group": "dont",
+      "subject": "you",
+      "action": {
+        "base": "finish",
+        "s": "finishes",
+        "rest": "the soup"
+      },
+      "note": "You are full. That’s OK."
+    },
+    {
+      "id": "dont-t15",
+      "group": "dont",
+      "subject": "you",
+      "action": {
+        "base": "speak",
+        "s": "speaks",
+        "rest": "in front of the class"
+      },
+      "note": "You can write your answer if you want."
+    },
+    {
+      "id": "dont-t16",
+      "group": "dont",
+      "subject": "you",
+      "action": {
+        "base": "help",
+        "s": "helps",
+        "rest": "me"
+      },
+      "note": "I can do it alone, thank you."
+    },
+    {
+      "id": "dont-t17",
+      "group": "dont",
+      "subject": "leo",
+      "action": {
+        "base": "carry",
+        "s": "carries",
+        "rest": "his books"
+      },
+      "note": "Leo keeps his books at school."
+    },
+    {
+      "id": "dont-t18",
+      "group": "dont",
+      "subject": "mia",
+      "action": {
+        "base": "write",
+        "s": "writes",
+        "rest": "with a pen"
+      },
+      "note": "Pencils are fine too."
+    },
+    {
+      "id": "dont-t19",
+      "group": "dont",
+      "subject": "ana",
+      "action": {
+        "base": "buy",
+        "s": "buys",
+        "rest": "a costume"
+      },
+      "note": "Ana has one from last year."
+    },
+    {
+      "id": "dont-t20",
+      "group": "dont",
+      "subject": "sam",
+      "action": {
+        "base": "eat",
+        "s": "eats",
+        "rest": "the carrots"
+      },
+      "note": "Sam can choose his vegetables."
+    },
+    {
+      "id": "dont-t21",
+      "group": "dont",
+      "subject": "I",
+      "action": {
+        "base": "wash",
+        "s": "washes",
+        "rest": "the dishes"
+      },
+      "note": "Dad is washing them."
+    },
+    {
+      "id": "dont-t22",
+      "group": "dont",
+      "subject": "we",
+      "action": {
+        "base": "wait",
+        "s": "waits",
+        "rest": "in line"
+      },
+      "note": "There is nobody here."
+    },
+    {
+      "id": "dont-t23",
+      "group": "dont",
+      "subject": "they",
+      "action": {
+        "base": "learn",
+        "s": "learns",
+        "rest": "the whole song"
+      },
+      "note": "One part is enough."
+    },
+    {
+      "id": "dont-t24",
+      "group": "dont",
+      "subject": "leo",
+      "action": {
+        "base": "hurry",
+        "s": "hurries",
+        "rest": ""
+      },
+      "note": "Leo is early today."
     }
   ]
 }

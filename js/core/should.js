@@ -28,12 +28,13 @@ export function shortAnswers(subject) {
   return { yes: `Yes, ${who} should.`, no: `No, ${who} shouldn't.` };
 }
 
-/** Same shape as the other grammars; form = positive | negative | question. */
+/** Same shape as the other grammars; form = positive | negative | question | often (Mia always brushes …). */
 export function buildSentence(subject, verb, form) {
   const rest = restOf(verb, subject);
   let parts;
   if (form === 'positive') parts = [{ text: subject.text, role: 'subject' }, { text: 'should', role: 'helper' }, { text: verb.base, role: 'verb' }, { text: rest, role: 'rest' }];
   else if (form === 'negative') parts = [{ text: subject.text, role: 'subject' }, { text: "shouldn't", role: 'helper' }, { text: verb.base, role: 'verb' }, { text: rest, role: 'rest' }];
+  else if (form === 'often') parts = [{ text: subject.text, role: 'subject' }, { text: verb.often, role: 'often' }, { text: single(subject) ? verb.s : verb.base, role: 'verb' }, { text: rest, role: 'rest' }];
   else parts = [{ text: 'Should', role: 'helper' }, { text: inQuestion(subject), role: 'subject' }, { text: verb.base, role: 'verb' }, { text: rest, role: 'rest' }];
   parts = parts.filter((p) => p.text);
   const out = { parts, text: parts.map((p) => p.text).join(' ') + (form === 'question' ? '?' : '.') };

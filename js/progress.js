@@ -30,7 +30,7 @@ export function sectionTotals(data) {
     words: 1 + (w.extraWordSets || []).length,
     learn: w.learn.length,
     examples: Math.min(6, (w.examples || []).length),
-    practise: data.banks.length,
+    practise: Math.min(12, data.banks.length),
     play: 7,
     challenge: 1,
     speak: Math.min(6, w.speaking.length)

@@ -147,7 +147,7 @@ export function pickQuestions(all, { bank, target = 'all', count = 10, rng }) {
   let pool = all.filter((q) => bank === 'all-types' || (q.bank || q.type) === bank);
   if (target !== 'all') pool = pool.filter((q) => q.target === target);
   // keep reading questions together with their text order
-  if (bank === 'reading') return pool.slice(0, count === 'all' ? pool.length : Number(count));
+  if (pool.length && pool.every((q) => q.type === 'reading')) return pool.slice(0, count === 'all' ? pool.length : Number(count));
   const order = pool.slice();
   for (let i = order.length - 1; i > 0; i--) {
     const j = Math.floor(rng() * (i + 1));
