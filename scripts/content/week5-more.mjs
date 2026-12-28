@@ -306,7 +306,7 @@ export const NOTES = {
     when: ['for **rules**: We have to wear a uniform.', 'for **jobs** and things that are **necessary**: I have to feed the cat.'],
     table: { head: ['who', 'have to / has to', 'verb'], rows: [['I / You / We / They', '**have to**', 'go.'], ['He / She / It', '**has to**', 'go.'], ['Leo', '**has to**', 'go.'], ['Leo and Mia', '**have to**', 'go.']] },
     watch: [['He **have to** go.', 'He **has to** go.'], ['She has to go**es**.', 'She has to **go**.'], ['I **have go**.', 'I **have to** go.']],
-    tip: 'Say it fast: “hafta” and “hasta”.', say: 'have'
+    say: 'have'
   },
   'do-we-have-to': {
     when: ['to ask if something is **necessary**', 'Answer with **do / does**, not with have.'],
