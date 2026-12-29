@@ -6,9 +6,10 @@ import { LEARN as FIRST_LEARN, EXAMPLES as FIRST_EXAMPLES } from './week5-week.m
 import { SCENES } from './week5-data.mjs';
 import { items, createSet, makeBanks, move, inside, isSingle, ingForm, curly, PEOPLE, harder, withPronoun, pronounQuestion } from './topic-kit.mjs';
 import * as MORE_CONTENT from './week5-more.mjs';
+import { FILLS, CLOZES, CLOZE_HINTS, FILL_CARDS } from './week5-fill.mjs';
 
 const say = (item, form) => inside(buildSentence(item.who, item.verb, form).text, item.who);
-const { list, choose, jumble, fill, change, fix, decide, dialogue, reading, more } = createSet('w5');
+const { list, choose, jumble, change, fix, decide, dialogue, reading, more, fills, clozes } = createSet('w5');
 const { SAY, NOTES, LESSON_SAY } = MORE_CONTENT;
 const rest = (item) => item.verb.rest.replace('{poss}', item.who.poss);
 const tail = (item) => `${rest(item) ? ` ${rest(item)}` : ''}.`;
@@ -148,7 +149,6 @@ for (const [set, form, right, wrong] of [[CAN, 'positive', 'can', 'can’t'], [C
     const bad = [t.replace(`${word} ${x.verb.base}`, `${word} ${x.verb.s}`), t.replace(`${word} ${x.verb.base}`, `${word} to ${x.verb.base}`), right === 'can' ? t.replace(' can ', ' cans ') : t.replace(" can't ", " don't can ")];
     choose('can-sentence', `${x.clue} Which sentence is right?`, t, [bad[i % 3], bad[(i + 1) % 3]], `${right} + ${x.verb.base}. The verb never changes.`, t, target);
   });
-  set.slice(6, 18).forEach((x) => fill('can-fill', `${x.clue} ${x.who.text} ___${tail(x)}`, `${right} ${x.verb.base}`, [`${right} ${x.verb.base}`, `${right} ${x.verb.s}`, `${right} to ${x.verb.base}`], `${why} Then use the base verb.`, target, x.verb.base));
   (right === 'can' ? set.slice(12, 20) : set.slice(0, 8)).forEach((x) => jumble('can-order', say(x, form), `Start with ${x.who.text}. Then ${right}.`, target));
   set.filter((_, i) => i % 3 === 0).forEach((x, i) => {
     const t = say(x, form);
@@ -237,10 +237,6 @@ pair(HAVE.slice(12), HAS.slice(12)).forEach((x, i) => {
   const bad = [t.replace(right, right === 'has to' ? 'have to' : 'has to'), t.replace(`${right} ${x.verb.base}`, `${right} ${x.verb.s}`), t.replace(right, right.slice(0, -3))];
   choose('have-sentence', `${x.clue} Which sentence is right?`, t, [bad[0], bad[1 + (i % 2)]], isSingle(x) ? 'he / she / it → has to + base verb' : 'I / you / we / they → have to + base verb', t, 'affirmative');
 });
-pair(HAVE.slice(6, 18), HAS.slice(6, 18)).forEach((x) => {
-  const right = `${pickHave(x)} ${x.verb.base}`;
-  fill('have-fill', `${x.clue} ${x.who.text} ___${tail(x)}`, right, [`have to ${x.verb.base}`, `has to ${x.verb.base}`, `${pickHave(x)} ${x.verb.s}`], isSingle(x) ? 'has to + base verb' : 'have to + base verb', 'affirmative', x.verb.base);
-});
 pair(HAVE.slice(0, 9), HAS.slice(14, 23)).forEach((x) => jumble('have-order', say(x, 'have-positive'), `Start with ${x.who.text}.`, 'affirmative'));
 HAVE_Q.slice(10).forEach((x) => jumble('have-order', say(x, 'have-question'), `Start with ${isSingle(x) ? 'Does' : 'Do'}.`, 'question'));
 HAVE_Q.slice(0, 12).forEach((x, i) => {
@@ -313,10 +309,6 @@ pair(DONT.slice(12), DOESNT.slice(12)).forEach((x, i) => {
   const right = pickDont(x);
   const bad = [t.replace(right, otherDont(x)), t.replace('have to', 'has to'), t.replace(`have to ${x.verb.base}`, `have to ${x.verb.s}`)];
   choose('dont-sentence', `${x.clue} Which sentence is right?`, t, [bad[i % 3], bad[(i + 1) % 3]], isSingle(x) ? 'doesn’t have to + base verb' : 'don’t have to + base verb', t, 'negative');
-});
-pair(DONT.slice(6, 18), DOESNT.slice(6, 18)).forEach((x) => {
-  const right = `${pickDont(x)} ${x.verb.base}`;
-  fill('dont-fill', `${x.clue} ${x.who.text} ___${tail(x)}`, right, [`don't have to ${x.verb.base}`, `doesn't have to ${x.verb.base}`, `${isSingle(x) ? "doesn't has to" : "don't has to"} ${x.verb.base}`], 'It is not necessary. don’t / doesn’t + have to + base verb', 'negative', x.verb.base);
 });
 pair(DONT.slice(0, 12), DOESNT.slice(12)).forEach((x) => jumble('dont-order', say(x, 'have-negative'), `Start with ${x.who.text}. Then ${isSingle(x) ? 'doesn’t' : 'don’t'}.`, 'negative'));
 pair(DOESNT.slice(0, 7), DONT.slice(0, 7)).forEach((x) => change('dont-change', say(x, 'have-positive'), 'It is not necessary. Make it negative (−).', say(x, 'have-negative'), isSingle(x) ? 'has to → doesn’t have to' : 'have to → don’t have to', 'negative', 'negative'));
@@ -405,8 +397,11 @@ const sorted = FIRST.map((q) => {
 });
 
 const STORY_PASSAGES = more(MORE_CONTENT);
+// Version 3: new sentences under the ids of the old ones, so an old saved answer never meets a new sentence.
+for (const [bank, rows] of Object.entries(FILLS)) fills(bank, rows, 3);
+for (const [bank, rows] of Object.entries(CLOZES)) clozes(bank, rows, CLOZE_HINTS[bank]);
 export const QUESTIONS = [...sorted, ...list].map((q) => harder(pronounQuestion(q)));
-export const ALL_CARDS = { ...FIRST_CARDS, ...curly(CARDS) };
+export const ALL_CARDS = { ...FIRST_CARDS, ...curly(CARDS), ...FILL_CARDS };
 export const ALL_PASSAGES = { ...FIRST_PASSAGES, ...curly(PASSAGES), ...STORY_PASSAGES };
 export const GROUPS = [
   { id: 'can', title: 'Can / Can’t', description: 'What you are able to do, and what is OK or not OK.' },
@@ -419,6 +414,11 @@ const common = (g, words) => [
   [g, `${g}-gap`, 'Choose the word', 'Choose the word.', words],
   [g, `${g}-sentence`, 'Which one is right?', 'Which sentence is right?', 'Only one sentence is right. Find it.'],
   [g, `${g}-fill`, 'Fill in', 'Fill in the gap.', 'Use the verb. Choose it or write it.', 'fill'],
+  [g, `${g}-text`, 'Fill the story', 'Read. Fill in the gaps.', 'Stories, notes and emails with many gaps and one word box.', 'cloze', { unit: 'text' }],
+  [g, `${g}-talk`, 'Finish the talk', 'Complete the conversation.', 'Questions, short answers and more. One word box for the whole talk.', 'cloze', { unit: 'talk' }],
+  [g, `${g}-chart`, 'Read the card and write', 'Read the card. Complete the sentences.', 'Find the facts in the card. Then fill in the sentences.', 'cloze', { unit: 'card' }],
+  [g, `${g}-halves`, 'Match the halves', 'Finish the sentences.', 'Which ending fits? Match the two halves.', 'cloze', { unit: 'set', typed: false }],
+  [g, `${g}-who`, 'Who or what is it?', 'Read the clues. Who or what is it?', 'Riddles about people, animals, places and things.', 'cloze', { unit: 'set', typed: false }],
   [g, `${g}-order`, 'Make a sentence', 'Make a sentence.', 'Put the words in order.', 'jumbled'],
   [g, `${g}-change`, 'Change it', 'Change the sentence.', g === 'can' ? 'Make it negative. Make a question.' : g === 'have' ? 'Change the person. Make a question.' : 'Make it negative. Change the person.', 'change'],
   [g, `${g}-fix`, 'Fix the mistake', 'Find the mistake. Fix it.', 'One word is wrong. Find it and fix it.', 'fix'],
@@ -436,6 +436,9 @@ export const BANKS = makeBanks([
   ...common('have', 'have to or has to?'),
   ...common('dont', 'don’t have to or doesn’t have to?'),
   ['mixed', 'mixed-compare', 'Can’t or don’t have to?', 'Choose the words.', 'Not allowed, or not necessary?'],
+  ['mixed', 'mixed-fill', 'Which rule fits?', 'Fill in the gap.', 'can, can’t, have to or don’t have to? Read the reason first.', 'fill', { typed: false }],
+  ['mixed', 'mixed-text', 'Fill the story', 'Read. Fill in the gaps.', 'Notes, emails and stories with all the rules together.', 'cloze', { unit: 'text' }],
+  ['mixed', 'mixed-sort', 'One place, six rules', 'Use every card once.', 'At the cinema, on a plane, in an exam … What is OK there?', 'cloze', { unit: 'set', typed: false }],
   ['mixed', 'mixed-kind', 'What kind of rule?', 'Choose.', 'Required, optional or not allowed?'],
   ['mixed', 'mixed-sign', 'Signs and notes', 'Read the sign. What does it mean?', 'Can, can’t, have to or don’t have to? Read real signs.', 'mcq'],
   ['mixed', 'mixed-join', 'And, but, or', 'Fill in the gap.', 'Join two ideas.', 'fill'],

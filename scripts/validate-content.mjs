@@ -290,6 +290,19 @@ function checkQuestion(q, bank, needImage) {
       if (!bank.cards[q.card]) err(`${q.id}: unknown card ${q.card}`);
       break;
     }
+    case 'cloze': {
+      const parts = q.lines ? q.lines.map((l) => l.text) : [q.text || ''];
+      const gaps = parts.join(' ').split('___').length - 1;
+      if (!q.title || !['text', 'talk', 'list'].includes(q.layout)) err(`${q.id}: needs title + layout`);
+      if (gaps !== q.answers?.length || gaps < 4 || gaps > 8) err(`${q.id}: ${gaps} gaps, ${q.answers?.length} answers (needs 4–8)`);
+      if (/[[\]|]/.test(parts.join(' '))) err(`${q.id}: a gap is not closed`);
+      if (q.cues && q.cues.length !== gaps) err(`${q.id}: ${q.cues.length} cues for ${gaps} gaps`);
+      if (q.card && !bank.cards[q.card]) err(`${q.id}: unknown card ${q.card}`);
+      const low = (q.pool || []).map((w) => w.toLowerCase());
+      if ((q.answers || []).some((a, i) => q.pool[i] !== a)) err(`${q.id}: the word box must start with the answers`);
+      if (new Set(low).size !== low.length) err(`${q.id}: word box repeats`);
+      break;
+    }
     default:
       err(`${q.id}: unknown type ${q.type}`);
   }

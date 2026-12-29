@@ -14,7 +14,11 @@ const setupPath = (weekId, bankId) => (bankId === 'challenge' ? ['week', weekId,
 const bankOf = (q) => q.bank || q.type;
 
 const COUNTS = ['5', '10', '15', 'all'];
-const SUPPORT_TYPES = new Set(['fill', 'change']);
+const TEXT_COUNTS = ['1', '2', '3', 'all'];
+const isCloze = (bank) => typeOf(bank) === 'cloze';
+const countsOf = (bank) => (isCloze(bank) ? TEXT_COUNTS : COUNTS);
+const defaultCount = (bank) => (isCloze(bank) ? '2' : '10');
+const canType = (bank) => ['fill', 'change', 'cloze'].includes(typeOf(bank)) && bank.typed !== false;
 // A bank of one topic ("can-fill") says its question type; the older banks are named after it.
 const typeOf = (bank) => bank.type || bank.id;
 
@@ -48,6 +52,7 @@ function countsFor(ctx, bankId) {
   const qs = ctx.week.questions.filter((q) => bankOf(q) === bankId);
   const c = { all: qs.length };
   for (const q of qs) c[q.target] = (c[q.target] || 0) + 1;
+  c.gaps = qs.reduce((n, q) => n + (q.type === 'cloze' ? q.answers.length : 0), 0);
   return c;
 }
 
@@ -63,7 +68,7 @@ export function renderPractiseMenu(ctx) {
       h('span', { class: 'bank-letter', 'aria-hidden': 'true' }, b.letter),
       h('span', { class: 'bank-title' }, b.title),
       h('span', { class: 'bank-text' }, b.description),
-      h('span', { class: 'bank-count' }, `${c.all} questions`),
+      h('span', { class: 'bank-count' }, isCloze(b) ? `${c.all} ${b.unit || 'text'}s · ${c.gaps} gaps` : `${c.all} questions`),
       savedInfo);
   };
 
@@ -78,7 +83,7 @@ export function renderPractiseMenu(ctx) {
   return screen('Practise', weekBar(ctx, 'practise'),
     h('header', { class: 'section-head' },
       h('h1', {}, 'Practise'),
-      h('p', { class: 'lead' }, 'Choose an activity. Then choose 5, 10 or 15 questions.'),
+      h('p', { class: 'lead' }, 'Choose an activity. Then choose how many questions or texts you want.'),
       h('p', { class: 'muted small' }, `${total} questions in Week ${ctx.week.entry.number}. Progress is saved only in this browser${isAvailable() ? '' : ' (saving is off now)'}.`)),
     groupSections(ctx.week.groups, ctx.week.banks, (list) => h('div', { class: 'bank-grid' }, list.map(bankCard))),
     h('div', { class: 'actions end' },
@@ -103,15 +108,15 @@ export function renderPractiseSetup(ctx) {
       h('input', { type: 'radio', name, value: v, checked: v === current }),
       h('span', {}, labelOf(v))))));
 
-  form.append(fieldset('Topic', 'target', targets, targets.includes(q.target) ? q.target : 'all', (t) => `${TARGET_LABELS[t]} · ${t === 'all' ? counts.all : counts[t]}`));
-  form.append(fieldset('How many?', 'n', COUNTS, COUNTS.includes(q.n) ? q.n : '10', (n) => (n === 'all' ? 'All' : n)));
-  if (SUPPORT_TYPES.has(typeOf(bank))) {
-    form.append(fieldset('Help', 'support', ['help', 'less'], q.support === 'less' ? 'less' : 'help', (s) => (s === 'help' ? (typeOf(bank) === 'fill' ? 'With a word box' : 'With word cards') : 'Less help: write it')));
+  if (!isCloze(bank)) form.append(fieldset('Topic', 'target', targets, targets.includes(q.target) ? q.target : 'all', (t) => `${TARGET_LABELS[t]} · ${t === 'all' ? counts.all : counts[t]}`));
+  form.append(fieldset(isCloze(bank) ? `How many ${bank.unit || 'text'}s?` : 'How many?', 'n', countsOf(bank), countsOf(bank).includes(q.n) ? q.n : defaultCount(bank), (n) => (n === 'all' ? 'All' : n)));
+  if (canType(bank)) {
+    form.append(fieldset('Help', 'support', ['help', 'less'], q.support === 'less' ? 'less' : 'help', (s) => (s === 'help' ? (typeOf(bank) === 'change' ? 'With word cards' : 'With a word box') : 'Less help: write it')));
   }
 
   const readSettings = () => {
     const fd = new FormData(form);
-    return { target: fd.get('target') || 'all', n: fd.get('n') || '10', support: fd.get('support') || 'help' };
+    return { target: fd.get('target') || 'all', n: fd.get('n') || defaultCount(bank), support: fd.get('support') || 'help' };
   };
 
   const startNew = async () => {
@@ -131,7 +136,7 @@ export function renderPractiseSetup(ctx) {
   form.addEventListener('submit', (e) => { e.preventDefault(); startNew(); });
   form.addEventListener('change', () => {
     const s = readSettings();
-    window.history.replaceState(null, '', buildHash(['week', week.id, 'practise', bank.id], { target: s.target, n: s.n, support: SUPPORT_TYPES.has(typeOf(bank)) ? s.support : undefined }));
+    window.history.replaceState(null, '', buildHash(['week', week.id, 'practise', bank.id], { target: s.target, n: s.n, support: canType(bank) ? s.support : undefined }));
   });
 
   const actions = h('div', { class: 'actions' },
@@ -211,7 +216,7 @@ export function renderPractisePlay(ctx) {
   btnCheck.addEventListener('click', () => {
     if (busy || isFinal(st)) return; // double clicks never add points
     const resp = r.getResponse();
-    if (resp.empty) {
+    if (resp.empty || resp.missing) {
       feedback.className = 'feedback is-info';
       feedback.replaceChildren(icon('bulb'), h('span', {}, r.emptyMessage ? r.emptyMessage(resp) : 'Choose or write an answer first.'));
       return;
@@ -269,7 +274,7 @@ export function renderPractisePlay(ctx) {
   });
 
   // Enter = Check while typing.
-  [r.input].filter(Boolean).forEach((inp) => inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); btnCheck.click(); } }));
+  [r.input, ...(r.inputs || [])].filter(Boolean).forEach((inp) => inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); btnCheck.click(); } }));
 
   const goIndex = (i) => {
     session.index = i;

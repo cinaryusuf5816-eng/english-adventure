@@ -359,7 +359,122 @@ function fix(ctx, q, session) {
   };
 }
 
-const RENDERERS = { mcq, jumbled, fill, change, fix, decide, dialogue, reading };
+// ---------- a whole text with many gaps and one word box ----------
+function cloze(ctx, q, session, data) {
+  const typed = session.settings.support === 'less';
+  const values = q.answers.map(() => null); // card index (word box) or text (typed)
+  const marks = q.answers.map(() => null);
+  let active = 0;
+  let locked = false;
+  const order = shuffledNotSame(q.pool.map((text, id) => ({ id, text })), makeRng(session.seed ^ hashString(q.id)));
+  const textAt = (i) => (typed ? values[i] || '' : values[i] === null ? '' : q.pool[values[i]]);
+
+  let n = 0;
+  const gaps = [];
+  const withGaps = (text) => {
+    const frag = document.createDocumentFragment();
+    String(text).split('___').forEach((part, k) => {
+      if (k) frag.append(makeGap(n++));
+      frag.append(part);
+    });
+    return frag;
+  };
+  function makeGap(i) {
+    const num = h('span', { class: 'cloze-num', 'aria-hidden': 'true' }, String(i + 1));
+    let field;
+    if (typed) {
+      field = textInput(`Gap ${i + 1}`);
+      field.addEventListener('input', () => { values[i] = field.value; setMark(i, null); });
+    } else {
+      field = h('button', { type: 'button', class: 'cloze-gap' });
+      field.addEventListener('click', () => {
+        if (locked) return;
+        if (values[i] !== null) { values[i] = null; setMark(i, null); }
+        active = i;
+        draw();
+      });
+    }
+    gaps[i] = field;
+    return h('span', { class: 'cloze-slot' }, num, field, typed && q.cues ? h('span', { class: 'cloze-cue' }, `(${q.cues[i]})`) : null);
+  }
+  function setMark(i, right) {
+    marks[i] = right;
+    gaps[i].classList.toggle('is-right', right === true);
+    gaps[i].classList.toggle('is-wrong', right === false);
+  }
+
+  let body;
+  if (q.layout === 'talk') body = h('ol', { class: 'dialogue' }, q.lines.map((l) => h('li', {}, h('span', { class: 'who' }, l.who), h('p', { class: 'line' }, withGaps(l.text)))));
+  else if (q.layout === 'list') body = h('ul', { class: 'cloze-list' }, q.lines.map((l) => h('li', {}, withGaps(l.text))));
+  else body = h('div', { class: 'cloze-text' }, q.text.split('\n\n').map((p) => h('p', {}, withGaps(p))));
+
+  const box = typed ? null : h('div', { class: 'cloze-box', role: 'group', 'aria-label': 'Word box' });
+  const cards = new Map();
+  if (box) {
+    order.forEach(({ id, text }) => {
+      const b = h('button', { type: 'button', class: 'token', 'data-card': String(id) }, text);
+      b.addEventListener('click', () => {
+        if (locked || active === null || values.includes(id)) return;
+        values[active] = id;
+        setMark(active, null);
+        const empty = values.map((v, i) => (v === null ? i : -1)).filter((i) => i >= 0);
+        active = empty.find((i) => i > active) ?? empty[0] ?? null;
+        draw();
+      });
+      cards.set(id, b);
+      box.append(b);
+    });
+  }
+  function draw() {
+    if (typed) { gaps.forEach((g, i) => { g.value = values[i] || ''; }); return; }
+    gaps.forEach((g, i) => {
+      const t = textAt(i);
+      g.textContent = t || '\u00a0';
+      g.setAttribute('aria-label', t ? `Gap ${i + 1}: ${t} (tap to change)` : `Gap ${i + 1}, empty`);
+      g.classList.toggle('is-filled', !!t);
+      const on = !locked && i === active;
+      g.classList.toggle('is-active', on);
+      if (on) g.setAttribute('aria-current', 'true'); else g.removeAttribute('aria-current');
+    });
+    cards.forEach((b, id) => { const used = values.includes(id); b.disabled = used || locked; b.classList.toggle('is-gone', used); });
+  }
+  const left = () => values.filter((_, i) => !textAt(i).trim()).length;
+  const rightAt = (i) => checkText(textAt(i), [q.answers[i]]).correct;
+  const side = q.card ? infoCard(ctx, data.cards[q.card]) : questionPicture(ctx, q.image);
+  const el = h('div', { class: `q-cloze${side ? ' has-side' : ''}` },
+    side ? h('div', { class: 'cloze-side' }, side) : null,
+    h('div', { class: 'cloze-main' },
+      h('h2', { class: 'cloze-title' }, q.title),
+      h('p', { class: 'q-kicker' }, typed ? 'Write the missing words.' : 'Tap a gap. Then tap a card.'),
+      body, box));
+  draw();
+  return {
+    el,
+    getResponse: () => ({ value: values.slice(), text: q.answers.map((_, i) => textAt(i)).join(' / '), empty: left() === q.answers.length, missing: left() }),
+    evaluate() {
+      const good = q.answers.filter((_, i) => rightAt(i)).length;
+      const all = good === q.answers.length;
+      return { correct: all, notes: all ? [] : [`${good} of ${q.answers.length} gaps are right. Look at the red gaps again.`] };
+    },
+    markResult() { q.answers.forEach((_, i) => setMark(i, rightAt(i))); },
+    restore(value) {
+      if (!Array.isArray(value)) return;
+      values.forEach((_, i) => { const v = value[i]; values[i] = typed ? (typeof v === 'string' ? v : null) : (Number.isInteger(v) && v < q.pool.length ? v : null); });
+      const first = values.indexOf(null);
+      active = first < 0 ? null : first;
+      draw();
+    },
+    lock() { locked = true; if (typed) gaps.forEach((g) => { g.readOnly = true; }); if (box) box.hidden = true; draw(); },
+    clear() { values.fill(null); marks.forEach((_, i) => setMark(i, null)); active = 0; draw(); },
+    showAnswer() { q.answers.forEach((a, i) => { values[i] = typed ? a : i; }); draw(); },
+    onCorrect() { q.answers.forEach((_, i) => setMark(i, true)); },
+    emptyMessage: (r) => (r.empty ? 'Fill in the gaps first.' : `Fill in all the gaps first. ${r.missing} to go.`),
+    answerText: q.explain,
+    inputs: typed ? gaps : []
+  };
+}
+
+const RENDERERS = { mcq, jumbled, fill, change, fix, decide, dialogue, reading, cloze };
 
 export function renderQuestion(ctx, q, session, data) {
   const fn = RENDERERS[q.type];

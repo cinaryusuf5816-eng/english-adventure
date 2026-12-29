@@ -77,6 +77,13 @@ export function curly(value) {
   return value;
 }
 
+const OTHER_FORMS = { can: ['can’t'], 'can’t': ['can'], 'have to': ['has to'], 'has to': ['have to'], 'don’t have to': ['doesn’t have to', 'have to'], 'doesn’t have to': ['don’t have to', 'has to'] };
+const FORM_HINTS = {
+  can: 'Is it possible or OK? Read the clue again. can / can’t + base verb', 'can’t': 'Is it possible or OK? Read the clue again. can / can’t + base verb',
+  'have to': 'Who is it? I / you / we / they or he / she / it? Then use the base verb.', 'has to': 'Who is it? I / you / we / they or he / she / it? Then use the base verb.',
+  'don’t have to': 'Is it necessary? Then look at the person: don’t or doesn’t?', 'doesn’t have to': 'Is it necessary? Then look at the person: don’t or doesn’t?'
+};
+
 /** Collects questions; every bank counts its own ids: w5-can-gap-001. */
 export function createSet(prefix) {
   const list = [];
@@ -103,6 +110,30 @@ export function createSet(prefix) {
     },
     fill(bank, text, right, pool, hint, target, base) {
       add(bank, { type: 'fill', target, text, answers: [right], pool: [...new Set(pool)], hint, explain: text.replace('___', right), ...(base ? { base } : {}) });
+    },
+    /**
+     * Single gaps with a reason: [sentence, "can’t", "hear"] makes can’t hear | can hear | can’t hears;
+     * [sentence, right, [wrong, wrong], hint] is used as it is. The first half is easier (level 1).
+     */
+    fills(bank, rows, v = 1) {
+      rows.forEach(([text, form, base, note], i) => {
+        const free = Array.isArray(base);
+        const right = free ? form : `${form} ${base}`;
+        const other = OTHER_FORMS[form];
+        const wrongs = free ? base : [`${other[i % other.length]} ${base}`, `${form} ${sForm(base)}`];
+        const hint = note || FORM_HINTS[form];
+        add(bank, { type: 'fill', v, level: i < rows.length / 2 ? 1 : 2, target: /^(Can|Do|Does)\b|^do(es)?$/.test(right) ? 'question' : /n’t/.test(right) ? 'negative' : 'affirmative', text, answers: [right], pool: [right, ...wrongs], hint, explain: text.replace('___', right), ...(free ? {} : { base }) });
+      });
+    },
+    /** Many gaps and one word box. A gap is written as [answer|cue]. Not in the Challenge: a text takes more time. */
+    clozes(bank, rows, hint) {
+      rows.forEach(({ title, text, talk, list: lines, extra = [], card, image }, i) => {
+        const answers = [];
+        const cues = [];
+        const cut = (s) => s.replace(/\[([^\]|]+)(?:\|([^\]]+))?\]/g, (_, answer, cue = '') => { answers.push(answer); cues.push(cue); return '___'; });
+        const body = text ? { layout: 'text', text: cut(text) } : talk ? { layout: 'talk', lines: talk.map(([who, line]) => ({ who, text: cut(line) })) } : { layout: 'list', lines: lines.map((line) => ({ text: cut(line) })) };
+        add(bank, { type: 'cloze', core: false, level: 1 + Math.floor((i * 3) / rows.length), target: 'mixed', title, ...(image ? { image } : {}), ...(card ? { card } : {}), ...body, answers, ...(cues.every(Boolean) ? { cues } : {}), pool: [...answers, ...extra], hint, explain: answers.map((a, n) => `${n + 1}. ${a}`).join(' · ') });
+      });
     },
     change(bank, from, cue, answer, hint, target, task) {
       add(bank, { type: 'change', level: 2, target, task, cue, from, answers: [answer], hint, explain: answer });
@@ -191,14 +222,14 @@ export function harder(q, extra = {}) {
   return q;
 }
 
-/** Banks in topic order; letters start again in every topic. rows: [group, id, title, instruction, description, type] */
+/** Banks in topic order; letters start again in every topic. rows: [group, id, title, instruction, description, type, more] */
 export function makeBanks(rows, questions) {
   const letters = {};
-  return rows.map(([group, id, title, instruction, description, type]) => {
+  return rows.map(([group, id, title, instruction, description, type, extra]) => {
     letters[group] = (letters[group] ?? -1) + 1;
     const expected = questions.filter((q) => (q.bank || q.type) === id).length;
     if (!expected) throw new Error(`Empty bank: ${id}`);
-    return { id, letter: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[letters[group]], title, instruction, description, group, ...(type ? { type } : {}), expected };
+    return { id, letter: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[letters[group]], title, instruction, description, group, ...(type ? { type } : {}), ...extra, expected };
   });
 }
 

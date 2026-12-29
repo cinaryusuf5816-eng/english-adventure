@@ -1433,7 +1433,7 @@ if (mine()) {
     const obligationAnswer = await page.locator('.switch-answers').innerText();
     return await buttons.count() === 6 && modal === 'Can Ana raise her hand?' && modalAnswer.includes('Yes, she can.') && obligation === 'Does Ana have to raise her hand?' && obligationAnswer.includes('Yes, she does.');
   });
-  await check('Week 5', 'Practice lists 54 banks in 5 topics (can and have to apart), with a scoreable activity', '54 banks, 1121 questions, 5 topics, correct feedback', async () => {
+  await check('Week 5', 'Practice lists 72 banks in 5 topics (can and have to apart), with a scoreable activity', '72 banks, 1212 questions, 5 topics, correct feedback', async () => {
     await open(page, SUB, `${w5}/practise`);
     const count = await page.locator('.bank-card').count();
     const heading = await page.locator('.section-head').innerText();
@@ -1447,7 +1447,60 @@ if (mine()) {
     const q = q5.questions.find((item) => item.id === ids[0]);
     await card.getByRole('radio', { name: q.options[q.answer.charCodeAt(0) - 97], exact: true }).click();
     await card.getByRole('button', { name: 'Check', exact: true }).click();
-    return count === 54 && topics === 5 && heading.includes('1121 questions') && await card.locator('.feedback.is-right').isVisible();
+    return count === 72 && topics === 5 && heading.includes('1212 questions') && await card.locator('.feedback.is-right').isVisible();
+  });
+  const q5all = JSON.parse(readFileSync(join(READY, 'data/weeks/week-05/questions.json'), 'utf8')).questions;
+  const openText = async (p, bank, help) => {
+    await open(p, SUB, `${w5}/practise`);
+    await p.evaluate((b) => localStorage.removeItem(`eemc:v1:week-05:practise:${b}:practice`), bank);
+    await p.reload(); // the app also keeps it in memory: without this, “Start again?” would open
+    await open(p, SUB, `${w5}/practise/${bank}`);
+    await p.locator('.chip', { hasText: /^1$/ }).locator('input').check();
+    if (help) await p.locator('.chip', { hasText: help }).locator('input').check();
+    await p.getByRole('button', { name: 'Start', exact: true }).click();
+    await p.locator('.q-cloze').waitFor();
+    const id = await p.evaluate((b) => JSON.parse(localStorage.getItem(`eemc:v1:week-05:practise:${b}:practice`)).questionIds[0], bank);
+    return q5all.find((x) => x.id === id);
+  };
+  await check('Week 5', 'A text with many gaps: unfinished, wrong gap marked, then all right', 'message with gaps to go; red gap; correct-retry feedback', async () => {
+    const q = await openText(page, 'have-text');
+    const card = page.locator('.question-card');
+    const tap = (i) => card.locator(`[data-card="${i}"]`).click();
+    const checkIt = () => card.locator('.btn-check').click();
+    const last = q.answers.length - 1;
+    await tap(q.answers.length); // an extra card in gap 1
+    for (let i = 1; i < last; i++) await tap(i);
+    await checkIt();
+    const unfinished = (await feedbackText(page)).includes('1 to go');
+    await tap(last);
+    await checkIt();
+    const wrong = await card.locator('.cloze-gap.is-wrong').count();
+    const note = (await feedbackText(page)).includes(`${last} of ${q.answers.length} gaps are right`);
+    await page.waitForTimeout(400);
+    await card.locator('.cloze-gap').first().click();
+    await tap(0);
+    await checkIt();
+    const ok = await card.locator('.feedback.is-right').isVisible() && await card.locator('.cloze-gap.is-right').count() === q.answers.length;
+    return { ok: unfinished && wrong === 1 && note && ok, detail: `${unfinished}/${wrong}/${note}/${ok}` };
+  });
+  await check('Week 5', 'The same text can be written without the word box (with the verb as a clue)', 'inputs, cues, straight apostrophe accepted', async () => {
+    const q = await openText(page, 'dont-text', 'Less help');
+    const card = page.locator('.question-card');
+    const cues = await card.locator('.cloze-cue').count();
+    for (let i = 0; i < q.answers.length; i++) await card.locator('.answer-input').nth(i).fill(q.answers[i].replace(/’/g, "'"));
+    await card.locator('.answer-input').last().press('Enter');
+    return cues === q.answers.length && await card.locator('.cloze-box').count() === 0 && await card.locator('.feedback.is-right').isVisible();
+  });
+  await check('Week 5', 'Every activity with many gaps opens and shows its whole answer', '17 activities, no empty gap after Show answer', async () => {
+    const banks = [...new Set(q5all.filter((x) => x.type === 'cloze').map((x) => x.bank))];
+    const bad = [];
+    for (const b of banks) {
+      await openText(page, b);
+      await page.locator('.q-controls button:has-text("Show answer")').click();
+      const texts = await page.locator('.cloze-gap').allTextContents();
+      if (!texts.length || texts.some((x) => !x.trim())) bad.push(b);
+    }
+    return { ok: banks.length === 17 && !bad.length, detail: `${banks.length} ${bad.join(', ')}` };
   });
   await check('Week 5', 'Learn opens a notebook page: rule, notes, table, examples and practice together', 'all parts on one page; key words hide and come back; notes stay after reload', async () => {
     await open(page, SUB, `${w5}/learn`);
@@ -1502,6 +1555,12 @@ if (mine()) {
     await open(phone, SUB, w5);
     await phone.screenshot({ path: join(SHOTS, 'week-05-phone.png') });
     return await phone.locator('h1').innerText() === 'School Rules' && await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
+  });
+  await check('Week 5', 'Phone: a text with many gaps fits, and the word box stays on screen', 'no sideways scrolling; box in view', async () => {
+    await openText(phone, 'can-text');
+    const box = await phone.locator('.cloze-box').boundingBox();
+    await phone.screenshot({ path: join(SHOTS, 'week-05-gaps-phone.png') });
+    return await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth) && box.y + box.height <= 846;
   });
   await phone.context().close();
 }
