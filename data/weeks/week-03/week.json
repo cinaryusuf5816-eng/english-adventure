@@ -137,7 +137,7 @@
       "src": "assets/images/week-03/through",
       "w": 1400,
       "h": 1050,
-      "alt": "Mia is climbing through a big colourful hoop."
+      "alt": "Mia is climbing through a big colorful hoop."
     },
     "prep-over": {
       "src": "assets/images/week-03/over",
@@ -329,7 +329,7 @@
       "src": "assets/images/week-03/stairs",
       "w": 1400,
       "h": 1050,
-      "alt": "Leo is walking up the colourful stairs at school."
+      "alt": "Leo is walking up the colorful stairs at school."
     },
     "a-video": {
       "src": "assets/images/week-03/exercise-video",
@@ -668,10 +668,11 @@
           "prompt": "___ is running? — Sam is.",
           "image": "prep-around",
           "options": [
+            "Where",
             "Who",
-            "Where"
+            "When"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "Sam is a person → Who."
         },
         {
@@ -680,9 +681,10 @@
           "image": "r-track",
           "options": [
             "When",
+            "What",
             "Where"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "On the track is a place → Where."
         }
       ],
@@ -731,13 +733,14 @@
       "practice": [
         {
           "mode": "together",
-          "prompt": "___ is sliding down the slide?",
+          "prompt": "___ is sliding down the slide? — Sam is.",
           "image": "prep-down",
           "options": [
+            "What",
             "Who",
-            "What"
+            "Where"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "The answer is a person: Sam is."
         },
         {
@@ -802,10 +805,11 @@
           "prompt": "___ is Leo pushing? — A big ball.",
           "image": "w-push",
           "options": [
-            "What",
-            "Who"
+            "Who",
+            "Where",
+            "What"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "A big ball is a thing → What."
         },
         {
@@ -872,7 +876,8 @@
           "image": "a-yoga",
           "options": [
             "Where",
-            "Why"
+            "Why",
+            "What"
           ],
           "answer": "a",
           "explain": "In the garden is a place → Where."
@@ -935,10 +940,11 @@
           "prompt": "___ do you exercise? — After school.",
           "image": "w-plan",
           "options": [
-            "When",
-            "Where"
+            "Where",
+            "What",
+            "When"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "After school is a time → When."
         },
         {
@@ -1001,10 +1007,11 @@
           "prompt": "___ is Ana pulling the wagon? — With a rope.",
           "image": "w-pull",
           "options": [
+            "Who",
             "How",
-            "Who"
+            "When"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "With a rope is a way → How."
         },
         {
@@ -1067,10 +1074,11 @@
           "prompt": "Why is Ana doing yoga?",
           "image": "a-yoga",
           "options": [
+            "In the garden.",
             "Because it is relaxing.",
-            "In the garden."
+            "Ana is."
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "Why → Because …"
         },
         {
@@ -1078,10 +1086,11 @@
           "prompt": "___ is Leo tired? — Because running is hard work.",
           "image": "w-tired",
           "options": [
-            "Why",
-            "When"
+            "When",
+            "Who",
+            "Why"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "Because → the question is Why."
         }
       ],
@@ -1138,10 +1147,11 @@
           "prompt": "Which question is right?",
           "image": "prep-over",
           "options": [
-            "Where is Leo jumping?",
-            "Where Leo is jumping?"
+            "Where Leo is jumping?",
+            "Where does Leo jumping?",
+            "Where is Leo jumping?"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "is comes before Leo."
         },
         {
@@ -1149,10 +1159,11 @@
           "prompt": "Which question is right?",
           "image": "r-relay",
           "options": [
+            "What is Mia passing?",
             "What Mia is passing?",
-            "What is Mia passing?"
+            "What are Mia passing?"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "What + is + Mia + passing?"
         }
       ],
@@ -1219,10 +1230,11 @@
           "prompt": "Where ___ you play?",
           "image": "act-tag",
           "options": [
-            "do",
-            "does"
+            "does",
+            "are",
+            "do"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "you → do."
         },
         {
@@ -1230,10 +1242,11 @@
           "prompt": "When ___ Sam start?",
           "image": "r-relay",
           "options": [
+            "does",
             "do",
-            "does"
+            "is"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "Sam = he → does."
         }
       ],
@@ -1340,9 +1353,10 @@
           "image": "a-bowling",
           "options": [
             "doing",
+            "playing",
             "going"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "go bowling → going bowling."
         }
       ],
@@ -1396,7 +1410,8 @@
           "image": "prep-over",
           "options": [
             "over",
-            "under"
+            "under",
+            "between"
           ],
           "answer": "a",
           "explain": "He is above the hurdles → over."
@@ -1407,7 +1422,8 @@
           "image": "prep-through",
           "options": [
             "around",
-            "through"
+            "through",
+            "under"
           ],
           "answer": "b",
           "explain": "In one side, out the other → through."
@@ -1473,7 +1489,8 @@
           "image": "prep-down",
           "options": [
             "down",
-            "up"
+            "up",
+            "across"
           ],
           "answer": "a",
           "explain": "A slide goes down ↓."
@@ -1484,7 +1501,8 @@
           "image": "prep-past",
           "options": [
             "into",
-            "past"
+            "past",
+            "up"
           ],
           "answer": "b",
           "explain": "He is not going in. He is going next to it and on → past."
@@ -1542,7 +1560,8 @@
           "image": "prep-into",
           "options": [
             "into",
-            "out of"
+            "out of",
+            "between"
           ],
           "answer": "a",
           "explain": "She is going in → into."
@@ -1552,8 +1571,9 @@
           "prompt": "Mia is running ___ the trees.",
           "image": "prep-between",
           "options": [
-            "past",
-            "between"
+            "over",
+            "between",
+            "up"
           ],
           "answer": "b",
           "explain": "A tree on each side → between."
@@ -1603,10 +1623,11 @@
           "prompt": "___ the ladder.",
           "image": "prep-up",
           "options": [
-            "Go up",
-            "Go under"
+            "Go under",
+            "Go into",
+            "Go up"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "A ladder goes up."
         },
         {
@@ -1614,10 +1635,11 @@
           "prompt": "___ the hurdles.",
           "image": "prep-over",
           "options": [
+            "Jump over",
             "Crawl under",
-            "Jump over"
+            "Go up"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "We jump over hurdles."
         }
       ],
@@ -1666,21 +1688,23 @@
           "prompt": "I think with my ___.",
           "image": "b-brain",
           "options": [
-            "brain",
-            "lungs"
+            "lungs",
+            "bones",
+            "brain"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "I think with my brain."
         },
         {
           "mode": "try",
-          "prompt": "My ___ help me jump and move.",
+          "prompt": "Look at Sam’s arm. He has strong ___.",
           "image": "b-muscles",
           "options": [
-            "bones",
-            "muscles"
+            "muscles",
+            "lungs",
+            "brain"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "Muscles help us move."
         }
       ],
@@ -1733,7 +1757,8 @@
           "image": "w-energy",
           "options": [
             "energy",
-            "a bench"
+            "a bench",
+            "a bone"
           ],
           "answer": "a",
           "explain": "Sport gives me energy."
@@ -1744,7 +1769,8 @@
           "image": "w-tired",
           "options": [
             "strong",
-            "tired"
+            "tired",
+            "relaxed"
           ],
           "answer": "b",
           "explain": "He needs a break → tired."
@@ -1794,10 +1820,11 @@
           "prompt": "Which one moves your body more?",
           "image": "a-stairs",
           "options": [
+            "play video games",
             "take the stairs",
-            "play video games"
+            "sit on the sofa"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "The stairs make your body work."
         },
         {
@@ -1805,10 +1832,11 @@
           "prompt": "Mia is ___ an exercise video.",
           "image": "a-video",
           "options": [
-            "following",
-            "sleeping"
+            "passing",
+            "pushing",
+            "following"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "follow an exercise video."
         }
       ],
@@ -1876,7 +1904,8 @@
           "image": "s-try",
           "options": [
             "I can try again!",
-            "I want to quit."
+            "I want to quit.",
+            "I can’t do anything."
           ],
           "answer": "a",
           "explain": "Keep trying!"
@@ -1887,7 +1916,8 @@
           "image": "s-coach",
           "options": [
             "Stop playing.",
-            "Ask the coach for help."
+            "Ask the coach for help.",
+            "Be angry with your team."
           ],
           "answer": "b",
           "explain": "Ask for help when you need it."
@@ -2236,7 +2266,7 @@
         "image": "a-bowling",
         "subject": "He",
         "word": "going bowling",
-        "sentence": "He is going bowling."
+        "sentence": "He is bowling."
       },
       {
         "image": "a-yoga",
@@ -2672,7 +2702,7 @@
         ],
         "answer": "a",
         "reveal": "Around the cone.",
-        "hint": "Where + is + Sam + running?"
+        "hint": "In a question, does is go before or after the name?"
       },
       {
         "id": "door-02",
@@ -2686,7 +2716,7 @@
         ],
         "answer": "b",
         "reveal": "She is climbing through the hoop.",
-        "hint": "What + is + Mia + doing?"
+        "hint": "Which word comes right after What?"
       },
       {
         "id": "door-03",
@@ -2700,7 +2730,7 @@
         ],
         "answer": "a",
         "reveal": "Leo is.",
-        "hint": "A person → Who."
+        "hint": "Is Leo a person, a thing or a place?"
       },
       {
         "id": "door-04",
@@ -2714,7 +2744,7 @@
         ],
         "answer": "a",
         "reveal": "The baton.",
-        "hint": "A thing → What."
+        "hint": "Is a baton a person, a thing or a place?"
       },
       {
         "id": "door-05",
@@ -2723,11 +2753,12 @@
         "clue": "Leo is running on the track.",
         "options": [
           "When is Leo running?",
+          "Where Leo is running?",
           "Where is Leo running?"
         ],
-        "answer": "b",
+        "answer": "c",
         "reveal": "On the track.",
-        "hint": "A place → Where."
+        "hint": "Is “on the track” a time or a place?"
       },
       {
         "id": "door-06",
@@ -2741,7 +2772,7 @@
         ],
         "answer": "a",
         "reveal": "Together!",
-        "hint": "Two people → are."
+        "hint": "How many people are running?"
       },
       {
         "id": "door-07",
@@ -2750,11 +2781,12 @@
         "clue": "Ana is doing yoga because it is relaxing.",
         "options": [
           "Where is Ana doing yoga?",
-          "Why is Ana doing yoga?"
+          "Why is Ana doing yoga?",
+          "Why Ana is doing yoga?"
         ],
         "answer": "b",
         "reveal": "Because it is relaxing.",
-        "hint": "Because → Why."
+        "hint": "“Because …” gives a reason. Which word asks for it?"
       },
       {
         "id": "door-08",
@@ -2768,7 +2800,7 @@
         ],
         "answer": "a",
         "reveal": "After school.",
-        "hint": "A time → When. you → do."
+        "hint": "Is “after school” a time or a place? Then look at the helper verb."
       },
       {
         "id": "door-09",
@@ -2777,11 +2809,12 @@
         "clue": "Ana is pulling the wagon with a rope.",
         "options": [
           "How is Ana pulling the wagon?",
-          "Who is Ana pulling the wagon?"
+          "Who is Ana pulling the wagon?",
+          "How Ana is pulling the wagon?"
         ],
         "answer": "a",
         "reveal": "With a rope.",
-        "hint": "A way → How."
+        "hint": "“With a rope” is the way she does it. Which word asks about a way?"
       },
       {
         "id": "door-10",
@@ -2789,12 +2822,13 @@
         "image": "prep-down",
         "clue": "Sam is sliding down the slide.",
         "options": [
+          "Where are Sam sliding?",
           "Where is Sam sliding?",
-          "Where are Sam sliding?"
+          "Where does Sam sliding?"
         ],
-        "answer": "a",
+        "answer": "b",
         "reveal": "Down the slide.",
-        "hint": "Sam = he → is."
+        "hint": "Is Sam one person or more?"
       },
       {
         "id": "door-11",
@@ -2803,11 +2837,12 @@
         "clue": "The children are having a short break.",
         "options": [
           "What is the children doing?",
+          "What do the children doing?",
           "What are the children doing?"
         ],
-        "answer": "b",
+        "answer": "c",
         "reveal": "They are having a short break.",
-        "hint": "the children = they → are."
+        "hint": "Is it one child or more?"
       },
       {
         "id": "door-12",
@@ -2816,18 +2851,19 @@
         "clue": "Leo is tired because running is hard work.",
         "options": [
           "Why is Leo tired?",
-          "Why Leo is tired?"
+          "Why Leo is tired?",
+          "Why does Leo tired?"
         ],
         "answer": "a",
         "reveal": "Because running is hard work.",
-        "hint": "Why + is + Leo."
+        "hint": "In a question, does is go before or after the name?"
       }
     ],
     "yesNo": [
       {
         "id": "yn-01",
         "image": "prep-around",
-        "clue": "Sam is running around the cone.",
+        "clue": "Sam is running in a circle. The cone is in the middle.",
         "question": "Is Sam running around the cone?",
         "options": [
           "Yes, he is.",
@@ -2835,7 +2871,7 @@
           "No, he isn't."
         ],
         "answer": "a",
-        "hint": "Read the clue."
+        "hint": "Where is the cone?"
       },
       {
         "id": "yn-02",
@@ -2848,7 +2884,7 @@
           "No, she doesn't."
         ],
         "answer": "b",
-        "hint": "through, not over."
+        "hint": "Is Mia above the hoop or inside it?"
       },
       {
         "id": "yn-03",
@@ -2860,19 +2896,19 @@
           "Yes, he is."
         ],
         "answer": "a",
-        "hint": "over, not under."
+        "hint": "Is Leo above or below the hurdles?"
       },
       {
         "id": "yn-04",
         "image": "prep-up",
-        "clue": "Ana is climbing up the ladder.",
+        "clue": "Ana is climbing the ladder. She wants to get to the top.",
         "question": "Is Ana going up?",
         "options": [
           "Yes, she is.",
           "No, she isn't."
         ],
         "answer": "a",
-        "hint": "up ↑."
+        "hint": "Where is the top of a ladder?"
       },
       {
         "id": "yn-05",
@@ -2884,7 +2920,7 @@
           "No, he isn't."
         ],
         "answer": "b",
-        "hint": "He is going down."
+        "hint": "Where does a slide end: at the top or on the ground?"
       },
       {
         "id": "yn-06",
@@ -2896,19 +2932,19 @@
           "No, she isn't."
         ],
         "answer": "b",
-        "hint": "across, not under."
+        "hint": "Is the bridge above Mia or below her?"
       },
       {
         "id": "yn-07",
         "image": "prep-under",
-        "clue": "Leo is crawling under the bench.",
+        "clue": "Leo is on his hands and knees. The bench is above him.",
         "question": "Is Leo crawling under the bench?",
         "options": [
           "Yes, he is.",
           "No, he isn't."
         ],
         "answer": "a",
-        "hint": "Read the clue."
+        "hint": "Is Leo on the bench or below it?"
       },
       {
         "id": "yn-08",
@@ -2920,19 +2956,19 @@
           "No, she isn't."
         ],
         "answer": "b",
-        "hint": "into, not out of."
+        "hint": "Is Ana going in or coming out?"
       },
       {
         "id": "yn-09",
         "image": "prep-out",
-        "clue": "Sam is stepping out of the sandbox.",
+        "clue": "Sam doesn’t want to play in the sandbox now. He is leaving it.",
         "question": "Is Sam stepping out of the sandbox?",
         "options": [
           "Yes, he is.",
           "No, he isn't."
         ],
         "answer": "a",
-        "hint": "Read the clue."
+        "hint": "Is Sam going in or coming out?"
       },
       {
         "id": "yn-10",
@@ -2944,19 +2980,20 @@
           "No, he isn't."
         ],
         "answer": "b",
-        "hint": "past, not into."
+        "hint": "Does Leo stop at the goal?"
       },
       {
         "id": "yn-11",
         "image": "prep-between",
-        "clue": "Mia is running between the trees.",
+        "clue": "There is a tree on Mia’s left and a tree on her right. She is running.",
         "question": "Is Mia running between the trees?",
         "options": [
-          "Yes, she is.",
-          "Yes, she does."
+          "Yes, she does.",
+          "No, she isn’t.",
+          "Yes, she is."
         ],
-        "answer": "a",
-        "hint": "Is … ? → Yes, she is."
+        "answer": "c",
+        "hint": "The question starts with Is. Which answer matches?"
       },
       {
         "id": "yn-12",
@@ -2980,7 +3017,7 @@
           "No, he isn't."
         ],
         "answer": "b",
-        "hint": "Mia is passing it."
+        "hint": "Who has the baton first?"
       },
       {
         "id": "yn-14",
@@ -2992,7 +3029,7 @@
           "No, she isn't."
         ],
         "answer": "b",
-        "hint": "Mia is cheering."
+        "hint": "Is Mia in the water?"
       },
       {
         "id": "yn-15",
@@ -3004,7 +3041,7 @@
           "No, he isn't."
         ],
         "answer": "b",
-        "hint": "He is tired."
+        "hint": "Why is he sitting down?"
       },
       {
         "id": "yn-16",
@@ -3016,7 +3053,7 @@
           "No, she isn't."
         ],
         "answer": "b",
-        "hint": "She is full of energy."
+        "hint": "Can a tired person jump high?"
       },
       {
         "id": "yn-17",
@@ -3028,31 +3065,31 @@
           "No, she isn't."
         ],
         "answer": "b",
-        "hint": "pull, not push."
+        "hint": "Is the wagon in front of Ana or behind her?"
       },
       {
         "id": "yn-18",
         "image": "w-push",
-        "clue": "Leo is pushing a big ball.",
+        "clue": "Leo’s hands are on a big ball. The ball is rolling away from him.",
         "question": "Is Leo pushing a big ball?",
         "options": [
           "Yes, he is.",
           "No, he isn't."
         ],
         "answer": "a",
-        "hint": "Read the clue."
+        "hint": "Does the ball go away from him or come to him?"
       },
       {
         "id": "yn-19",
         "image": "s-coach",
-        "clue": "Leo is asking his coach for help.",
+        "clue": "Leo says to his coach, “Can you show me, please?”",
         "question": "Is Leo asking for help?",
         "options": [
           "Yes, he is.",
           "No, he isn't."
         ],
         "answer": "a",
-        "hint": "Read the clue."
+        "hint": "What does Leo want from his coach?"
       },
       {
         "id": "yn-20",

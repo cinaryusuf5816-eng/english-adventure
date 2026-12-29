@@ -1,6 +1,23 @@
 {
   "weekId": "week-01",
   "contentVersion": "1.0.0",
+  "groups": [
+    {
+      "id": "sentences",
+      "title": "Sentences",
+      "description": "Choose, build, change and fix one sentence at a time."
+    },
+    {
+      "id": "texts",
+      "title": "Stories and talks",
+      "description": "Whole stories, conversations, cards and riddles."
+    },
+    {
+      "id": "words",
+      "title": "Words",
+      "description": "Words from the book and useful verbs."
+    }
+  ],
   "banks": [
     {
       "id": "mcq",
@@ -8,6 +25,7 @@
       "title": "Choose",
       "instruction": "Choose.",
       "description": "Choose the right word or sentence.",
+      "group": "sentences",
       "expected": 60
     },
     {
@@ -16,6 +34,7 @@
       "title": "Make a sentence",
       "instruction": "Make a sentence.",
       "description": "Put the words in order.",
+      "group": "sentences",
       "expected": 36
     },
     {
@@ -24,23 +43,93 @@
       "title": "Fill in",
       "instruction": "Fill in the gap.",
       "description": "Write or choose the missing word.",
+      "group": "sentences",
       "expected": 30
     },
     {
-      "id": "change",
+      "id": "clues",
       "letter": "D",
+      "title": "Read the clue",
+      "instruction": "Fill in the gap.",
+      "description": "Think about the situation. Then find the missing words.",
+      "type": "fill",
+      "group": "sentences",
+      "expected": 20
+    },
+    {
+      "id": "change",
+      "letter": "E",
       "title": "Change it",
       "instruction": "Change the sentence.",
       "description": "Make it negative or make a question.",
+      "group": "sentences",
       "expected": 18
     },
     {
       "id": "fix",
-      "letter": "E",
+      "letter": "F",
       "title": "Fix the mistake",
       "instruction": "Find the mistake. Fix it.",
       "description": "One word is wrong. Find it and fix it.",
+      "group": "sentences",
       "expected": 18
+    },
+    {
+      "id": "text",
+      "letter": "A",
+      "title": "Fill the story",
+      "instruction": "Read. Fill in the gaps.",
+      "description": "Stories, notes and emails with many gaps and one word box.",
+      "type": "cloze",
+      "unit": "text",
+      "group": "texts",
+      "expected": 6
+    },
+    {
+      "id": "talk",
+      "letter": "B",
+      "title": "Finish the talk",
+      "instruction": "Complete the conversation.",
+      "description": "Questions, short answers and more. One word box for the whole talk.",
+      "type": "cloze",
+      "unit": "talk",
+      "group": "texts",
+      "expected": 5
+    },
+    {
+      "id": "chart",
+      "letter": "C",
+      "title": "Read the card and write",
+      "instruction": "Read the card. Complete the sentences.",
+      "description": "Find the facts in the card. Then fill in the sentences.",
+      "type": "cloze",
+      "unit": "card",
+      "group": "texts",
+      "expected": 4
+    },
+    {
+      "id": "halves",
+      "letter": "D",
+      "title": "Match the halves",
+      "instruction": "Finish the sentences.",
+      "description": "Which ending fits? Match the two halves.",
+      "type": "cloze",
+      "unit": "set",
+      "typed": false,
+      "group": "texts",
+      "expected": 4
+    },
+    {
+      "id": "who",
+      "letter": "E",
+      "title": "Who or what is it?",
+      "instruction": "Read the clues. Who or what is it?",
+      "description": "Riddles about people, animals, places and things.",
+      "type": "cloze",
+      "unit": "set",
+      "typed": false,
+      "group": "texts",
+      "expected": 3
     },
     {
       "id": "decide",
@@ -48,6 +137,7 @@
       "title": "Look and decide",
       "instruction": "Look. Read. True or false?",
       "description": "Look at the clue. Is it true or false?",
+      "group": "texts",
       "expected": 18
     },
     {
@@ -56,6 +146,7 @@
       "title": "Dialogues",
       "instruction": "Complete the dialogue.",
       "description": "Read the short talk. Choose the answer.",
+      "group": "texts",
       "expected": 12
     },
     {
@@ -64,22 +155,25 @@
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Read a short text. Answer 4 questions.",
+      "group": "texts",
       "expected": 12
     },
     {
       "id": "book",
-      "letter": "I",
+      "letter": "A",
       "title": "Book words",
       "instruction": "Look and choose.",
       "description": "The action words from the book: live, ride, dance …",
+      "group": "words",
       "expected": 30
     },
     {
       "id": "verbs",
-      "letter": "J",
+      "letter": "B",
       "title": "A1 action verbs",
       "instruction": "Look and choose.",
       "description": "run, jump, swim, sing, draw … with he / she / it.",
+      "group": "words",
       "expected": 24
     }
   ],
@@ -199,9 +293,67 @@
       "text": "Leo and Ana play football with Mia and Sam."
     },
     "sam-five": {
-      "title": "Sam at five",
+      "title": "Sam at four",
       "image": "do-homework",
-      "text": "Sam does his homework at five. He doesn't watch TV at five."
+      "text": "Sam does his homework at four. He doesn't watch TV at four."
+    },
+    "fill-hobbies": {
+      "title": "Free time",
+      "lines": [
+        {
+          "mark": "yes",
+          "text": "Mia: read comics, play chess"
+        },
+        {
+          "mark": "no",
+          "text": "Mia: watch TV"
+        },
+        {
+          "mark": "yes",
+          "text": "Tom: watch football on TV"
+        },
+        {
+          "mark": "no",
+          "text": "Tom: play chess"
+        }
+      ]
+    },
+    "fill-animals": {
+      "title": "Animal facts",
+      "lines": [
+        {
+          "mark": "yes",
+          "text": "Rabbits: eat grass"
+        },
+        {
+          "mark": "no",
+          "text": "Rabbits: eat meat"
+        },
+        {
+          "mark": "yes",
+          "text": "Owl: hunt at night"
+        },
+        {
+          "mark": "yes",
+          "text": "Giant panda: eat bamboo, 12 hours a day"
+        },
+        {
+          "mark": "no",
+          "text": "Giant panda: sleep all winter"
+        },
+        {
+          "mark": "yes",
+          "text": "Bees: make honey, work in big families"
+        }
+      ]
+    },
+    "fill-sunday": {
+      "title": "Leo’s Sunday",
+      "text": "9:00 get up. 11:00 tennis with Dad. 1:00 lunch at Grandma’s house, with Dad. 8:00 homework!"
+    },
+    "fill-club": {
+      "title": "Chess Club",
+      "text": "We meet on Monday and Thursday at 4:00. Teacher: Mr. Bell. Bring a snack. The club is free!"
     }
   },
   "passages": {
@@ -224,7 +376,7 @@
   "questions": [
     {
       "id": "w1-mc-001",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -232,31 +384,33 @@
       "image": "play-football",
       "options": [
         "play",
-        "plays"
+        "plays",
+        "playing"
       ],
       "answer": "b",
-      "hint": "Sam = he. Use plays.",
+      "hint": "Which group is Sam in: I / you / we / they, or he / she / it? Then choose the verb.",
       "explain": "Sam plays football."
     },
     {
       "id": "w1-mc-002",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
       "prompt": "I ___ water every day.",
       "image": "drink-water",
       "options": [
-        "drink",
-        "drinks"
+        "drinks",
+        "drinking",
+        "drink"
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "Look at I.",
       "explain": "I drink water every day."
     },
     {
       "id": "w1-mc-003",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -264,7 +418,8 @@
       "image": "read-a-book",
       "options": [
         "reads",
-        "read"
+        "reading",
+        "reades"
       ],
       "answer": "a",
       "hint": "Mia = she.",
@@ -272,7 +427,7 @@
     },
     {
       "id": "w1-mc-004",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -280,7 +435,8 @@
       "image": "go-to-school",
       "options": [
         "goes",
-        "go"
+        "go",
+        "going"
       ],
       "answer": "b",
       "hint": "Look at they.",
@@ -288,7 +444,7 @@
     },
     {
       "id": "w1-mc-005",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -296,15 +452,16 @@
       "image": "watch-tv",
       "options": [
         "watchs",
+        "watch",
         "watches"
       ],
-      "answer": "b",
-      "hint": "watch → watch + es.",
+      "answer": "c",
+      "hint": "Is it one person or more? Now look at the last letters: -ch. What do we add?",
       "explain": "He watches TV."
     },
     {
       "id": "w1-mc-006",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -312,31 +469,33 @@
       "image": "have-breakfast",
       "options": [
         "has",
-        "have"
+        "have",
+        "haves"
       ],
       "answer": "a",
-      "hint": "she + have → has.",
+      "hint": "This verb is special with “She”. It does not only get an s.",
       "explain": "She has breakfast."
     },
     {
       "id": "w1-mc-007",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
       "prompt": "We ___ English.",
       "image": "study-english",
       "options": [
+        "studies",
         "study",
-        "studies"
+        "studying"
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at we.",
       "explain": "We study English."
     },
     {
       "id": "w1-mc-008",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -348,12 +507,12 @@
         "studies"
       ],
       "answer": "c",
-      "hint": "study → studies.",
+      "hint": "Look at the letter before the y. What happens to the y with “she”?",
       "explain": "Mia studies English."
     },
     {
       "id": "w1-mc-009",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -361,7 +520,8 @@
       "image": "pepper-drinks-water",
       "options": [
         "drinks",
-        "drink"
+        "drink",
+        "drinking"
       ],
       "answer": "a",
       "hint": "Pepper = it.",
@@ -369,7 +529,7 @@
     },
     {
       "id": "w1-mc-010",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -377,7 +537,8 @@
       "image": "eat-apples",
       "options": [
         "eats",
-        "eat"
+        "eat",
+        "eating"
       ],
       "answer": "b",
       "hint": "Look at you.",
@@ -385,7 +546,7 @@
     },
     {
       "id": "w1-mc-011",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -393,10 +554,11 @@
       "image": "do-homework",
       "options": [
         "do",
+        "doing",
         "does"
       ],
-      "answer": "b",
-      "hint": "Sam = he. do → does.",
+      "answer": "c",
+      "hint": "Is it one person or more? Think about the verb ending after Sam.",
       "explain": "Sam does his homework."
     },
     {
@@ -418,23 +580,24 @@
     },
     {
       "id": "w1-mc-013",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
       "prompt": "Look. ___ play football.",
       "image": "they-play-football",
       "options": [
+        "He",
         "They",
-        "He"
+        "She"
       ],
-      "answer": "a",
-      "hint": "Many children → they.",
+      "answer": "b",
+      "hint": "How many children can you see? Look at the verb too: it has no s.",
       "explain": "They play football."
     },
     {
       "id": "w1-mc-014",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -443,47 +606,50 @@
       "time": "7:00",
       "options": [
         "get",
+        "getting",
         "gets"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Sam = he.",
       "explain": "Sam gets up at seven."
     },
     {
       "id": "w1-mc-015",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
       "prompt": "Mia and Sam ___ to school.",
       "image": "go-to-school",
       "options": [
-        "goes",
-        "go"
+        "walk",
+        "walks",
+        "walking"
       ],
-      "answer": "b",
-      "hint": "Mia and Sam = they.",
-      "explain": "Mia and Sam go to school."
+      "answer": "a",
+      "hint": "Is it one person or two? Does the verb need an ending?",
+      "explain": "Mia and Sam walk to school."
     },
     {
       "id": "w1-mc-016",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
       "prompt": "Sam ___ cats.",
       "image": "like-cats",
       "options": [
+        "like",
         "likes",
-        "like"
+        "liking"
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Sam = he.",
       "explain": "Sam likes cats."
     },
     {
       "id": "w1-mc-017",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -495,12 +661,12 @@
         "his"
       ],
       "answer": "b",
-      "hint": "I → my.",
+      "hint": "Who is speaking? Whose teeth are they?",
       "explain": "I brush my teeth."
     },
     {
       "id": "w1-mc-018",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -512,76 +678,80 @@
         "her"
       ],
       "answer": "c",
-      "hint": "Mia = she → her.",
+      "hint": "Whose teeth are they? Is Mia speaking, or do we speak about Mia?",
       "explain": "Mia brushes her teeth."
     },
     {
       "id": "w1-mc-019",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "I ___ watch TV in the morning.",
       "image": "get-up",
       "options": [
+        "doesn't",
         "don't",
-        "doesn't"
+        "am not"
       ],
-      "answer": "a",
-      "hint": "I → don't.",
+      "answer": "b",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “I”?",
       "explain": "I don't watch TV in the morning."
     },
     {
       "id": "w1-mc-020",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "Sam ___ go to school on Sunday.",
       "image": "go-to-school",
       "options": [
-        "doesn't",
-        "don't"
+        "don't",
+        "isn't",
+        "doesn't"
       ],
-      "answer": "a",
-      "hint": "Sam = he → doesn't.",
+      "answer": "c",
+      "hint": "Which group is Sam in: I / you / we / they, or he / she / it? Choose the helper word for that group.",
       "explain": "Sam doesn't go to school on Sunday."
     },
     {
       "id": "w1-mc-021",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "They ___ go to school on Sunday.",
       "image": "go-to-school",
       "options": [
+        "don't",
         "doesn't",
-        "don't"
+        "aren't"
       ],
-      "answer": "b",
-      "hint": "they → don't.",
+      "answer": "a",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “They”?",
       "explain": "They don't go to school on Sunday."
     },
     {
       "id": "w1-mc-022",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "She doesn't ___ TV.",
       "image": "read-a-book",
       "options": [
+        "watches",
         "watch",
-        "watches"
+        "watching"
       ],
-      "answer": "a",
-      "hint": "After doesn't, use watch.",
+      "answer": "b",
+      "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?",
       "explain": "She doesn't watch TV."
     },
     {
       "id": "w1-mc-023",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -589,15 +759,16 @@
       "image": "have-breakfast",
       "options": [
         "has",
+        "having",
         "have"
       ],
-      "answer": "b",
-      "hint": "After doesn't, use have.",
+      "answer": "c",
+      "hint": "Look at doesn't. It already shows who does it. Does the next verb change again?",
       "explain": "Mia doesn't have breakfast at school."
     },
     {
       "id": "w1-mc-024",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -605,19 +776,20 @@
       "image": "they-play-football",
       "options": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "aren't"
       ],
       "answer": "a",
-      "hint": "we → don't.",
+      "hint": "Which group is “We” in: I / you / we / they, or he / she / it? Choose the helper word for that group.",
       "explain": "We don't play football at home."
     },
     {
       "id": "w1-mc-025",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
-      "prompt": "Sam doesn't ___ English on Sunday.",
+      "prompt": "Mia doesn't ___ English on Sunday.",
       "image": "study-english",
       "options": [
         "studies",
@@ -625,12 +797,12 @@
         "studys"
       ],
       "answer": "b",
-      "hint": "After doesn't, use study.",
-      "explain": "Sam doesn't study English on Sunday."
+      "hint": "Look at doesn't. It already shows who does it. Does the next verb change again?",
+      "explain": "Mia doesn't study English on Sunday."
     },
     {
       "id": "w1-mc-026",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -638,15 +810,16 @@
       "image": "drink-water",
       "options": [
         "doesn't",
+        "aren't",
         "don't"
       ],
-      "answer": "b",
-      "hint": "you → don't.",
+      "answer": "c",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “You”?",
       "explain": "You don't eat apples."
     },
     {
       "id": "w1-mc-027",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -654,15 +827,16 @@
       "image": "pepper-plays",
       "options": [
         "doesn't",
-        "don't"
+        "don't",
+        "isn't"
       ],
       "answer": "a",
-      "hint": "Pepper = it → doesn't.",
+      "hint": "Which group is Pepper in: I / you / we / they, or he / she / it? Choose the helper word for that group.",
       "explain": "Pepper doesn't watch TV."
     },
     {
       "id": "w1-mc-028",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
@@ -670,63 +844,67 @@
       "image": "do-homework",
       "options": [
         "does",
-        "do"
+        "do",
+        "doing"
       ],
       "answer": "b",
-      "hint": "After doesn't, use do.",
+      "hint": "There is already a helper word: doesn't. Now you need the homework verb. Does it change?",
       "explain": "He doesn't do his homework at school."
     },
     {
       "id": "w1-mc-029",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "I don't ___ up at six.",
       "image": "get-up",
       "options": [
-        "get",
-        "gets"
+        "gets",
+        "getting",
+        "get"
       ],
-      "answer": "a",
-      "hint": "After don't, use get.",
+      "answer": "c",
+      "hint": "Don't is a helper word. Which form of the verb comes after a helper?",
       "explain": "I don't get up at six."
     },
     {
       "id": "w1-mc-030",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
       "prompt": "Mia and Sam ___ watch TV in the morning.",
       "image": "they-watch-tv",
       "options": [
+        "don't",
         "doesn't",
-        "don't"
+        "aren't"
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Mia and Sam = they.",
       "explain": "Mia and Sam don't watch TV in the morning."
     },
     {
       "id": "w1-mc-031",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "She ___ play football on Monday.",
       "image": "read-a-book",
       "options": [
+        "don't",
         "doesn't",
-        "don't"
+        "isn't"
       ],
-      "answer": "a",
-      "hint": "she → doesn't.",
+      "answer": "b",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “She”?",
       "explain": "She doesn't play football on Monday."
     },
     {
       "id": "w1-mc-032",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 3,
@@ -738,12 +916,12 @@
         "He don't drink water."
       ],
       "answer": "b",
-      "hint": "he → doesn't. Then use drink.",
+      "hint": "Check two things: the helper word, and the verb after it.",
       "explain": "He doesn't drink water."
     },
     {
       "id": "w1-mc-033",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 3,
@@ -755,12 +933,12 @@
         "They don't read."
       ],
       "answer": "c",
-      "hint": "they → don't. Then use read.",
+      "hint": "Check two things: the helper word, and the verb after it.",
       "explain": "They don't read."
     },
     {
       "id": "w1-mc-034",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -768,63 +946,67 @@
       "image": "brush-teeth",
       "options": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "isn't"
       ],
       "answer": "b",
-      "hint": "Mia = she → doesn't.",
+      "hint": "Which group is Mia in: I / you / we / they, or he / she / it? Choose the helper word for that group.",
       "explain": "Mia doesn't brush her teeth at school."
     },
     {
       "id": "w1-mc-035",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "I ___ have breakfast at school.",
       "image": "have-breakfast",
       "options": [
-        "don't",
-        "doesn't"
+        "doesn't",
+        "am not",
+        "don't"
       ],
-      "answer": "a",
-      "hint": "I → don't.",
+      "answer": "c",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “I”?",
       "explain": "I don't have breakfast at school."
     },
     {
       "id": "w1-mc-036",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "Sam doesn't ___ to school on Sunday.",
+      "prompt": "Sam doesn't ___ to school at six.",
       "image": "go-to-school",
       "options": [
+        "go",
         "goes",
-        "go"
+        "going"
       ],
-      "answer": "b",
-      "hint": "After doesn't, use go.",
-      "explain": "Sam doesn't go to school on Sunday."
+      "answer": "a",
+      "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?",
+      "explain": "Sam doesn't go to school at six."
     },
     {
       "id": "w1-mc-037",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
       "prompt": "___ you play football?",
       "image": "play-football",
       "options": [
+        "Does",
         "Do",
-        "Does"
+        "Are"
       ],
-      "answer": "a",
-      "hint": "you → Do.",
+      "answer": "b",
+      "hint": "Look at the word after the gap. Which helper word opens a question about “you”?",
       "explain": "Do you play football?"
     },
     {
       "id": "w1-mc-038",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -832,31 +1014,33 @@
       "image": "read-a-book",
       "options": [
         "Do",
+        "Is",
         "Does"
       ],
-      "answer": "b",
-      "hint": "she → Does.",
+      "answer": "c",
+      "hint": "The other verb is short, so the question needs a helper word. Which one goes with “she”?",
       "explain": "Does she read every day?"
     },
     {
       "id": "w1-mc-039",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
       "prompt": "Does Sam ___ TV?",
       "image": "watch-tv",
       "options": [
+        "watch",
         "watches",
-        "watch"
+        "watching"
       ],
-      "answer": "b",
-      "hint": "After Does, use watch.",
+      "answer": "a",
+      "hint": "Look at Does. It already shows who does it. Does the next verb change again?",
       "explain": "Does Sam watch TV?"
     },
     {
       "id": "w1-mc-040",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -864,63 +1048,67 @@
       "image": "go-to-school",
       "options": [
         "Does",
-        "Do"
+        "Do",
+        "Are"
       ],
       "answer": "b",
-      "hint": "they → Do.",
+      "hint": "The other verb is short, so the question needs a helper word. Which one goes with “they”?",
       "explain": "Do they go to school?"
     },
     {
       "id": "w1-mc-041",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
       "prompt": "Does Mia ___ breakfast?",
       "image": "have-breakfast",
       "options": [
-        "have",
-        "has"
+        "has",
+        "having",
+        "have"
       ],
-      "answer": "a",
-      "hint": "After Does, use have.",
+      "answer": "c",
+      "hint": "Does is a helper word. Which form of the verb comes after a helper?",
       "explain": "Does Mia have breakfast?"
     },
     {
       "id": "w1-mc-042",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
       "prompt": "___ Pepper drink water?",
       "image": "pepper-drinks-water",
       "options": [
+        "Does",
         "Do",
-        "Does"
+        "Is"
       ],
-      "answer": "b",
-      "hint": "Pepper = it → Does.",
+      "answer": "a",
+      "hint": "Look at the word after the gap. Which helper word opens a question about Pepper?",
       "explain": "Does Pepper drink water?"
     },
     {
       "id": "w1-mc-043",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
       "prompt": "Does Sam like cats? Look. Yes, he ___.",
       "image": "like-cats",
       "options": [
+        "do",
         "does",
-        "do"
+        "is"
       ],
-      "answer": "a",
-      "hint": "Does … ? → Yes, he does.",
+      "answer": "b",
+      "hint": "Look at the first word of the question. Use the same helper word in the answer.",
       "explain": "Yes, he does."
     },
     {
       "id": "w1-mc-044",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -928,31 +1116,33 @@
       "image": "they-play-football",
       "options": [
         "does",
+        "are",
         "do"
       ],
-      "answer": "b",
-      "hint": "Do … ? → Yes, they do.",
+      "answer": "c",
+      "hint": "Look at the first word of the question. Use the same helper word in the answer.",
       "explain": "Yes, they do."
     },
     {
       "id": "w1-mc-045",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
       "prompt": "Mia says: “I don't watch TV in the morning.” Does Mia watch TV in the morning?",
       "image": "read-a-book",
       "options": [
+        "No, she doesn't.",
         "Yes, she does.",
-        "No, she doesn't."
+        "No, she isn't."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Read what Mia says.",
       "explain": "No, she doesn't."
     },
     {
       "id": "w1-mc-046",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -964,12 +1154,12 @@
         "Yes, I do."
       ],
       "answer": "c",
-      "hint": "Sam talks about Sam → I.",
+      "hint": "Who gives the answer? Does Sam speak about Sam or about a friend?",
       "explain": "Yes, I do."
     },
     {
       "id": "w1-mc-047",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 3,
@@ -981,12 +1171,12 @@
         "Do he play football?"
       ],
       "answer": "b",
-      "hint": "he → Does. Then use play.",
+      "hint": "Check two things: the helper word, and the verb after it.",
       "explain": "Does he play football?"
     },
     {
       "id": "w1-mc-048",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -994,15 +1184,16 @@
       "image": "study-english",
       "options": [
         "Do you study English?",
-        "Does you study English?"
+        "Does you study English?",
+        "Are you study English?"
       ],
       "answer": "a",
-      "hint": "you → Do.",
+      "hint": "Check two things: the helper word, and the verb after it.",
       "explain": "Do you study English?"
     },
     {
       "id": "w1-mc-049",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -1010,15 +1201,16 @@
       "image": "do-homework",
       "options": [
         "Yes, he do.",
-        "Yes, he does."
+        "Yes, he does.",
+        "Yes, he is."
       ],
       "answer": "b",
-      "hint": "he → does.",
+      "hint": "Look at the first word of the question. Use the same helper word in the answer.",
       "explain": "Yes, he does."
     },
     {
       "id": "w1-mc-050",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -1026,15 +1218,16 @@
       "image": "go-to-school",
       "options": [
         "Yes, they do.",
+        "Yes, you do.",
         "Yes, we do."
       ],
-      "answer": "b",
-      "hint": "Mia talks about Mia and Sam → we.",
+      "answer": "c",
+      "hint": "Is Mia one of the two people in the question? Which word can she use for herself and Sam?",
       "explain": "Yes, we do."
     },
     {
       "id": "w1-mc-051",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -1046,12 +1239,12 @@
         "it"
       ],
       "answer": "b",
-      "hint": "Mia = she.",
+      "hint": "Who brushes her teeth? Find the word we use for one girl.",
       "explain": "Yes, she does."
     },
     {
       "id": "w1-mc-052",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -1059,47 +1252,50 @@
       "image": "we-read",
       "options": [
         "Does",
-        "Do"
+        "Do",
+        "Are"
       ],
       "answer": "b",
-      "hint": "Mia and Sam = they → Do.",
+      "hint": "How many people are in the question? The verb study is short, so you need a helper word.",
       "explain": "Do Mia and Sam study English?"
     },
     {
       "id": "w1-mc-053",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
       "prompt": "What ___ Sam drink?",
       "image": "drink-water",
       "options": [
-        "does",
-        "do"
+        "do",
+        "is",
+        "does"
       ],
-      "answer": "a",
-      "hint": "Sam = he → does.",
+      "answer": "c",
+      "hint": "The other verb is short, so the question needs a helper word. Which one goes with Sam?",
       "explain": "What does Sam drink?"
     },
     {
       "id": "w1-mc-054",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
       "prompt": "Where ___ they play football?",
       "image": "they-play-football",
       "options": [
+        "do",
         "does",
-        "do"
+        "are"
       ],
-      "answer": "b",
-      "hint": "they → do.",
+      "answer": "a",
+      "hint": "Look at the word after the gap. Which helper word opens a question about “they”?",
       "explain": "Where do they play football?"
     },
     {
       "id": "w1-mc-055",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 3,
@@ -1111,12 +1307,12 @@
         "Does Sam likes cats?"
       ],
       "answer": "b",
-      "hint": "Start with Does. Then use like.",
+      "hint": "Check two things: the helper word, and the verb after it.",
       "explain": "Does Sam like cats?"
     },
     {
       "id": "w1-mc-056",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 3,
@@ -1128,28 +1324,29 @@
         "She doesn't plays football."
       ],
       "answer": "a",
-      "hint": "she → doesn't + play.",
+      "hint": "Check two things: the helper word, and the verb after it.",
       "explain": "She doesn't play football."
     },
     {
       "id": "w1-mc-057",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 2,
       "prompt": "They go to school. Which is the negative?",
       "image": "go-to-school",
       "options": [
+        "They don't go to school.",
         "They doesn't go to school.",
-        "They don't go to school."
+        "They not go to school."
       ],
-      "answer": "b",
-      "hint": "they → don't.",
+      "answer": "a",
+      "hint": "Check two things: the helper word, and the verb after it.",
       "explain": "They don't go to school."
     },
     {
       "id": "w1-mc-058",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 2,
@@ -1158,15 +1355,16 @@
       "time": "7:00",
       "options": [
         "He get up at seven.",
-        "He gets up at seven."
+        "He gets up at seven.",
+        "He gets up at eight."
       ],
       "answer": "b",
-      "hint": "he → gets.",
+      "hint": "Check two things: the clock, and the verb after “He”.",
       "explain": "He gets up at seven."
     },
     {
       "id": "w1-mc-059",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 2,
@@ -1174,31 +1372,33 @@
       "image": "play-football",
       "options": [
         "At seven.",
+        "At school.",
         "In the park."
       ],
-      "answer": "b",
-      "hint": "Where → a place.",
+      "answer": "c",
+      "hint": "Is “Where” about a time or a place? Then look around Sam in the picture.",
       "explain": "In the park."
     },
     {
       "id": "w1-mc-060",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 2,
       "prompt": "Sam plays football, but he ___ watch TV in the morning.",
       "image": "play-football",
       "options": [
+        "doesn't",
         "don't",
-        "doesn't"
+        "isn't"
       ],
-      "answer": "b",
-      "hint": "he → doesn't.",
+      "answer": "a",
+      "hint": "Which group is “he” in: I / you / we / they, or he / she / it? Choose the helper word for that group.",
       "explain": "Sam plays football, but he doesn't watch TV in the morning."
     },
     {
       "id": "w1-jb-001",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
@@ -1206,14 +1406,18 @@
       "tokens": [
         "I",
         "play",
-        "football"
+        "football",
+        "in",
+        "the",
+        "park"
       ],
       "end": ".",
       "answers": [
-        "I play football"
+        "I play football in the park",
+        "In the park I play football"
       ],
-      "hint": "Start with I.",
-      "explain": "I play football."
+      "hint": "Who? What does this person do? Where?",
+      "explain": "I play football in the park."
     },
     {
       "id": "w1-jb-002",
@@ -1237,7 +1441,7 @@
     },
     {
       "id": "w1-jb-003",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
@@ -1245,14 +1449,17 @@
       "tokens": [
         "She",
         "has",
+        "toast",
+        "for",
         "breakfast"
       ],
       "end": ".",
       "answers": [
-        "She has breakfast"
+        "She has toast for breakfast",
+        "For breakfast she has toast"
       ],
-      "hint": "Start with She.",
-      "explain": "She has breakfast."
+      "hint": "Who? What does she eat? For which meal?",
+      "explain": "She has toast for breakfast."
     },
     {
       "id": "w1-jb-004",
@@ -1276,7 +1483,7 @@
     },
     {
       "id": "w1-jb-005",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
@@ -1284,37 +1491,42 @@
       "tokens": [
         "He",
         "watches",
-        "TV"
+        "TV",
+        "on",
+        "the",
+        "sofa"
       ],
       "end": ".",
       "answers": [
-        "He watches TV"
+        "He watches TV on the sofa",
+        "On the sofa he watches TV"
       ],
-      "hint": "Start with He.",
-      "explain": "He watches TV."
+      "hint": "Who? What does he do? Where does he sit?",
+      "explain": "He watches TV on the sofa."
     },
     {
       "id": "w1-jb-006",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
       "image": "eat-apples",
       "tokens": [
-        "They",
+        "We",
         "eat",
+        "red",
         "apples"
       ],
       "end": ".",
       "answers": [
-        "They eat apples"
+        "We eat red apples"
       ],
-      "hint": "Start with They.",
-      "explain": "They eat apples."
+      "hint": "Which word tells us the color? Put it before the food.",
+      "explain": "We eat red apples."
     },
     {
       "id": "w1-jb-007",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
@@ -1322,14 +1534,17 @@
       "tokens": [
         "Mia",
         "studies",
-        "English"
+        "English",
+        "at",
+        "home"
       ],
       "end": ".",
       "answers": [
-        "Mia studies English"
+        "Mia studies English at home",
+        "At home Mia studies English"
       ],
-      "hint": "Start with Mia.",
-      "explain": "Mia studies English."
+      "hint": "Who? What does she do? Where?",
+      "explain": "Mia studies English at home."
     },
     {
       "id": "w1-jb-008",
@@ -1399,7 +1614,7 @@
     },
     {
       "id": "w1-jb-011",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
@@ -1407,14 +1622,18 @@
       "tokens": [
         "Pepper",
         "drinks",
-        "water"
+        "water",
+        "from",
+        "a",
+        "blue",
+        "bowl"
       ],
       "end": ".",
       "answers": [
-        "Pepper drinks water"
+        "Pepper drinks water from a blue bowl"
       ],
-      "hint": "Start with Pepper.",
-      "explain": "Pepper drinks water."
+      "hint": "Who? What does it drink? From what? The color goes before the thing.",
+      "explain": "Pepper drinks water from a blue bowl."
     },
     {
       "id": "w1-jb-012",
@@ -1953,7 +2172,7 @@
     },
     {
       "id": "w1-fb-001",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -1964,15 +2183,16 @@
         "plays"
       ],
       "pool": [
+        "plays",
         "play",
-        "plays"
+        "playing"
       ],
       "hint": "Sam = he.",
       "explain": "Sam plays football."
     },
     {
       "id": "w1-fb-002",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -1984,14 +2204,15 @@
       ],
       "pool": [
         "drink",
-        "drinks"
+        "drinks",
+        "drinking"
       ],
       "hint": "Look at I.",
       "explain": "I drink water every day."
     },
     {
       "id": "w1-fb-003",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 2,
@@ -2003,15 +2224,16 @@
         "has"
       ],
       "pool": [
+        "has",
         "have",
-        "has"
+        "haves"
       ],
-      "hint": "she + have → has.",
+      "hint": "This verb is special with “she”. It does not only get an s.",
       "explain": "Mia has breakfast at seven thirty."
     },
     {
       "id": "w1-fb-004",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 2,
@@ -2026,12 +2248,12 @@
         "watches",
         "watch"
       ],
-      "hint": "watch + es.",
+      "hint": "Look at the last letters: -ch. What do we add with “he”?",
       "explain": "He watches TV in the evening."
     },
     {
       "id": "w1-fb-005",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2043,14 +2265,15 @@
       ],
       "pool": [
         "go",
-        "goes"
+        "goes",
+        "going"
       ],
       "hint": "Look at they.",
       "explain": "They go to school."
     },
     {
       "id": "w1-fb-006",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 2,
@@ -2065,12 +2288,12 @@
         "brushs",
         "brushes"
       ],
-      "hint": "brush + es.",
+      "hint": "Look at the last letters: -sh. What do we add with “she”?",
       "explain": "She brushes her teeth."
     },
     {
       "id": "w1-fb-007",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 2,
@@ -2085,12 +2308,12 @@
         "studies",
         "study"
       ],
-      "hint": "study → studies.",
+      "hint": "Look at the letter before the y. What happens to the y with “she”?",
       "explain": "Mia studies English."
     },
     {
       "id": "w1-fb-008",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2102,14 +2325,15 @@
       ],
       "pool": [
         "eat",
-        "eats"
+        "eats",
+        "eating"
       ],
       "hint": "Look at we.",
       "explain": "We eat apples."
     },
     {
       "id": "w1-fb-009",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 2,
@@ -2120,15 +2344,16 @@
         "does"
       ],
       "pool": [
+        "does",
         "do",
-        "does"
+        "doing"
       ],
-      "hint": "he + do → does.",
+      "hint": "Is it one person or more? Think about the verb ending after Sam.",
       "explain": "Sam does his homework."
     },
     {
       "id": "w1-fb-010",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2139,15 +2364,16 @@
         "drinks"
       ],
       "pool": [
+        "drinks",
         "drink",
-        "drinks"
+        "drinking"
       ],
       "hint": "Pepper = it.",
       "explain": "Pepper drinks water."
     },
     {
       "id": "w1-fb-011",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2159,14 +2385,15 @@
       ],
       "pool": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "am not"
       ],
-      "hint": "I → don't.",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “I”?",
       "explain": "I don't watch TV in the morning."
     },
     {
       "id": "w1-fb-012",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2177,15 +2404,16 @@
         "does not"
       ],
       "pool": [
+        "doesn't",
         "don't",
-        "doesn't"
+        "isn't"
       ],
-      "hint": "Sam = he → doesn't.",
+      "hint": "Which group is Sam in: I / you / we / they, or he / she / it? Choose the helper word for that group.",
       "explain": "Sam doesn't go to school on Sunday."
     },
     {
       "id": "w1-fb-013",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2197,14 +2425,15 @@
       ],
       "pool": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "aren't"
       ],
-      "hint": "we → don't.",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “We”?",
       "explain": "We don't play football at home."
     },
     {
       "id": "w1-fb-014",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2216,33 +2445,35 @@
       ],
       "pool": [
         "watch",
-        "watches"
+        "watches",
+        "watching"
       ],
-      "hint": "After doesn't, use watch.",
+      "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?",
       "explain": "She doesn't watch TV."
     },
     {
       "id": "w1-fb-015",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 2,
       "image": "have-breakfast",
-      "text": "He doesn't ___ breakfast at school.",
+      "text": "She doesn't ___ breakfast at school.",
       "base": "have",
       "answers": [
         "have"
       ],
       "pool": [
+        "have",
         "has",
-        "have"
+        "having"
       ],
-      "hint": "After doesn't, use have.",
-      "explain": "He doesn't have breakfast at school."
+      "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?",
+      "explain": "She doesn't have breakfast at school."
     },
     {
       "id": "w1-fb-016",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2254,14 +2485,15 @@
       ],
       "pool": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "aren't"
       ],
-      "hint": "they → don't.",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “They”?",
       "explain": "They don't eat apples."
     },
     {
       "id": "w1-fb-017",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 2,
@@ -2272,15 +2504,16 @@
         "get"
       ],
       "pool": [
+        "get",
         "gets",
-        "get"
+        "getting"
       ],
-      "hint": "After doesn't, use get.",
+      "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?",
       "explain": "Mia doesn't get up at six."
     },
     {
       "id": "w1-fb-018",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2291,15 +2524,16 @@
         "does not"
       ],
       "pool": [
+        "doesn't",
         "don't",
-        "doesn't"
+        "isn't"
       ],
-      "hint": "Pepper = it → doesn't.",
+      "hint": "Which group is Pepper in: I / you / we / they, or he / she / it? Choose the helper word for that group.",
       "explain": "Pepper doesn't read books."
     },
     {
       "id": "w1-fb-019",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2311,14 +2545,15 @@
       ],
       "pool": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "aren't"
       ],
-      "hint": "you → don't.",
+      "hint": "The next verb is short, so you need a helper word. Which one goes with “You”?",
       "explain": "You don't study English on Sunday."
     },
     {
       "id": "w1-fb-020",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 2,
@@ -2329,15 +2564,16 @@
         "do"
       ],
       "pool": [
+        "do",
         "does",
-        "do"
+        "doing"
       ],
-      "hint": "After doesn't, use do.",
+      "hint": "There is already a helper word: doesn't. Now you need the homework verb. Does it change?",
       "explain": "Sam doesn't do his homework at school."
     },
     {
       "id": "w1-fb-021",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2348,14 +2584,15 @@
       ],
       "pool": [
         "Do",
-        "Does"
+        "Does",
+        "Are"
       ],
-      "hint": "you → Do.",
+      "hint": "The other verb is short, so the question needs a helper word. Which one goes with “you”?",
       "explain": "Do you play football?"
     },
     {
       "id": "w1-fb-022",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2365,15 +2602,16 @@
         "Does"
       ],
       "pool": [
+        "Does",
         "Do",
-        "Does"
+        "Is"
       ],
-      "hint": "she → Does.",
+      "hint": "Look at the word after the gap. Which helper word opens a question about “she”?",
       "explain": "Does she read every day?"
     },
     {
       "id": "w1-fb-023",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2385,14 +2623,15 @@
       ],
       "pool": [
         "watch",
-        "watches"
+        "watches",
+        "watching"
       ],
-      "hint": "After Does, use watch.",
+      "hint": "Does is a helper word. Which form of the verb comes after a helper?",
       "explain": "Does Sam watch TV?"
     },
     {
       "id": "w1-fb-024",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2403,14 +2642,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
-      "hint": "Do … ? → Yes, they do.",
+      "hint": "Look at the first word of the question. Use the same helper word in the answer.",
       "explain": "Yes, they do."
     },
     {
       "id": "w1-fb-025",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2420,15 +2660,16 @@
         "does"
       ],
       "pool": [
+        "does",
         "do",
-        "does"
+        "is"
       ],
-      "hint": "Does … ? → Yes, she does.",
+      "hint": "Look at the first word of the question. Use the same helper word in the answer.",
       "explain": "Yes, she does."
     },
     {
       "id": "w1-fb-026",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2439,15 +2680,16 @@
         "does not"
       ],
       "pool": [
+        "doesn't",
         "don't",
-        "doesn't"
+        "isn't"
       ],
-      "hint": "it → doesn't.",
+      "hint": "Look at the first word of the question. Use the same helper word, but the answer is “No”.",
       "explain": "No, it doesn't."
     },
     {
       "id": "w1-fb-027",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2457,15 +2699,16 @@
         "Does"
       ],
       "pool": [
+        "Does",
         "Do",
-        "Does"
+        "Is"
       ],
-      "hint": "Mia = she → Does.",
+      "hint": "Look at the word after the gap. Which helper word opens a question about Mia?",
       "explain": "Does Mia study English?"
     },
     {
       "id": "w1-fb-028",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2476,14 +2719,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "am"
       ],
-      "hint": "Sam talks: Yes, I do.",
+      "hint": "Look at the first word of the question. Use the same helper word in the answer.",
       "explain": "Yes, I do."
     },
     {
       "id": "w1-fb-029",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "subtarget": "wh",
@@ -2495,15 +2739,16 @@
         "does"
       ],
       "pool": [
+        "does",
         "do",
-        "does"
+        "is"
       ],
-      "hint": "Sam = he → does.",
+      "hint": "The other verb is short, so the question needs a helper word. Which one goes with Sam?",
       "explain": "What time does Sam get up?"
     },
     {
       "id": "w1-fb-030",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "subtarget": "wh",
@@ -2515,14 +2760,15 @@
       ],
       "pool": [
         "do",
-        "does"
+        "does",
+        "are"
       ],
-      "hint": "they → do.",
+      "hint": "Look at the word after the gap. Which helper word opens a question about “they”?",
       "explain": "Where do they play football?"
     },
     {
       "id": "w1-cs-001",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2532,12 +2778,12 @@
       "answers": [
         "He doesn't play football."
       ],
-      "hint": "He doesn't + play.",
+      "hint": "Which helper word makes “He” negative? Check the verb after it.",
       "explain": "He doesn't play football."
     },
     {
       "id": "w1-cs-002",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2547,12 +2793,12 @@
       "answers": [
         "I don't watch TV."
       ],
-      "hint": "I don't + watch.",
+      "hint": "Put a helper word after “I”. What happens to the verb then?",
       "explain": "I don't watch TV."
     },
     {
       "id": "w1-cs-003",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2562,12 +2808,12 @@
       "answers": [
         "Mia doesn't have breakfast."
       ],
-      "hint": "has → doesn't have.",
+      "hint": "Which helper word makes Mia negative? Check the verb after it.",
       "explain": "Mia doesn't have breakfast."
     },
     {
       "id": "w1-cs-004",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2577,27 +2823,27 @@
       "answers": [
         "They don't go to school."
       ],
-      "hint": "They don't + go.",
+      "hint": "Put a helper word after “They”. What happens to the verb then?",
       "explain": "They don't go to school."
     },
     {
       "id": "w1-cs-005",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
       "level": 2,
       "image": "study-english",
-      "from": "Sam studies English.",
+      "from": "Mia studies English on Sunday.",
       "answers": [
-        "Sam doesn't study English."
+        "Mia doesn't study English on Sunday."
       ],
-      "hint": "studies → doesn't study.",
-      "explain": "Sam doesn't study English."
+      "hint": "Put a helper word after Mia. What happens to the verb then?",
+      "explain": "Mia doesn't study English on Sunday."
     },
     {
       "id": "w1-cs-006",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2607,12 +2853,12 @@
       "answers": [
         "We don't eat apples."
       ],
-      "hint": "We don't + eat.",
+      "hint": "Which helper word makes “We” negative? Check the verb after it.",
       "explain": "We don't eat apples."
     },
     {
       "id": "w1-cs-007",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2622,12 +2868,12 @@
       "answers": [
         "She doesn't brush her teeth."
       ],
-      "hint": "brushes → doesn't brush.",
+      "hint": "Put a helper word after “She”. What happens to the verb then?",
       "explain": "She doesn't brush her teeth."
     },
     {
       "id": "w1-cs-008",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2637,12 +2883,12 @@
       "answers": [
         "Pepper doesn't drink water."
       ],
-      "hint": "Pepper doesn't + drink.",
+      "hint": "Which helper word makes Pepper negative? Check the verb after it.",
       "explain": "Pepper doesn't drink water."
     },
     {
       "id": "w1-cs-009",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2652,7 +2898,7 @@
       "answers": [
         "He doesn't do his homework."
       ],
-      "hint": "does → doesn't do.",
+      "hint": "“Does” is the homework verb here. You still need a helper word. What happens to the homework verb?",
       "explain": "He doesn't do his homework."
     },
     {
@@ -2672,7 +2918,7 @@
     },
     {
       "id": "w1-cs-011",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
@@ -2682,12 +2928,12 @@
       "answers": [
         "Does she read a book?"
       ],
-      "hint": "Start with Does. reads → read.",
+      "hint": "Which helper word opens the question? What happens to the verb after it?",
       "explain": "Does she read a book?"
     },
     {
       "id": "w1-cs-012",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
@@ -2697,7 +2943,7 @@
       "answers": [
         "Does Sam watch TV?"
       ],
-      "hint": "Start with Does. watches → watch.",
+      "hint": "Which helper word opens the question? What happens to the verb after it?",
       "explain": "Does Sam watch TV?"
     },
     {
@@ -2717,7 +2963,7 @@
     },
     {
       "id": "w1-cs-014",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
@@ -2727,7 +2973,7 @@
       "answers": [
         "Does Mia have breakfast?"
       ],
-      "hint": "Start with Does. has → have.",
+      "hint": "Which helper word opens the question? What happens to the verb after it?",
       "explain": "Does Mia have breakfast?"
     },
     {
@@ -2747,7 +2993,7 @@
     },
     {
       "id": "w1-cs-016",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
@@ -2757,27 +3003,27 @@
       "answers": [
         "Does Mia study English?"
       ],
-      "hint": "studies → study.",
+      "hint": "Which helper word opens the question? What happens to the verb after it?",
       "explain": "Does Mia study English?"
     },
     {
       "id": "w1-cs-017",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
       "level": 1,
       "image": "eat-apples",
-      "from": "They eat apples.",
+      "from": "You eat apples every day.",
       "answers": [
-        "Do they eat apples?"
+        "Do you eat apples every day?"
       ],
       "hint": "Start with Do.",
-      "explain": "Do they eat apples?"
+      "explain": "Do you eat apples every day?"
     },
     {
       "id": "w1-cs-018",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
@@ -2788,12 +3034,12 @@
       "answers": [
         "Does Sam get up at seven?"
       ],
-      "hint": "gets → get.",
+      "hint": "Which helper word opens the question? What happens to the verb after it?",
       "explain": "Does Sam get up at seven?"
     },
     {
       "id": "w1-fx-001",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -2805,16 +3051,17 @@
       ],
       "wrong": 1,
       "fixes": [
+        "playes",
         "plays",
-        "playes"
+        "playing"
       ],
-      "fix": "a",
+      "fix": "b",
       "hint": "Look at She.",
       "explain": "She plays football."
     },
     {
       "id": "w1-fx-002",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -2827,15 +3074,16 @@
       "wrong": 1,
       "fixes": [
         "watch",
+        "watching",
         "watches"
       ],
-      "fix": "b",
-      "hint": "watch + es.",
+      "fix": "c",
+      "hint": "One verb has a spelling mistake. What do we add after -ch?",
       "explain": "He watches TV."
     },
     {
       "id": "w1-fx-003",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 2,
@@ -2848,15 +3096,16 @@
       "wrong": 1,
       "fixes": [
         "studies",
-        "study"
+        "study",
+        "studying"
       ],
       "fix": "a",
-      "hint": "study → studies.",
+      "hint": "One verb has a spelling mistake. What happens to the y?",
       "explain": "Mia studies English."
     },
     {
       "id": "w1-fx-004",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -2869,7 +3118,8 @@
       "wrong": 1,
       "fixes": [
         "playes",
-        "play"
+        "play",
+        "playing"
       ],
       "fix": "b",
       "hint": "Look at I.",
@@ -2877,28 +3127,29 @@
     },
     {
       "id": "w1-fx-005",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 2,
       "image": "have-breakfast",
       "words": [
-        "Sam",
+        "Mia",
         "have",
         "breakfast."
       ],
       "wrong": 1,
       "fixes": [
-        "has",
-        "haves"
+        "haves",
+        "having",
+        "has"
       ],
-      "fix": "a",
-      "hint": "Sam = he → has.",
-      "explain": "Sam has breakfast."
+      "fix": "c",
+      "hint": "Look at the verb. Is it right for one girl?",
+      "explain": "Mia has breakfast."
     },
     {
       "id": "w1-fx-006",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -2912,7 +3163,8 @@
       "wrong": 1,
       "fixes": [
         "go",
-        "gos"
+        "gos",
+        "going"
       ],
       "fix": "a",
       "hint": "Look at They.",
@@ -2920,7 +3172,7 @@
     },
     {
       "id": "w1-fx-007",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -2933,16 +3185,17 @@
       ],
       "wrong": 1,
       "fixes": [
+        "not",
         "doesn't",
-        "not"
+        "isn't"
       ],
-      "fix": "a",
-      "hint": "He → doesn't.",
+      "fix": "b",
+      "hint": "Check the helper word. Does it go with “He”?",
       "explain": "He doesn't eat apples."
     },
     {
       "id": "w1-fx-008",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -2956,15 +3209,16 @@
       "wrong": 2,
       "fixes": [
         "playes",
+        "playing",
         "play"
       ],
-      "fix": "b",
-      "hint": "After doesn't, use play.",
+      "fix": "c",
+      "hint": "Find the helper word. Then check the verb after it.",
       "explain": "She doesn't play football."
     },
     {
       "id": "w1-fx-009",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -2978,15 +3232,16 @@
       "wrong": 1,
       "fixes": [
         "don't",
-        "not"
+        "not",
+        "am not"
       ],
       "fix": "a",
-      "hint": "I → don't.",
+      "hint": "Check the helper word. Does it go with “I”?",
       "explain": "I don't watch TV."
     },
     {
       "id": "w1-fx-010",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 2,
@@ -3001,16 +3256,17 @@
       ],
       "wrong": 2,
       "fixes": [
+        "haves",
         "have",
-        "haves"
+        "having"
       ],
-      "fix": "a",
-      "hint": "After doesn't, use have.",
+      "fix": "b",
+      "hint": "Find the helper word. Then check the verb after it.",
       "explain": "Mia doesn't have breakfast at school."
     },
     {
       "id": "w1-fx-011",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -3027,21 +3283,22 @@
       "wrong": 1,
       "fixes": [
         "not",
+        "aren't",
         "don't"
       ],
-      "fix": "b",
-      "hint": "They → don't.",
+      "fix": "c",
+      "hint": "Check the helper word. Does it go with “They”?",
       "explain": "They don't go to school on Sunday."
     },
     {
       "id": "w1-fx-012",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 2,
       "image": "study-english",
       "words": [
-        "Sam",
+        "Mia",
         "doesn't",
         "studies",
         "English",
@@ -3051,15 +3308,16 @@
       "wrong": 2,
       "fixes": [
         "study",
-        "studys"
+        "studys",
+        "studying"
       ],
       "fix": "a",
-      "hint": "After doesn't, use study.",
-      "explain": "Sam doesn't study English on Sunday."
+      "hint": "Find the helper word. Then check the verb after it.",
+      "explain": "Mia doesn't study English on Sunday."
     },
     {
       "id": "w1-fx-013",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3073,16 +3331,17 @@
       ],
       "wrong": 0,
       "fixes": [
+        "Is",
         "Does",
-        "Is"
+        "Are"
       ],
-      "fix": "a",
-      "hint": "she → Does.",
+      "fix": "b",
+      "hint": "Look at the first word. Is it right for one girl?",
       "explain": "Does she read every day?"
     },
     {
       "id": "w1-fx-014",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3096,15 +3355,16 @@
       "wrong": 2,
       "fixes": [
         "playes",
+        "playing",
         "play"
       ],
-      "fix": "b",
-      "hint": "After Does, use play.",
+      "fix": "c",
+      "hint": "Find the helper word. Then check the verb after it.",
       "explain": "Does he play football?"
     },
     {
       "id": "w1-fx-015",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3118,16 +3378,17 @@
       ],
       "wrong": 0,
       "fixes": [
+        "Do",
         "Are",
-        "Do"
+        "Is"
       ],
-      "fix": "b",
-      "hint": "they → Do.",
+      "fix": "a",
+      "hint": "Look at the first word. Is it for one person or more?",
       "explain": "Do they go to school?"
     },
     {
       "id": "w1-fx-016",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 2,
@@ -3140,16 +3401,17 @@
       ],
       "wrong": 2,
       "fixes": [
+        "haves",
         "have",
-        "haves"
+        "having"
       ],
-      "fix": "a",
-      "hint": "After Does, use have.",
+      "fix": "b",
+      "hint": "Find the helper word. Then check the verb after it.",
       "explain": "Does Mia have breakfast?"
     },
     {
       "id": "w1-fx-017",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3163,15 +3425,16 @@
       "wrong": 0,
       "fixes": [
         "Is",
+        "Are",
         "Does"
       ],
-      "fix": "b",
-      "hint": "Sam = he → Does.",
+      "fix": "c",
+      "hint": "Look at the first word. Is it right for one boy?",
       "explain": "Does Sam watch TV?"
     },
     {
       "id": "w1-fx-018",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 2,
@@ -3185,46 +3448,47 @@
       "wrong": 2,
       "fixes": [
         "drink",
-        "drinkes"
+        "drinkes",
+        "drinking"
       ],
       "fix": "a",
-      "hint": "After Does, use drink.",
+      "hint": "Find the helper word. Then check the verb after it.",
       "explain": "Does Pepper drink water?"
     },
     {
       "id": "w1-ld-001",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "mia-evening",
-      "statement": "Mia reads every evening.",
+      "statement": "Mia doesn't watch TV. She reads every evening.",
       "answer": true,
-      "hint": "Read the first sentence.",
-      "explain": "True. Mia reads every evening."
+      "hint": "There are two facts here. Check both on the card.",
+      "explain": "True. Mia reads every evening and she doesn't watch TV."
     },
     {
       "id": "w1-ld-002",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "mia-evening",
       "statement": "Mia watches TV every evening.",
       "answer": false,
-      "hint": "Read: She doesn't watch TV.",
+      "hint": "Find TV on the card. What does Mia do in the evening?",
       "explain": "False. She doesn't watch TV."
     },
     {
       "id": "w1-ld-003",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "sam",
       "statement": "Sam likes cats.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Find cats on the card. Which sign is next to it?",
       "explain": "True. Sam likes cats."
     },
     {
@@ -3241,14 +3505,14 @@
     },
     {
       "id": "w1-ld-005",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 2,
       "card": "sam",
       "statement": "Sam doesn't watch TV in the morning.",
       "answer": true,
-      "hint": "Look at the ✗.",
+      "hint": "Find TV on the card. Which sign is next to it? Now look at the verb in the sentence.",
       "explain": "True. Sam doesn't watch TV in the morning."
     },
     {
@@ -3289,14 +3553,14 @@
     },
     {
       "id": "w1-ld-009",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "mia",
       "statement": "Mia studies English.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Find English on the card. Which sign is next to it?",
       "explain": "True. Mia studies English."
     },
     {
@@ -3313,51 +3577,51 @@
     },
     {
       "id": "w1-ld-011",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 2,
       "card": "mia",
-      "statement": "Mia doesn't study English.",
+      "statement": "Mia doesn't read in the evening.",
       "answer": false,
-      "hint": "Look at the ✓.",
-      "explain": "False. Mia studies English."
+      "hint": "Find evening on the card. Which sign is next to it?",
+      "explain": "False. Mia reads every evening."
     },
     {
       "id": "w1-ld-012",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "pepper",
       "statement": "Pepper drinks water.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Find water on the card. Which sign is next to it?",
       "explain": "True. Pepper drinks water."
     },
     {
       "id": "w1-ld-013",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "pepper",
       "statement": "Pepper goes to school.",
       "answer": false,
-      "hint": "Look at the ✗.",
+      "hint": "Find school on the card. Which sign is next to it?",
       "explain": "False. Pepper doesn't go to school."
     },
     {
       "id": "w1-ld-014",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 2,
       "card": "pepper",
-      "statement": "Pepper doesn't go to school.",
+      "statement": "Pepper plays with a ball, but it doesn't go to school.",
       "answer": true,
-      "hint": "Look at the ✗.",
-      "explain": "True. Pepper doesn't go to school."
+      "hint": "There are two facts here. Check both signs on the card.",
+      "explain": "True. Pepper plays with a ball. It doesn't go to school."
     },
     {
       "id": "w1-ld-015",
@@ -3385,31 +3649,31 @@
     },
     {
       "id": "w1-ld-017",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "sam-five",
-      "statement": "Sam watches TV at five.",
+      "statement": "Sam watches TV at four.",
       "answer": false,
-      "hint": "Read: He doesn't watch TV at five.",
-      "explain": "False. He doesn't watch TV at five."
+      "hint": "What does Sam do at four? Find TV on the card.",
+      "explain": "False. He doesn't watch TV at four."
     },
     {
       "id": "w1-ld-018",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "sam-five",
-      "statement": "Sam does his homework at five.",
+      "statement": "Sam does his homework before five o'clock.",
       "answer": true,
-      "hint": "Read the first sentence.",
-      "explain": "True. Sam does his homework at five."
+      "hint": "What time does he do it? Is that before or after five?",
+      "explain": "True. Sam does his homework at four."
     },
     {
       "id": "w1-cd-001",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3430,12 +3694,12 @@
         "No, I don't."
       ],
       "answer": "a",
-      "hint": "Look at Sam's card. Sam talks → I.",
+      "hint": "Look at Sam's card. Who is speaking, and about whom?",
       "explain": "Yes, I do."
     },
     {
       "id": "w1-cd-002",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 1,
@@ -3456,12 +3720,12 @@
         "you don't"
       ],
       "answer": "b",
-      "hint": "Mia talks about Mia → I.",
+      "hint": "Who gives the answer? Is she speaking about herself or about a friend?",
       "explain": "No, I don't."
     },
     {
       "id": "w1-cd-003",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3482,12 +3746,12 @@
         "he does"
       ],
       "answer": "c",
-      "hint": "Sam = he. Does → does.",
+      "hint": "Is Sam a boy or a girl? Then use the helper word from the question.",
       "explain": "Yes, he does."
     },
     {
       "id": "w1-cd-004",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3508,12 +3772,12 @@
         "we do"
       ],
       "answer": "a",
-      "hint": "Mia and Sam = they.",
+      "hint": "Ana is not in the question. How many people does she speak about?",
       "explain": "Yes, they do."
     },
     {
       "id": "w1-cd-005",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 2,
@@ -3530,15 +3794,16 @@
       ],
       "options": [
         "they do",
+        "you do",
         "we do"
       ],
-      "answer": "b",
-      "hint": "Mia talks about Mia and Sam → we.",
+      "answer": "c",
+      "hint": "Is Mia one of the two people in the question? Which word can she use for herself and Sam?",
       "explain": "Yes, we do."
     },
     {
       "id": "w1-cd-006",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "affirmative",
       "level": 1,
@@ -3555,15 +3820,16 @@
       ],
       "options": [
         "eat",
-        "eats"
+        "eats",
+        "eating"
       ],
       "answer": "a",
-      "hint": "I → eat.",
+      "hint": "Mia speaks about herself. Does the verb change after “I”?",
       "explain": "I eat toast."
     },
     {
       "id": "w1-cd-007",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3579,16 +3845,17 @@
         }
       ],
       "options": [
+        "does",
         "do",
-        "does"
+        "are"
       ],
-      "answer": "a",
-      "hint": "you → do.",
+      "answer": "b",
+      "hint": "Mia speaks to Sam. Look at the word after the gap. Which helper word goes with it?",
       "explain": "What time do you get up?"
     },
     {
       "id": "w1-cd-008",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "subtarget": "wh",
@@ -3606,15 +3873,16 @@
       ],
       "options": [
         "at seven",
+        "at school",
         "in the park"
       ],
-      "answer": "b",
-      "hint": "Where → a place. Look at the picture.",
+      "answer": "c",
+      "hint": "Is “Where” about a time or a place? Then look at the picture.",
       "explain": "He plays in the park."
     },
     {
       "id": "w1-cd-009",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 1,
@@ -3632,15 +3900,15 @@
       "options": [
         "No, it doesn't.",
         "Yes, it does.",
-        "No, he doesn't."
+        "No, it don't."
       ],
       "answer": "a",
-      "hint": "Pepper = it. Look at the ✗.",
+      "hint": "Find school on Pepper's card. Then use the helper word from the question.",
       "explain": "No, it doesn't."
     },
     {
       "id": "w1-cd-010",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3656,16 +3924,17 @@
         }
       ],
       "options": [
+        "Does",
         "Do",
-        "Does"
+        "Are"
       ],
-      "answer": "a",
-      "hint": "you → Do.",
+      "answer": "b",
+      "hint": "Read Sam's answer too. Which helper word does he use?",
       "explain": "Do you study English?"
     },
     {
       "id": "w1-cd-011",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 2,
@@ -3682,15 +3951,16 @@
       ],
       "options": [
         "don't",
+        "isn't",
         "doesn't"
       ],
-      "answer": "b",
-      "hint": "she → doesn't.",
+      "answer": "c",
+      "hint": "Look at the first word of the question. Use the same helper word in the answer.",
       "explain": "No, she doesn't."
     },
     {
       "id": "w1-cd-012",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 2,
@@ -3711,12 +3981,12 @@
         "you don't"
       ],
       "answer": "a",
-      "hint": "Look at Ana's card. Ana talks → I.",
+      "hint": "Look at Ana's card. Who gives the answer, and which helper word goes with that person?",
       "explain": "No, I don't."
     },
     {
       "id": "w1-rd-001",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
@@ -3724,10 +3994,11 @@
       "level": 1,
       "prompt": "What time does Mia get up?",
       "options": [
+        "At eight.",
         "At seven.",
-        "At eight."
+        "At six."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Read the first sentence.",
       "explain": "Mia gets up at seven."
     },
@@ -3749,7 +4020,7 @@
     },
     {
       "id": "w1-rd-003",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
@@ -3757,32 +4028,34 @@
       "level": 1,
       "prompt": "What does Mia eat?",
       "options": [
+        "Toast.",
         "Apples.",
-        "Toast."
+        "Eggs."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Find eats in the text.",
       "explain": "She eats toast."
     },
     {
       "id": "w1-rd-004",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
       "level": 2,
       "prompt": "Does Mia go to school at eight?",
       "options": [
+        "No, she doesn't.",
         "Yes, she does.",
-        "No, she doesn't."
+        "Yes, she is."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Find school in the text.",
       "explain": "Yes, she does. Mia goes to school at eight."
     },
     {
       "id": "w1-rd-005",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
@@ -3790,10 +4063,11 @@
       "level": 1,
       "prompt": "What time does Sam do his homework?",
       "options": [
-        "At four.",
-        "At five."
+        "At five.",
+        "At three.",
+        "At four."
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "Find homework in the text.",
       "explain": "He does his homework at four."
     },
@@ -3815,7 +4089,7 @@
     },
     {
       "id": "w1-rd-007",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
@@ -3824,7 +4098,8 @@
       "prompt": "Where do Sam and Leo play football?",
       "options": [
         "At school.",
-        "In the park."
+        "In the park.",
+        "At home."
       ],
       "answer": "b",
       "hint": "Find football in the text.",
@@ -3832,23 +4107,24 @@
     },
     {
       "id": "w1-rd-008",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
       "level": 2,
       "prompt": "Do Sam and Leo play football every day?",
       "options": [
-        "Yes, they do.",
-        "No, they don't."
+        "No, they don't.",
+        "Yes, they are.",
+        "Yes, they do."
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "Read the last sentence.",
       "explain": "Yes, they do. They play every day."
     },
     {
       "id": "w1-rd-009",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
@@ -3857,7 +4133,8 @@
       "prompt": "What does Pepper drink?",
       "options": [
         "Water.",
-        "Milk."
+        "Milk.",
+        "Orange juice."
       ],
       "answer": "a",
       "hint": "Find drinks in the text.",
@@ -3881,7 +4158,7 @@
     },
     {
       "id": "w1-rd-011",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
@@ -3889,15 +4166,16 @@
       "prompt": "Does Pepper read books?",
       "options": [
         "Yes, it does.",
+        "No, it isn't.",
         "No, it doesn't."
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Find books in the text.",
       "explain": "No, it doesn't."
     },
     {
       "id": "w1-rd-012",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
@@ -3905,156 +4183,157 @@
       "level": 1,
       "prompt": "What time does Pepper get up?",
       "options": [
+        "At six.",
         "At seven.",
-        "At six."
+        "At five."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Find gets up in the text.",
       "explain": "Pepper gets up at six."
     },
     {
       "id": "w1-bk-001",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "ride-a-bike",
-      "prompt": "Look. What does Ana do?",
+      "prompt": "Look. What does Ana do every morning?",
       "options": [
-        "ride a bike",
-        "walk to school",
-        "dance"
+        "She walks to school.",
+        "She rides a bike.",
+        "She dances."
       ],
-      "answer": "a",
-      "hint": "Look at the bike.",
-      "explain": "Ana rides a bike."
+      "answer": "b",
+      "hint": "How does Ana go to school?",
+      "explain": "She rides a bike."
     },
     {
       "id": "w1-bk-002",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "walk-to-school",
-      "prompt": "Look. What does Leo do?",
+      "prompt": "Look. What does Leo do every morning?",
       "options": [
-        "eat pizza",
-        "walk to school",
-        "smile"
+        "He eats pizza.",
+        "He plays chess.",
+        "He walks to school."
       ],
-      "answer": "b",
-      "hint": "Look at his feet and the school.",
-      "explain": "Leo walks to school."
+      "answer": "c",
+      "hint": "Look at his feet and his bag.",
+      "explain": "He walks to school."
     },
     {
       "id": "w1-bk-003",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "dance",
-      "prompt": "Look. What do Mia and Ana do?",
+      "prompt": "Look. What do Mia and Ana do at school?",
       "options": [
-        "dance",
-        "study English",
-        "visit Grandma"
+        "They dance.",
+        "They play chess.",
+        "They visit Grandma."
       ],
       "answer": "a",
       "hint": "Look at the music.",
-      "explain": "Mia and Ana dance."
+      "explain": "They dance."
     },
     {
       "id": "w1-bk-004",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "eat-pizza",
-      "prompt": "Look. What does Leo do?",
+      "prompt": "Look. What does Leo do on Saturday?",
       "options": [
-        "play chess",
-        "speak English",
-        "eat pizza"
+        "He plays chess.",
+        "He eats pizza.",
+        "He speaks English."
       ],
-      "answer": "c",
+      "answer": "b",
       "hint": "Look at his hand.",
-      "explain": "Leo eats pizza."
+      "explain": "He eats pizza."
     },
     {
       "id": "w1-bk-005",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "smile",
-      "prompt": "Look. What does Sam do?",
+      "prompt": "Look. What does Sam do every day?",
       "options": [
-        "smile",
-        "ride a bike",
-        "live in a city"
+        "He rides a bike.",
+        "He eats pizza.",
+        "He smiles."
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "Look at his face.",
-      "explain": "Sam smiles."
+      "explain": "He smiles."
     },
     {
       "id": "w1-bk-006",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "visit-grandma",
-      "prompt": "Look. What does Mia do?",
+      "prompt": "Look. What does Mia do on Sunday?",
       "options": [
-        "dance",
-        "visit Grandma",
-        "walk to school"
+        "She visits Grandma.",
+        "She dances.",
+        "She walks to school."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Who is at the door?",
-      "explain": "Mia visits her grandma."
+      "explain": "She visits Grandma."
     },
     {
       "id": "w1-bk-007",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "play-chess",
-      "prompt": "Look. What do Sam and Leo do?",
+      "prompt": "Look. What do Sam and Leo do after school?",
       "options": [
-        "play chess",
-        "eat pizza",
-        "speak English"
+        "They eat pizza.",
+        "They play chess.",
+        "They speak English."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at the table.",
-      "explain": "Sam and Leo play chess."
+      "explain": "They play chess."
     },
     {
       "id": "w1-bk-008",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "speak-english",
-      "prompt": "Look. What do Mia and Ana do?",
+      "prompt": "Look. What do Mia and Ana do in class?",
       "options": [
-        "ride a bike",
-        "smile",
-        "speak English"
+        "They ride a bike.",
+        "They eat pizza.",
+        "They speak English."
       ],
       "answer": "c",
-      "hint": "They talk in an English class.",
-      "explain": "Mia and Ana speak English."
+      "hint": "Look at their mouths and the classroom.",
+      "explain": "They speak English."
     },
     {
       "id": "w1-bk-009",
@@ -4076,25 +4355,25 @@
     },
     {
       "id": "w1-bk-010",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "study-english",
-      "prompt": "Look. What does Mia do?",
+      "prompt": "Look. What does Mia do every day?",
       "options": [
-        "study English",
-        "play chess",
-        "visit Grandma"
+        "She plays chess.",
+        "She studies English.",
+        "She visits Grandma."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at the book.",
-      "explain": "Mia studies English."
+      "explain": "She studies English."
     },
     {
       "id": "w1-bk-011",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4103,15 +4382,16 @@
       "prompt": "Ana ___ a bike to school.",
       "options": [
         "ride",
+        "riding",
         "rides"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Ana = she.",
       "explain": "Ana rides a bike to school."
     },
     {
       "id": "w1-bk-012",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4120,15 +4400,16 @@
       "prompt": "Mia ___ with Ana.",
       "options": [
         "dances",
-        "dance"
+        "dance",
+        "dancing"
       ],
       "answer": "a",
-      "hint": "Mia = she. dance + s.",
+      "hint": "Is it one person or more? Think about the verb ending after Mia.",
       "explain": "Mia dances with Ana."
     },
     {
       "id": "w1-bk-013",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4136,16 +4417,17 @@
       "image": "speak-english",
       "prompt": "We ___ English.",
       "options": [
+        "speaks",
         "speak",
-        "speaks"
+        "speaking"
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at we.",
       "explain": "We speak English."
     },
     {
       "id": "w1-bk-014",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "negative",
@@ -4154,15 +4436,16 @@
       "prompt": "Leo doesn't ___ pizza for breakfast.",
       "options": [
         "eats",
+        "eating",
         "eat"
       ],
-      "answer": "b",
-      "hint": "After doesn't, use eat.",
+      "answer": "c",
+      "hint": "Look at doesn't. It already shows who does it. Does the next verb change again?",
       "explain": "Leo doesn't eat pizza for breakfast."
     },
     {
       "id": "w1-bk-015",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "negative",
@@ -4171,7 +4454,8 @@
       "prompt": "Sam and Leo ___ play chess at school.",
       "options": [
         "don't",
-        "doesn't"
+        "doesn't",
+        "aren't"
       ],
       "answer": "a",
       "hint": "Sam and Leo = they.",
@@ -4179,7 +4463,7 @@
     },
     {
       "id": "w1-bk-016",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "question",
@@ -4188,15 +4472,16 @@
       "prompt": "___ Mia visit her grandma?",
       "options": [
         "Do",
-        "Does"
+        "Does",
+        "Is"
       ],
       "answer": "b",
-      "hint": "Mia = she → Does.",
+      "hint": "The other verb is short, so the question needs a helper word. Which one goes with Mia?",
       "explain": "Does Mia visit her grandma?"
     },
     {
       "id": "w1-bk-017",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "question",
@@ -4204,16 +4489,17 @@
       "image": "walk-to-school",
       "prompt": "Does Leo ___ to school?",
       "options": [
-        "walk",
-        "walks"
+        "walks",
+        "walking",
+        "walk"
       ],
-      "answer": "a",
-      "hint": "After Does, use walk.",
+      "answer": "c",
+      "hint": "Look at Does. It already shows who does it. Does the next verb change again?",
       "explain": "Does Leo walk to school?"
     },
     {
       "id": "w1-bk-018",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "question",
@@ -4222,11 +4508,12 @@
       "image": "live-in-a-city",
       "prompt": "Where ___ Sam live?",
       "options": [
+        "does",
         "do",
-        "does"
+        "is"
       ],
-      "answer": "b",
-      "hint": "Sam = he → does.",
+      "answer": "a",
+      "hint": "The other verb is short, so the question needs a helper word. Which one goes with Sam?",
       "explain": "Where does Sam live?"
     },
     {
@@ -4295,7 +4582,7 @@
     },
     {
       "id": "w1-bk-022",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "jumbled",
       "target": "question",
@@ -4304,14 +4591,16 @@
       "tokens": [
         "Does",
         "Mia",
-        "dance"
+        "dance",
+        "at",
+        "school"
       ],
       "end": "?",
       "answers": [
-        "Does Mia dance"
+        "Does Mia dance at school"
       ],
-      "hint": "Start with Does.",
-      "explain": "Does Mia dance?"
+      "hint": "The helper word comes first. Then who? What? Where?",
+      "explain": "Does Mia dance at school?"
     },
     {
       "id": "w1-bk-023",
@@ -4360,7 +4649,7 @@
     },
     {
       "id": "w1-bk-025",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "fill",
       "target": "affirmative",
@@ -4372,15 +4661,16 @@
         "smiles"
       ],
       "pool": [
+        "smiles",
         "smile",
-        "smiles"
+        "smiling"
       ],
       "hint": "Sam = he.",
       "explain": "Sam smiles at his friends."
     },
     {
       "id": "w1-bk-026",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "fill",
       "target": "affirmative",
@@ -4392,15 +4682,16 @@
         "visits"
       ],
       "pool": [
+        "visits",
         "visit",
-        "visits"
+        "visiting"
       ],
       "hint": "Mia = she.",
       "explain": "Mia visits her grandma on Sunday."
     },
     {
       "id": "w1-bk-027",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "fill",
       "target": "affirmative",
@@ -4413,14 +4704,15 @@
       ],
       "pool": [
         "dance",
-        "dances"
+        "dances",
+        "dancing"
       ],
       "hint": "Ana and Mia = they.",
       "explain": "Ana and Mia dance at school."
     },
     {
       "id": "w1-bk-028",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "fill",
       "target": "negative",
@@ -4433,14 +4725,15 @@
       ],
       "pool": [
         "ride",
-        "rides"
+        "rides",
+        "riding"
       ],
-      "hint": "After doesn't, use ride.",
+      "hint": "Look at doesn't. It already shows who does it. Does the next verb change again?",
       "explain": "Leo doesn't ride a bike."
     },
     {
       "id": "w1-bk-029",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "fill",
       "target": "question",
@@ -4453,14 +4746,15 @@
       ],
       "pool": [
         "live",
-        "lives"
+        "lives",
+        "living"
       ],
-      "hint": "After Do, use live.",
+      "hint": "Do is a helper word. Which form of the verb comes after a helper?",
       "explain": "Do you live in a city?"
     },
     {
       "id": "w1-bk-030",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "fill",
       "target": "affirmative",
@@ -4472,159 +4766,160 @@
         "speaks"
       ],
       "pool": [
+        "speaks",
         "speak",
-        "speaks"
+        "speaking"
       ],
       "hint": "Mia = she.",
       "explain": "Mia speaks English with Ana."
     },
     {
       "id": "w1-vb-001",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "v-run",
-      "prompt": "Look. What does Leo do?",
+      "prompt": "Look. What does Leo do every morning?",
       "options": [
-        "run",
-        "swim",
-        "sleep"
+        "He swims.",
+        "He runs.",
+        "He sleeps."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at the picture.",
-      "explain": "Leo runs."
+      "explain": "He runs."
     },
     {
       "id": "w1-vb-002",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "v-swim",
-      "prompt": "Look. What does Sam do?",
+      "prompt": "Look. What does Sam do on Saturday?",
       "options": [
-        "climb",
-        "swim",
-        "cook"
+        "He climbs.",
+        "He cooks.",
+        "He swims."
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Look at the picture.",
-      "explain": "Sam swims."
+      "explain": "He swims."
     },
     {
       "id": "w1-vb-003",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "v-draw",
-      "prompt": "Look. What does Ana do?",
+      "prompt": "Look. What does Ana do after school?",
       "options": [
-        "sing",
-        "write a letter",
-        "draw a picture"
+        "She draws a picture.",
+        "She sings.",
+        "She writes a letter."
       ],
-      "answer": "c",
+      "answer": "a",
       "hint": "Look at the picture.",
-      "explain": "Ana draws a picture."
+      "explain": "She draws a picture."
     },
     {
       "id": "w1-vb-004",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "v-sleep",
-      "prompt": "Look. What does Pepper do?",
+      "prompt": "Look. What does Pepper do in the afternoon?",
       "options": [
-        "sleep",
-        "jump",
-        "eat"
+        "It jumps.",
+        "It sleeps.",
+        "It eats."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at the picture.",
-      "explain": "Pepper sleeps."
+      "explain": "It sleeps."
     },
     {
       "id": "w1-vb-005",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "v-climb",
-      "prompt": "Look. What does Ana do?",
+      "prompt": "Look. What does Ana do in the park?",
       "options": [
-        "fly a kite",
-        "climb a tree",
-        "run"
+        "She flies a kite.",
+        "She runs.",
+        "She climbs a tree."
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Look at the picture.",
-      "explain": "Ana climbs a tree."
+      "explain": "She climbs a tree."
     },
     {
       "id": "w1-vb-006",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "v-wash",
-      "prompt": "Look. What does Leo do?",
+      "prompt": "Look. What does Leo do before lunch?",
       "options": [
-        "wash his hands",
-        "cook pancakes",
-        "catch a ball"
+        "He washes his hands.",
+        "He cooks pancakes.",
+        "He catches a ball."
       ],
       "answer": "a",
       "hint": "Look at the picture.",
-      "explain": "Leo washes his hands."
+      "explain": "He washes his hands."
     },
     {
       "id": "w1-vb-007",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "v-fly",
-      "prompt": "Look. What does Sam do?",
+      "prompt": "Look. What does Sam do on Sunday?",
       "options": [
-        "swim",
-        "fly a kite",
-        "feed the cat"
+        "He swims.",
+        "He flies a kite.",
+        "He feeds the cat."
       ],
       "answer": "b",
       "hint": "Look at the picture.",
-      "explain": "Sam flies a kite."
+      "explain": "He flies a kite."
     },
     {
       "id": "w1-vb-008",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "v-listen",
-      "prompt": "Look. What does Ana do?",
+      "prompt": "Look. What does Ana do every evening?",
       "options": [
-        "sing a song",
-        "jump",
-        "listen to music"
+        "She sings a song.",
+        "She jumps.",
+        "She listens to music."
       ],
       "answer": "c",
       "hint": "Look at the picture.",
-      "explain": "Ana listens to music."
+      "explain": "She listens to music."
     },
     {
       "id": "w1-vb-009",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4637,12 +4932,12 @@
         "fly"
       ],
       "answer": "b",
-      "hint": "fly → flies (y → ies).",
+      "hint": "Look at the letter before the y. What happens to the y with “he”?",
       "explain": "Sam flies a kite."
     },
     {
       "id": "w1-vb-010",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4650,16 +4945,17 @@
       "image": "v-catch",
       "prompt": "Leo ___ the ball.",
       "options": [
+        "catchs",
         "catches",
-        "catchs"
+        "catch"
       ],
-      "answer": "a",
-      "hint": "catch + es.",
+      "answer": "b",
+      "hint": "Look at the last letters: -ch. What do we add with “he”?",
       "explain": "Leo catches the ball."
     },
     {
       "id": "w1-vb-011",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4668,15 +4964,16 @@
       "prompt": "He ___ his hands.",
       "options": [
         "wash",
+        "washs",
         "washes"
       ],
-      "answer": "b",
-      "hint": "he → washes.",
+      "answer": "c",
+      "hint": "Look at the last letters: -sh. What do we add with “he”?",
       "explain": "He washes his hands."
     },
     {
       "id": "w1-vb-012",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4685,7 +4982,8 @@
       "prompt": "We ___ songs at school.",
       "options": [
         "sing",
-        "sings"
+        "sings",
+        "singing"
       ],
       "answer": "a",
       "hint": "Look at we.",
@@ -4693,7 +4991,7 @@
     },
     {
       "id": "w1-vb-013",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "negative",
@@ -4702,15 +5000,16 @@
       "prompt": "Sam doesn't ___ pizza.",
       "options": [
         "cooks",
-        "cook"
+        "cook",
+        "cooking"
       ],
       "answer": "b",
-      "hint": "After doesn't, use cook.",
+      "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?",
       "explain": "Sam doesn't cook pizza."
     },
     {
       "id": "w1-vb-014",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "negative",
@@ -4719,15 +5018,16 @@
       "prompt": "Pepper ___ sleep at school.",
       "options": [
         "don't",
+        "isn't",
         "doesn't"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Pepper = it.",
       "explain": "Pepper doesn't sleep at school."
     },
     {
       "id": "w1-vb-015",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "question",
@@ -4735,16 +5035,17 @@
       "image": "v-climb",
       "prompt": "___ Ana climb trees?",
       "options": [
+        "Does",
         "Do",
-        "Does"
+        "Is"
       ],
-      "answer": "b",
-      "hint": "Ana = she → Does.",
+      "answer": "a",
+      "hint": "Look at the word after the gap. Which helper word opens a question about Ana?",
       "explain": "Does Ana climb trees?"
     },
     {
       "id": "w1-vb-016",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "question",
@@ -4752,11 +5053,12 @@
       "image": "v-swim",
       "prompt": "Do you ___ in the pool?",
       "options": [
+        "swims",
         "swim",
-        "swims"
+        "swimming"
       ],
-      "answer": "a",
-      "hint": "After Do, use swim.",
+      "answer": "b",
+      "hint": "Do is a helper word. Which form of the verb comes after a helper?",
       "explain": "Do you swim in the pool?"
     },
     {
@@ -4826,7 +5128,7 @@
     },
     {
       "id": "w1-vb-020",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "fill",
       "target": "affirmative",
@@ -4838,15 +5140,16 @@
         "opens"
       ],
       "pool": [
+        "opens",
         "open",
-        "opens"
+        "opening"
       ],
       "hint": "Mia = she.",
       "explain": "Mia opens the window."
     },
     {
       "id": "w1-vb-021",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "fill",
       "target": "affirmative",
@@ -4858,35 +5161,37 @@
         "cleans"
       ],
       "pool": [
+        "cleans",
         "clean",
-        "cleans"
+        "cleaning"
       ],
-      "hint": "she → cleans.",
+      "hint": "Is it one person or more? Think about the verb ending after “She”.",
       "explain": "She cleans her room on Sunday."
     },
     {
       "id": "w1-vb-022",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "fill",
       "target": "affirmative",
       "level": 1,
       "image": "v-run",
-      "text": "They ___ in the park.",
+      "text": "I ___ in the park every morning.",
       "base": "run",
       "answers": [
         "run"
       ],
       "pool": [
         "run",
-        "runs"
+        "runs",
+        "running"
       ],
-      "hint": "Look at they.",
-      "explain": "They run in the park."
+      "hint": "Leo is speaking. Does the verb change after “I”?",
+      "explain": "I run in the park every morning."
     },
     {
       "id": "w1-vb-023",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "fill",
       "target": "negative",
@@ -4899,14 +5204,15 @@
       ],
       "pool": [
         "draw",
-        "draws"
+        "draws",
+        "drawing"
       ],
-      "hint": "After don't, use draw.",
+      "hint": "Don't is a helper word. Which form of the verb comes after a helper?",
       "explain": "I don't draw on the wall."
     },
     {
       "id": "w1-vb-024",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "fill",
       "target": "question",
@@ -4919,10 +5225,1507 @@
       ],
       "pool": [
         "listen",
-        "listens"
+        "listens",
+        "listening"
       ],
-      "hint": "After Does, use listen.",
+      "hint": "Look at Does. It already shows who does it. Does the next verb change again?",
       "explain": "Does Ana listen to music?"
+    },
+    {
+      "id": "w1-clues-001",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "negative",
+      "text": "Mia is a vegetarian, so she ___ meat.",
+      "answers": [
+        "doesn’t eat"
+      ],
+      "pool": [
+        "doesn’t eat",
+        "don’t eat",
+        "eats"
+      ],
+      "hint": "What does a vegetarian not do? Then look at “she”.",
+      "explain": "Mia is a vegetarian, so she doesn’t eat meat.",
+      "base": "eat"
+    },
+    {
+      "id": "w1-clues-002",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "My uncle is a pilot. He ___ to ten different countries every month.",
+      "answers": [
+        "flies"
+      ],
+      "pool": [
+        "flies",
+        "fly",
+        "flys"
+      ],
+      "hint": "fly + he: what happens to the y?",
+      "explain": "My uncle is a pilot. He flies to ten different countries every month.",
+      "base": "fly"
+    },
+    {
+      "id": "w1-clues-003",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ your parents speak English?” “Yes, they do.”",
+      "answers": [
+        "Do"
+      ],
+      "pool": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "hint": "Look at “parents” and at the short answer.",
+      "explain": "“Do your parents speak English?” “Yes, they do.”"
+    },
+    {
+      "id": "w1-clues-004",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "negative",
+      "text": "Penguins ___ in trees. They live on the ice.",
+      "answers": [
+        "don’t live"
+      ],
+      "pool": [
+        "don’t live",
+        "doesn’t live",
+        "live"
+      ],
+      "hint": "One penguin or many?",
+      "explain": "Penguins don’t live in trees. They live on the ice.",
+      "base": "live"
+    },
+    {
+      "id": "w1-clues-005",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Our school bus ___ at eight, so we have to be there on time.",
+      "answers": [
+        "leaves"
+      ],
+      "pool": [
+        "leaves",
+        "leave",
+        "leavs"
+      ],
+      "hint": "our school bus = it",
+      "explain": "Our school bus leaves at eight, so we have to be there on time.",
+      "base": "leave"
+    },
+    {
+      "id": "w1-clues-006",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "negative",
+      "text": "“Does Leo wear glasses?” “Yes, but he ___ them for football.”",
+      "answers": [
+        "doesn’t wear"
+      ],
+      "pool": [
+        "doesn’t wear",
+        "don’t wear",
+        "doesn’t wears"
+      ],
+      "hint": "but → the opposite. After doesn’t: the base verb.",
+      "explain": "“Does Leo wear glasses?” “Yes, but he doesn’t wear them for football.”",
+      "base": "wear"
+    },
+    {
+      "id": "w1-clues-007",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Sam ___ his teeth twice a day, so his dentist is happy.",
+      "answers": [
+        "brushes"
+      ],
+      "pool": [
+        "brushes",
+        "brushs",
+        "brush"
+      ],
+      "hint": "brush ends in -sh.",
+      "explain": "Sam brushes his teeth twice a day, so his dentist is happy.",
+      "base": "brush"
+    },
+    {
+      "id": "w1-clues-008",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "My friends and I ___ the same music, so we go to concerts together.",
+      "answers": [
+        "like"
+      ],
+      "pool": [
+        "like",
+        "likes",
+        "doesn’t like"
+      ],
+      "hint": "my friends and I = we",
+      "explain": "My friends and I like the same music, so we go to concerts together.",
+      "base": "like"
+    },
+    {
+      "id": "w1-clues-009",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“What time ___ the library close?” “At six.”",
+      "answers": [
+        "does"
+      ],
+      "pool": [
+        "does",
+        "do",
+        "is"
+      ],
+      "hint": "the library = it. There is a verb: close.",
+      "explain": "“What time does the library close?” “At six.”"
+    },
+    {
+      "id": "w1-clues-010",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "The baby ___ when she is hungry. Everybody in the street hears her!",
+      "answers": [
+        "cries"
+      ],
+      "pool": [
+        "cries",
+        "crys",
+        "cry"
+      ],
+      "hint": "cry + she: what happens to the y?",
+      "explain": "The baby cries when she is hungry. Everybody in the street hears her!",
+      "base": "cry"
+    },
+    {
+      "id": "w1-clues-011",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "negative",
+      "text": "We ___ our car in the city. We always take the bus.",
+      "answers": [
+        "don’t use"
+      ],
+      "pool": [
+        "don’t use",
+        "doesn’t use",
+        "use"
+      ],
+      "hint": "Do they take the car or the bus?",
+      "explain": "We don’t use our car in the city. We always take the bus.",
+      "base": "use"
+    },
+    {
+      "id": "w1-clues-012",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Ms. Rosa ___ English, but she speaks Spanish at home.",
+      "answers": [
+        "teaches"
+      ],
+      "pool": [
+        "teaches",
+        "teachs",
+        "teach"
+      ],
+      "hint": "teach ends in -ch.",
+      "explain": "Ms. Rosa teaches English, but she speaks Spanish at home.",
+      "base": "teach"
+    },
+    {
+      "id": "w1-clues-013",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "negative",
+      "text": "“Do cats like water?” “Most cats ___. They hate it!”",
+      "answers": [
+        "don’t"
+      ],
+      "pool": [
+        "don’t",
+        "doesn’t",
+        "aren’t"
+      ],
+      "hint": "A Do question → a do answer.",
+      "explain": "“Do cats like water?” “Most cats don’t. They hate it!”"
+    },
+    {
+      "id": "w1-clues-014",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "negative",
+      "text": "This shop ___ on Sundays, so buy your bread on Saturday.",
+      "answers": [
+        "doesn’t open"
+      ],
+      "pool": [
+        "doesn’t open",
+        "don’t open",
+        "opens"
+      ],
+      "hint": "Why do we buy bread on Saturday?",
+      "explain": "This shop doesn’t open on Sundays, so buy your bread on Saturday.",
+      "base": "open"
+    },
+    {
+      "id": "w1-clues-015",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“How ___ you go to school?” “On foot.”",
+      "answers": [
+        "do"
+      ],
+      "pool": [
+        "do",
+        "does",
+        "are"
+      ],
+      "hint": "Look at “you”. There is a verb: go.",
+      "explain": "“How do you go to school?” “On foot.”"
+    },
+    {
+      "id": "w1-clues-016",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Water ___ at 100 degrees.",
+      "answers": [
+        "boils"
+      ],
+      "pool": [
+        "boils",
+        "boil",
+        "boiles"
+      ],
+      "hint": "water = it",
+      "explain": "Water boils at 100 degrees.",
+      "base": "boil"
+    },
+    {
+      "id": "w1-clues-017",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "My brother ___ his homework in the morning, five minutes before school!",
+      "answers": [
+        "does"
+      ],
+      "pool": [
+        "does",
+        "do",
+        "dos"
+      ],
+      "hint": "my brother = he",
+      "explain": "My brother does his homework in the morning, five minutes before school!",
+      "base": "do"
+    },
+    {
+      "id": "w1-clues-018",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ your grandpa have a phone?” “Yes, but he never uses it!”",
+      "answers": [
+        "Does"
+      ],
+      "pool": [
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "hint": "your grandpa = he. There is a verb: have.",
+      "explain": "“Does your grandpa have a phone?” “Yes, but he never uses it!”"
+    },
+    {
+      "id": "w1-clues-019",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "negative",
+      "text": "Leo and his sister share a room, but they ___ the same things. She loves pink, and he hates it.",
+      "answers": [
+        "don’t like"
+      ],
+      "pool": [
+        "don’t like",
+        "doesn’t like",
+        "like"
+      ],
+      "hint": "Do they agree?",
+      "explain": "Leo and his sister share a room, but they don’t like the same things. She loves pink, and he hates it.",
+      "base": "like"
+    },
+    {
+      "id": "w1-clues-020",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“Who ___ breakfast in your family?” “My dad.”",
+      "answers": [
+        "makes"
+      ],
+      "pool": [
+        "makes",
+        "make",
+        "does make"
+      ],
+      "hint": "Who + verb with -s. No do / does here.",
+      "explain": "“Who makes breakfast in your family?” “My dad.”",
+      "base": "make"
+    },
+    {
+      "id": "w1-text-001",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "My Grandma",
+      "image": "visit-grandma",
+      "layout": "text",
+      "text": "My grandma ___ English in a small village. She ___ twelve chickens and one lazy cat. Every morning, she ___ up at six and ___ the chickens.\n\nThe cat ___. It ___ on the sofa all day!",
+      "answers": [
+        "teaches",
+        "has",
+        "gets",
+        "feeds",
+        "doesn’t help",
+        "sleeps"
+      ],
+      "cues": [
+        "teach",
+        "have",
+        "get",
+        "feed",
+        "not / help",
+        "sleep"
+      ],
+      "pool": [
+        "teaches",
+        "has",
+        "gets",
+        "feeds",
+        "doesn’t help",
+        "sleeps",
+        "don’t help",
+        "teach"
+      ],
+      "hint": "Read the whole text first. Who does it? he / she / it → verb + s. I / you / we / they → no -s.",
+      "explain": "1. teaches · 2. has · 3. gets · 4. feeds · 5. doesn’t help · 6. sleeps"
+    },
+    {
+      "id": "w1-text-002",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Mr. Hill, the Firefighter",
+      "layout": "text",
+      "text": "Mr. Hill is a firefighter. He ___ a big red truck. He ___ in an office. When the bell rings, he ___ to the truck. He and his team ___ heavy coats and helmets.\n\nMr. Hill’s children ___ him every night, because he sometimes works until morning. But on Sundays, he ___ pancakes for them!",
+      "answers": [
+        "drives",
+        "doesn’t work",
+        "runs",
+        "wear",
+        "don’t see",
+        "makes"
+      ],
+      "cues": [
+        "drive",
+        "not / work",
+        "run",
+        "wear",
+        "not / see",
+        "make"
+      ],
+      "pool": [
+        "drives",
+        "doesn’t work",
+        "runs",
+        "wear",
+        "don’t see",
+        "makes",
+        "doesn’t see",
+        "wears"
+      ],
+      "hint": "Read the whole text first. Who does it? he / she / it → verb + s. I / you / we / they → no -s.",
+      "explain": "1. drives · 2. doesn’t work · 3. runs · 4. wear · 5. don’t see · 6. makes"
+    },
+    {
+      "id": "w1-text-003",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Very Strange School",
+      "layout": "text",
+      "text": "At our school, the lessons ___ at ten o’clock at night! We ___ lamps, because we ___ very well in the dark. Our teacher, Mr. Hoot, ___ into the classroom through the window. He ___ noise.\n\nAt six in the morning, we ___ home and sleep. Who are we? We are owls!",
+      "answers": [
+        "start",
+        "don’t use",
+        "see",
+        "flies",
+        "doesn’t like",
+        "go"
+      ],
+      "cues": [
+        "start",
+        "not / use",
+        "see",
+        "fly",
+        "not / like",
+        "go"
+      ],
+      "pool": [
+        "start",
+        "don’t use",
+        "see",
+        "flies",
+        "doesn’t like",
+        "go",
+        "doesn’t use",
+        "starts"
+      ],
+      "hint": "Read the whole text first. Who does it? he / she / it → verb + s. I / you / we / they → no -s.",
+      "explain": "1. start · 2. don’t use · 3. see · 4. flies · 5. doesn’t like · 6. go"
+    },
+    {
+      "id": "w1-text-004",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "An Email from Tom",
+      "layout": "text",
+      "text": "Hi Sam!\n\nI’m your new pen friend. I ___ from Canada, and I ___ two brothers. My big brother and I ___ ice hockey every weekend, and we love it. My mom ___ us to the match in her old car. My little brother ___. He is only three!\n\nWhat about you? ___ sports?\n\nTom",
+      "answers": [
+        "come",
+        "have",
+        "play",
+        "takes",
+        "doesn’t play",
+        "Do you like"
+      ],
+      "cues": [
+        "come",
+        "have",
+        "play",
+        "take",
+        "not / play",
+        "you / like"
+      ],
+      "pool": [
+        "come",
+        "have",
+        "play",
+        "takes",
+        "doesn’t play",
+        "Do you like",
+        "Does you like",
+        "don’t play"
+      ],
+      "hint": "Read the whole text first. Who does it? he / she / it → verb + s. I / you / we / they → no -s.",
+      "explain": "1. come · 2. have · 3. play · 4. takes · 5. doesn’t play · 6. Do you like"
+    },
+    {
+      "id": "w1-text-005",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "The Baker",
+      "layout": "text",
+      "text": "Leo’s dad is a baker, so he ___ to bed at eight and ___ up at three. Leo and his mom ___ the door, but they ___ their eyes.\n\nThe first people ___ at six. They want warm bread. But Dad never eats bread at home. “___ why?” he asks. “I ___ bread all day!”",
+      "answers": [
+        "goes",
+        "gets",
+        "hear",
+        "don’t open",
+        "come",
+        "Do you know",
+        "see"
+      ],
+      "cues": [
+        "go",
+        "get",
+        "hear",
+        "not / open",
+        "come",
+        "you / know",
+        "see"
+      ],
+      "pool": [
+        "goes",
+        "gets",
+        "hear",
+        "don’t open",
+        "come",
+        "Do you know",
+        "see",
+        "doesn’t open",
+        "comes"
+      ],
+      "hint": "Read the whole text first. Who does it? he / she / it → verb + s. I / you / we / they → no -s.",
+      "explain": "1. goes · 2. gets · 3. hear · 4. don’t open · 5. come · 6. Do you know · 7. see"
+    },
+    {
+      "id": "w1-text-006",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Poor Pepper!",
+      "layout": "text",
+      "text": "Pepper the cat ___ breakfast with Mia at seven. At ten, Pepper ___ Mrs. Hill next door, and she ___ it some fish. After lunch, two students upstairs ___ their chicken with Pepper.\n\nIn the evening, Pepper sits in front of Dad and cries. “Poor Pepper!” says Dad. “___ this cat?” Dad ___ the truth!",
+      "answers": [
+        "eats",
+        "visits",
+        "gives",
+        "share",
+        "Does anyone feed",
+        "doesn’t know"
+      ],
+      "cues": [
+        "eat",
+        "visit",
+        "give",
+        "share",
+        "anyone / feed",
+        "not / know"
+      ],
+      "pool": [
+        "eats",
+        "visits",
+        "gives",
+        "share",
+        "Does anyone feed",
+        "doesn’t know",
+        "Do anyone feed",
+        "don’t know"
+      ],
+      "hint": "Read the whole text first. Who does it? he / she / it → verb + s. I / you / we / they → no -s.",
+      "explain": "1. eats · 2. visits · 3. gives · 4. share · 5. Does anyone feed · 6. doesn’t know"
+    },
+    {
+      "id": "w1-talk-001",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "New at School",
+      "image": "walk-to-school",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Zoe",
+          "text": "Hi! ___ near here?"
+        },
+        {
+          "who": "Leo",
+          "text": "Yes, ___. I ___ to school. And you?"
+        },
+        {
+          "who": "Zoe",
+          "text": "I live far away, so I ___ the bus. ___ to this school, too?"
+        },
+        {
+          "who": "Leo",
+          "text": "Yes, she does. She’s in class 5B."
+        }
+      ],
+      "answers": [
+        "Do you live",
+        "I do",
+        "walk",
+        "take",
+        "Does your sister go"
+      ],
+      "cues": [
+        "you / live",
+        "✓",
+        "walk",
+        "take",
+        "your sister / go"
+      ],
+      "pool": [
+        "Do you live",
+        "I do",
+        "walk",
+        "take",
+        "Does your sister go",
+        "Do your sister go",
+        "I am"
+      ],
+      "hint": "Question: Do / Does + who + verb. Short answer: do / does.",
+      "explain": "1. Do you live · 2. I do · 3. walk · 4. take · 5. Does your sister go"
+    },
+    {
+      "id": "w1-talk-002",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "At the Doctor’s",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Doctor",
+          "text": "What ___ for breakfast, Leo?"
+        },
+        {
+          "who": "Leo",
+          "text": "I ___ in the morning. I’m not hungry."
+        },
+        {
+          "who": "Doctor",
+          "text": "And ___ breakfast?"
+        },
+        {
+          "who": "Leo",
+          "text": "Yes, ___. He ___ eggs and milk every day."
+        },
+        {
+          "who": "Doctor",
+          "text": "Your brother is right! Breakfast gives you energy."
+        }
+      ],
+      "answers": [
+        "do you eat",
+        "don’t eat",
+        "does your brother have",
+        "he does",
+        "has"
+      ],
+      "cues": [
+        "you / eat",
+        "not / eat",
+        "your brother / have",
+        "✓",
+        "have"
+      ],
+      "pool": [
+        "do you eat",
+        "don’t eat",
+        "does your brother have",
+        "he does",
+        "has",
+        "do your brother have",
+        "he is"
+      ],
+      "hint": "Question: Do / Does + who + verb. Short answer: do / does.",
+      "explain": "1. do you eat · 2. don’t eat · 3. does your brother have · 4. he does · 5. has"
+    },
+    {
+      "id": "w1-talk-003",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Birthday Present",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "It’s Ana’s birthday on Friday. What ___?"
+        },
+        {
+          "who": "Mia",
+          "text": "She ___ all animals, and she ___ the guitar."
+        },
+        {
+          "who": "Sam",
+          "text": "___ a guitar book?"
+        },
+        {
+          "who": "Mia",
+          "text": "Yes, ___. She has ten! But she ___ a bag for her guitar."
+        },
+        {
+          "who": "Sam",
+          "text": "Great idea!"
+        }
+      ],
+      "answers": [
+        "does she like",
+        "loves",
+        "plays",
+        "Does she have",
+        "she does",
+        "doesn’t have"
+      ],
+      "cues": [
+        "she / like",
+        "love",
+        "play",
+        "she / have",
+        "✓",
+        "not / have"
+      ],
+      "pool": [
+        "does she like",
+        "loves",
+        "plays",
+        "Does she have",
+        "she does",
+        "doesn’t have",
+        "does she likes",
+        "don’t have"
+      ],
+      "hint": "Question: Do / Does + who + verb. Short answer: do / does.",
+      "explain": "1. does she like · 2. loves · 3. plays · 4. Does she have · 5. she does · 6. doesn’t have"
+    },
+    {
+      "id": "w1-talk-004",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "The New Neighbors",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Mia",
+          "text": "We have new neighbors. They’re from Spain."
+        },
+        {
+          "who": "Leo",
+          "text": "___ English?"
+        },
+        {
+          "who": "Mia",
+          "text": "Yes, ___. The woman ___ Spanish at our school."
+        },
+        {
+          "who": "Leo",
+          "text": "___ any children?"
+        },
+        {
+          "who": "Mia",
+          "text": "No, ___. But they have a very big dog. It ___ all night!"
+        }
+      ],
+      "answers": [
+        "Do they speak",
+        "they do",
+        "teaches",
+        "Do they have",
+        "they don’t",
+        "barks"
+      ],
+      "cues": [
+        "they / speak",
+        "✓",
+        "teach",
+        "they / have",
+        "✗",
+        "bark"
+      ],
+      "pool": [
+        "Do they speak",
+        "they do",
+        "teaches",
+        "Do they have",
+        "they don’t",
+        "barks",
+        "Does they have",
+        "teach"
+      ],
+      "hint": "Question: Do / Does + who + verb. Short answer: do / does.",
+      "explain": "1. Do they speak · 2. they do · 3. teaches · 4. Do they have · 5. they don’t · 6. barks"
+    },
+    {
+      "id": "w1-talk-005",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Robot for Sale",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "___ the house?"
+        },
+        {
+          "who": "Seller",
+          "text": "Yes, ___. And it ___ coffee."
+        },
+        {
+          "who": "Sam",
+          "text": "How many hours a day ___?"
+        },
+        {
+          "who": "Seller",
+          "text": "Twenty-four! Robots ___ tired."
+        },
+        {
+          "who": "Sam",
+          "text": "Wow! And ___ homework?"
+        },
+        {
+          "who": "Seller",
+          "text": "No, ___. Sorry!"
+        }
+      ],
+      "answers": [
+        "Does this robot clean",
+        "it does",
+        "makes",
+        "does it work",
+        "don’t get",
+        "does it do",
+        "it doesn’t"
+      ],
+      "cues": [
+        "this robot / clean",
+        "✓",
+        "make",
+        "it / work",
+        "not / get",
+        "it / do",
+        "✗"
+      ],
+      "pool": [
+        "Does this robot clean",
+        "it does",
+        "makes",
+        "does it work",
+        "don’t get",
+        "does it do",
+        "it doesn’t",
+        "do it work",
+        "doesn’t get"
+      ],
+      "hint": "Question: Do / Does + who + verb. Short answer: do / does.",
+      "explain": "1. Does this robot clean · 2. it does · 3. makes · 4. does it work · 5. don’t get · 6. does it do · 7. it doesn’t"
+    },
+    {
+      "id": "w1-chart-001",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Mia and Tom",
+      "card": "fill-hobbies",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Mia and her dad have a chess board. She ___ every Saturday."
+        },
+        {
+          "text": "She ___ TV, because she ___ comics in the evening."
+        },
+        {
+          "text": "Tom ___ every big match on TV."
+        },
+        {
+          "text": "“A game of chess, Tom?” “Sorry, I ___ chess.”"
+        }
+      ],
+      "answers": [
+        "plays",
+        "doesn’t watch",
+        "reads",
+        "watches",
+        "don’t play"
+      ],
+      "cues": [
+        "play",
+        "not / watch",
+        "read",
+        "watch",
+        "not / play"
+      ],
+      "pool": [
+        "plays",
+        "doesn’t watch",
+        "reads",
+        "watches",
+        "don’t play",
+        "watchs",
+        "doesn’t play"
+      ],
+      "hint": "Find the fact in the card. ✓ = yes. ✗ = don’t / doesn’t.",
+      "explain": "1. plays · 2. doesn’t watch · 3. reads · 4. watches · 5. don’t play"
+    },
+    {
+      "id": "w1-chart-002",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Do You Know These Animals?",
+      "card": "fill-animals",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Rabbits love grass, but they ___ meat."
+        },
+        {
+          "text": "An owl ___ at night, when it is dark."
+        },
+        {
+          "text": "A giant panda ___ bamboo for twelve hours a day!"
+        },
+        {
+          "text": "Some bears sleep all winter, but a giant panda ___ all winter."
+        },
+        {
+          "text": "Bees ___ honey."
+        },
+        {
+          "text": "“___ alone?” “No, they work in big families.”"
+        }
+      ],
+      "answers": [
+        "don’t eat",
+        "hunts",
+        "eats",
+        "doesn’t sleep",
+        "make",
+        "Do bees work"
+      ],
+      "cues": [
+        "not / eat",
+        "hunt",
+        "eat",
+        "not / sleep",
+        "make",
+        "bees / work"
+      ],
+      "pool": [
+        "don’t eat",
+        "hunts",
+        "eats",
+        "doesn’t sleep",
+        "make",
+        "Do bees work",
+        "makes",
+        "doesn’t eat"
+      ],
+      "hint": "Find the fact in the card. ✓ = yes. ✗ = don’t / doesn’t.",
+      "explain": "1. don’t eat · 2. hunts · 3. eats · 4. doesn’t sleep · 5. make · 6. Do bees work"
+    },
+    {
+      "id": "w1-chart-003",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Busy Sunday",
+      "card": "fill-sunday",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Leo ___ at nine on Sundays."
+        },
+        {
+          "text": "In the morning, he ___ tennis with his dad."
+        },
+        {
+          "text": "Then they ___ lunch with Grandma."
+        },
+        {
+          "text": "“When ___ his homework?” “At eight in the evening!”"
+        },
+        {
+          "text": "So he ___ much time for TV."
+        }
+      ],
+      "answers": [
+        "gets up",
+        "plays",
+        "have",
+        "does Leo do",
+        "doesn’t have"
+      ],
+      "cues": [
+        "get up",
+        "play",
+        "have",
+        "Leo / do",
+        "not / have"
+      ],
+      "pool": [
+        "gets up",
+        "plays",
+        "have",
+        "does Leo do",
+        "doesn’t have",
+        "do Leo do",
+        "don’t have"
+      ],
+      "hint": "Find the time or the person in the card. Leo = he. Leo and Dad = they.",
+      "explain": "1. gets up · 2. plays · 3. have · 4. does Leo do · 5. doesn’t have"
+    },
+    {
+      "id": "w1-chart-004",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Questions about the Club",
+      "card": "fill-club",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "“When ___?” “On Monday and Thursday.”"
+        },
+        {
+          "text": "“Who ___ you?” “Mr. Bell.”"
+        },
+        {
+          "text": "“___ for the club?” “No, it’s free.”"
+        },
+        {
+          "text": "“What ___?” “A snack.”"
+        },
+        {
+          "text": "“___ at five?” “No, at four!”"
+        }
+      ],
+      "answers": [
+        "does the club meet",
+        "teaches",
+        "Do we pay",
+        "do I bring",
+        "Does it start"
+      ],
+      "cues": [
+        "the club / meet",
+        "teach",
+        "we / pay",
+        "I / bring",
+        "it / start"
+      ],
+      "pool": [
+        "does the club meet",
+        "teaches",
+        "Do we pay",
+        "do I bring",
+        "Does it start",
+        "do the club meet",
+        "does I bring"
+      ],
+      "hint": "Read the answer first. Then find the fact in the card. The club = it → does. I / we → do.",
+      "explain": "1. does the club meet · 2. teaches · 3. Do we pay · 4. do I bring · 5. Does it start"
+    },
+    {
+      "id": "w1-halves-001",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Who does what?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "A dentist ___."
+        },
+        {
+          "text": "Bees ___."
+        },
+        {
+          "text": "A pilot ___."
+        },
+        {
+          "text": "Firefighters ___."
+        },
+        {
+          "text": "A vet ___."
+        }
+      ],
+      "answers": [
+        "looks after your teeth",
+        "make honey",
+        "flies planes",
+        "put out fires",
+        "helps sick animals"
+      ],
+      "pool": [
+        "looks after your teeth",
+        "make honey",
+        "flies planes",
+        "put out fires",
+        "helps sick animals",
+        "fly planes"
+      ],
+      "hint": "Read both halves together. Look for he, she, it, we and they.",
+      "explain": "1. looks after your teeth · 2. make honey · 3. flies planes · 4. put out fires · 5. helps sick animals"
+    },
+    {
+      "id": "w1-halves-002",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "but …",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Penguins are birds, but ___."
+        },
+        {
+          "text": "Tom has a bike, but ___."
+        },
+        {
+          "text": "We live near the sea, but ___."
+        },
+        {
+          "text": "Mia loves dogs, but ___."
+        },
+        {
+          "text": "My phone is very old, but ___."
+        }
+      ],
+      "answers": [
+        "they don’t fly",
+        "he doesn’t ride it in the rain",
+        "we don’t swim in winter",
+        "she doesn’t have one",
+        "it still works"
+      ],
+      "pool": [
+        "they don’t fly",
+        "he doesn’t ride it in the rain",
+        "we don’t swim in winter",
+        "she doesn’t have one",
+        "it still works",
+        "she don’t have one"
+      ],
+      "hint": "Read both halves together. Look for he, she, it, we and they.",
+      "explain": "1. they don’t fly · 2. he doesn’t ride it in the rain · 3. we don’t swim in winter · 4. she doesn’t have one · 5. it still works"
+    },
+    {
+      "id": "w1-halves-003",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "because …",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Tom is always late because ___."
+        },
+        {
+          "text": "Dad doesn’t need a car because ___."
+        },
+        {
+          "text": "We know all the songs because ___."
+        },
+        {
+          "text": "The twins speak Turkish at home because ___."
+        },
+        {
+          "text": "I don’t eat nuts because ___."
+        }
+      ],
+      "answers": [
+        "he gets up at half past eight",
+        "he works at home",
+        "we listen to them every day",
+        "their mom is from Ankara",
+        "they make me ill"
+      ],
+      "pool": [
+        "he gets up at half past eight",
+        "he works at home",
+        "we listen to them every day",
+        "their mom is from Ankara",
+        "they make me ill",
+        "he get up at half past eight"
+      ],
+      "hint": "Read both halves together. Look for he, she, it, we and they.",
+      "explain": "1. he gets up at half past eight · 2. he works at home · 3. we listen to them every day · 4. their mom is from Ankara · 5. they make me ill"
+    },
+    {
+      "id": "w1-halves-004",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Questions and Answers",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Do you walk to school? — ___"
+        },
+        {
+          "text": "Does Ana play the guitar? — ___"
+        },
+        {
+          "text": "Do your parents work on Saturday? — ___"
+        },
+        {
+          "text": "Does Sam like fish? — ___"
+        },
+        {
+          "text": "Does your phone take good photos? — ___"
+        }
+      ],
+      "answers": [
+        "No, I don’t. I take the bus.",
+        "Yes, she does. She’s very good!",
+        "No, they don’t. We go to the park together.",
+        "No, he doesn’t. He eats chicken.",
+        "Yes, it does. Look at this one!"
+      ],
+      "pool": [
+        "No, I don’t. I take the bus.",
+        "Yes, she does. She’s very good!",
+        "No, they don’t. We go to the park together.",
+        "No, he doesn’t. He eats chicken.",
+        "Yes, it does. Look at this one!",
+        "Yes, she do. She’s very good!"
+      ],
+      "hint": "Read both halves together. Look for he, she, it, we and they.",
+      "explain": "1. No, I don’t. I take the bus. · 2. Yes, she does. She’s very good! · 3. No, they don’t. We go to the park together. · 4. No, he doesn’t. He eats chicken. · 5. Yes, it does. Look at this one!"
+    },
+    {
+      "id": "w1-who-001",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "What’s My Job?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "She drives a red truck and wears a helmet. She’s a ___."
+        },
+        {
+          "text": "He looks after sick people in a hospital. He’s a ___."
+        },
+        {
+          "text": "She flies all over the world, but she doesn’t have wings. She’s a ___."
+        },
+        {
+          "text": "He gets up at three and makes bread. He’s a ___."
+        },
+        {
+          "text": "She works at a school and checks our homework. She’s a ___."
+        }
+      ],
+      "answers": [
+        "firefighter",
+        "nurse",
+        "pilot",
+        "baker",
+        "teacher"
+      ],
+      "pool": [
+        "firefighter",
+        "nurse",
+        "pilot",
+        "baker",
+        "teacher",
+        "farmer"
+      ],
+      "hint": "Read the whole clue. The second part helps you most.",
+      "explain": "1. firefighter · 2. nurse · 3. pilot · 4. baker · 5. teacher"
+    },
+    {
+      "id": "w1-who-002",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Which Animal Is It?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "It gives us milk, and it eats grass. It’s a ___."
+        },
+        {
+          "text": "It has a long neck, and it eats leaves from tall trees. It’s a ___."
+        },
+        {
+          "text": "It doesn’t have legs, but it moves fast. It’s a ___."
+        },
+        {
+          "text": "It jumps, and it carries its baby in a pocket. It’s a ___."
+        },
+        {
+          "text": "It sleeps upside down, and it flies at night. It’s a ___."
+        }
+      ],
+      "answers": [
+        "cow",
+        "giraffe",
+        "snake",
+        "kangaroo",
+        "bat"
+      ],
+      "pool": [
+        "cow",
+        "giraffe",
+        "snake",
+        "kangaroo",
+        "bat",
+        "lion"
+      ],
+      "hint": "Read the whole clue. The second part helps you most.",
+      "explain": "1. cow · 2. giraffe · 3. snake · 4. kangaroo · 5. bat"
+    },
+    {
+      "id": "w1-who-003",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "What Is It?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "It has four legs, but it doesn’t walk. You eat on it. It’s a ___."
+        },
+        {
+          "text": "It has hands, but it doesn’t have fingers. It tells the time. It’s a ___."
+        },
+        {
+          "text": "It has teeth, but it doesn’t bite. You use it for your hair. It’s a ___."
+        },
+        {
+          "text": "It has a lot of keys, but it doesn’t open doors. It makes music. It’s a ___."
+        },
+        {
+          "text": "It travels all over the world, but it stays in one corner of a letter. It’s a ___."
+        }
+      ],
+      "answers": [
+        "table",
+        "clock",
+        "comb",
+        "piano",
+        "stamp"
+      ],
+      "pool": [
+        "table",
+        "clock",
+        "comb",
+        "piano",
+        "stamp",
+        "phone"
+      ],
+      "hint": "Read the whole clue. The second part helps you most.",
+      "explain": "1. table · 2. clock · 3. comb · 4. piano · 5. stamp"
     }
   ]
 }

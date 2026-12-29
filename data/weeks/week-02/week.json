@@ -368,7 +368,7 @@
       "src": "assets/images/week-02/balls",
       "w": 1400,
       "h": 1050,
-      "alt": "Mia and Sam are putting many colourful balls into a big basket."
+      "alt": "Mia and Sam are putting many colorful balls into a big basket."
     },
     "sp-bat": {
       "src": "assets/images/week-02/bat",
@@ -586,7 +586,8 @@
           "image": "play-football",
           "options": [
             "plays",
-            "is playing"
+            "is playing",
+            "playing"
           ],
           "answer": "b",
           "explain": "Now → is playing."
@@ -596,10 +597,11 @@
           "prompt": "Shh! Pepper ___.",
           "image": "v-sleep",
           "options": [
-            "is sleeping",
-            "sleeps"
+            "sleeps",
+            "sleep",
+            "is sleeping"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "Shh! It is happening now: is sleeping."
         }
       ],
@@ -685,7 +687,8 @@
           "image": "v-sing",
           "options": [
             "is",
-            "are"
+            "are",
+            "am"
           ],
           "answer": "a",
           "explain": "Mia = she → is."
@@ -696,7 +699,8 @@
           "image": "they-watch-tv",
           "options": [
             "is",
-            "are"
+            "are",
+            "am"
           ],
           "answer": "b",
           "explain": "they → are."
@@ -752,10 +756,11 @@
           "prompt": "Leo ___ a ball.",
           "image": "v-catch",
           "options": [
+            "are catching",
             "is catching",
-            "are catching"
+            "is catch"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "Leo = he → is catching."
         },
         {
@@ -764,9 +769,10 @@
           "image": "v-listen",
           "options": [
             "is listen",
+            "listening",
             "is listening"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "is + listening."
         }
       ],
@@ -824,10 +830,11 @@
           "prompt": "I ___ water.",
           "image": "drink-water",
           "options": [
-            "am drinking",
-            "is drinking"
+            "is drinking",
+            "am drink",
+            "am drinking"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "I → am drinking."
         },
         {
@@ -835,10 +842,11 @@
           "prompt": "Sam and Leo ___ chess.",
           "image": "play-chess",
           "options": [
+            "are playing",
             "is playing",
-            "are playing"
+            "are play"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "Sam and Leo = they → are playing."
         }
       ],
@@ -931,10 +939,11 @@
           "prompt": "Leo is ___ in the park.",
           "image": "v-run",
           "options": [
+            "running",
             "runing",
-            "running"
+            "runeing"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "run → running (double n)."
         },
         {
@@ -942,10 +951,11 @@
           "prompt": "Ana is ___ a bike.",
           "image": "ride-a-bike",
           "options": [
+            "rideing",
             "riding",
-            "rideing"
+            "ridding"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "ride → riding (the e goes)."
         }
       ],
@@ -1000,10 +1010,11 @@
           "prompt": "Sam ___ watching TV.",
           "image": "play-football",
           "options": [
-            "isn't",
-            "aren't"
+            "aren't",
+            "doesn't",
+            "isn't"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "Sam = he → isn't."
         },
         {
@@ -1011,10 +1022,11 @@
           "prompt": "Mia isn't ___ .",
           "image": "read-a-book",
           "options": [
+            "singing",
             "sing",
-            "singing"
+            "sings"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "isn't + singing."
         }
       ],
@@ -1073,7 +1085,8 @@
           "image": "sam-reads",
           "options": [
             "am not",
-            "isn't"
+            "isn't",
+            "don't"
           ],
           "answer": "a",
           "explain": "I → am not."
@@ -1084,7 +1097,8 @@
           "image": "dance",
           "options": [
             "isn't",
-            "aren't"
+            "aren't",
+            "don't"
           ],
           "answer": "b",
           "explain": "Mia and Ana = they → aren't."
@@ -1142,10 +1156,11 @@
           "prompt": "___ Ana swimming?",
           "image": "sp-pool",
           "options": [
+            "Are",
             "Is",
-            "Are"
+            "Does"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "Ana = she → Is."
         },
         {
@@ -1154,9 +1169,10 @@
           "image": "sp-net",
           "options": [
             "Is",
+            "Do",
             "Are"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "they → Are."
         }
       ],
@@ -1231,7 +1247,8 @@
           "image": "v-draw",
           "options": [
             "Yes, I am.",
-            "Yes, you are."
+            "Yes, you are.",
+            "Yes, I do."
           ],
           "answer": "a",
           "explain": "Ana talks about Ana: Yes, I am."
@@ -1386,10 +1403,11 @@
           "prompt": "Mia is playing tennis with a ___.",
           "image": "sp-racket",
           "options": [
+            "bat",
             "racket",
-            "bat"
+            "hoop"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "Tennis → racket."
         },
         {
@@ -1398,9 +1416,10 @@
           "image": "sp-pool",
           "options": [
             "court",
+            "field",
             "pool"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "We swim in a pool."
         }
       ],
@@ -1510,14 +1529,15 @@
         },
         {
           "mode": "try",
-          "prompt": "Sam is ___ skating.",
+          "prompt": "Sam says: “Bye, Dad! I am ___ skating!”",
           "image": "act-skating",
           "options": [
             "doing",
-            "going"
+            "going",
+            "playing"
           ],
           "answer": "b",
-          "explain": "go skating → Sam is going skating."
+          "explain": "go skating → I am going skating."
         }
       ],
       "teacherNote": "Compass Unit 2 vocabulary “Sports and Activities”. Point out the verb partners: do gymnastics / karate, play baseball / tag, go skating / swimming."
@@ -1565,7 +1585,8 @@
           "image": "st-cheer",
           "options": [
             "are cheering",
-            "is cheering"
+            "is cheering",
+            "are cheer"
           ],
           "answer": "a",
           "explain": "Mia and Ana = they → are cheering."
@@ -1576,7 +1597,8 @@
           "image": "st-highfive",
           "options": [
             "wining",
-            "winning"
+            "winning",
+            "wineing"
           ],
           "answer": "b",
           "explain": "win → winning (double n)."
@@ -1647,10 +1669,11 @@
           "prompt": "Leo ___ football every Sunday.",
           "image": "they-play-football",
           "options": [
-            "plays",
-            "is playing"
+            "is playing",
+            "play",
+            "plays"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "every Sunday → plays."
         },
         {
@@ -1658,10 +1681,11 @@
           "prompt": "Look! Leo ___ a ball now.",
           "image": "v-catch",
           "options": [
+            "is catching",
             "catches",
-            "is catching"
+            "catching"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "Look! … now → is catching."
         }
       ],
@@ -1926,10 +1950,10 @@
       "question": "What is your family doing now, do you think?",
       "image": "we-read",
       "help": [
-        "My mum is …",
+        "My mom is …",
         "My brother is …"
       ],
-      "sample": "My mum is working. My brother is playing.",
+      "sample": "My mom is working. My brother is playing.",
       "personal": true
     },
     {
@@ -1962,24 +1986,24 @@
     },
     {
       "id": "w2-sp-21",
-      "question": "Mime a sport! Your friends ask: “Are you going skating?”",
+      "question": "Mime a sport! Your friends ask: “Are you skating?”",
       "image": "act-skating",
       "help": [
         "Yes, I am.",
         "No, I'm not."
       ],
-      "sample": "Are you going skating? Yes, I am!",
+      "sample": "Are you skating? Yes, I am!",
       "personal": true
     },
     {
       "id": "w2-sp-22",
-      "question": "Look at the game. Who is cheering? Who is scoring a goal?",
+      "question": "Look at Mia and Ana. What are they doing?",
       "image": "st-cheer",
       "help": [
         "… is cheering.",
         "… is scoring a goal."
       ],
-      "sample": "Mia and Ana are cheering. Sam is scoring a goal."
+      "sample": "They are cheering for their team."
     }
   ],
   "games": {
@@ -2096,7 +2120,7 @@
         "image": "act-skating",
         "subject": "He",
         "word": "going skating",
-        "sentence": "He is going skating."
+        "sentence": "He is skating in the park."
       },
       {
         "image": "act-bounce",
@@ -2582,7 +2606,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, he is.",
-        "hint": "Sam = he → Is. Keep kicking."
+        "hint": "You need two things: am / is / are and the ending of the verb. Check both."
       },
       {
         "id": "door-02",
@@ -2590,13 +2614,13 @@
         "image": "sp-racket",
         "clue": "Mia is playing tennis.",
         "options": [
-          "Does Mia play tennis now?",
-          "Is Mia playing tennis?",
-          "Is Mia play tennis?"
+          "Does Mia playing tennis?",
+          "Is Mia play tennis?",
+          "Is Mia playing tennis?"
         ],
-        "answer": "b",
+        "answer": "c",
         "reveal": "Yes, she is.",
-        "hint": "Mia = she → Is … playing?"
+        "hint": "You need two things: am / is / are and the ending of the verb. Check both."
       },
       {
         "id": "door-03",
@@ -2604,12 +2628,13 @@
         "image": "they-watch-tv",
         "clue": "Mia and Sam are watching TV.",
         "options": [
+          "Are they watching TV?",
           "Is they watching TV?",
-          "Are they watching TV?"
+          "Do they watching TV?"
         ],
-        "answer": "b",
+        "answer": "a",
         "reveal": "Yes, they are.",
-        "hint": "Mia and Sam = they → Are."
+        "hint": "Is it one person or two? The verb ends in -ing. Do we need am / is / are, or do / does?"
       },
       {
         "id": "door-04",
@@ -2623,13 +2648,13 @@
         ],
         "answer": "a",
         "reveal": "Yes, it is.",
-        "hint": "Pepper = it → Is … sleeping?"
+        "hint": "You need two things: am / is / are and the ending of the verb. Check both."
       },
       {
         "id": "door-05",
         "who": "you",
         "image": "teacher-class",
-        "clue": "Ask Sam about now: listen.",
+        "clue": "Ms. Rosa speaks to Sam in class. Is he listening?",
         "options": [
           "Are you listening, Sam?",
           "Is you listening, Sam?",
@@ -2637,7 +2662,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, I am.",
-        "hint": "you → Are."
+        "hint": "Ms. Rosa speaks to Sam. The verb ends in -ing. Do we need am / is / are, or do / does?"
       },
       {
         "id": "door-06",
@@ -2645,12 +2670,13 @@
         "image": "sp-bat",
         "clue": "Leo is hitting the ball.",
         "options": [
+          "Is Leo hitting the ball?",
           "Is Leo hiting the ball?",
-          "Is Leo hitting the ball?"
+          "Is Leo hit the ball?"
         ],
-        "answer": "b",
+        "answer": "a",
         "reveal": "Yes, he is.",
-        "hint": "hit → hitting (double t)."
+        "hint": "Check the ending of the verb. How many times do you need the letter t?"
       },
       {
         "id": "door-07",
@@ -2664,7 +2690,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, she is.",
-        "hint": "swim → swimming (double m)."
+        "hint": "Check the first word. Then check the spelling: how many times do you need the letter m?"
       },
       {
         "id": "door-08",
@@ -2678,7 +2704,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, they are.",
-        "hint": "Two people → Are."
+        "hint": "Is it one person or two? The verb ends in -ing. Do we need am / is / are, or do / does?"
       },
       {
         "id": "door-09",
@@ -2686,18 +2712,19 @@
         "image": "ride-a-bike",
         "clue": "Ana is riding a bike.",
         "options": [
+          "Is Ana riding a bike?",
           "Is Ana rideing a bike?",
-          "Is Ana riding a bike?"
+          "Does Ana riding a bike?"
         ],
-        "answer": "b",
+        "answer": "a",
         "reveal": "Yes, she is.",
-        "hint": "ride → riding (the e goes)."
+        "hint": "Check the first word. Then check the spelling: what happens to the last letter of ride?"
       },
       {
         "id": "door-10",
         "who": "Sam",
         "image": "sp-goal",
-        "clue": "What is Sam doing?",
+        "clue": "Sam is kicking the ball. Ask about his action.",
         "options": [
           "What is Sam doing?",
           "What are Sam doing?",
@@ -2705,7 +2732,7 @@
         ],
         "answer": "a",
         "reveal": "He is kicking the ball into the goal.",
-        "hint": "Sam = he → What is … doing?"
+        "hint": "The question ends in doing. Which small word goes with one boy?"
       },
       {
         "id": "door-11",
@@ -2719,7 +2746,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, she is.",
-        "hint": "Mia = she → Is … doing?"
+        "hint": "You need two things: am / is / are and the ending of the verb. Check both."
       },
       {
         "id": "door-12",
@@ -2727,12 +2754,13 @@
         "image": "act-tag",
         "clue": "The children are playing tag.",
         "options": [
+          "Are the children playing tag?",
           "Is the children playing tag?",
-          "Are the children playing tag?"
+          "Do the children playing tag?"
         ],
-        "answer": "b",
+        "answer": "a",
         "reveal": "Yes, they are.",
-        "hint": "the children = they → Are."
+        "hint": "Is it one child or more? The verb ends in -ing. Do we need am / is / are, or do / does?"
       }
     ],
     "yesNo": [
@@ -2752,7 +2780,7 @@
       {
         "id": "yn-02",
         "image": "sp-racket",
-        "clue": "Mia is playing tennis. She isn't swimming.",
+        "clue": "Mia is playing tennis.",
         "question": "Is Mia swimming?",
         "options": [
           "Yes, she is.",
@@ -2760,7 +2788,7 @@
           "No, she doesn't."
         ],
         "answer": "b",
-        "hint": "Read: She isn't swimming."
+        "hint": "Look at the picture: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-03",
@@ -2812,7 +2840,7 @@
           "No, she isn't."
         ],
         "answer": "a",
-        "hint": "Short answer: Yes, she is."
+        "hint": "Look at the picture: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-07",
@@ -2856,7 +2884,7 @@
       {
         "id": "yn-10",
         "image": "dance",
-        "clue": "Mia and Ana are dancing. They aren't singing.",
+        "clue": "Mia and Ana are dancing.",
         "question": "Are they singing?",
         "options": [
           "No, they aren't.",
@@ -2864,7 +2892,7 @@
           "No, they don't."
         ],
         "answer": "a",
-        "hint": "Read: They aren't singing."
+        "hint": "Look at the picture: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-11",
@@ -2903,7 +2931,7 @@
           "Yes, they is."
         ],
         "answer": "a",
-        "hint": "Two people → they are."
+        "hint": "Look at the picture: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-14",
@@ -2955,7 +2983,7 @@
           "Yes, he is."
         ],
         "answer": "a",
-        "hint": "Sam talks about Sam → I."
+        "hint": "Who gives the answer? Does Sam speak about Sam or about a friend?"
       },
       {
         "id": "yn-18",
@@ -2968,7 +2996,7 @@
           "Yes, I am."
         ],
         "answer": "a",
-        "hint": "you and Sam → we."
+        "hint": "How many people is Ms. Rosa asking about? Is Mia one of them?"
       },
       {
         "id": "yn-19",
@@ -3012,8 +3040,8 @@
       {
         "id": "yn-22",
         "image": "act-skating",
-        "clue": "Sam is going skating in the park.",
-        "question": "Is Sam going skating?",
+        "clue": "Sam is skating in the park.",
+        "question": "Is Sam skating?",
         "options": [
           "Yes, he is.",
           "Yes, he does.",
@@ -3046,7 +3074,7 @@
           "No, they aren't."
         ],
         "answer": "a",
-        "hint": "Two people → they are."
+        "hint": "Look at the picture: yes or no? Then use the first word of the question again."
       }
     ],
     "memory": {

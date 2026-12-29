@@ -16,6 +16,13 @@ function wholeTexts(pool, n) {
   return out;
 }
 
+/** A clue card as one line of text. */
+function cardText(c) {
+  return c.text || (c.lines || []).map((l) => `${l.mark === 'yes' ? '✓' : l.mark === 'no' ? '✗' : '⏰'} ${l.text}${l.time ? ` ${l.time}` : ''}`).join(' · ') ||
+    (c.calendar ? `${c.title}: ${['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d, i) => `${d} ${c.calendar[i] ? '✓' : '✗'}`).join(' ')}` : '');
+}
+const cardClue = (c) => h('p', { class: 'ws-clue' }, h('strong', {}, `${c.title || 'Clue'}: `), cardText(c));
+
 function itemEl(ctx, q, n, opts, rng) {
   const parts = [];
   const pic = opts.pictures && q.image ? picture(ctx.week.image(q.image), { className: 'ws-pic', sizes: '120px', eager: true }) : null;
@@ -32,6 +39,7 @@ function itemEl(ctx, q, n, opts, rng) {
       break;
     case 'jumbled': {
       const toks = shuffledNotSame(q.tokens.map((t) => t.text), makeRng(hashString(q.id) ^ opts.seed));
+      if (q.prompt) parts.push(h('p', {}, q.prompt));
       parts.push(h('p', { class: 'ws-tokens' }, toks.map((t) => h('span', {}, t))), h('p', { class: 'ws-line' }, `${LINE}${q.end || ''}`));
       break;
     }
@@ -47,9 +55,15 @@ function itemEl(ctx, q, n, opts, rng) {
       break;
     case 'decide': {
       const c = ctx.week.cards[q.card] || {};
-      const info = c.text || (c.lines || []).map((l) => `${l.mark === 'yes' ? '✓' : l.mark === 'no' ? '✗' : '⏰'} ${l.text}${l.time ? ` ${l.time}` : ''}`).join(' · ') ||
-        (c.calendar ? `${c.title}: ${['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d, i) => `${d} ${c.calendar[i] ? '✓' : '✗'}`).join(' ')}` : '');
-      parts.push(h('p', { class: 'ws-clue' }, h('strong', {}, `${c.title || 'Clue'}: `), info), h('p', {}, `“${q.statement}”`, h('span', { class: 'ws-tf' }, '  True  /  False')));
+      parts.push(cardClue(c), h('p', {}, `“${q.statement}”`, h('span', { class: 'ws-tf' }, '  True  /  False')));
+      break;
+    }
+    case 'cloze': {
+      let gap = 0;
+      const blank = (text) => text.split('___').map((part, i) => (i ? `(${++gap}) ____________${!opts.wordBox && q.cues ? ` (${q.cues[gap - 1]})` : ''}${part}` : part)).join('');
+      parts.push(h('p', {}, h('strong', {}, q.title)), q.card ? cardClue(ctx.week.cards[q.card]) : null,
+        opts.wordBox || !q.cues ? h('p', { class: 'ws-box' }, 'Word box: ', shuffledNotSame(q.pool, makeRng(hashString(q.id) ^ opts.seed)).join(' / ')) : null,
+        h('div', { class: 'ws-cloze' }, (q.lines || q.text.split('\n\n').map((text) => ({ text }))).map((l) => h('p', {}, l.who ? h('strong', {}, `${l.who}: `) : null, blank(l.text)))));
       break;
     }
     default:
@@ -83,7 +97,7 @@ export function renderWorksheet(ctx) {
     for (const b of banks) {
       if (!state.picked.has(b.id)) continue;
       const pool = ctx.week.questions.filter((q) => bankOf(q) === b.id);
-      const take = isReading(b) ? wholeTexts(pool, state.n) : shuffled(pool, rng).slice(0, state.n);
+      const take = isReading(b) ? wholeTexts(pool, state.n) : shuffled(pool, rng).slice(0, b.type === 'cloze' ? Math.ceil(state.n / 3) : state.n);
       if (take.length) chosen.push({ bank: b, qs: take });
     }
     let n = 0;

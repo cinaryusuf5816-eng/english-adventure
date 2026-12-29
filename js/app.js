@@ -145,6 +145,9 @@ async function render() {
     heading.focus({ preventScroll: true });
   }
   window.scrollTo(0, 0);
+  // Phones: a question that does not fit under the menu and the title starts at the top of the screen.
+  const card = container.querySelector('.question-card');
+  if (card && window.innerWidth <= 640 && card.getBoundingClientRect().bottom > window.innerHeight) card.scrollIntoView({ block: 'start', behavior: 'instant' });
   drawSidebar(route);
   if (week && week.entry.published) celebrateNewBadges(week);
 }

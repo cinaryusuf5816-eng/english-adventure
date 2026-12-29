@@ -526,10 +526,11 @@
             1
           ],
           "options": [
+            "only on Monday",
             "every day",
-            "on Monday"
+            "only on Sunday"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "Sam drinks water every day."
         },
         {
@@ -547,9 +548,10 @@
           ],
           "options": [
             "every day",
+            "on Monday",
             "on Saturday"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "Sam plays football on Saturday."
         }
       ],
@@ -619,7 +621,8 @@
           "image": "they-play-football",
           "options": [
             "it",
-            "they"
+            "they",
+            "he"
           ],
           "answer": "b",
           "explain": "Two or more children → they."
@@ -675,10 +678,11 @@
           "prompt": "We ___ to school.",
           "image": "go-to-school",
           "options": [
-            "go",
-            "goes"
+            "goes",
+            "going",
+            "go"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "We go to school."
         },
         {
@@ -687,7 +691,8 @@
           "image": "they-play-football",
           "options": [
             "play",
-            "plays"
+            "plays",
+            "playing"
           ],
           "answer": "a",
           "explain": "They play football."
@@ -757,7 +762,8 @@
           "image": "drink-water",
           "options": [
             "drink",
-            "drinks"
+            "drinks",
+            "drinking"
           ],
           "answer": "b",
           "explain": "Sam drinks water."
@@ -767,10 +773,11 @@
           "prompt": "She ___ a book.",
           "image": "read-a-book",
           "options": [
-            "read",
+            "reading",
+            "reades",
             "reads"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "She reads a book."
         }
       ],
@@ -858,10 +865,11 @@
           "prompt": "He ___ TV.",
           "image": "watch-tv",
           "options": [
+            "watches",
             "watchs",
-            "watches"
+            "watch"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "watch → watches."
         },
         {
@@ -870,7 +878,8 @@
           "image": "study-english",
           "options": [
             "studys",
-            "studies"
+            "studies",
+            "study"
           ],
           "answer": "b",
           "explain": "study → studies."
@@ -937,19 +946,21 @@
           "prompt": "We ___ watch TV in the morning.",
           "image": "they-watch-tv",
           "options": [
-            "don't",
-            "doesn't"
+            "doesn't",
+            "aren't",
+            "don't"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "We don't watch TV in the morning."
         },
         {
           "mode": "try",
-          "prompt": "I don't ___ apples.",
+          "prompt": "I don't ___ apples at school.",
           "image": "eat-apples",
           "options": [
             "eat",
-            "eats"
+            "eats",
+            "eating"
           ],
           "answer": "a",
           "explain": "After don't, use eat."
@@ -1021,13 +1032,14 @@
       "practice": [
         {
           "mode": "together",
-          "prompt": "He doesn't ___ TV.",
+          "prompt": "He doesn't ___ TV in the morning.",
           "image": "watch-tv",
           "options": [
+            "watches",
             "watch",
-            "watches"
+            "watching"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "After doesn't, use watch."
         },
         {
@@ -1036,9 +1048,10 @@
           "image": "read-a-book",
           "options": [
             "don't",
+            "not",
             "doesn't"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "Mia = she → doesn't."
         }
       ],
@@ -1099,10 +1112,11 @@
           "prompt": "___ they play football?",
           "image": "they-play-football",
           "options": [
+            "Does",
             "Do",
-            "Does"
+            "Are"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "They → Do."
         },
         {
@@ -1110,10 +1124,11 @@
           "prompt": "Which question is correct?",
           "image": "eat-apples",
           "options": [
-            "Do you eat apples?",
-            "Do you eats apples?"
+            "Do you eats apples?",
+            "Are you eat apples?",
+            "Do you eat apples?"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "Do you eat apples?"
         }
       ],
@@ -1180,10 +1195,11 @@
           "prompt": "___ she like cats?",
           "image": "read-a-book",
           "options": [
+            "Does",
             "Do",
-            "Does"
+            "Are"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "She → Does."
         },
         {
@@ -1191,10 +1207,11 @@
           "prompt": "Does he ___ water?",
           "image": "drink-water",
           "options": [
+            "drinks",
             "drink",
-            "drinks"
+            "drinking"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "After Does, use drink."
         }
       ],
@@ -1269,7 +1286,8 @@
           "image": "play-football",
           "options": [
             "Yes, I do.",
-            "Yes, you do."
+            "Yes, you do.",
+            "Yes, he does."
           ],
           "answer": "a",
           "explain": "Sam talks about Sam: Yes, I do."
@@ -1331,7 +1349,8 @@
           "time": "7:00",
           "options": [
             "do",
-            "does"
+            "does",
+            "is"
           ],
           "answer": "b",
           "explain": "What time does Sam get up?"
@@ -1341,10 +1360,11 @@
           "prompt": "Where do they play football?",
           "image": "they-play-football",
           "options": [
-            "At school.",
-            "At seven."
+            "At seven.",
+            "On Monday.",
+            "At school."
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "Where → a place: at school."
         }
       ],
@@ -1438,14 +1458,15 @@
         },
         {
           "mode": "try",
-          "prompt": "They eat apples. Which is the negative?",
+          "prompt": "We eat apples. Which is the negative?",
           "image": "eat-apples",
           "options": [
-            "They doesn't eat apples.",
-            "They don't eat apples."
+            "We don't eat apples.",
+            "We doesn't eat apples.",
+            "We not eat apples."
           ],
-          "answer": "b",
-          "explain": "They don't eat apples."
+          "answer": "a",
+          "explain": "We don't eat apples."
         }
       ],
       "teacherNote": "Positive, negative and question side by side with the same meaning. The last example shows “She is happy.” vs “She plays.”: is-sentences do not use do / does. Keep it short — to be is not this week's topic."
@@ -1515,7 +1536,8 @@
           "image": "ride-a-bike",
           "options": [
             "ride",
-            "rides"
+            "rides",
+            "riding"
           ],
           "answer": "b",
           "explain": "Ana rides a bike to school."
@@ -1525,10 +1547,11 @@
           "prompt": "Does Leo ___ to school?",
           "image": "walk-to-school",
           "options": [
-            "walk",
-            "walks"
+            "walks",
+            "walking",
+            "walk"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "Does Leo walk to school?"
         }
       ]
@@ -2288,7 +2311,7 @@
         ],
         "answer": "b",
         "reveal": "Yes, he does.",
-        "hint": "Sam = he. Start with Does. Then use play."
+        "hint": "Check two things: the helper word, and the verb after it."
       },
       {
         "id": "door-02",
@@ -2302,7 +2325,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, she does.",
-        "hint": "Mia = she. Start with Does."
+        "hint": "Which helper word goes with Mia? Then check the last part of the verb."
       },
       {
         "id": "door-03",
@@ -2310,12 +2333,13 @@
         "image": "go-to-school",
         "clue": "Mia and Sam go to school.",
         "options": [
+          "Do they go to school?",
           "Does they go to school?",
-          "Do they go to school?"
+          "Are they go to school?"
         ],
-        "answer": "b",
+        "answer": "a",
         "reveal": "Yes, they do.",
-        "hint": "Mia and Sam = they. Start with Do."
+        "hint": "Check two things: the helper word, and the verb after it."
       },
       {
         "id": "door-04",
@@ -2329,7 +2353,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, it does.",
-        "hint": "Pepper = it. After Does, use drink."
+        "hint": "Check two things: the helper word, and the verb after it."
       },
       {
         "id": "door-05",
@@ -2338,11 +2362,12 @@
         "clue": "Sam watches TV.",
         "options": [
           "Does Sam watches TV?",
+          "Do Sam watch TV?",
           "Does Sam watch TV?"
         ],
-        "answer": "b",
+        "answer": "c",
         "reveal": "Yes, he does.",
-        "hint": "After Does, use watch."
+        "hint": "Check two things: the helper word, and the verb after it."
       },
       {
         "id": "door-06",
@@ -2356,20 +2381,21 @@
         ],
         "answer": "b",
         "reveal": "Yes, she does.",
-        "hint": "has → have after Does."
+        "hint": "Check two things: the helper word, and the verb after it."
       },
       {
         "id": "door-07",
         "who": "you (Ms. Rosa asks Sam)",
         "image": "like-cats",
-        "clue": "Ms. Rosa wants to know: Sam likes cats?",
+        "clue": "Ms. Rosa asks Sam about cats.",
         "options": [
+          "Does you like cats, Sam?",
           "Do you like cats, Sam?",
-          "Does you like cats, Sam?"
+          "Do you likes cats, Sam?"
         ],
-        "answer": "a",
+        "answer": "b",
         "reveal": "Yes, I do.",
-        "hint": "you → Do."
+        "hint": "Check two things: the helper word, and the verb after it."
       },
       {
         "id": "door-08",
@@ -2377,12 +2403,13 @@
         "image": "study-english",
         "clue": "Mia studies English.",
         "options": [
-          "Does Mia study English?",
-          "Does Mia studies English?"
+          "Does Mia studies English?",
+          "Do Mia study English?",
+          "Does Mia study English?"
         ],
-        "answer": "a",
+        "answer": "c",
         "reveal": "Yes, she does.",
-        "hint": "studies → study after Does."
+        "hint": "Check two things: the helper word, and the verb after it."
       },
       {
         "id": "door-09",
@@ -2396,7 +2423,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, they do.",
-        "hint": "they → Do. Then use play."
+        "hint": "Check two things: the helper word, and the verb after it."
       },
       {
         "id": "door-10",
@@ -2404,12 +2431,13 @@
         "image": "do-homework",
         "clue": "Sam does his homework.",
         "options": [
+          "Does Sam does his homework?",
           "Does Sam do his homework?",
-          "Does Sam does his homework?"
+          "Do Sam do his homework?"
         ],
-        "answer": "a",
+        "answer": "b",
         "reveal": "Yes, he does.",
-        "hint": "Does + do: two different jobs!"
+        "hint": "You need a helper word and the homework verb. Which of the two changes with “he”?"
       }
     ],
     "yesNo": [
@@ -2450,7 +2478,7 @@
           "No, they don't."
         ],
         "answer": "c",
-        "hint": "Mia and Sam = they. Read the clue: don't."
+        "hint": "Read the clue: is it yes or no? Then check the helper word for two people."
       },
       {
         "id": "yn-04",
@@ -2458,12 +2486,12 @@
         "clue": "Pepper drinks water.",
         "question": "Does Pepper drink water?",
         "options": [
+          "Yes, it do.",
           "Yes, it does.",
-          "Yes, she does.",
           "No, it doesn't."
         ],
-        "answer": "a",
-        "hint": "Pepper is a cat = it."
+        "answer": "b",
+        "hint": "First decide: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-05",
@@ -2476,7 +2504,7 @@
           "No, it don't."
         ],
         "answer": "b",
-        "hint": "it → doesn't."
+        "hint": "Read the clue: is it yes or no? Then check the helper word for one cat."
       },
       {
         "id": "yn-06",
@@ -2489,7 +2517,7 @@
           "Yes, he does."
         ],
         "answer": "c",
-        "hint": "Does … ? → Yes, he does."
+        "hint": "Look at the first word of the question. Use the same helper word in the answer."
       },
       {
         "id": "yn-07",
@@ -2502,7 +2530,7 @@
           "Yes, she does."
         ],
         "answer": "a",
-        "hint": "Mia talks about Mia → I."
+        "hint": "Who gives the answer? Does Mia speak about Mia or about a friend?"
       },
       {
         "id": "yn-08",
@@ -2515,7 +2543,7 @@
           "Yes, she does."
         ],
         "answer": "b",
-        "hint": "she → doesn't."
+        "hint": "First decide: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-09",
@@ -2528,7 +2556,7 @@
           "No, they don't."
         ],
         "answer": "a",
-        "hint": "they → do."
+        "hint": "First decide: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-10",
@@ -2555,7 +2583,7 @@
           "Yes, you do."
         ],
         "answer": "b",
-        "hint": "Sam talks about Sam and Mia → we."
+        "hint": "Is Sam one of the two people in the question? Which word can he use for himself and Mia?"
       },
       {
         "id": "yn-12",
@@ -2620,7 +2648,7 @@
           "No, he don't."
         ],
         "answer": "b",
-        "hint": "Read the clue: doesn't."
+        "hint": "First decide: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-17",
@@ -2641,12 +2669,12 @@
         "clue": "Pepper sleeps in the afternoon.",
         "question": "Does Pepper sleep in the afternoon?",
         "options": [
-          "Yes, she does.",
           "Yes, it does.",
+          "Yes, it do.",
           "No, it doesn't."
         ],
-        "answer": "b",
-        "hint": "Pepper is a cat = it."
+        "answer": "a",
+        "hint": "First decide: yes or no? Then use the first word of the question again."
       },
       {
         "id": "yn-19",
@@ -2659,7 +2687,7 @@
           "No, he don't."
         ],
         "answer": "a",
-        "hint": "Read the clue: doesn't."
+        "hint": "Which food is in the clue with “cooks”? Which food is in the question?"
       },
       {
         "id": "yn-20",
@@ -2672,7 +2700,7 @@
           "No, she doesn't."
         ],
         "answer": "a",
-        "hint": "Does … ? → Yes, she does."
+        "hint": "Look at the first word of the question. Use the same helper word in the answer."
       }
     ],
     "memory": {

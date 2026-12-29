@@ -991,7 +991,7 @@
           "prompt": "___ Mia read this book?",
           "image": "read",
           "options": [
-            "Does",
+            "Is",
             "Can"
           ],
           "answer": "b",
@@ -1971,7 +1971,7 @@
           "image": "hall",
           "options": [
             "but",
-            "and"
+            "or"
           ],
           "answer": "a",
           "explain": "But links two different rules."
@@ -3527,7 +3527,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, please!",
-        "hint": "Start your offer with Can I help you."
+        "hint": "Who is going to help: you or your classmate?"
       },
       {
         "id": "door-4",
@@ -3541,7 +3541,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, I can.",
-        "hint": "Can + you + swim."
+        "hint": "Check the first word, the person and the verb."
       },
       {
         "id": "door-5",
@@ -3555,7 +3555,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, I do.",
-        "hint": "Do + you + have to."
+        "hint": "Check the first word, the person and the verb."
       },
       {
         "id": "door-6",
@@ -3569,7 +3569,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, she does.",
-        "hint": "Does + Ana + have to."
+        "hint": "Check the first word, the person and the verb."
       },
       {
         "id": "door-7",
@@ -3583,7 +3583,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, you can. The bus isn’t moving yet.",
-        "hint": "Use Can we to ask for your group."
+        "hint": "Check the first word, the person and the verb."
       },
       {
         "id": "door-8",
@@ -3597,7 +3597,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, you do.",
-        "hint": "Do + we + have to."
+        "hint": "Check the first word, the person and the verb."
       },
       {
         "id": "door-9",
@@ -3625,7 +3625,7 @@
         ],
         "answer": "a",
         "reveal": "Sure. Here you go.",
-        "hint": "Start with Can I have …?"
+        "hint": "Check the first word, the person and the verb."
       },
       {
         "id": "door-11",
@@ -3653,7 +3653,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, she can.",
-        "hint": "Use the base form give."
+        "hint": "Check the first word, the person and the verb."
       }
     ],
     "yesNo": [
@@ -3673,7 +3673,7 @@
         "id": "yn-2",
         "image": "check-out",
         "clue": "The librarian says that the library is closed today.",
-        "question": "Can Sam check out a book now?",
+        "question": "Sam forgot his library card. The rule says “No card, no books.” Can Sam check out a book now?",
         "options": [
           "Yes, he can.",
           "No, he can’t."

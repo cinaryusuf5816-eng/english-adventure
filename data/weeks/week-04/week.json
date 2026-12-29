@@ -430,13 +430,13 @@
       "src": "assets/images/week-04/h-sick",
       "w": 1400,
       "h": 1050,
-      "alt": "Sam is sitting on his bed in pyjamas. He feels sick."
+      "alt": "Sam is sitting on his bed in pajamas. He feels sick."
     },
     "s-home": {
       "src": "assets/images/week-04/s-home",
       "w": 1400,
       "h": 1050,
-      "alt": "Mia is at home in her pyjamas. The other children are going to school."
+      "alt": "Mia is at home in her pajamas. The other children are going to school."
     },
     "s-temperature": {
       "src": "assets/images/week-04/s-temperature",
@@ -757,10 +757,11 @@
           "prompt": "You have a toothache. You should ___.",
           "image": "a-dentist",
           "options": [
+            "eat candy",
             "go to the dentist",
-            "eat candy"
+            "comb your hair"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "The dentist helps your teeth."
         },
         {
@@ -769,9 +770,10 @@
           "image": "a-rest",
           "options": [
             "play football",
+            "go swimming",
             "rest"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "Rest and get better."
         }
       ],
@@ -921,10 +923,11 @@
           "prompt": "You have a fever. You ___ go to school.",
           "image": "h-fever",
           "options": [
+            "shouldn’t",
             "should",
-            "shouldn’t"
+            "doesn’t"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "A fever → stay at home."
         },
         {
@@ -932,10 +935,11 @@
           "prompt": "You have dirty hands. You ___ eat now.",
           "image": "g-dirty",
           "options": [
+            "should",
             "shouldn’t",
-            "should"
+            "doesn’t"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "Wash your hands first!"
         }
       ],
@@ -1049,10 +1053,11 @@
           "prompt": "Which one is right?",
           "image": "a-doctor",
           "options": [
-            "He should go to the doctor.",
-            "He should goes to the doctor."
+            "He should goes to the doctor.",
+            "He shoulds go to the doctor.",
+            "He should go to the doctor."
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "should + go (no -es)."
         },
         {
@@ -1060,10 +1065,11 @@
           "prompt": "Which one is right?",
           "image": "a-medicine",
           "options": [
+            "She should take medicine.",
             "She should takes medicine.",
-            "She should take medicine."
+            "She shoulds take medicine."
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "should + take (no -s)."
         }
       ],
@@ -1192,10 +1198,11 @@
           "prompt": "Should I drink water?",
           "image": "a-water",
           "options": [
+            "Yes, you do.",
             "Yes, you should.",
-            "Yes, you do."
+            "No, you shouldn’t."
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "Should …? → Yes, you should."
         },
         {
@@ -1204,9 +1211,10 @@
           "image": "g-spread",
           "options": [
             "Yes, she should.",
+            "No, she doesn’t.",
             "No, she shouldn’t."
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "A bad idea → No, she shouldn’t."
         }
       ],
@@ -1307,10 +1315,11 @@
           "prompt": "My knee hurts.",
           "image": "a-bandage",
           "options": [
+            "You should comb your hair.",
             "You should put on a bandage.",
-            "You should comb your hair."
+            "You should run a race."
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "A bandage helps a hurt knee."
         },
         {
@@ -1319,9 +1328,10 @@
           "image": "a-cover",
           "options": [
             "You should share a drink.",
+            "You should cut your nails.",
             "You should cover your mouth."
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "Cover your mouth when you cough."
         }
       ],
@@ -1464,7 +1474,8 @@
           "image": "f-always",
           "options": [
             "always",
-            "never"
+            "never",
+            "sometimes"
           ],
           "answer": "a",
           "explain": "always = 100%."
@@ -1475,7 +1486,8 @@
           "image": "f-never",
           "options": [
             "sometimes",
-            "never"
+            "never",
+            "usually"
           ],
           "answer": "b",
           "explain": "never = 0%."
@@ -1611,7 +1623,8 @@
           "image": "y-hands",
           "options": [
             "I always wash my hands.",
-            "I wash always my hands."
+            "I wash always my hands.",
+            "I always washes my hands."
           ],
           "answer": "a",
           "explain": "always goes before the verb."
@@ -1622,7 +1635,8 @@
           "image": "y-hair",
           "options": [
             "Sam combs usually his hair.",
-            "Sam usually combs his hair."
+            "Sam usually combs his hair.",
+            "Sam usually comb his hair."
           ],
           "answer": "b",
           "explain": "usually + combs."
@@ -1771,10 +1785,11 @@
           "prompt": "How often ___ you wash your face?",
           "image": "y-face",
           "options": [
+            "does",
             "do",
-            "does"
+            "are"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "you → do."
         },
         {
@@ -1783,9 +1798,10 @@
           "image": "y-shower",
           "options": [
             "do",
+            "is",
             "does"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "Sam = he → does."
         }
       ],
@@ -1907,7 +1923,8 @@
           "image": "f-once",
           "options": [
             "once a week",
-            "twice a week"
+            "twice a week",
+            "every day"
           ],
           "answer": "a",
           "explain": "once = one time."
@@ -1917,10 +1934,11 @@
           "prompt": "Mia brushes her teeth ___.",
           "image": "y-teeth",
           "options": [
+            "never",
             "twice a day",
-            "never"
+            "usually"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "In the morning and at night = twice a day."
         }
       ],
@@ -2021,7 +2039,8 @@
           "image": "h-stomachache",
           "options": [
             "stomachache",
-            "toothache"
+            "toothache",
+            "sore throat"
           ],
           "answer": "a",
           "explain": "Tummy → stomach → stomachache."
@@ -2031,8 +2050,9 @@
           "prompt": "Ana is very hot. She has a ___.",
           "image": "h-fever",
           "options": [
-            "cold",
-            "fever"
+            "toothache",
+            "fever",
+            "stomachache"
           ],
           "answer": "b",
           "explain": "Very hot → a fever."
@@ -2168,7 +2188,8 @@
           "image": "h-earache",
           "options": [
             "a",
-            "an"
+            "an",
+            "some"
           ],
           "answer": "b",
           "explain": "ear starts with a vowel → an."
@@ -2178,10 +2199,11 @@
           "prompt": "Sam has ___ headache.",
           "image": "h-headache",
           "options": [
-            "a",
-            "an"
+            "an",
+            "some",
+            "a"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "head starts with h → a."
         }
       ],
@@ -2293,10 +2315,11 @@
           "prompt": "I ___ my teeth.",
           "image": "y-teeth",
           "options": [
-            "brush",
-            "comb"
+            "comb",
+            "cut",
+            "brush"
           ],
-          "answer": "a",
+          "answer": "c",
           "explain": "brush my teeth."
         },
         {
@@ -2304,10 +2327,11 @@
           "prompt": "I ___ my hair.",
           "image": "y-hair",
           "options": [
+            "comb",
             "wipe",
-            "comb"
+            "take"
           ],
-          "answer": "b",
+          "answer": "a",
           "explain": "comb my hair."
         }
       ],
@@ -2418,7 +2442,8 @@
           "image": "h-leg",
           "options": [
             "That’s too bad.",
-            "That’s great!"
+            "That’s great!",
+            "Thank you."
           ],
           "answer": "a",
           "explain": "Show you care."
@@ -2428,10 +2453,11 @@
           "prompt": "The doctor asks about the problem:",
           "image": "a-doctor",
           "options": [
+            "What’s your name?",
             "What’s the matter?",
-            "What’s your name?"
+            "How old are you?"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "What’s the matter? = What is the problem?"
         }
       ],
@@ -2534,7 +2560,8 @@
           "image": "g-everywhere",
           "options": [
             "Only outside.",
-            "Everywhere."
+            "Everywhere.",
+            "Only in the bathroom."
           ],
           "answer": "b",
           "explain": "On doors, desks, pencils …"
@@ -2623,7 +2650,8 @@
           "image": "h-cold",
           "options": [
             "First",
-            "Last"
+            "Last",
+            "Next"
           ],
           "answer": "a",
           "explain": "First = number 1."
@@ -2634,7 +2662,8 @@
           "image": "s-better",
           "options": [
             "Next",
-            "Last"
+            "Last",
+            "First"
           ],
           "answer": "b",
           "explain": "Last = the end."
@@ -2723,6 +2752,7 @@
           "image": "c-heavy",
           "options": [
             "heavy",
+            "light",
             "tiny"
           ],
           "answer": "a",
@@ -2733,10 +2763,11 @@
           "prompt": "Clean water comes out of the ___.",
           "image": "c-tap",
           "options": [
+            "roof",
             "tap",
             "tissue"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "The tap."
         }
       ],
@@ -2828,7 +2859,8 @@
           "image": "a-rest",
           "options": [
             "?",
-            "."
+            ".",
+            "!"
           ],
           "answer": "a",
           "explain": "It is a question."
@@ -2839,7 +2871,8 @@
           "image": "v-kind",
           "options": [
             "?",
-            "!"
+            "!",
+            ","
           ],
           "answer": "b",
           "explain": "A strong, happy feeling."
@@ -2935,10 +2968,11 @@
           "prompt": "You tell the truth. That is ___.",
           "image": "v-honest",
           "options": [
+            "kindness",
             "honesty",
-            "kindness"
+            "responsibility"
           ],
-          "answer": "a",
+          "answer": "b",
           "explain": "The truth → honesty."
         },
         {
@@ -2947,9 +2981,10 @@
           "image": "v-grateful",
           "options": [
             "responsibility",
+            "honesty",
             "gratefulness"
           ],
-          "answer": "b",
+          "answer": "c",
           "explain": "Thank you → gratefulness."
         }
       ],
@@ -3294,7 +3329,7 @@
         "image": "a-dentist",
         "subject": "He",
         "word": "at the dentist",
-        "sentence": "He should go to the dentist."
+        "sentence": "He is at the dentist."
       },
       {
         "image": "a-tissue",
@@ -3654,7 +3689,7 @@
         ],
         "answer": "a",
         "reveal": "Mia should rest.",
-        "hint": "should + rest (no -s)."
+        "hint": "After should, does the verb change?"
       },
       {
         "id": "door-02",
@@ -3668,7 +3703,7 @@
         ],
         "answer": "b",
         "reveal": "Leo shouldn’t share a drink.",
-        "hint": "A bad idea → shouldn’t."
+        "hint": "Is it good or bad for Ana?"
       },
       {
         "id": "door-03",
@@ -3682,7 +3717,7 @@
         ],
         "answer": "a",
         "reveal": "Yes, you should.",
-        "hint": "Should comes first."
+        "hint": "Which word comes first in a question?"
       },
       {
         "id": "door-04",
@@ -3696,7 +3731,7 @@
         ],
         "answer": "a",
         "reveal": "No, she shouldn’t.",
-        "hint": "Should + Ana + go."
+        "hint": "What comes first in a question? Do we say go or goes after should?"
       },
       {
         "id": "door-05",
@@ -3710,7 +3745,7 @@
         ],
         "answer": "a",
         "reveal": "He usually takes a shower in the evening.",
-        "hint": "Sam = he → does + take."
+        "hint": "Is Sam he or they? Then look at the last verb, too."
       },
       {
         "id": "door-06",
@@ -3724,13 +3759,13 @@
         ],
         "answer": "a",
         "reveal": "I always brush my teeth twice a day.",
-        "hint": "you → do."
+        "hint": "Which helper verb goes with you?"
       },
       {
         "id": "door-07",
         "who": "Mia",
         "image": "y-teeth",
-        "clue": "Mia brushes her teeth every time after meals.",
+        "clue": "Mia brushes her teeth after every meal.",
         "options": [
           "Mia always brushes her teeth.",
           "Mia brushes always her teeth.",
@@ -3738,7 +3773,7 @@
         ],
         "answer": "a",
         "reveal": "Mia always brushes her teeth.",
-        "hint": "always + brushes."
+        "hint": "Does always go before or after the verb?"
       },
       {
         "id": "door-08",
@@ -3752,7 +3787,7 @@
         ],
         "answer": "b",
         "reveal": "We never eat with dirty hands.",
-        "hint": "never = 0%, before the verb."
+        "hint": "How many times? Then check the place of the word."
       },
       {
         "id": "door-09",
@@ -3766,7 +3801,7 @@
         ],
         "answer": "a",
         "reveal": "My throat hurts.",
-        "hint": "What’s the matter? = What is the problem?"
+        "hint": "Which question asks about a problem?"
       },
       {
         "id": "door-10",
@@ -3794,7 +3829,7 @@
         ],
         "answer": "b",
         "reveal": "Mia has an earache.",
-        "hint": "an + earache · Mia has."
+        "hint": "Listen to the first sound in earache. Is Mia she or they?"
       },
       {
         "id": "door-12",
@@ -3808,7 +3843,7 @@
         ],
         "answer": "a",
         "reveal": "Ana should cover her mouth.",
-        "hint": "should + cover."
+        "hint": "After should, does the verb change?"
       }
     ],
     "yesNo": [
@@ -3843,10 +3878,11 @@
         "question": "Should Leo go to the dentist?",
         "options": [
           "Yes, he should.",
-          "Yes, he does."
+          "Yes, he does.",
+          "No, he shouldn’t."
         ],
         "answer": "a",
-        "hint": "Should …? → Yes, he should."
+        "hint": "The question starts with Should. Which answer matches?"
       },
       {
         "id": "yn-04",
@@ -3978,7 +4014,7 @@
           "No, he doesn’t."
         ],
         "answer": "b",
-        "hint": "Once a week, not every day."
+        "hint": "How many ticks are on the chart?"
       },
       {
         "id": "yn-15",
@@ -4019,14 +4055,14 @@
       {
         "id": "yn-18",
         "image": "c-tap",
-        "clue": "The village has a new tap with clean water.",
+        "clue": "The children drink from the new tap. They don’t get sick now.",
         "question": "Is the water from the tap clean?",
         "options": [
           "Yes, it is.",
           "No, it isn’t."
         ],
         "answer": "a",
-        "hint": "Read the clue."
+        "hint": "Why don’t they get sick?"
       },
       {
         "id": "yn-19",
