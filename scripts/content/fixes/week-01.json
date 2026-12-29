@@ -1,0 +1,1887 @@
+{
+ "questions": {
+  "w1-mc-001": {
+   "was": "Sam ___ football.",
+   "options": [
+    "plays",
+    "play",
+    "playing"
+   ],
+   "hint": "Which group is Sam in: I / you / we / they, or he / she / it? Then choose the verb."
+  },
+  "w1-mc-002": {
+   "was": "I ___ water every day.",
+   "options": [
+    "drink",
+    "drinks",
+    "drinking"
+   ]
+  },
+  "w1-mc-003": {
+   "was": "Mia ___ a book.",
+   "options": [
+    "reads",
+    "reading",
+    "reades"
+   ]
+  },
+  "w1-mc-004": {
+   "was": "They ___ to school.",
+   "options": [
+    "go",
+    "goes",
+    "going"
+   ]
+  },
+  "w1-mc-005": {
+   "was": "He ___ TV.",
+   "options": [
+    "watches",
+    "watchs",
+    "watch"
+   ],
+   "hint": "Is it one person or more? Now look at the last letters: -ch. What do we add?"
+  },
+  "w1-mc-006": {
+   "was": "She ___ breakfast.",
+   "options": [
+    "has",
+    "have",
+    "haves"
+   ],
+   "hint": "This verb is special with “She”. It does not only get an s."
+  },
+  "w1-mc-007": {
+   "was": "We ___ English.",
+   "options": [
+    "study",
+    "studies",
+    "studying"
+   ]
+  },
+  "w1-mc-008": {
+   "was": "Mia ___ English.",
+   "hint": "Look at the letter before the y. What happens to the y with “she”?"
+  },
+  "w1-mc-009": {
+   "was": "Pepper the cat ___ water.",
+   "options": [
+    "drinks",
+    "drink",
+    "drinking"
+   ]
+  },
+  "w1-mc-010": {
+   "was": "You ___ apples.",
+   "options": [
+    "eat",
+    "eats",
+    "eating"
+   ]
+  },
+  "w1-mc-011": {
+   "was": "Sam ___ his homework.",
+   "options": [
+    "does",
+    "do",
+    "doing"
+   ],
+   "hint": "Is it one person or more? Think about the verb ending after Sam."
+  },
+  "w1-mc-013": {
+   "was": "Look. ___ play football.",
+   "options": [
+    "They",
+    "He",
+    "She"
+   ],
+   "hint": "How many children can you see? Look at the verb too: it has no s."
+  },
+  "w1-mc-014": {
+   "was": "Sam ___ up at seven.",
+   "options": [
+    "gets",
+    "get",
+    "getting"
+   ]
+  },
+  "w1-mc-015": {
+   "was": "Mia and Sam ___ to school.",
+   "prompt": "Mia and Sam ___ to school.",
+   "options": [
+    "walk",
+    "walks",
+    "walking"
+   ],
+   "hint": "Is it one person or two? Does the verb need an ending?",
+   "explain": "Mia and Sam walk to school."
+  },
+  "w1-mc-016": {
+   "was": "Sam ___ cats.",
+   "options": [
+    "likes",
+    "like",
+    "liking"
+   ]
+  },
+  "w1-mc-017": {
+   "was": "I brush ___ teeth.",
+   "hint": "Who is speaking? Whose teeth are they?"
+  },
+  "w1-mc-018": {
+   "was": "Mia brushes ___ teeth.",
+   "hint": "Whose teeth are they? Is Mia speaking, or do we speak about Mia?"
+  },
+  "w1-mc-019": {
+   "was": "I ___ watch TV in the morning.",
+   "options": [
+    "don't",
+    "doesn't",
+    "am not"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “I”?"
+  },
+  "w1-mc-020": {
+   "was": "Sam ___ go to school on Sunday.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Which group is Sam in: I / you / we / they, or he / she / it? Choose the helper word for that group."
+  },
+  "w1-mc-021": {
+   "was": "They ___ go to school on Sunday.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “They”?"
+  },
+  "w1-mc-022": {
+   "was": "She doesn't ___ TV.",
+   "options": [
+    "watch",
+    "watches",
+    "watching"
+   ],
+   "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-mc-023": {
+   "was": "Mia doesn't ___ breakfast at school.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "hint": "Look at doesn't. It already shows who does it. Does the next verb change again?"
+  },
+  "w1-mc-024": {
+   "was": "We ___ play football at home.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "Which group is “We” in: I / you / we / they, or he / she / it? Choose the helper word for that group."
+  },
+  "w1-mc-025": {
+   "was": "Sam doesn't ___ English on Sunday.",
+   "prompt": "Mia doesn't ___ English on Sunday.",
+   "hint": "Look at doesn't. It already shows who does it. Does the next verb change again?",
+   "explain": "Mia doesn't study English on Sunday."
+  },
+  "w1-mc-026": {
+   "was": "You ___ eat apples.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “You”?"
+  },
+  "w1-mc-027": {
+   "was": "Pepper ___ watch TV.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Which group is Pepper in: I / you / we / they, or he / she / it? Choose the helper word for that group."
+  },
+  "w1-mc-028": {
+   "was": "He doesn't ___ his homework at school.",
+   "options": [
+    "do",
+    "does",
+    "doing"
+   ],
+   "hint": "There is already a helper word: doesn't. Now you need the homework verb. Does it change?"
+  },
+  "w1-mc-029": {
+   "was": "I don't ___ up at six.",
+   "options": [
+    "get",
+    "gets",
+    "getting"
+   ],
+   "hint": "Don't is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-mc-030": {
+   "was": "Mia and Sam ___ watch TV in the morning.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ]
+  },
+  "w1-mc-031": {
+   "was": "She ___ play football on Monday.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “She”?"
+  },
+  "w1-mc-032": {
+   "was": "Which sentence is correct?",
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "w1-mc-033": {
+   "was": "Which sentence is correct?",
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "w1-mc-034": {
+   "was": "Mia ___ brush her teeth at school.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Which group is Mia in: I / you / we / they, or he / she / it? Choose the helper word for that group."
+  },
+  "w1-mc-035": {
+   "was": "I ___ have breakfast at school.",
+   "options": [
+    "don't",
+    "doesn't",
+    "am not"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “I”?"
+  },
+  "w1-mc-036": {
+   "was": "Sam doesn't ___ to school on Sunday.",
+   "options": [
+    "go",
+    "goes",
+    "going"
+   ],
+   "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?",
+   "prompt": "Sam doesn't ___ to school at six.",
+   "explain": "Sam doesn't go to school at six."
+  },
+  "w1-mc-037": {
+   "was": "___ you play football?",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "Look at the word after the gap. Which helper word opens a question about “you”?"
+  },
+  "w1-mc-038": {
+   "was": "___ she read every day?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "The other verb is short, so the question needs a helper word. Which one goes with “she”?"
+  },
+  "w1-mc-039": {
+   "was": "Does Sam ___ TV?",
+   "options": [
+    "watch",
+    "watches",
+    "watching"
+   ],
+   "hint": "Look at Does. It already shows who does it. Does the next verb change again?"
+  },
+  "w1-mc-040": {
+   "was": "___ they go to school?",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "The other verb is short, so the question needs a helper word. Which one goes with “they”?"
+  },
+  "w1-mc-041": {
+   "was": "Does Mia ___ breakfast?",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "hint": "Does is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-mc-042": {
+   "was": "___ Pepper drink water?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "Look at the word after the gap. Which helper word opens a question about Pepper?"
+  },
+  "w1-mc-043": {
+   "was": "Does Sam like cats? Look. Yes, he ___.",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  },
+  "w1-mc-044": {
+   "was": "Do they play football? Look. Yes, they ___.",
+   "options": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  },
+  "w1-mc-045": {
+   "was": "Mia says: “I don't watch TV in the morning.” Does Mia watch TV in the morning?",
+   "options": [
+    "No, she doesn't.",
+    "Yes, she does.",
+    "No, she isn't."
+   ]
+  },
+  "w1-mc-046": {
+   "was": "Ms. Rosa asks Sam: “Do you like cats?” Sam likes cats. Sam says:",
+   "hint": "Who gives the answer? Does Sam speak about Sam or about a friend?"
+  },
+  "w1-mc-047": {
+   "was": "Which question is correct?",
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "w1-mc-048": {
+   "was": "Which question is correct?",
+   "options": [
+    "Do you study English?",
+    "Does you study English?",
+    "Are you study English?"
+   ],
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "w1-mc-049": {
+   "was": "Does Sam do his homework? Look.",
+   "options": [
+    "Yes, he does.",
+    "Yes, he do.",
+    "Yes, he is."
+   ],
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  },
+  "w1-mc-050": {
+   "was": "Ms. Rosa asks Mia: “Do you and Sam go to school?” Mia says:",
+   "options": [
+    "Yes, we do.",
+    "Yes, they do.",
+    "Yes, you do."
+   ],
+   "hint": "Is Mia one of the two people in the question? Which word can she use for herself and Sam?"
+  },
+  "w1-mc-051": {
+   "was": "Does Mia brush her teeth every morning? Yes, ___ does.",
+   "hint": "Who brushes her teeth? Find the word we use for one girl."
+  },
+  "w1-mc-052": {
+   "was": "___ Mia and Sam study English?",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "How many people are in the question? The verb study is short, so you need a helper word."
+  },
+  "w1-mc-053": {
+   "was": "What ___ Sam drink?",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "The other verb is short, so the question needs a helper word. Which one goes with Sam?"
+  },
+  "w1-mc-054": {
+   "was": "Where ___ they play football?",
+   "options": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Look at the word after the gap. Which helper word opens a question about “they”?"
+  },
+  "w1-mc-055": {
+   "was": "Sam likes cats. Which is the question?",
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "w1-mc-056": {
+   "was": "She plays football. Which is the negative?",
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "w1-mc-057": {
+   "was": "They go to school. Which is the negative?",
+   "options": [
+    "They don't go to school.",
+    "They doesn't go to school.",
+    "They not go to school."
+   ],
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "w1-mc-058": {
+   "was": "What time does Sam get up?",
+   "options": [
+    "He gets up at seven.",
+    "He get up at seven.",
+    "He gets up at eight."
+   ],
+   "hint": "Check two things: the clock, and the verb after “He”."
+  },
+  "w1-mc-059": {
+   "was": "Where does Sam play football? Look.",
+   "options": [
+    "In the park.",
+    "At seven.",
+    "At school."
+   ],
+   "hint": "Is “Where” about a time or a place? Then look around Sam in the picture."
+  },
+  "w1-mc-060": {
+   "was": "Sam plays football, but he ___ watch TV in the morning.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Which group is “he” in: I / you / we / they, or he / she / it? Choose the helper word for that group."
+  },
+  "w1-jb-001": {
+   "was": "I play football",
+   "sentence": "I play football in the park.",
+   "addAnswer": [
+    "In the park I play football."
+   ],
+   "hint": "Who? What does this person do? Where?",
+   "explain": "I play football in the park."
+  },
+  "w1-jb-003": {
+   "was": "She has breakfast",
+   "sentence": "She has toast for breakfast.",
+   "addAnswer": [
+    "For breakfast she has toast."
+   ],
+   "hint": "Who? What does she eat? For which meal?",
+   "explain": "She has toast for breakfast."
+  },
+  "w1-jb-005": {
+   "was": "He watches TV",
+   "sentence": "He watches TV on the sofa.",
+   "addAnswer": [
+    "On the sofa he watches TV."
+   ],
+   "hint": "Who? What does he do? Where does he sit?",
+   "explain": "He watches TV on the sofa."
+  },
+  "w1-jb-006": {
+   "was": "They eat apples",
+   "sentence": "We eat red apples.",
+   "hint": "Which word tells us the color? Put it before the food.",
+   "explain": "We eat red apples."
+  },
+  "w1-jb-007": {
+   "was": "Mia studies English",
+   "sentence": "Mia studies English at home.",
+   "addAnswer": [
+    "At home Mia studies English."
+   ],
+   "hint": "Who? What does she do? Where?",
+   "explain": "Mia studies English at home."
+  },
+  "w1-jb-011": {
+   "was": "Pepper drinks water",
+   "sentence": "Pepper drinks water from a blue bowl.",
+   "hint": "Who? What does it drink? From what? The color goes before the thing.",
+   "explain": "Pepper drinks water from a blue bowl."
+  },
+  "w1-fb-001": {
+   "was": "Sam ___ football.",
+   "pool": [
+    "plays",
+    "play",
+    "playing"
+   ]
+  },
+  "w1-fb-002": {
+   "was": "I ___ water every day.",
+   "pool": [
+    "drink",
+    "drinks",
+    "drinking"
+   ]
+  },
+  "w1-fb-003": {
+   "was": "Mia ___ breakfast at seven thirty.",
+   "pool": [
+    "has",
+    "have",
+    "haves"
+   ],
+   "hint": "This verb is special with “she”. It does not only get an s."
+  },
+  "w1-fb-004": {
+   "was": "He ___ TV in the evening.",
+   "hint": "Look at the last letters: -ch. What do we add with “he”?"
+  },
+  "w1-fb-005": {
+   "was": "They ___ to school.",
+   "pool": [
+    "go",
+    "goes",
+    "going"
+   ]
+  },
+  "w1-fb-006": {
+   "was": "She ___ her teeth.",
+   "hint": "Look at the last letters: -sh. What do we add with “she”?"
+  },
+  "w1-fb-007": {
+   "was": "Mia ___ English.",
+   "hint": "Look at the letter before the y. What happens to the y with “she”?"
+  },
+  "w1-fb-008": {
+   "was": "We ___ apples.",
+   "pool": [
+    "eat",
+    "eats",
+    "eating"
+   ]
+  },
+  "w1-fb-009": {
+   "was": "Sam ___ his homework.",
+   "pool": [
+    "does",
+    "do",
+    "doing"
+   ],
+   "hint": "Is it one person or more? Think about the verb ending after Sam."
+  },
+  "w1-fb-010": {
+   "was": "Pepper ___ water.",
+   "pool": [
+    "drinks",
+    "drink",
+    "drinking"
+   ]
+  },
+  "w1-fb-011": {
+   "was": "I ___ watch TV in the morning.",
+   "pool": [
+    "don't",
+    "doesn't",
+    "am not"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “I”?"
+  },
+  "w1-fb-012": {
+   "was": "Sam ___ go to school on Sunday.",
+   "pool": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Which group is Sam in: I / you / we / they, or he / she / it? Choose the helper word for that group."
+  },
+  "w1-fb-013": {
+   "was": "We ___ play football at home.",
+   "pool": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “We”?"
+  },
+  "w1-fb-014": {
+   "was": "She doesn't ___ TV.",
+   "pool": [
+    "watch",
+    "watches",
+    "watching"
+   ],
+   "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-fb-015": {
+   "was": "He doesn't ___ breakfast at school.",
+   "text": "She doesn't ___ breakfast at school.",
+   "pool": [
+    "have",
+    "has",
+    "having"
+   ],
+   "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?",
+   "explain": "She doesn't have breakfast at school."
+  },
+  "w1-fb-016": {
+   "was": "They ___ eat apples.",
+   "pool": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “They”?"
+  },
+  "w1-fb-017": {
+   "was": "Mia doesn't ___ up at six.",
+   "pool": [
+    "get",
+    "gets",
+    "getting"
+   ],
+   "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-fb-018": {
+   "was": "Pepper ___ read books.",
+   "pool": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Which group is Pepper in: I / you / we / they, or he / she / it? Choose the helper word for that group."
+  },
+  "w1-fb-019": {
+   "was": "You ___ study English on Sunday.",
+   "pool": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "The next verb is short, so you need a helper word. Which one goes with “You”?"
+  },
+  "w1-fb-020": {
+   "was": "Sam doesn't ___ his homework at school.",
+   "pool": [
+    "do",
+    "does",
+    "doing"
+   ],
+   "hint": "There is already a helper word: doesn't. Now you need the homework verb. Does it change?"
+  },
+  "w1-fb-021": {
+   "was": "___ you play football?",
+   "pool": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "The other verb is short, so the question needs a helper word. Which one goes with “you”?"
+  },
+  "w1-fb-022": {
+   "was": "___ she read every day?",
+   "pool": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "Look at the word after the gap. Which helper word opens a question about “she”?"
+  },
+  "w1-fb-023": {
+   "was": "Does Sam ___ TV?",
+   "pool": [
+    "watch",
+    "watches",
+    "watching"
+   ],
+   "hint": "Does is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-fb-024": {
+   "was": "Do they go to school? Yes, they ___.",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  },
+  "w1-fb-025": {
+   "was": "Does Mia have breakfast? Yes, she ___.",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  },
+  "w1-fb-026": {
+   "was": "Does Pepper go to school? No, it ___.",
+   "pool": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Look at the first word of the question. Use the same helper word, but the answer is “No”."
+  },
+  "w1-fb-027": {
+   "was": "___ Mia study English?",
+   "pool": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "Look at the word after the gap. Which helper word opens a question about Mia?"
+  },
+  "w1-fb-028": {
+   "was": "Ms. Rosa: Do you like cats, Sam? Sam: Yes, I ___.",
+   "pool": [
+    "do",
+    "does",
+    "am"
+   ],
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  },
+  "w1-fb-029": {
+   "was": "What time ___ Sam get up?",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "The other verb is short, so the question needs a helper word. Which one goes with Sam?"
+  },
+  "w1-fb-030": {
+   "was": "Where ___ they play football?",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Look at the word after the gap. Which helper word opens a question about “they”?"
+  },
+  "w1-cs-001": {
+   "was": "He plays football.",
+   "hint": "Which helper word makes “He” negative? Check the verb after it."
+  },
+  "w1-cs-002": {
+   "was": "I watch TV.",
+   "hint": "Put a helper word after “I”. What happens to the verb then?"
+  },
+  "w1-cs-003": {
+   "was": "Mia has breakfast.",
+   "hint": "Which helper word makes Mia negative? Check the verb after it."
+  },
+  "w1-cs-004": {
+   "was": "They go to school.",
+   "hint": "Put a helper word after “They”. What happens to the verb then?"
+  },
+  "w1-cs-005": {
+   "was": "Sam studies English.",
+   "from": "Mia studies English on Sunday.",
+   "sentence": "Mia doesn't study English on Sunday.",
+   "hint": "Put a helper word after Mia. What happens to the verb then?",
+   "explain": "Mia doesn't study English on Sunday."
+  },
+  "w1-cs-006": {
+   "was": "We eat apples.",
+   "hint": "Which helper word makes “We” negative? Check the verb after it."
+  },
+  "w1-cs-007": {
+   "was": "She brushes her teeth.",
+   "hint": "Put a helper word after “She”. What happens to the verb then?"
+  },
+  "w1-cs-008": {
+   "was": "Pepper drinks water.",
+   "hint": "Which helper word makes Pepper negative? Check the verb after it."
+  },
+  "w1-cs-009": {
+   "was": "He does his homework.",
+   "hint": "“Does” is the homework verb here. You still need a helper word. What happens to the homework verb?"
+  },
+  "w1-cs-011": {
+   "was": "She reads a book.",
+   "hint": "Which helper word opens the question? What happens to the verb after it?"
+  },
+  "w1-cs-012": {
+   "was": "Sam watches TV.",
+   "hint": "Which helper word opens the question? What happens to the verb after it?"
+  },
+  "w1-cs-014": {
+   "was": "Mia has breakfast.",
+   "hint": "Which helper word opens the question? What happens to the verb after it?"
+  },
+  "w1-cs-016": {
+   "was": "Mia studies English.",
+   "hint": "Which helper word opens the question? What happens to the verb after it?"
+  },
+  "w1-cs-017": {
+   "was": "They eat apples.",
+   "from": "You eat apples every day.",
+   "sentence": "Do you eat apples every day?",
+   "explain": "Do you eat apples every day?"
+  },
+  "w1-cs-018": {
+   "was": "Sam gets up at seven.",
+   "hint": "Which helper word opens the question? What happens to the verb after it?"
+  },
+  "w1-fx-001": {
+   "was": "She play football.",
+   "options": [
+    "plays",
+    "playes",
+    "playing"
+   ]
+  },
+  "w1-fx-002": {
+   "was": "He watchs TV.",
+   "options": [
+    "watches",
+    "watch",
+    "watching"
+   ],
+   "hint": "One verb has a spelling mistake. What do we add after -ch?"
+  },
+  "w1-fx-003": {
+   "was": "Mia studys English.",
+   "options": [
+    "studies",
+    "study",
+    "studying"
+   ],
+   "hint": "One verb has a spelling mistake. What happens to the y?"
+  },
+  "w1-fx-004": {
+   "was": "I plays football.",
+   "options": [
+    "play",
+    "playes",
+    "playing"
+   ]
+  },
+  "w1-fx-005": {
+   "was": "Sam have breakfast.",
+   "sentence": "Mia has breakfast.",
+   "wrongWord": "have",
+   "rightWord": "has",
+   "options": [
+    "has",
+    "haves",
+    "having"
+   ],
+   "hint": "Look at the verb. Is it right for one girl?",
+   "explain": "Mia has breakfast."
+  },
+  "w1-fx-006": {
+   "was": "They goes to school.",
+   "options": [
+    "go",
+    "gos",
+    "going"
+   ]
+  },
+  "w1-fx-007": {
+   "was": "He don't eat apples.",
+   "options": [
+    "doesn't",
+    "not",
+    "isn't"
+   ],
+   "hint": "Check the helper word. Does it go with “He”?"
+  },
+  "w1-fx-008": {
+   "was": "She doesn't plays football.",
+   "options": [
+    "play",
+    "playes",
+    "playing"
+   ],
+   "hint": "Find the helper word. Then check the verb after it."
+  },
+  "w1-fx-009": {
+   "was": "I doesn't watch TV.",
+   "options": [
+    "don't",
+    "not",
+    "am not"
+   ],
+   "hint": "Check the helper word. Does it go with “I”?"
+  },
+  "w1-fx-010": {
+   "was": "Mia doesn't has breakfast at school.",
+   "options": [
+    "have",
+    "haves",
+    "having"
+   ],
+   "hint": "Find the helper word. Then check the verb after it."
+  },
+  "w1-fx-011": {
+   "was": "They doesn't go to school on Sunday.",
+   "options": [
+    "don't",
+    "not",
+    "aren't"
+   ],
+   "hint": "Check the helper word. Does it go with “They”?"
+  },
+  "w1-fx-012": {
+   "was": "Sam doesn't studies English on Sunday.",
+   "sentence": "Mia doesn't study English on Sunday.",
+   "wrongWord": "studies",
+   "rightWord": "study",
+   "options": [
+    "study",
+    "studys",
+    "studying"
+   ],
+   "hint": "Find the helper word. Then check the verb after it.",
+   "explain": "Mia doesn't study English on Sunday."
+  },
+  "w1-fx-013": {
+   "was": "Do she read every day?",
+   "options": [
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "hint": "Look at the first word. Is it right for one girl?"
+  },
+  "w1-fx-014": {
+   "was": "Does he plays football?",
+   "options": [
+    "play",
+    "playes",
+    "playing"
+   ],
+   "hint": "Find the helper word. Then check the verb after it."
+  },
+  "w1-fx-015": {
+   "was": "Does they go to school?",
+   "options": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "hint": "Look at the first word. Is it for one person or more?"
+  },
+  "w1-fx-016": {
+   "was": "Does Mia has breakfast?",
+   "options": [
+    "have",
+    "haves",
+    "having"
+   ],
+   "hint": "Find the helper word. Then check the verb after it."
+  },
+  "w1-fx-017": {
+   "was": "Do Sam watch TV?",
+   "options": [
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "hint": "Look at the first word. Is it right for one boy?"
+  },
+  "w1-fx-018": {
+   "was": "Does Pepper drinks water?",
+   "options": [
+    "drink",
+    "drinkes",
+    "drinking"
+   ],
+   "hint": "Find the helper word. Then check the verb after it."
+  },
+  "w1-ld-001": {
+   "was": "Mia reads every evening.",
+   "statement": "Mia doesn't watch TV. She reads every evening.",
+   "hint": "There are two facts here. Check both on the card.",
+   "explain": "True. Mia reads every evening and she doesn't watch TV."
+  },
+  "w1-ld-002": {
+   "was": "Mia watches TV every evening.",
+   "hint": "Find TV on the card. What does Mia do in the evening?"
+  },
+  "w1-ld-003": {
+   "was": "Sam likes cats.",
+   "hint": "Find cats on the card. Which sign is next to it?"
+  },
+  "w1-ld-005": {
+   "was": "Sam doesn't watch TV in the morning.",
+   "hint": "Find TV on the card. Which sign is next to it? Now look at the verb in the sentence."
+  },
+  "w1-ld-009": {
+   "was": "Mia studies English.",
+   "hint": "Find English on the card. Which sign is next to it?"
+  },
+  "w1-ld-011": {
+   "was": "Mia doesn't study English.",
+   "statement": "Mia doesn't read in the evening.",
+   "hint": "Find evening on the card. Which sign is next to it?",
+   "explain": "False. Mia reads every evening."
+  },
+  "w1-ld-012": {
+   "was": "Pepper drinks water.",
+   "hint": "Find water on the card. Which sign is next to it?"
+  },
+  "w1-ld-013": {
+   "was": "Pepper goes to school.",
+   "hint": "Find school on the card. Which sign is next to it?"
+  },
+  "w1-ld-014": {
+   "was": "Pepper doesn't go to school.",
+   "statement": "Pepper plays with a ball, but it doesn't go to school.",
+   "hint": "There are two facts here. Check both signs on the card.",
+   "explain": "True. Pepper plays with a ball. It doesn't go to school."
+  },
+  "w1-ld-017": {
+   "was": "Sam watches TV at five.",
+   "statement": "Sam watches TV at four.",
+   "hint": "What does Sam do at four? Find TV on the card.",
+   "explain": "False. He doesn't watch TV at four."
+  },
+  "w1-ld-018": {
+   "was": "Sam does his homework at five.",
+   "statement": "Sam does his homework before five o'clock.",
+   "hint": "What time does he do it? Is that before or after five?",
+   "explain": "True. Sam does his homework at four."
+  },
+  "w1-cd-001": {
+   "was": "Do you like cats, Sam? / ___",
+   "hint": "Look at Sam's card. Who is speaking, and about whom?"
+  },
+  "w1-cd-002": {
+   "was": "Do you watch TV in the morning, Mia? / No, ___.",
+   "hint": "Who gives the answer? Is she speaking about herself or about a friend?"
+  },
+  "w1-cd-003": {
+   "was": "Does Sam play football? / Yes, ___.",
+   "hint": "Is Sam a boy or a girl? Then use the helper word from the question."
+  },
+  "w1-cd-004": {
+   "was": "Do Mia and Sam go to school? / Yes, ___.",
+   "hint": "Ana is not in the question. How many people does she speak about?"
+  },
+  "w1-cd-005": {
+   "was": "Mia, do you and Sam go to school? / Yes, ___.",
+   "options": [
+    "we do",
+    "they do",
+    "you do"
+   ],
+   "hint": "Is Mia one of the two people in the question? Which word can she use for herself and Sam?"
+  },
+  "w1-cd-006": {
+   "was": "Mia, what do you eat in the morning? / I ___ toast.",
+   "options": [
+    "eat",
+    "eats",
+    "eating"
+   ],
+   "hint": "Mia speaks about herself. Does the verb change after “I”?"
+  },
+  "w1-cd-007": {
+   "was": "What time ___ you get up, Sam? / I get up at seven.",
+   "options": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Mia speaks to Sam. Look at the word after the gap. Which helper word goes with it?"
+  },
+  "w1-cd-008": {
+   "was": "Where does Sam play football? / He plays ___.",
+   "options": [
+    "in the park",
+    "at seven",
+    "at school"
+   ],
+   "hint": "Is “Where” about a time or a place? Then look at the picture."
+  },
+  "w1-cd-009": {
+   "was": "Does Pepper go to school? / ___ It's a cat!",
+   "options": [
+    "No, it doesn't.",
+    "Yes, it does.",
+    "No, it don't."
+   ],
+   "hint": "Find school on Pepper's card. Then use the helper word from the question."
+  },
+  "w1-cd-010": {
+   "was": "___ you study English, Sam? / Yes, I do. I study every day.",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "Read Sam's answer too. Which helper word does he use?"
+  },
+  "w1-cd-011": {
+   "was": "Does Mia have breakfast at school? / No, she ___. She has breakfast at home.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  },
+  "w1-cd-012": {
+   "was": "Ana, do you like cats? / No, ___. I like football!",
+   "hint": "Look at Ana's card. Who gives the answer, and which helper word goes with that person?"
+  },
+  "w1-rd-001": {
+   "was": "What time does Mia get up?",
+   "options": [
+    "At seven.",
+    "At eight.",
+    "At six."
+   ]
+  },
+  "w1-rd-003": {
+   "was": "What does Mia eat?",
+   "options": [
+    "Toast.",
+    "Apples.",
+    "Eggs."
+   ]
+  },
+  "w1-rd-004": {
+   "was": "Does Mia go to school at eight?",
+   "options": [
+    "Yes, she does.",
+    "No, she doesn't.",
+    "Yes, she is."
+   ]
+  },
+  "w1-rd-005": {
+   "was": "What time does Sam do his homework?",
+   "options": [
+    "At four.",
+    "At five.",
+    "At three."
+   ]
+  },
+  "w1-rd-007": {
+   "was": "Where do Sam and Leo play football?",
+   "options": [
+    "In the park.",
+    "At school.",
+    "At home."
+   ]
+  },
+  "w1-rd-008": {
+   "was": "Do Sam and Leo play football every day?",
+   "options": [
+    "Yes, they do.",
+    "No, they don't.",
+    "Yes, they are."
+   ]
+  },
+  "w1-rd-009": {
+   "was": "What does Pepper drink?",
+   "options": [
+    "Water.",
+    "Milk.",
+    "Orange juice."
+   ]
+  },
+  "w1-rd-011": {
+   "was": "Does Pepper read books?",
+   "options": [
+    "No, it doesn't.",
+    "Yes, it does.",
+    "No, it isn't."
+   ]
+  },
+  "w1-rd-012": {
+   "was": "What time does Pepper get up?",
+   "options": [
+    "At six.",
+    "At seven.",
+    "At five."
+   ]
+  },
+  "w1-bk-001": {
+   "was": "Look. What does Ana do?",
+   "prompt": "Look. What does Ana do every morning?",
+   "options": [
+    "She rides a bike.",
+    "She walks to school.",
+    "She dances."
+   ],
+   "hint": "How does Ana go to school?"
+  },
+  "w1-bk-002": {
+   "was": "Look. What does Leo do?",
+   "prompt": "Look. What does Leo do every morning?",
+   "options": [
+    "He walks to school.",
+    "He eats pizza.",
+    "He plays chess."
+   ],
+   "hint": "Look at his feet and his bag."
+  },
+  "w1-bk-003": {
+   "was": "Look. What do Mia and Ana do?",
+   "prompt": "Look. What do Mia and Ana do at school?",
+   "options": [
+    "They dance.",
+    "They play chess.",
+    "They visit Grandma."
+   ]
+  },
+  "w1-bk-004": {
+   "was": "Look. What does Leo do?",
+   "prompt": "Look. What does Leo do on Saturday?",
+   "options": [
+    "He eats pizza.",
+    "He plays chess.",
+    "He speaks English."
+   ]
+  },
+  "w1-bk-005": {
+   "was": "Look. What does Sam do?",
+   "prompt": "Look. What does Sam do every day?",
+   "options": [
+    "He smiles.",
+    "He rides a bike.",
+    "He eats pizza."
+   ]
+  },
+  "w1-bk-006": {
+   "was": "Look. What does Mia do?",
+   "prompt": "Look. What does Mia do on Sunday?",
+   "options": [
+    "She visits Grandma.",
+    "She dances.",
+    "She walks to school."
+   ]
+  },
+  "w1-bk-007": {
+   "was": "Look. What do Sam and Leo do?",
+   "prompt": "Look. What do Sam and Leo do after school?",
+   "options": [
+    "They play chess.",
+    "They eat pizza.",
+    "They speak English."
+   ]
+  },
+  "w1-bk-008": {
+   "was": "Look. What do Mia and Ana do?",
+   "prompt": "Look. What do Mia and Ana do in class?",
+   "options": [
+    "They speak English.",
+    "They ride a bike.",
+    "They eat pizza."
+   ],
+   "hint": "Look at their mouths and the classroom."
+  },
+  "w1-bk-010": {
+   "was": "Look. What does Mia do?",
+   "prompt": "Look. What does Mia do every day?",
+   "options": [
+    "She studies English.",
+    "She plays chess.",
+    "She visits Grandma."
+   ]
+  },
+  "w1-bk-011": {
+   "was": "Ana ___ a bike to school.",
+   "options": [
+    "rides",
+    "ride",
+    "riding"
+   ]
+  },
+  "w1-bk-012": {
+   "was": "Mia ___ with Ana.",
+   "options": [
+    "dances",
+    "dance",
+    "dancing"
+   ],
+   "hint": "Is it one person or more? Think about the verb ending after Mia."
+  },
+  "w1-bk-013": {
+   "was": "We ___ English.",
+   "options": [
+    "speak",
+    "speaks",
+    "speaking"
+   ]
+  },
+  "w1-bk-014": {
+   "was": "Leo doesn't ___ pizza for breakfast.",
+   "options": [
+    "eat",
+    "eats",
+    "eating"
+   ],
+   "hint": "Look at doesn't. It already shows who does it. Does the next verb change again?"
+  },
+  "w1-bk-015": {
+   "was": "Sam and Leo ___ play chess at school.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ]
+  },
+  "w1-bk-016": {
+   "was": "___ Mia visit her grandma?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "The other verb is short, so the question needs a helper word. Which one goes with Mia?"
+  },
+  "w1-bk-017": {
+   "was": "Does Leo ___ to school?",
+   "options": [
+    "walk",
+    "walks",
+    "walking"
+   ],
+   "hint": "Look at Does. It already shows who does it. Does the next verb change again?"
+  },
+  "w1-bk-018": {
+   "was": "Where ___ Sam live?",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "The other verb is short, so the question needs a helper word. Which one goes with Sam?"
+  },
+  "w1-bk-022": {
+   "was": "Does Mia dance",
+   "sentence": "Does Mia dance at school?",
+   "hint": "The helper word comes first. Then who? What? Where?",
+   "explain": "Does Mia dance at school?"
+  },
+  "w1-bk-025": {
+   "was": "Sam ___ at his friends.",
+   "pool": [
+    "smiles",
+    "smile",
+    "smiling"
+   ]
+  },
+  "w1-bk-026": {
+   "was": "Mia ___ her grandma on Sunday.",
+   "pool": [
+    "visits",
+    "visit",
+    "visiting"
+   ]
+  },
+  "w1-bk-027": {
+   "was": "Ana and Mia ___ at school.",
+   "pool": [
+    "dance",
+    "dances",
+    "dancing"
+   ]
+  },
+  "w1-bk-028": {
+   "was": "Leo doesn't ___ a bike.",
+   "pool": [
+    "ride",
+    "rides",
+    "riding"
+   ],
+   "hint": "Look at doesn't. It already shows who does it. Does the next verb change again?"
+  },
+  "w1-bk-029": {
+   "was": "Do you ___ in a city?",
+   "pool": [
+    "live",
+    "lives",
+    "living"
+   ],
+   "hint": "Do is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-bk-030": {
+   "was": "Mia ___ English with Ana.",
+   "pool": [
+    "speaks",
+    "speak",
+    "speaking"
+   ]
+  },
+  "w1-vb-001": {
+   "was": "Look. What does Leo do?",
+   "prompt": "Look. What does Leo do every morning?",
+   "options": [
+    "He runs.",
+    "He swims.",
+    "He sleeps."
+   ]
+  },
+  "w1-vb-002": {
+   "was": "Look. What does Sam do?",
+   "prompt": "Look. What does Sam do on Saturday?",
+   "options": [
+    "He swims.",
+    "He climbs.",
+    "He cooks."
+   ]
+  },
+  "w1-vb-003": {
+   "was": "Look. What does Ana do?",
+   "prompt": "Look. What does Ana do after school?",
+   "options": [
+    "She draws a picture.",
+    "She sings.",
+    "She writes a letter."
+   ]
+  },
+  "w1-vb-004": {
+   "was": "Look. What does Pepper do?",
+   "prompt": "Look. What does Pepper do in the afternoon?",
+   "options": [
+    "It sleeps.",
+    "It jumps.",
+    "It eats."
+   ]
+  },
+  "w1-vb-005": {
+   "was": "Look. What does Ana do?",
+   "prompt": "Look. What does Ana do in the park?",
+   "options": [
+    "She climbs a tree.",
+    "She flies a kite.",
+    "She runs."
+   ]
+  },
+  "w1-vb-006": {
+   "was": "Look. What does Leo do?",
+   "prompt": "Look. What does Leo do before lunch?",
+   "options": [
+    "He washes his hands.",
+    "He cooks pancakes.",
+    "He catches a ball."
+   ]
+  },
+  "w1-vb-007": {
+   "was": "Look. What does Sam do?",
+   "prompt": "Look. What does Sam do on Sunday?",
+   "options": [
+    "He flies a kite.",
+    "He swims.",
+    "He feeds the cat."
+   ]
+  },
+  "w1-vb-008": {
+   "was": "Look. What does Ana do?",
+   "prompt": "Look. What does Ana do every evening?",
+   "options": [
+    "She listens to music.",
+    "She sings a song.",
+    "She jumps."
+   ]
+  },
+  "w1-vb-009": {
+   "was": "Sam ___ a kite.",
+   "hint": "Look at the letter before the y. What happens to the y with “he”?"
+  },
+  "w1-vb-010": {
+   "was": "Leo ___ the ball.",
+   "options": [
+    "catches",
+    "catchs",
+    "catch"
+   ],
+   "hint": "Look at the last letters: -ch. What do we add with “he”?"
+  },
+  "w1-vb-011": {
+   "was": "He ___ his hands.",
+   "options": [
+    "washes",
+    "wash",
+    "washs"
+   ],
+   "hint": "Look at the last letters: -sh. What do we add with “he”?"
+  },
+  "w1-vb-012": {
+   "was": "We ___ songs at school.",
+   "options": [
+    "sing",
+    "sings",
+    "singing"
+   ]
+  },
+  "w1-vb-013": {
+   "was": "Sam doesn't ___ pizza.",
+   "options": [
+    "cook",
+    "cooks",
+    "cooking"
+   ],
+   "hint": "Doesn't is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-vb-014": {
+   "was": "Pepper ___ sleep at school.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ]
+  },
+  "w1-vb-015": {
+   "was": "___ Ana climb trees?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "Look at the word after the gap. Which helper word opens a question about Ana?"
+  },
+  "w1-vb-016": {
+   "was": "Do you ___ in the pool?",
+   "options": [
+    "swim",
+    "swims",
+    "swimming"
+   ],
+   "hint": "Do is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-vb-020": {
+   "was": "Mia ___ the window.",
+   "pool": [
+    "opens",
+    "open",
+    "opening"
+   ]
+  },
+  "w1-vb-021": {
+   "was": "She ___ her room on Sunday.",
+   "pool": [
+    "cleans",
+    "clean",
+    "cleaning"
+   ],
+   "hint": "Is it one person or more? Think about the verb ending after “She”."
+  },
+  "w1-vb-022": {
+   "was": "They ___ in the park.",
+   "text": "I ___ in the park every morning.",
+   "pool": [
+    "run",
+    "runs",
+    "running"
+   ],
+   "hint": "Leo is speaking. Does the verb change after “I”?",
+   "explain": "I run in the park every morning."
+  },
+  "w1-vb-023": {
+   "was": "I don't ___ on the wall.",
+   "pool": [
+    "draw",
+    "draws",
+    "drawing"
+   ],
+   "hint": "Don't is a helper word. Which form of the verb comes after a helper?"
+  },
+  "w1-vb-024": {
+   "was": "Does Ana ___ to music?",
+   "pool": [
+    "listen",
+    "listens",
+    "listening"
+   ],
+   "hint": "Look at Does. It already shows who does it. Does the next verb change again?"
+  }
+ },
+ "passages": [],
+ "games": {
+  "questionDoor:1": {
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "questionDoor:2": {
+   "hint": "Which helper word goes with Mia? Then check the last part of the verb."
+  },
+  "questionDoor:3": {
+   "options": [
+    "Do they go to school?",
+    "Does they go to school?",
+    "Are they go to school?"
+   ],
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "questionDoor:4": {
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "questionDoor:5": {
+   "options": [
+    "Does Sam watch TV?",
+    "Does Sam watches TV?",
+    "Do Sam watch TV?"
+   ],
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "questionDoor:6": {
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "questionDoor:7": {
+   "clue": "Ms. Rosa asks Sam about cats.",
+   "options": [
+    "Do you like cats, Sam?",
+    "Does you like cats, Sam?",
+    "Do you likes cats, Sam?"
+   ],
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "questionDoor:8": {
+   "options": [
+    "Does Mia study English?",
+    "Does Mia studies English?",
+    "Do Mia study English?"
+   ],
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "questionDoor:9": {
+   "hint": "Check two things: the helper word, and the verb after it."
+  },
+  "questionDoor:10": {
+   "options": [
+    "Does Sam do his homework?",
+    "Does Sam does his homework?",
+    "Do Sam do his homework?"
+   ],
+   "hint": "You need a helper word and the homework verb. Which of the two changes with “he”?"
+  },
+  "yesNo:3": {
+   "hint": "Read the clue: is it yes or no? Then check the helper word for two people."
+  },
+  "yesNo:4": {
+   "options": [
+    "Yes, it does.",
+    "Yes, it do.",
+    "No, it doesn't."
+   ],
+   "hint": "First decide: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:5": {
+   "hint": "Read the clue: is it yes or no? Then check the helper word for one cat."
+  },
+  "yesNo:6": {
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  },
+  "yesNo:7": {
+   "hint": "Who gives the answer? Does Mia speak about Mia or about a friend?"
+  },
+  "yesNo:8": {
+   "hint": "First decide: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:9": {
+   "hint": "First decide: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:11": {
+   "hint": "Is Sam one of the two people in the question? Which word can he use for himself and Mia?"
+  },
+  "yesNo:16": {
+   "hint": "First decide: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:18": {
+   "options": [
+    "Yes, it does.",
+    "Yes, it do.",
+    "No, it doesn't."
+   ],
+   "hint": "First decide: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:19": {
+   "hint": "Which food is in the clue with “cooks”? Which food is in the question?"
+  },
+  "yesNo:20": {
+   "hint": "Look at the first word of the question. Use the same helper word in the answer."
+  }
+ },
+ "learn": {
+  "habits:1": {
+   "options": [
+    "every day",
+    "only on Monday",
+    "only on Sunday"
+   ]
+  },
+  "habits:2": {
+   "options": [
+    "on Saturday",
+    "every day",
+    "on Monday"
+   ]
+  },
+  "subjects:2": {
+   "options": [
+    "they",
+    "it",
+    "he"
+   ]
+  },
+  "positive-i-you-we-they:1": {
+   "options": [
+    "go",
+    "goes",
+    "going"
+   ]
+  },
+  "positive-i-you-we-they:2": {
+   "options": [
+    "play",
+    "plays",
+    "playing"
+   ]
+  },
+  "positive-he-she-it:1": {
+   "options": [
+    "drinks",
+    "drink",
+    "drinking"
+   ]
+  },
+  "positive-he-she-it:2": {
+   "options": [
+    "reads",
+    "reading",
+    "reades"
+   ]
+  },
+  "spelling:1": {
+   "options": [
+    "watches",
+    "watchs",
+    "watch"
+   ]
+  },
+  "spelling:2": {
+   "options": [
+    "studies",
+    "studys",
+    "study"
+   ]
+  },
+  "dont:1": {
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ]
+  },
+  "dont:2": {
+   "prompt": "I don't ___ apples at school.",
+   "options": [
+    "eat",
+    "eats",
+    "eating"
+   ]
+  },
+  "doesnt:1": {
+   "prompt": "He doesn't ___ TV in the morning.",
+   "options": [
+    "watch",
+    "watches",
+    "watching"
+   ]
+  },
+  "doesnt:2": {
+   "options": [
+    "doesn't",
+    "don't",
+    "not"
+   ]
+  },
+  "do-questions:1": {
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ]
+  },
+  "do-questions:2": {
+   "options": [
+    "Do you eat apples?",
+    "Do you eats apples?",
+    "Are you eat apples?"
+   ]
+  },
+  "does-questions:1": {
+   "options": [
+    "Does",
+    "Do",
+    "Are"
+   ]
+  },
+  "does-questions:2": {
+   "options": [
+    "drink",
+    "drinks",
+    "drinking"
+   ]
+  },
+  "short-answers:2": {
+   "options": [
+    "Yes, I do.",
+    "Yes, you do.",
+    "Yes, he does."
+   ]
+  },
+  "wh-questions:1": {
+   "options": [
+    "does",
+    "do",
+    "is"
+   ]
+  },
+  "wh-questions:2": {
+   "options": [
+    "At school.",
+    "At seven.",
+    "On Monday."
+   ]
+  },
+  "compare:2": {
+   "prompt": "We eat apples. Which is the negative?",
+   "options": [
+    "We don't eat apples.",
+    "We doesn't eat apples.",
+    "We not eat apples."
+   ],
+   "explain": "We don't eat apples."
+  },
+  "book-actions:1": {
+   "options": [
+    "rides",
+    "ride",
+    "riding"
+   ]
+  },
+  "book-actions:2": {
+   "options": [
+    "walk",
+    "walks",
+    "walking"
+   ]
+  }
+ },
+ "cards": {
+  "sam-five": {
+   "title": "Sam at four",
+   "text": "Sam does his homework at four. He doesn't watch TV at four."
+  }
+ }
+}

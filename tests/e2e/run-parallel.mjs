@@ -21,7 +21,7 @@ try {
   process.exit(1);
 }
 // Every block must have been taken by somebody: a lost block would hide tests.
-const blocks = (readFileSync('tests/e2e/run-e2e.mjs', 'utf8').match(/^if \(mine\(\)\) \{$/gm) || []).length + 5; // + 5 screen sizes
+const blocks = (readFileSync('tests/e2e/run-e2e.mjs', 'utf8').match(/^if \(mine\(\)\) \{$/gm) || []).length + 5 + 4; // + 5 screen sizes, + 4 weeks in the whole-text loop
 if (readdirSync('tests/.tmp/claims').length !== blocks) {
   console.error(`Only ${readdirSync('tests/.tmp/claims').length} of ${blocks} blocks ran.`);
   process.exit(1);

@@ -1,0 +1,1434 @@
+{
+ "questions": {
+  "w3-mc-014": {
+   "was": "___ is Leo doing? — He is doing karate.",
+   "hint": "The answer is an action."
+  },
+  "w3-mc-033": {
+   "was": "What is Leo doing?",
+   "hint": "What … doing? asks about an action."
+  },
+  "w3-mc-030": {
+   "was": "___ do runners win races? — They run fast!",
+   "options": [
+    "How",
+    "Where",
+    "When"
+   ]
+  },
+  "w3-mc-042": {
+   "was": "How are Mia and Ana tying their legs?",
+   "text": "How are Mia and Ana tying their legs together?",
+   "options": [
+    "With a scarf.",
+    "In the park.",
+    "Because it is a race."
+   ],
+   "explain": "How are Mia and Ana tying their legs together? With a scarf."
+  },
+  "w3-mc-043": {
+   "was": "Why are their legs tied together?",
+   "options": [
+    "Because it is a three-legged race.",
+    "With a scarf.",
+    "On the track."
+   ]
+  },
+  "w3-mc-046": {
+   "was": "Which question is right?",
+   "hint": "In a question, does is go before or after the name?"
+  },
+  "w3-mc-047": {
+   "was": "Which question is right?",
+   "hint": "Mia is one person. Which word comes right after What?"
+  },
+  "w3-mc-048": {
+   "was": "Which question is right?",
+   "hint": "Is they one person or more? Which word comes first: the verb or they?"
+  },
+  "w3-mc-049": {
+   "was": "Which question is right?",
+   "hint": "Which helper verb goes with you?"
+  },
+  "w3-mc-050": {
+   "was": "Which question is right?",
+   "hint": "Is Leo he or they? Then look at the last verb, too."
+  },
+  "w3-mc-051": {
+   "was": "Which question is right?",
+   "options": [
+    "Who is going bowling?",
+    "Who going bowling?",
+    "Who is go bowling?"
+   ],
+   "hint": "You need a helper verb and an -ing word."
+  },
+  "w3-mc-056": {
+   "was": "Mia is ___ gymnastics.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+   "prompt": "Mia ___ gymnastics after school.",
+   "options": [
+    "does",
+    "plays",
+    "goes"
+   ],
+   "explain": "Mia does gymnastics after school."
+  },
+  "w3-mc-057": {
+   "was": "Sam is ___ bowling.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+   "explain": "Let’s go bowling on Saturday!",
+   "prompt": "Let’s ___ bowling on Saturday!",
+   "options": [
+    "go",
+    "do",
+    "play"
+   ]
+  },
+  "w3-mc-058": {
+   "was": "The children are ___ tag.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+   "prompt": "My friends ___ tag in the park every afternoon.",
+   "options": [
+    "play",
+    "do",
+    "go"
+   ],
+   "explain": "My friends play tag in the park every afternoon."
+  },
+  "w3-mc-059": {
+   "was": "Leo is ___ his coach for help.",
+   "hint": "Leo has a question for his coach."
+  },
+  "w3-jb-012": {
+   "was": "Sam and Leo are running a three-legged race",
+   "addAnswer": [
+    "Leo and Sam are running a three-legged race"
+   ]
+  },
+  "w3-fb-001": {
+   "was": "___ is Ana doing yoga?",
+   "text": "___ is Ana doing yoga? — In the garden.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-002": {
+   "was": "___ is Mia walking?",
+   "text": "___ is Mia walking? — Across the bridge.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-003": {
+   "was": "___ is Leo taking the stairs?",
+   "text": "___ is Leo taking the stairs? — At school.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-004": {
+   "was": "___ do you exercise?",
+   "text": "___ do you exercise? — After school.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-005": {
+   "was": "___ do you play tag?",
+   "text": "___ do you play tag? — At break time.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-006": {
+   "was": "___ do they have a break?",
+   "text": "___ do they have a break? — After the game.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-007": {
+   "was": "___ are Sam and Leo running?",
+   "text": "___ are Sam and Leo running? — Together!",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-008": {
+   "was": "___ do runners win races?",
+   "text": "___ do runners win races? — They run fast!",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+   "pool": [
+    "How",
+    "Who",
+    "What",
+    "Where",
+    "When"
+   ]
+  },
+  "w3-fb-009": {
+   "was": "___ are Mia and Ana tying their legs?",
+   "text": "___ are Mia and Ana tying their legs together? — With a scarf.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+   "explain": "How are Mia and Ana tying their legs together?"
+  },
+  "w3-fb-010": {
+   "was": "___ are their legs tied together?",
+   "text": "___ are their legs tied together? — Because it is a three-legged race.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-011": {
+   "was": "___ are you cheering?",
+   "text": "___ are you cheering? — Because I want my team to win!",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-012": {
+   "was": "___ is Sam stretching?",
+   "text": "___ is Sam stretching? — Because it is good for the body.",
+   "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?"
+  },
+  "w3-fb-018": {
+   "was": "Mia is walking ___ the bridge.",
+   "pool": [
+    "across",
+    "under",
+    "around",
+    "into"
+   ]
+  },
+  "w3-fb-023": {
+   "was": "Mia is running ___ the trees.",
+   "pool": [
+    "between",
+    "around",
+    "over",
+    "up"
+   ]
+  },
+  "w3-fb-024": {
+   "was": "Where ___ the swimmers racing?",
+   "hint": "Look at racing. Is it one swimmer or more?"
+  },
+  "w3-fb-025": {
+   "was": "Where ___ Ana climbing?",
+   "hint": "Look at climbing. Is Ana one person or more?"
+  },
+  "w3-fb-026": {
+   "was": "What ___ the children having?",
+   "hint": "Look at having. Is it one child or more?"
+  },
+  "w3-fb-027": {
+   "was": "How ___ Ana pulling the wagon?",
+   "hint": "Look at pulling. Is Ana one person or more?"
+  },
+  "w3-fb-028": {
+   "was": "When ___ you exercise?",
+   "hint": "There is no -ing word here. Which helper verb goes with you?"
+  },
+  "w3-fb-029": {
+   "was": "When ___ Leo walk to school?",
+   "hint": "There is no -ing word here. Is Leo he or they?"
+  },
+  "w3-fb-030": {
+   "was": "Where ___ they play tag?",
+   "hint": "There is no -ing word here. Which helper verb goes with they?"
+  },
+  "w3-cs-006": {
+   "was": "Mia is walking across the bridge.",
+   "prompt": "Make a question with What … doing?",
+   "hint": "Ask about the action, not about the bridge.",
+   "addAnswer": [
+    "What is Mia walking across?"
+   ]
+  },
+  "w3-cs-008": {
+   "was": "Ana is jumping into the sandbox.",
+   "prompt": "Make a question with What … doing?",
+   "hint": "Ask about the action, not about the sandbox.",
+   "addAnswer": [
+    "What is Ana jumping into?"
+   ]
+  },
+  "w3-cs-009": {
+   "was": "Leo is running past the goal.",
+   "prompt": "Make a question with Who.",
+   "hint": "Start with Who.",
+   "sentence": "Who is running past the goal?",
+   "explain": "Who is running past the goal? Leo is."
+  },
+  "w3-cs-011": {
+   "was": "Mia is passing the baton on the track.",
+   "prompt": "Make a question with What. Ask about the baton.",
+   "addAnswer": [
+    "What is Mia passing?"
+   ]
+  },
+  "w3-cs-013": {
+   "was": "Leo is pushing a big ball across the playground.",
+   "prompt": "Make a question with What. Ask about the ball.",
+   "addAnswer": [
+    "What is Leo pushing?"
+   ]
+  },
+  "w3-cs-014": {
+   "was": "Ana is pulling a wagon in the park.",
+   "prompt": "Make a question with What. Ask about the wagon.",
+   "addAnswer": [
+    "What is Ana pulling?"
+   ]
+  },
+  "w3-cs-016": {
+   "was": "They are having a short break under a tree.",
+   "from": "They are having a short break because they are tired.",
+   "sentence": "Why are they having a short break?",
+   "explain": "Why are they having a short break? Because they are tired.",
+   "addAnswer": [
+    "Why are they having a break?"
+   ]
+  },
+  "w3-cs-017": {
+   "was": "Sam is stretching his muscles on the field.",
+   "from": "Sam is stretching because it is good for the body.",
+   "sentence": "Why is Sam stretching?",
+   "explain": "Why is Sam stretching? Because it is good for the body."
+  },
+  "w3-cs-018": {
+   "was": "They are running a three-legged race on the grass.",
+   "from": "They are running together.",
+   "sentence": "How are they running?",
+   "explain": "How are they running? Together!",
+   "addAnswer": [
+    "How are Sam and Leo running?"
+   ]
+  },
+  "w3-fx-001": {
+   "was": "Who is Leo running?",
+   "sentence": "Where is Leo running? On the track.",
+   "wrongWord": "Who",
+   "rightWord": "Where",
+   "options": [
+    "Where",
+    "When",
+    "Why"
+   ],
+   "hint": "Read the answer. Is it a person, a time or a place?"
+  },
+  "w3-fx-002": {
+   "was": "Where is Mia passing?",
+   "sentence": "What is Mia passing? The baton.",
+   "wrongWord": "Where",
+   "rightWord": "What",
+   "options": [
+    "What",
+    "Who",
+    "When"
+   ],
+   "hint": "Read the answer. Is a baton a person, a place or a thing?"
+  },
+  "w3-fx-003": {
+   "was": "Where is doing yoga?",
+   "options": [
+    "Who",
+    "When",
+    "How"
+   ]
+  },
+  "w3-fx-004": {
+   "was": "When is Leo tired?",
+   "sentence": "Why is Leo tired? Because running is hard work.",
+   "wrongWord": "When",
+   "rightWord": "Why",
+   "options": [
+    "Why",
+    "Who",
+    "Where"
+   ],
+   "hint": "Read the answer. Is it a time or a reason?"
+  },
+  "w3-fx-005": {
+   "was": "Why is Ana pulling the wagon?",
+   "sentence": "How is Ana pulling the wagon? With a rope.",
+   "wrongWord": "Why",
+   "rightWord": "How",
+   "options": [
+    "How",
+    "Who",
+    "When"
+   ],
+   "hint": "Read the answer. Is it a reason or a way?"
+  },
+  "w3-fx-006": {
+   "was": "Where are Mia walking?",
+   "options": [
+    "is",
+    "do",
+    "does"
+   ],
+   "hint": "Is Mia one person or more?"
+  },
+  "w3-fx-007": {
+   "was": "What is they having?",
+   "options": [
+    "are",
+    "does",
+    "do"
+   ],
+   "hint": "Is they one person or more?"
+  },
+  "w3-fx-008": {
+   "was": "Where is the swimmers racing?",
+   "options": [
+    "are",
+    "do",
+    "does"
+   ],
+   "hint": "Is it one swimmer or more?"
+  },
+  "w3-fx-009": {
+   "was": "Where is Leo jump?",
+   "sentence": "Where is Leo jumping now?",
+   "wrongWord": "jump",
+   "rightWord": "jumping",
+   "options": [
+    "jumping",
+    "jumps",
+    "jumped"
+   ],
+   "hint": "Is it happening now? Which ending do we need after is?"
+  },
+  "w3-fx-010": {
+   "was": "Who is go bowling?",
+   "options": [
+    "going",
+    "goes",
+    "went"
+   ],
+   "hint": "Which ending do we need after is?"
+  },
+  "w3-fx-011": {
+   "was": "When does you exercise?",
+   "options": [
+    "do",
+    "is",
+    "are"
+   ],
+   "hint": "Which helper verb goes with you?"
+  },
+  "w3-fx-012": {
+   "was": "When do Leo walk to school?",
+   "options": [
+    "does",
+    "are",
+    "is"
+   ],
+   "hint": "Is Leo he or they?"
+  },
+  "w3-fx-013": {
+   "was": "Leo is jumping under the hurdles.",
+   "options": [
+    "over",
+    "into",
+    "between"
+   ]
+  },
+  "w3-fx-014": {
+   "was": "Leo is crawling over the bench.",
+   "options": [
+    "under",
+    "around",
+    "into"
+   ]
+  },
+  "w3-fx-015": {
+   "was": "Sam is sliding up the slide.",
+   "options": [
+    "down",
+    "between",
+    "around"
+   ],
+   "hint": "Is Sam going to the top or to the ground?"
+  },
+  "w3-fx-016": {
+   "was": "Ana is jumping past the sandbox.",
+   "options": [
+    "into",
+    "under",
+    "between"
+   ],
+   "hint": "Where are Ana’s feet after the jump: on the grass or in the sand?"
+  },
+  "w3-fx-017": {
+   "was": "Mia is running around the trees.",
+   "options": [
+    "between",
+    "up",
+    "over"
+   ]
+  },
+  "w3-fx-018": {
+   "was": "Mia is climbing across the hoop.",
+   "options": [
+    "through",
+    "under",
+    "around"
+   ]
+  },
+  "w3-ld-001": {
+   "was": "Sam is running around the cone.",
+   "hint": "Find Sam on the card."
+  },
+  "w3-ld-002": {
+   "was": "Mia is climbing through the hoop.",
+   "hint": "Find Mia on the card."
+  },
+  "w3-ld-003": {
+   "was": "Leo is crawling under the bridge.",
+   "hint": "Find Leo on the card.",
+   "explain": "False. Leo isn’t crawling under the bridge."
+  },
+  "w3-ld-004": {
+   "was": "Leo is jumping over the hurdles.",
+   "hint": "Is Leo above or below the hurdles?"
+  },
+  "w3-ld-005": {
+   "was": "Leo is crawling under the hurdles.",
+   "hint": "Is Leo above or below the hurdles?",
+   "explain": "False. Leo is jumping over the hurdles."
+  },
+  "w3-ld-006": {
+   "was": "Ana is climbing down the ladder.",
+   "hint": "Find Ana on the card. Which way is she going?",
+   "explain": "False. Ana is climbing up the ladder."
+  },
+  "w3-ld-008": {
+   "was": "Where are Mia and Sam? In the pool.",
+   "explain": "False. Mia and Sam are on the track."
+  },
+  "w3-ld-011": {
+   "was": "What are their legs tied with? A rope.",
+   "explain": "False. Their legs are tied together with a scarf."
+  },
+  "w3-ld-012": {
+   "was": "I think with my bones.",
+   "hint": "Which part of your body do you think with?",
+   "explain": "False. I think with my brain."
+  },
+  "w3-ld-013": {
+   "was": "I breathe with my lungs.",
+   "hint": "Find the word breathe on the card."
+  },
+  "w3-ld-016": {
+   "was": "When does Mia go swimming? On Monday.",
+   "explain": "False. Mia goes swimming on Tuesday."
+  },
+  "w3-ld-017": {
+   "was": "You can quit the team.",
+   "statement": "A good way to bounce back is to quit the team.",
+   "hint": "Does this help you try again?",
+   "explain": "False. Don’t quit. Keep trying and ask for help."
+  },
+  "w3-ld-018": {
+   "was": "You can ask for help.",
+   "hint": "Does this help you try again?"
+  },
+  "w3-cd-006": {
+   "was": "Why are you cheering? / ___ I want my team to win!",
+   "hint": "Mia gives a reason. Which word starts a reason?"
+  },
+  "w3-cd-008": {
+   "was": "Start at the gate. Run ___ the cone. / OK! I am running around it.",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Start at the gate. Run ___ the cone."
+    ],
+    [
+     "Sam",
+     "OK! I am running in a circle!"
+    ]
+   ],
+   "hint": "Sam is making a circle. Where is the cone?"
+  },
+  "w3-cd-009": {
+   "was": "Now go ___ the ladder. / I am climbing up!",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Now go ___ the ladder."
+    ],
+    [
+     "Ana",
+     "OK! I am nearly at the top!"
+    ]
+   ],
+   "hint": "Where is the top of a ladder?"
+  },
+  "w3-cd-010": {
+   "was": "Are you OK, Ana? / No, ___. My serve isn't very good.",
+   "hint": "The question starts with Are you. Ana answers about herself."
+  },
+  "w3-cd-012": {
+   "was": "I missed the ball. I am disappointed. / That's OK. Let's ___ more.",
+   "options": [
+    "practise",
+    "sleep",
+    "quit"
+   ],
+   "explain": "That’s OK. Let’s practise more."
+  },
+  "w3-rd-001": {
+   "was": "Where is Sam running?",
+   "question": "Where is Mia running?",
+   "options": [
+    "In the park.",
+    "On the track.",
+    "At school."
+   ],
+   "explain": "Mia is running in the park."
+  },
+  "w3-rd-002": {
+   "was": "What gives Sam energy?",
+   "question": "What gives Mia energy?",
+   "options": [
+    "Moving.",
+    "Sleeping.",
+    "Eating."
+   ],
+   "explain": "Moving gives her energy."
+  },
+  "w3-rd-003": {
+   "was": "How does Sam feel after the run?",
+   "question": "How does Mia feel after the run?",
+   "options": [
+    "Relaxed and happy.",
+    "Sad and tired.",
+    "Tired and hungry."
+   ],
+   "explain": "She is relaxed and happy."
+  },
+  "w3-rd-004": {
+   "was": "True or false? Sam feels bad.",
+   "question": "True or false? Mia feels bad.",
+   "hint": "Read the second sentence.",
+   "explain": "False. She feels great!"
+  },
+  "w3-rd-005": {
+   "was": "What is Mia riding?",
+   "question": "What does Mia do every day?",
+   "options": [
+    "She runs.",
+    "She rides a bike.",
+    "She swims."
+   ],
+   "explain": "Every day she runs up a hill."
+  },
+  "w3-rd-006": {
+   "was": "Where is Mia riding?",
+   "question": "Where does Mia run?",
+   "options": [
+    "Up a hill.",
+    "Around a track.",
+    "Across a bridge."
+   ],
+   "explain": "She runs up a hill."
+  },
+  "w3-rd-007": {
+   "was": "What is beating fast?",
+   "options": [
+    "Her heart.",
+    "Her bones.",
+    "Her lungs."
+   ],
+   "hint": "Read the fourth sentence."
+  },
+  "w3-rd-008": {
+   "was": "True or false? Mia gets tired quickly.",
+   "hint": "Read the last sentence."
+  },
+  "w3-rd-009": {
+   "was": "Where is Leo?",
+   "question": "Where is Sam?",
+   "options": [
+    "At karate class.",
+    "At the pool.",
+    "On the track."
+   ],
+   "explain": "Sam is at karate class."
+  },
+  "w3-rd-010": {
+   "was": "What is Leo doing first?",
+   "question": "What is Sam doing first?",
+   "options": [
+    "He is stretching his muscles.",
+    "He is jumping.",
+    "He is kicking."
+   ]
+  },
+  "w3-rd-011": {
+   "was": "What is like a frame for his body?",
+   "options": [
+    "His bones.",
+    "His muscles.",
+    "His heart."
+   ]
+  },
+  "w3-rd-012": {
+   "was": "What makes muscles and bones strong?",
+   "options": [
+    "Exercise.",
+    "Sleep.",
+    "Water."
+   ]
+  },
+  "w3-rd-013": {
+   "was": "Where does Ana start?",
+   "options": [
+    "At the gate.",
+    "At the bridge.",
+    "At the slide."
+   ]
+  },
+  "w3-rd-014": {
+   "was": "How does she pass the cone?",
+   "options": [
+    "She runs around it.",
+    "She crawls under it.",
+    "She jumps over it."
+   ]
+  },
+  "w3-rd-015": {
+   "was": "Where does she go after the hoop?",
+   "options": [
+    "Up the ladder.",
+    "Into the sandbox.",
+    "Past the goal."
+   ]
+  },
+  "w3-mv-011": {
+   "was": "Look. Mia is running ___ the trees.",
+   "options": [
+    "between",
+    "over",
+    "around"
+   ]
+  },
+  "w3-mv-023": {
+   "was": "The opposite of up is ___.",
+   "options": [
+    "down",
+    "past",
+    "over"
+   ],
+   "hint": "You are at the top of a ladder. Which way do you go now?"
+  },
+  "w3-mv-024": {
+   "was": "The opposite of over is ___.",
+   "options": [
+    "under",
+    "around",
+    "through"
+   ],
+   "hint": "You can jump over a bench. Where do you crawl?"
+  },
+  "w3-mv-025": {
+   "was": "The opposite of into is ___.",
+   "options": [
+    "out of",
+    "between",
+    "across"
+   ],
+   "hint": "You go into a room. Then you leave it."
+  },
+  "w3-mv-026": {
+   "was": "There is a tree on each side. She is ___ the trees.",
+   "hint": "Is she in the middle or on top?",
+   "text": "Mia can touch one tree with her left hand and one tree with her right hand. She is ___ them.",
+   "options": [
+    "between",
+    "over",
+    "into"
+   ],
+   "explain": "She is between them."
+  },
+  "w3-mv-027": {
+   "was": "He is walking to the other side of the street. He is walking ___ the street.",
+   "text": "From one side of the bridge to the other side = ___",
+   "options": [
+    "across",
+    "under",
+    "past"
+   ],
+   "hint": "Look at Mia. Where does she start, and where does she finish?",
+   "explain": "Across = from one side to the other side."
+  },
+  "w3-mv-028": {
+   "was": "She doesn't stop at the school. She is riding ___ the school.",
+   "text": "Leo sees the goal, but he doesn’t stop there. He is running ___ it.",
+   "options": [
+    "past",
+    "into",
+    "under"
+   ],
+   "hint": "He runs by it and keeps running.",
+   "explain": "He is running past the goal."
+  },
+  "w3-mv-029": {
+   "was": "Which one is a direction?",
+   "options": [
+    "Run around the cone.",
+    "Sam runs around the cone.",
+    "Is Sam running around the cone?"
+   ],
+   "hint": "A direction tells you what to do."
+  },
+  "w3-mv-030": {
+   "was": "Which one is a direction?",
+   "options": [
+    "Jump over the hurdles.",
+    "Leo is jumping over the hurdles.",
+    "Is Leo jumping over the hurdles?"
+   ],
+   "hint": "A direction tells you what to do."
+  },
+  "w3-bd-001": {
+   "was": "Look. What is it?",
+   "options": [
+    "heart",
+    "brain",
+    "lungs"
+   ]
+  },
+  "w3-bd-002": {
+   "was": "Look. What is it?",
+   "text": "Look. What are they?",
+   "options": [
+    "lungs",
+    "muscles",
+    "bones"
+   ]
+  },
+  "w3-bd-004": {
+   "was": "Look. What is it?",
+   "text": "Look. What are they?"
+  },
+  "w3-bd-005": {
+   "was": "Look. What is it?",
+   "text": "Look. What are they?",
+   "options": [
+    "muscles",
+    "lungs",
+    "bones"
+   ]
+  },
+  "w3-bd-007": {
+   "was": "Ana is ___ under the tree.",
+   "options": [
+    "relaxed",
+    "angry",
+    "running"
+   ]
+  },
+  "w3-bd-009": {
+   "was": "Exercise makes my body ___.",
+   "options": [
+    "strong",
+    "small",
+    "sick"
+   ]
+  },
+  "w3-bd-016": {
+   "was": "When I run, my heart beats ___.",
+   "options": [
+    "faster",
+    "slower",
+    "quieter"
+   ]
+  },
+  "w3-bd-017": {
+   "was": "My bones ___ up my body.",
+   "options": [
+    "hold",
+    "stand",
+    "get"
+   ]
+  },
+  "w3-bd-018": {
+   "was": "Stretch before and after ___.",
+   "options": [
+    "sport",
+    "bones",
+    "muscles"
+   ]
+  },
+  "w3-bd-019": {
+   "was": "Move your body for one ___ every day.",
+   "options": [
+    "hour",
+    "week",
+    "year"
+   ],
+   "hint": "Which one fits into a day?"
+  },
+  "w3-bd-020": {
+   "was": "Leo is taking the ___.",
+   "options": [
+    "stairs",
+    "bench",
+    "ladder"
+   ]
+  },
+  "w3-bd-021": {
+   "was": "Mia is following an exercise ___.",
+   "options": [
+    "video",
+    "book",
+    "bike"
+   ]
+  },
+  "w3-bd-022": {
+   "was": "Sam is playing video ___.",
+   "options": [
+    "games",
+    "books",
+    "photos"
+   ]
+  },
+  "w3-bd-024": {
+   "was": "Mia and Ana are ___.",
+   "options": [
+    "dancing",
+    "sleeping",
+    "swimming"
+   ]
+  },
+  "w3-bd-023": {
+   "was": "Leo is walking ___ school.",
+   "options": [
+    "to",
+    "on",
+    "under"
+   ],
+   "hint": "Is Leo at school now, or is he on his way?"
+  },
+  "w3-ac-001": {
+   "was": "Mia is ___ gymnastics.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do."
+  },
+  "w3-ac-002": {
+   "was": "Leo is ___ baseball.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do."
+  },
+  "w3-ac-003": {
+   "was": "Leo is ___ karate.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do."
+  },
+  "w3-ac-006": {
+   "was": "The children are ___ tag.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do."
+  },
+  "w3-ac-008": {
+   "was": "Mia is ___ tennis.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do."
+  },
+  "w3-ac-009": {
+   "was": "Ana is ___ yoga.",
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do."
+  },
+  "w3-ac-004": {
+   "was": "Sam is ___ skating.",
+   "text": "Sam ___ skating every Saturday.",
+   "options": [
+    "goes",
+    "does",
+    "plays"
+   ],
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+   "explain": "Sam goes skating every Saturday."
+  },
+  "w3-ac-005": {
+   "was": "Ana is ___ swimming.",
+   "text": "Ana ___ swimming every Saturday.",
+   "options": [
+    "goes",
+    "does",
+    "plays"
+   ],
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+   "explain": "Ana goes swimming every Saturday."
+  },
+  "w3-ac-007": {
+   "was": "Sam is ___ bowling.",
+   "text": "Sam ___ bowling every Saturday.",
+   "options": [
+    "goes",
+    "does",
+    "plays"
+   ],
+   "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+   "explain": "Sam goes bowling every Saturday."
+  },
+  "w3-ac-015": {
+   "was": "What is Sam doing?",
+   "options": [
+    "He is skating.",
+    "He is swimming.",
+    "He is bowling."
+   ],
+   "explain": "He is skating."
+  },
+  "w3-bb-001": {
+   "was": "Ana looks sad. She is ___.",
+   "options": [
+    "disappointed",
+    "relaxed",
+    "excited"
+   ]
+  },
+  "w3-bb-002": {
+   "was": "Mia is ___ her friend.",
+   "options": [
+    "helping",
+    "pushing",
+    "catching"
+   ]
+  },
+  "w3-bb-003": {
+   "was": "Leo can't catch the ball. He is ___ it.",
+   "options": [
+    "missing",
+    "winning",
+    "holding"
+   ]
+  },
+  "w3-bb-004": {
+   "was": "Sam falls. He is getting up to try ___.",
+   "options": [
+    "again",
+    "never",
+    "always"
+   ]
+  },
+  "w3-bb-005": {
+   "was": "Leo is asking his ___ for help.",
+   "options": [
+    "coach",
+    "cone",
+    "doctor"
+   ]
+  },
+  "w3-bb-007": {
+   "was": "Which words help you bounce back?",
+   "options": [
+    "Sometimes we win and sometimes we lose.",
+    "I’m not good at anything.",
+    "I never want to play again."
+   ]
+  },
+  "w3-bb-009": {
+   "was": "Why is Sam getting up?",
+   "options": [
+    "Because he wants to try again.",
+    "Because he wants to quit.",
+    "Because he is tired."
+   ]
+  },
+  "w3-bb-010": {
+   "was": "How does Ana feel now?",
+   "options": [
+    "She feels better.",
+    "She feels worse.",
+    "She feels angry."
+   ]
+  },
+  "w3-bb-011": {
+   "was": "Problems are part of life. Stay ___!",
+   "options": [
+    "positive",
+    "tired",
+    "disappointed"
+   ]
+  },
+  "w3-bb-012": {
+   "was": "Your friend is talking. What do you do?",
+   "options": [
+    "Look at your friend and listen.",
+    "Play a game and talk.",
+    "Look out of the window."
+   ]
+  },
+  "w3-bb-006": {
+   "was": "Which words help you bounce back?",
+   "options": [
+    "I can practise more.",
+    "I want to quit.",
+    "I am never good at this."
+   ],
+   "explain": "I can practise more."
+  },
+  "w3-bb-008": {
+   "was": "Which words help you bounce back?",
+   "options": [
+    "I can ask my coach for help.",
+    "I don’t want to play.",
+    "Nobody can help me."
+   ],
+   "hint": "Who can show Leo what to do?"
+  }
+ },
+ "passages": [
+  [
+   "rd-p1",
+   "Sam is running and jumping in the park. He feels great! Moving gives him energy. After the run, he is relaxed and happy. His body is growing too.",
+   "Mia is running and jumping in the park. She feels great! Moving gives her energy. After the run, she is relaxed and happy. Her body is growing too."
+  ],
+  [
+   "rd-p2",
+   "She is riding her bike up a hill.",
+   "Every day she runs up a hill. Now she is having a break."
+  ],
+  [
+   "rd-p3",
+   "Leo is at karate class.",
+   "Sam is at karate class."
+  ]
+ ],
+ "games": {
+  "questionDoor:1": {
+   "hint": "In a question, does is go before or after the name?"
+  },
+  "questionDoor:2": {
+   "hint": "Which word comes right after What?"
+  },
+  "questionDoor:3": {
+   "hint": "Is Leo a person, a thing or a place?"
+  },
+  "questionDoor:4": {
+   "hint": "Is a baton a person, a thing or a place?"
+  },
+  "questionDoor:5": {
+   "options": [
+    "Where is Leo running?",
+    "When is Leo running?",
+    "Where Leo is running?"
+   ],
+   "hint": "Is “on the track” a time or a place?"
+  },
+  "questionDoor:6": {
+   "hint": "How many people are running?"
+  },
+  "questionDoor:7": {
+   "options": [
+    "Why is Ana doing yoga?",
+    "Where is Ana doing yoga?",
+    "Why Ana is doing yoga?"
+   ],
+   "hint": "“Because …” gives a reason. Which word asks for it?"
+  },
+  "questionDoor:8": {
+   "hint": "Is “after school” a time or a place? Then look at the helper verb."
+  },
+  "questionDoor:9": {
+   "options": [
+    "How is Ana pulling the wagon?",
+    "Who is Ana pulling the wagon?",
+    "How Ana is pulling the wagon?"
+   ],
+   "hint": "“With a rope” is the way she does it. Which word asks about a way?"
+  },
+  "questionDoor:10": {
+   "options": [
+    "Where is Sam sliding?",
+    "Where are Sam sliding?",
+    "Where does Sam sliding?"
+   ],
+   "hint": "Is Sam one person or more?"
+  },
+  "questionDoor:11": {
+   "options": [
+    "What are the children doing?",
+    "What is the children doing?",
+    "What do the children doing?"
+   ],
+   "hint": "Is it one child or more?"
+  },
+  "questionDoor:12": {
+   "options": [
+    "Why is Leo tired?",
+    "Why Leo is tired?",
+    "Why does Leo tired?"
+   ],
+   "hint": "In a question, does is go before or after the name?"
+  },
+  "yesNo:1": {
+   "clue": "Sam is running in a circle. The cone is in the middle.",
+   "hint": "Where is the cone?"
+  },
+  "yesNo:2": {
+   "hint": "Is Mia above the hoop or inside it?"
+  },
+  "yesNo:3": {
+   "hint": "Is Leo above or below the hurdles?"
+  },
+  "yesNo:4": {
+   "clue": "Ana is climbing the ladder. She wants to get to the top.",
+   "hint": "Where is the top of a ladder?"
+  },
+  "yesNo:5": {
+   "hint": "Where does a slide end: at the top or on the ground?"
+  },
+  "yesNo:6": {
+   "hint": "Is the bridge above Mia or below her?"
+  },
+  "yesNo:7": {
+   "clue": "Leo is on his hands and knees. The bench is above him.",
+   "hint": "Is Leo on the bench or below it?"
+  },
+  "yesNo:8": {
+   "hint": "Is Ana going in or coming out?"
+  },
+  "yesNo:9": {
+   "clue": "Sam doesn’t want to play in the sandbox now. He is leaving it.",
+   "hint": "Is Sam going in or coming out?"
+  },
+  "yesNo:10": {
+   "hint": "Does Leo stop at the goal?"
+  },
+  "yesNo:11": {
+   "clue": "There is a tree on Mia’s left and a tree on her right. She is running.",
+   "options": [
+    "Yes, she is.",
+    "Yes, she does.",
+    "No, she isn’t."
+   ],
+   "hint": "The question starts with Is. Which answer matches?"
+  },
+  "yesNo:13": {
+   "hint": "Who has the baton first?"
+  },
+  "yesNo:14": {
+   "hint": "Is Mia in the water?"
+  },
+  "yesNo:15": {
+   "hint": "Why is he sitting down?"
+  },
+  "yesNo:16": {
+   "hint": "Can a tired person jump high?"
+  },
+  "yesNo:17": {
+   "hint": "Is the wagon in front of Ana or behind her?"
+  },
+  "yesNo:18": {
+   "clue": "Leo’s hands are on a big ball. The ball is rolling away from him.",
+   "hint": "Does the ball go away from him or come to him?"
+  },
+  "yesNo:19": {
+   "clue": "Leo says to his coach, “Can you show me, please?”",
+   "hint": "What does Leo want from his coach?"
+  },
+  "pictureReveal:19": {
+   "sentence": "He is bowling."
+  }
+ },
+ "learn": {
+  "six-words:1": {
+   "options": [
+    "Who",
+    "Where",
+    "When"
+   ]
+  },
+  "six-words:2": {
+   "options": [
+    "Where",
+    "When",
+    "What"
+   ]
+  },
+  "who:1": {
+   "options": [
+    "Who",
+    "What",
+    "Where"
+   ],
+   "prompt": "___ is sliding down the slide? — Sam is."
+  },
+  "what:1": {
+   "options": [
+    "What",
+    "Who",
+    "Where"
+   ]
+  },
+  "where:1": {
+   "options": [
+    "Where",
+    "Why",
+    "What"
+   ]
+  },
+  "when:1": {
+   "options": [
+    "When",
+    "Where",
+    "What"
+   ]
+  },
+  "how:1": {
+   "options": [
+    "How",
+    "Who",
+    "When"
+   ]
+  },
+  "why:1": {
+   "options": [
+    "Because it is relaxing.",
+    "In the garden.",
+    "Ana is."
+   ]
+  },
+  "why:2": {
+   "options": [
+    "Why",
+    "When",
+    "Who"
+   ]
+  },
+  "word-order:1": {
+   "options": [
+    "Where is Leo jumping?",
+    "Where Leo is jumping?",
+    "Where does Leo jumping?"
+   ]
+  },
+  "word-order:2": {
+   "options": [
+    "What is Mia passing?",
+    "What Mia is passing?",
+    "What are Mia passing?"
+   ]
+  },
+  "do-does:1": {
+   "options": [
+    "do",
+    "does",
+    "are"
+   ]
+  },
+  "do-does:2": {
+   "options": [
+    "does",
+    "do",
+    "is"
+   ]
+  },
+  "sports:2": {
+   "options": [
+    "going",
+    "doing",
+    "playing"
+   ]
+  },
+  "moving-1:1": {
+   "options": [
+    "over",
+    "under",
+    "between"
+   ]
+  },
+  "moving-1:2": {
+   "options": [
+    "through",
+    "around",
+    "under"
+   ]
+  },
+  "moving-2:1": {
+   "options": [
+    "down",
+    "up",
+    "across"
+   ]
+  },
+  "moving-2:2": {
+   "options": [
+    "past",
+    "into",
+    "up"
+   ]
+  },
+  "moving-3:1": {
+   "options": [
+    "into",
+    "out of",
+    "between"
+   ]
+  },
+  "moving-3:2": {
+   "options": [
+    "between",
+    "over",
+    "up"
+   ]
+  },
+  "directions:1": {
+   "options": [
+    "Go up",
+    "Go under",
+    "Go into"
+   ]
+  },
+  "directions:2": {
+   "options": [
+    "Jump over",
+    "Crawl under",
+    "Go up"
+   ]
+  },
+  "body:1": {
+   "options": [
+    "brain",
+    "lungs",
+    "bones"
+   ]
+  },
+  "body:2": {
+   "options": [
+    "muscles",
+    "lungs",
+    "brain"
+   ],
+   "prompt": "Look at Sam’s arm. He has strong ___."
+  },
+  "strong-body:1": {
+   "options": [
+    "energy",
+    "a bench",
+    "a bone"
+   ]
+  },
+  "strong-body:2": {
+   "options": [
+    "tired",
+    "strong",
+    "relaxed"
+   ]
+  },
+  "move-more:1": {
+   "options": [
+    "take the stairs",
+    "play video games",
+    "sit on the sofa"
+   ]
+  },
+  "move-more:2": {
+   "options": [
+    "following",
+    "passing",
+    "pushing"
+   ]
+  },
+  "bounce-back:1": {
+   "options": [
+    "I can try again!",
+    "I want to quit.",
+    "I can’t do anything."
+   ]
+  },
+  "bounce-back:2": {
+   "options": [
+    "Ask the coach for help.",
+    "Stop playing.",
+    "Be angry with your team."
+   ]
+  }
+ },
+ "cards": {}
+}

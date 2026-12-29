@@ -4,12 +4,15 @@ import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { SUBJECTS, VERBS, IMAGES } from './week3-data.mjs';
 import { META, WORDS, EXTRA_WORD_SETS, LEARN, SPEAKING, EXAMPLES, PICTURE_REVEAL, QUESTION_DOOR, YES_NO } from './week3-week.mjs';
 import { BANKS, QUESTIONS, CARDS, PASSAGES } from './week3-questions.mjs';
+import * as FILL from './week3-fill.mjs';
+import { addFill } from './more-fill.mjs';
+import { applyFixes } from './fixes.mjs';
 
 const REPO = fileURLToPath(new URL('../..', import.meta.url)).replace(/[\/]$/, '');
 const dir = `${REPO}/site/data/weeks/week-03`;
 mkdirSync(dir, { recursive: true });
 
-const week = {
+const base = {
   ...META,
   images: IMAGES,
   words: WORDS,
@@ -25,8 +28,10 @@ const week = {
   extraWordSets: EXTRA_WORD_SETS,
   examples: EXAMPLES
 };
+const { week, passages, cards: fixedCards, questions: fixed } = applyFixes(3, { week: base, questions: QUESTIONS, cards: CARDS, passages: PASSAGES });
+const { groups, banks, questions, cards } = addFill('w3', { banks: BANKS, questions: fixed, cards: fixedCards }, FILL);
 writeFileSync(`${dir}/week.json`, JSON.stringify(week, null, 2) + '\n');
-writeFileSync(`${dir}/questions.json`, JSON.stringify({ weekId: 'week-03', contentVersion: '1.0.0', banks: BANKS, cards: CARDS, passages: PASSAGES, questions: QUESTIONS }, null, 2) + '\n');
+writeFileSync(`${dir}/questions.json`, JSON.stringify({ weekId: 'week-03', contentVersion: '1.0.0', groups, banks, cards, passages, questions }, null, 2) + '\n');
 
 const cur = JSON.parse(readFileSync(`${REPO}/site/data/curriculum.json`, 'utf8'));
 const i = cur.weeks.findIndex((w) => w.id === 'week-03');
@@ -37,4 +42,4 @@ cur.weeks[i] = {
 };
 if (!cur.weeks.some((w) => w.id === 'week-04')) cur.weeks.push({ id: 'week-04', number: 4, title: 'Coming soon', subtitle: 'New clues are on the way.', published: false, unit: 'Unit 3' });
 writeFileSync(`${REPO}/site/data/curriculum.json`, JSON.stringify(cur, null, 2) + '\n');
-console.log(`week-03: ${QUESTIONS.length} questions, ${LEARN.length} learn topics, ${SPEAKING.length} speaking cards, ${Object.keys(IMAGES).length} images`);
+console.log(`week-03: ${questions.length} questions, ${LEARN.length} learn topics, ${SPEAKING.length} speaking cards, ${Object.keys(IMAGES).length} images`);

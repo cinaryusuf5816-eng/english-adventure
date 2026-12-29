@@ -206,8 +206,8 @@ fx('question', 'sp-bat', ['What', 'are', 'Leo', 'doing?'], 1, 'is', 'does', 'Leo
 // =================== F. Look and decide 18 (9 true / 9 false) ===================
 const CARDS = {
   'park-now': { title: 'In the park now', image: 'sp-field', lines: [{ mark: 'yes', text: 'Mia and Sam: running' }, { mark: 'no', text: 'Mia and Sam: swimming' }, { mark: 'yes', text: 'Leo: flying a kite' }] },
-  'sports-hall': { title: 'At the sports centre now', image: 'sp-gym', lines: [{ mark: 'yes', text: 'Mia and Ana: doing exercises in the gym' }, { mark: 'yes', text: 'Sam and Leo: playing basketball on the court' }, { mark: 'no', text: 'Ana: swimming' }] },
-  'home-now': { title: 'At home now', image: 'they-watch-tv', text: 'Mia and Sam are watching TV. Pepper is sleeping. Mum is cooking. Dad isn\'t cooking. He is reading.' },
+  'sports-hall': { title: 'At the sports center now', image: 'sp-gym', lines: [{ mark: 'yes', text: 'Mia and Ana: doing exercises in the gym' }, { mark: 'yes', text: 'Sam and Leo: playing basketball on the court' }, { mark: 'no', text: 'Ana: swimming' }] },
+  'home-now': { title: 'At home now', image: 'they-watch-tv', text: 'Mia and Sam are watching TV. Pepper is sleeping. Mom is cooking. Dad isn\'t cooking. He is reading.' },
   ana: { title: 'Ana now', image: 'sp-hoop', lines: [{ mark: 'yes', text: 'throwing the ball into the hoop' }, { mark: 'no', text: 'swimming in the pool' }, { mark: 'no', text: 'riding a bike' }] },
   leo: { title: 'Leo now', image: 'sp-bat', lines: [{ mark: 'yes', text: 'hitting the ball with a bat' }, { mark: 'no', text: 'playing tennis' }] },
   mia: { title: 'Mia now', image: 'sp-racket', lines: [{ mark: 'yes', text: 'playing tennis' }, { mark: 'yes', text: 'using a racket' }, { mark: 'no', text: 'singing' }] },
@@ -221,7 +221,7 @@ const CARDS = {
   ['affirmative', 'park-now', 'Leo is flying a kite.', true, 'Look at Leo.'],
   ['affirmative', 'sports-hall', 'Sam and Leo are playing basketball.', true, 'Read the second line.'],
   ['affirmative', 'sports-hall', 'Ana is swimming.', false, "Look at the ✗: Ana isn't swimming."],
-  ['affirmative', 'home-now', 'Mum is cooking.', true, 'Read the text.'],
+  ['affirmative', 'home-now', 'Mom is cooking.', true, 'Read the text.'],
   ['affirmative', 'home-now', 'Dad is cooking.', false, "Read: Dad isn't cooking. He is reading."],
   ['affirmative', 'ana', 'Ana is riding a bike.', false, 'Look at the ✗.'],
   ['affirmative', 'leo', 'Leo is playing tennis.', false, 'Look at the ✗.'],
@@ -253,12 +253,12 @@ dl('question', 'sp-gym', [{ who: 'Sam', text: '___ are Mia and Ana doing?' }, { 
 
 // =================== H. Mini reading 12 ===================
 const PASSAGES = {
-  'rd-p1': { title: 'Saturday at the Sports Centre', image: 'sp-gym', text: "It's Saturday morning. Mia and Ana are at the sports centre. They are doing exercises in the gym. Sam isn't in the gym. He is playing basketball on the court with Leo. They are laughing." },
+  'rd-p1': { title: 'Saturday at the Sports Center', image: 'sp-gym', text: "It's Saturday morning. Mia and Ana are at the sports center. They are doing exercises in the gym. Sam isn't in the gym. He is playing basketball on the court with Leo. They are laughing." },
   'rd-p2': { title: 'In the Park', image: 'sp-field', text: "Look! The park is busy today. Mia and Sam are running on the field. Leo is flying a kite. Ana isn't running. She is sitting under a tree and she is drawing a picture." },
-  'rd-p3': { title: 'Pepper at Home', image: 'v-sleep', text: "It's evening. Sam is doing his homework. Mia is listening to music. Mum is cooking pancakes in the kitchen. And Pepper? Pepper isn't playing now. It is sleeping on a cushion." }
+  'rd-p3': { title: 'Pepper at Home', image: 'v-sleep', text: "It's evening. Sam is doing his homework. Mia is listening to music. Mom is cooking pancakes in the kitchen. And Pepper? Pepper isn't playing now. It is sleeping on a cushion." }
 };
 const rd = (passage, target, prompt, [right, ...wrong], hint, explain, subtarget) => add('rd', { type: 'reading', passage, target, ...(subtarget ? { subtarget } : {}), level: 1, prompt, ...place(right, wrong), hint, explain });
-rd('rd-p1', 'question', 'Where are Mia and Ana?', ['At the sports centre.', 'At school.'], 'Read the second sentence.', 'They are at the sports centre.', 'wh');
+rd('rd-p1', 'question', 'Where are Mia and Ana?', ['At the sports center.', 'At school.'], 'Read the second sentence.', 'They are at the sports center.', 'wh');
 rd('rd-p1', 'question', 'What are Mia and Ana doing?', ['They are doing exercises.', 'They are swimming.'], 'Read the third sentence.', 'They are doing exercises in the gym.', 'wh');
 rd('rd-p1', 'negative', 'True or false? Sam is in the gym.', ['False', 'True'], "Read: Sam isn't in the gym.", "False. Sam isn't in the gym.");
 rd('rd-p1', 'question', 'Is Sam playing basketball?', ['Yes, he is.', "No, he isn't."], 'Read the fifth sentence.', 'Yes, he is. He is playing basketball with Leo.');
@@ -267,7 +267,7 @@ rd('rd-p2', 'question', 'What is Leo doing?', ['He is flying a kite.', 'He is ru
 rd('rd-p2', 'negative', 'True or false? Ana is running.', ['False', 'True'], "Read: Ana isn't running.", "False. Ana isn't running.");
 rd('rd-p2', 'question', 'Is Ana drawing a picture?', ['Yes, she is.', "No, she isn't."], 'Read the last sentence.', 'Yes, she is.');
 rd('rd-p3', 'question', 'What is Sam doing?', ['He is doing his homework.', 'He is cooking.'], 'Read the second sentence.', 'Sam is doing his homework.', 'wh');
-rd('rd-p3', 'question', 'Who is cooking pancakes?', ['Mum.', 'Mia.'], 'Read the fourth sentence.', 'Mum is cooking pancakes.', 'wh');
+rd('rd-p3', 'question', 'Who is cooking pancakes?', ['Mom.', 'Mia.'], 'Read the fourth sentence.', 'Mom is cooking pancakes.', 'wh');
 rd('rd-p3', 'negative', 'True or false? Pepper is playing now.', ['False', 'True'], "Read: Pepper isn't playing now.", "False. Pepper isn't playing now.");
 rd('rd-p3', 'question', 'Is Pepper sleeping?', ['Yes, it is.', "No, it isn't."], 'Read the last sentence.', 'Yes, it is. It is sleeping on a cushion.');
 

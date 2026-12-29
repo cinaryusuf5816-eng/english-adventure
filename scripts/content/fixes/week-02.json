@@ -1,0 +1,1573 @@
+{
+ "questions": {
+  "w2-mc-001": {
+   "was": "He ___ playing football.",
+   "hint": "Count first: “He”. One, or more than one? Then choose am, is or are."
+  },
+  "w2-mc-002": {
+   "was": "The children are ___ football.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-mc-003": {
+   "was": "Look! He ___ TV now.",
+   "hint": "“Now” needs two words together. Which option has both, in the right form?"
+  },
+  "w2-mc-004": {
+   "was": "They ___ playing chess.",
+   "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “They”: am, is or are?"
+  },
+  "w2-mc-005": {
+   "was": "Sam is ___ water.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-mc-006": {
+   "was": "Look! We ___ English now.",
+   "hint": "“Now” needs two words together. Which option has both, in the right form?"
+  },
+  "w2-mc-007": {
+   "was": "He ___ doing his homework.",
+   "hint": "Count first: “He”. One, or more than one? Then choose am, is or are."
+  },
+  "w2-mc-008": {
+   "was": "Leo and Ana are ___ volleyball.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-mc-009": {
+   "was": "Look! It ___ water now.",
+   "hint": "“Now” needs two words together. Which option has both, in the right form?"
+  },
+  "w2-mc-010": {
+   "was": "They ___ running on the field.",
+   "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “They”: am, is or are?"
+  },
+  "w2-mc-011": {
+   "was": "Ana is ___ a bike.",
+   "hint": "What does the verb need for “now”? Be careful with the last letter of ride."
+  },
+  "w2-mc-012": {
+   "was": "Look! They ___ tag now.",
+   "hint": "“Now” needs two words together. Which option has both, in the right form?"
+  },
+  "w2-mc-013": {
+   "was": "He ___ eating pizza.",
+   "hint": "Count first: “He”. One, or more than one? Then choose am, is or are."
+  },
+  "w2-mc-014": {
+   "was": "Mia and Ana are ___ for the team.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-mc-015": {
+   "was": "Look! She ___ with a rope now.",
+   "hint": "“Now” needs two words together. Which option has both, in the right form?"
+  },
+  "w2-mc-016": {
+   "was": "We ___ passing the ball.",
+   "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “We”: am, is or are?"
+  },
+  "w2-mc-017": {
+   "was": "Mia is ___ a song.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-mc-018": {
+   "was": "Look! You ___ football now.",
+   "hint": "“Now” needs two words together. Which option has both, in the right form?"
+  },
+  "w2-mc-019": {
+   "was": "Mia and Ana ___ swimming in the pool.",
+   "hint": "Count first: Mia and Ana. One, or more than one? Remember: before an -ing verb we do not use do / does."
+  },
+  "w2-mc-020": {
+   "was": "He isn't ___ TV.",
+   "options": [
+    "watching",
+    "watch",
+    "watches"
+   ],
+   "hint": "Isn't / aren't is already there. Which form of the verb comes next?"
+  },
+  "w2-mc-021": {
+   "was": "They are playing volleyball. Which is the negative?",
+   "hint": "Find am / is / are in the first sentence. Only that part becomes negative."
+  },
+  "w2-mc-022": {
+   "was": "Pepper ___ jumping with a rope.",
+   "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Pepper."
+  },
+  "w2-mc-023": {
+   "was": "We aren't ___ pancakes.",
+   "options": [
+    "cooking",
+    "cook",
+    "cooks"
+   ],
+   "hint": "Isn't / aren't is already there. Which form of the verb comes next?"
+  },
+  "w2-mc-024": {
+   "was": "She is riding a bike. Which is the negative?",
+   "hint": "Find am / is / are in the first sentence. Only that part becomes negative."
+  },
+  "w2-mc-025": {
+   "was": "The children ___ eating pizza.",
+   "hint": "Count first: The children. One, or more than one? Remember: before an -ing verb we do not use do / does."
+  },
+  "w2-mc-026": {
+   "was": "He isn't ___ a picture.",
+   "options": [
+    "drawing",
+    "draw",
+    "draws"
+   ],
+   "hint": "Isn't / aren't is already there. Which form of the verb comes next?"
+  },
+  "w2-mc-027": {
+   "was": "They are cheering for the team. Which is the negative?",
+   "hint": "Find am / is / are in the first sentence. Only that part becomes negative."
+  },
+  "w2-mc-028": {
+   "was": "Ana ___ riding a bike.",
+   "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Ana."
+  },
+  "w2-mc-029": {
+   "was": "They aren't ___ a letter.",
+   "options": [
+    "writing",
+    "write",
+    "writeing"
+   ],
+   "hint": "Isn't / aren't is already there. Now be careful with the last letter of write."
+  },
+  "w2-mc-030": {
+   "was": "She is singing a song. Which is the negative?",
+   "hint": "Find am / is / are in the first sentence. Only that part becomes negative."
+  },
+  "w2-mc-031": {
+   "was": "The children ___ swimming in the pool.",
+   "prompt": "The children ___ sitting in class.",
+   "hint": "Are the children in class in the picture? The verb ends in -ing. Do we need am / is / are, or do / does?",
+   "explain": "The children aren't sitting in class."
+  },
+  "w2-mc-032": {
+   "was": "It isn't ___ with a ball.",
+   "options": [
+    "playing",
+    "play",
+    "plays"
+   ],
+   "hint": "Isn't / aren't is already there. Which form of the verb comes next?"
+  },
+  "w2-mc-033": {
+   "was": "We are playing chess. Which is the negative?",
+   "hint": "Find am / is / are in the first sentence. Only that part becomes negative."
+  },
+  "w2-mc-034": {
+   "was": "Sam ___ sleeping on a cushion.",
+   "hint": "Count first: Sam. One, or more than one? Remember: before an -ing verb we do not use do / does."
+  },
+  "w2-mc-035": {
+   "was": "You aren't ___ on a cushion.",
+   "options": [
+    "sleeping",
+    "sleep",
+    "sleeps"
+   ],
+   "hint": "Isn't / aren't is already there. Which form of the verb comes next?"
+  },
+  "w2-mc-036": {
+   "was": "He is washing his hands. Which is the negative?",
+   "hint": "Find am / is / are in the first sentence. Only that part becomes negative."
+  },
+  "w2-mc-037": {
+   "was": "___ he walking to school?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “he”?"
+  },
+  "w2-mc-038": {
+   "was": "Are they running a race?",
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "w2-mc-039": {
+   "was": "What ___ Leo doing?",
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-mc-040": {
+   "was": "___ we giving high fives?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “we”?"
+  },
+  "w2-mc-041": {
+   "was": "Is he swimming in the pool?",
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "w2-mc-042": {
+   "was": "What ___ Mia and Sam doing?",
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-mc-043": {
+   "was": "___ she drawing a picture?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “she”?"
+  },
+  "w2-mc-044": {
+   "was": "Are they reading books?",
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "w2-mc-045": {
+   "was": "What ___ Leo doing?",
+   "prompt": "What is Leo ___?",
+   "options": [
+    "writing",
+    "write",
+    "writes"
+   ],
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?",
+   "explain": "What is Leo writing? Leo is writing a letter."
+  },
+  "w2-mc-046": {
+   "was": "___ they dancing in the hall?",
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-mc-047": {
+   "was": "Is she cleaning her room?",
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "w2-mc-048": {
+   "was": "What ___ Mia and Sam doing?",
+   "prompt": "What are Mia and Sam ___ in the basket?",
+   "options": [
+    "putting",
+    "puting",
+    "puts"
+   ],
+   "hint": "What does the verb need for “now”? Think about the letter t.",
+   "explain": "What are Mia and Sam putting in the basket? They are putting the balls in the basket."
+  },
+  "w2-mc-049": {
+   "was": "___ she climbing a tree?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “she”?"
+  },
+  "w2-mc-050": {
+   "was": "Are we doing exercises in the gym?",
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "w2-mc-051": {
+   "was": "What ___ Leo doing?",
+   "prompt": "Leo is catching a ball. Which is the question?",
+   "options": [
+    "What is Leo catching?",
+    "What does Leo catching?",
+    "What is Leo catch?"
+   ],
+   "hint": "You need two things: am / is / are and the right ending on the verb.",
+   "explain": "What is Leo catching? Leo is catching a ball."
+  },
+  "w2-mc-052": {
+   "was": "___ you playing basketball?",
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-mc-053": {
+   "was": "Is she listening to music?",
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "w2-mc-054": {
+   "was": "What ___ Mia and Sam doing?",
+   "prompt": "Where ___ Mia and Sam running?",
+   "options": [
+    "are",
+    "is",
+    "do"
+   ],
+   "hint": "How many people are running? The verb ends in -ing. Do we need am / is / are, or do / does?",
+   "explain": "Where are Mia and Sam running? They are running on the field."
+  },
+  "w2-mc-055": {
+   "was": "Look! Sam ___ football now.",
+   "options": [
+    "is playing",
+    "plays",
+    "playing"
+   ],
+   "hint": "Look at the time words. Is it a habit, or can you see it happen?"
+  },
+  "w2-mc-056": {
+   "was": "Sam ___ football every Saturday.",
+   "options": [
+    "plays",
+    "is playing",
+    "play"
+   ],
+   "hint": "Look at the time words. Is it one time, or again and again?"
+  },
+  "w2-mc-057": {
+   "was": "Shh! Mia ___ a book at the moment.",
+   "options": [
+    "is reading",
+    "reads",
+    "reading"
+   ],
+   "hint": "Why does the speaker say “Shh!”? When does it happen?"
+  },
+  "w2-mc-058": {
+   "was": "Ana ___ in the pool on Mondays.",
+   "options": [
+    "swims",
+    "is swimming",
+    "swim"
+   ],
+   "hint": "Look at the time words. Is it one time, or again and again?"
+  },
+  "w2-mc-059": {
+   "was": "Mia and Ana are dancing. Which is the question?",
+   "hint": "Which word moves to the front of the question? Is it for one person or two?"
+  },
+  "w2-mc-060": {
+   "was": "Leo is hitting the ball. Which is the negative?",
+   "hint": "Find am / is / are. Make it negative. Is it for one person or more?"
+  },
+  "w2-jb-002": {
+   "was": "Mia and Ana are dancing in the hall",
+   "addAnswer": [
+    "Ana and Mia are dancing in the hall."
+   ]
+  },
+  "w2-jb-008": {
+   "was": "Sam and Leo are playing basketball",
+   "addAnswer": [
+    "Leo and Sam are playing basketball."
+   ]
+  },
+  "w2-jb-013": {
+   "was": "Leo and Ana aren't singing a song",
+   "addAnswer": [
+    "Ana and Leo aren't singing a song."
+   ]
+  },
+  "w2-jb-019": {
+   "was": "Mia and Ana aren't riding a bike",
+   "addAnswer": [
+    "Ana and Mia aren't riding a bike."
+   ]
+  },
+  "w2-jb-030": {
+   "was": "Are Mia and Sam reading books",
+   "addAnswer": [
+    "Are Sam and Mia reading books?"
+   ]
+  },
+  "w2-fb-001": {
+   "was": "We ___ football.",
+   "hint": "You need two words: am / is / are for “We”, and play with its ending."
+  },
+  "w2-fb-002": {
+   "was": "Pepper ___ on a cushion.",
+   "hint": "You need two words: am / is / are for Pepper, and sleep with its ending."
+  },
+  "w2-fb-003": {
+   "was": "You ___ chess.",
+   "hint": "You need two words: am / is / are for “You”, and play with its ending."
+  },
+  "w2-fb-004": {
+   "was": "I ___ pancakes.",
+   "hint": "You need two words: am / is / are for “I”, and cook with its ending."
+  },
+  "w2-fb-005": {
+   "was": "Mia and Ana ___ English.",
+   "hint": "You need two words: am / is / are for Mia and Ana, and speak with its ending."
+  },
+  "w2-fb-006": {
+   "was": "He ___ his hands.",
+   "hint": "You need two words: am / is / are for “He”, and wash with its ending."
+  },
+  "w2-fb-007": {
+   "was": "They ___ volleyball.",
+   "hint": "You need two words: am / is / are for “They”, and play with its ending."
+  },
+  "w2-fb-008": {
+   "was": "Sam ___ a kite.",
+   "hint": "You need two words: am / is / are for Sam, and fly with its ending."
+  },
+  "w2-fb-009": {
+   "was": "They ___ on the field.",
+   "hint": "You need two words: am / is / are for “They”, and run with its ending. Think about the letter n."
+  },
+  "w2-fb-010": {
+   "was": "She ___ the window.",
+   "hint": "You need two words: am / is / are for “She”, and open with its ending."
+  },
+  "w2-fb-011": {
+   "was": "Mia ___ climbing a tree.",
+   "hint": "Say it in order: I …, you …, he …, they …. Which one goes with Mia: am, is or are?"
+  },
+  "w2-fb-012": {
+   "was": "You ___ eating pizza.",
+   "hint": "Think of a question you know: “How ___ you?” Use the same word here."
+  },
+  "w2-fb-013": {
+   "was": "I ___ riding a bike.",
+   "hint": "Say it in order: I …, he …, they …. One of them has a special form."
+  },
+  "w2-fb-014": {
+   "was": "Mia and Ana ___ riding a bike.",
+   "hint": "Say it in order: I …, you …, he …, they …. Which one goes with Mia and Ana: am, is or are?"
+  },
+  "w2-fb-015": {
+   "was": "He ___ writing a letter.",
+   "hint": "Count first: “He”. One, or more than one? Then choose am, is or are."
+  },
+  "w2-fb-016": {
+   "was": "They ___ flying a kite.",
+   "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “They”: am, is or are?"
+  },
+  "w2-fb-017": {
+   "was": "Ana ___ playing tennis.",
+   "hint": "Count first: Ana. One, or more than one? Then choose am, is or are."
+  },
+  "w2-fb-018": {
+   "was": "They ___ flying a kite.",
+   "text": "They ___ sitting on a sofa.",
+   "hint": "How many people are in the picture? Choose am / is / are for that.",
+   "explain": "They aren't sitting on a sofa."
+  },
+  "w2-fb-019": {
+   "was": "She ___ swimming in the pool.",
+   "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “She”: am, is or are?"
+  },
+  "w2-fb-020": {
+   "was": "Sam and Leo ___ watching TV.",
+   "hint": "Count first: Sam and Leo. One, or more than one? Then choose am, is or are."
+  },
+  "w2-fb-021": {
+   "was": "___ you running on the field?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “you”?"
+  },
+  "w2-fb-022": {
+   "was": "___ I opening the window?",
+   "text": "___ I opening the right window?",
+   "hint": "Mia speaks about Mia. One of am / is / are is only for “I”.",
+   "explain": "Am I opening the right window?"
+  },
+  "w2-fb-023": {
+   "was": "___ The children playing tag?",
+   "text": "___ the children playing tag?",
+   "hint": "How many children are there: one or more?",
+   "explain": "Are the children playing tag?"
+  },
+  "w2-fb-024": {
+   "was": "___ he feeding the cat?",
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-fb-025": {
+   "was": "___ they cheering for the team?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “they”?"
+  },
+  "w2-fb-026": {
+   "was": "___ Sam getting up?",
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-fb-027": {
+   "was": "___ they passing the ball?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “they”?"
+  },
+  "w2-fb-028": {
+   "was": "___ she throwing the ball into the hoop?",
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-fb-029": {
+   "was": "___ The children playing football?",
+   "text": "___ the children playing football?",
+   "hint": "Look at the word after the gap. Is it one child or more?",
+   "explain": "Are the children playing football?"
+  },
+  "w2-fb-030": {
+   "was": "___ she playing tennis?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “she”?"
+  },
+  "w2-cs-001": {
+   "was": "We are cheering for the team.",
+   "hint": "Find am / is / are. Make only that part negative. Keep the other words."
+  },
+  "w2-cs-002": {
+   "was": "Sam is getting up.",
+   "hint": "Find am / is / are. Make only that part negative. Keep the other words."
+  },
+  "w2-cs-003": {
+   "was": "You are passing the ball.",
+   "hint": "Find am / is / are. Make only that part negative. Keep the other words."
+  },
+  "w2-cs-004": {
+   "was": "I am throwing the ball into the hoop.",
+   "hint": "Find the word after “I”. Where does the negative word go?"
+  },
+  "w2-cs-005": {
+   "was": "The children are playing football.",
+   "hint": "Find am / is / are. Make only that part negative. Keep the other words."
+  },
+  "w2-cs-006": {
+   "was": "She is playing tennis.",
+   "hint": "Find am / is / are. Make only that part negative. Keep the other words."
+  },
+  "w2-cs-007": {
+   "was": "They are playing chess.",
+   "hint": "Find am / is / are. Make only that part negative. Keep the other words."
+  },
+  "w2-cs-008": {
+   "was": "Mia is doing gymnastics.",
+   "hint": "Find am / is / are. Make only that part negative. Keep the other words."
+  },
+  "w2-cs-009": {
+   "was": "They are speaking English.",
+   "hint": "Find am / is / are. Make only that part negative. Keep the other words."
+  },
+  "w2-cs-018": {
+   "was": "Sam is going skating.",
+   "from": "Sam is skating in the park.",
+   "sentence": "Is Sam skating in the park?",
+   "hint": "Which two parts change places in a question? Check the big letter too.",
+   "explain": "Is Sam skating in the park?"
+  },
+  "w2-fx-001": {
+   "was": "She are singing a song.",
+   "options": [
+    "is",
+    "am",
+    "be"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for “She”?"
+  },
+  "w2-fx-002": {
+   "was": "Leo is runing in the park.",
+   "options": [
+    "running",
+    "runs",
+    "runeing"
+   ],
+   "hint": "One verb has a spelling mistake. How many times do you need the letter n?"
+  },
+  "w2-fx-003": {
+   "was": "They is watching TV.",
+   "options": [
+    "are",
+    "am",
+    "be"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for “They”?"
+  },
+  "w2-fx-004": {
+   "was": "Ana is rideing a bike.",
+   "options": [
+    "riding",
+    "rides",
+    "ridding"
+   ],
+   "hint": "One verb has a spelling mistake. What happens to the last letter of ride?"
+  },
+  "w2-fx-005": {
+   "was": "I is cooking pancakes.",
+   "options": [
+    "am",
+    "are",
+    "be"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for “I”?"
+  },
+  "w2-fx-006": {
+   "was": "Ana is swim in the pool.",
+   "options": [
+    "swimming",
+    "swims",
+    "swiming"
+   ],
+   "hint": "There are two verb words. Is the second one ready for “now”?"
+  },
+  "w2-fx-007": {
+   "was": "He aren't watching TV.",
+   "options": [
+    "isn't",
+    "don't",
+    "doesn't"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for “He”?"
+  },
+  "w2-fx-008": {
+   "was": "They isn't swimming.",
+   "options": [
+    "aren't",
+    "doesn't",
+    "don't"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for “They”?"
+  },
+  "w2-fx-009": {
+   "was": "Mia doesn't playing basketball.",
+   "sentence": "Mia isn't playing basketball now.",
+   "wrongWord": "doesn't",
+   "rightWord": "isn't",
+   "options": [
+    "isn't",
+    "aren't",
+    "don't"
+   ],
+   "hint": "It is about now and the last verb ends in -ing. Which small word does not fit?",
+   "explain": "Mia isn't playing basketball now."
+  },
+  "w2-fx-010": {
+   "was": "I isn't sleeping.",
+   "options": [
+    "am not",
+    "aren't",
+    "don't"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for “I”?"
+  },
+  "w2-fx-011": {
+   "was": "Leo isn't read a book.",
+   "sentence": "Leo isn't reading a book now.",
+   "wrongWord": "read",
+   "rightWord": "reading",
+   "options": [
+    "reading",
+    "reads",
+    "readding"
+   ],
+   "hint": "It is about now. Is every verb word ready for “now”?",
+   "explain": "Leo isn't reading a book now."
+  },
+  "w2-fx-012": {
+   "was": "We isn't playing football.",
+   "options": [
+    "aren't",
+    "not",
+    "don't"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for “We”?"
+  },
+  "w2-fx-013": {
+   "was": "Are Mia reading?",
+   "options": [
+    "Is",
+    "Does",
+    "Do"
+   ],
+   "hint": "Look at the first word. Is it for one person or more?"
+  },
+  "w2-fx-014": {
+   "was": "Is they playing basketball?",
+   "options": [
+    "Are",
+    "Do",
+    "Does"
+   ],
+   "hint": "Look at the first word. Is it for one person or more?"
+  },
+  "w2-fx-015": {
+   "was": "Does she swimming?",
+   "sentence": "Is she swimming now?",
+   "wrongWord": "Does",
+   "rightWord": "Is",
+   "options": [
+    "Is",
+    "Are",
+    "Do"
+   ],
+   "hint": "It is about now and the verb ends in -ing. Does the first word fit?",
+   "explain": "Is she swimming now?"
+  },
+  "w2-fx-016": {
+   "was": "Is Sam fly a kite?",
+   "sentence": "Look! Is Sam flying a kite now?",
+   "wrongWord": "fly",
+   "rightWord": "flying",
+   "options": [
+    "flying",
+    "flies",
+    "flys"
+   ],
+   "hint": "It is about now. Is every verb word ready for “now”?",
+   "explain": "Look! Is Sam flying a kite now?"
+  },
+  "w2-fx-017": {
+   "was": "Is you listening?",
+   "options": [
+    "Are",
+    "Am",
+    "Do"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for “you”?"
+  },
+  "w2-fx-018": {
+   "was": "What are Leo doing?",
+   "options": [
+    "is",
+    "does",
+    "do"
+   ],
+   "hint": "Look at am / is / are in this sentence. Is it the right one for Leo?"
+  },
+  "w2-ld-001": {
+   "was": "Mia and Sam are running.",
+   "hint": "Find running on the card. Which sign is next to it?"
+  },
+  "w2-ld-002": {
+   "was": "Mia and Sam are swimming.",
+   "explain": "False. Mia and Sam aren't swimming. They are running.",
+   "hint": "Find swimming on the card. Which sign is next to it?"
+  },
+  "w2-ld-005": {
+   "was": "Ana is swimming.",
+   "explain": "False. Ana isn't swimming.",
+   "hint": "Find Ana on the card. Which sign is next to it?"
+  },
+  "w2-ld-006": {
+   "was": "Mom is cooking.",
+   "statement": "Mom is cooking.",
+   "explain": "True. Mom is cooking."
+  },
+  "w2-ld-007": {
+   "was": "Dad is cooking.",
+   "explain": "False. Dad isn't cooking. He is reading.",
+   "hint": "Find Mom and Dad in the text. What is each person doing?"
+  },
+  "w2-ld-008": {
+   "was": "Ana is riding a bike.",
+   "explain": "False. Ana isn't riding a bike. She is throwing the ball into the hoop.",
+   "hint": "Find a bike on the card. Which sign is next to it?"
+  },
+  "w2-ld-009": {
+   "was": "Leo is playing tennis.",
+   "explain": "False. Leo isn't playing tennis. He is hitting the ball with a bat.",
+   "hint": "Find tennis on the card. Which sign is next to it?"
+  },
+  "w2-ld-010": {
+   "was": "Mia is playing tennis.",
+   "hint": "Find tennis on the card. Which sign is next to it?"
+  },
+  "w2-ld-011": {
+   "was": "Mia is singing.",
+   "explain": "False. Mia isn't singing. She is playing tennis.",
+   "hint": "Find singing on the card. Which sign is next to it?"
+  },
+  "w2-ld-012": {
+   "was": "Ms. Rosa is asking a question.",
+   "statement": "The teacher is asking a question.",
+   "hint": "Who is the teacher? Find the name on the card.",
+   "explain": "True. Ms. Rosa is the teacher. She is asking a question."
+  },
+  "w2-ld-013": {
+   "was": "Pepper isn't playing with a ball.",
+   "hint": "Find a ball on the card. Which sign is next to it? Now look at the verb in the sentence."
+  },
+  "w2-ld-014": {
+   "was": "Pepper isn't sleeping.",
+   "explain": "False. Pepper is sleeping on a cushion.",
+   "hint": "Find sleeping on the card. Which sign is next to it?"
+  },
+  "w2-ld-015": {
+   "was": "Sam isn't watching TV.",
+   "hint": "Find TV on the card. Which sign is next to it? Now look at the verb in the sentence."
+  },
+  "w2-ld-016": {
+   "was": "Mia and Sam aren't sleeping.",
+   "statement": "Mia and Sam aren't asking a question.",
+   "hint": "Who is asking a question? What are Mia and Sam doing?",
+   "explain": "True. Ms. Rosa is asking a question. Mia and Sam are putting their hands up."
+  },
+  "w2-ld-017": {
+   "was": "Ana isn't throwing the ball.",
+   "explain": "False. Ana is throwing the ball into the hoop.",
+   "hint": "Find the ball on the card. Which sign is next to it? Now look at the verb in the sentence."
+  },
+  "w2-ld-018": {
+   "was": "Mia and Sam aren't watching TV.",
+   "explain": "False. Mia and Sam are watching TV.",
+   "hint": "Find Mia and Sam on the card. What are they doing?"
+  },
+  "w2-cd-001": {
+   "was": "Are you cooking, Sam? / ___",
+   "hint": "Who gives the answer? Then look at the first word of the question. Is it from am / is / are, or do / does?"
+  },
+  "w2-cd-002": {
+   "was": "Are you sleeping, Sam? / No, ___. I'm reading.",
+   "hint": "Who gives the answer: Sam or Mia? Look at the next sentence too."
+  },
+  "w2-cd-003": {
+   "was": "___ Sam swimming? / Yes, he is.",
+   "hint": "Read Mia's answer. Use the same word to open the question."
+  },
+  "w2-cd-004": {
+   "was": "What are Sam and Leo doing? / ___",
+   "hint": "Is the question about now or about every day? Is it a yes/no question?"
+  },
+  "w2-cd-005": {
+   "was": "Are Mia and Ana singing? / No, ___. They're dancing.",
+   "hint": "How many people are in the question? Look at the first word. Is it from am / is / are, or do / does?"
+  },
+  "w2-cd-006": {
+   "was": "___ you listening, children? / Yes, we are!",
+   "hint": "Read the children's answer. You need the same word at the front of the question."
+  },
+  "w2-cd-007": {
+   "was": "What are you doing, Mia? / I ___ tennis.",
+   "hint": "Mia speaks about Mia. You need two words for “now”."
+  },
+  "w2-cd-008": {
+   "was": "Where is Ana? / She ___ in the pool.",
+   "hint": "Is Ana one person or more? You need two words for “now”."
+  },
+  "w2-cd-009": {
+   "was": "Is Pepper eating? / No, ___. It's sleeping.",
+   "hint": "Look at the first word of the question. Make it negative for one cat."
+  },
+  "w2-cd-011": {
+   "was": "Are you watching TV, Mia and Sam? / No, ___. We're reading.",
+   "hint": "Mia speaks for herself and Sam. Look at the first word of the question."
+  },
+  "w2-cd-012": {
+   "was": "___ are Mia and Ana doing? / They are doing exercises in the gym.",
+   "hint": "Does the answer tell us a place, a person or an action?"
+  },
+  "w2-rd-001": {
+   "was": "Where are Mia and Ana?",
+   "explain": "They are at the sports center.",
+   "options": [
+    "At the sports center.",
+    "At home.",
+    "In the park."
+   ]
+  },
+  "w2-rd-002": {
+   "was": "What are Mia and Ana doing?",
+   "options": [
+    "They are doing exercises.",
+    "They are swimming.",
+    "They are playing basketball."
+   ]
+  },
+  "w2-rd-003": {
+   "was": "True or false? Sam is in the gym.",
+   "hint": "Where is Sam playing? Find his name in the text."
+  },
+  "w2-rd-004": {
+   "was": "Is Sam playing basketball?",
+   "options": [
+    "Yes, he is.",
+    "No, he isn't.",
+    "Yes, he does."
+   ]
+  },
+  "w2-rd-005": {
+   "was": "Where are Mia and Sam running?",
+   "options": [
+    "On the field.",
+    "In the gym.",
+    "Under a tree."
+   ]
+  },
+  "w2-rd-006": {
+   "was": "What is Leo doing?",
+   "options": [
+    "He is flying a kite.",
+    "He is running.",
+    "He is drawing a picture."
+   ]
+  },
+  "w2-rd-007": {
+   "was": "True or false? Ana is running.",
+   "hint": "What is Ana doing? Find her name in the text."
+  },
+  "w2-rd-008": {
+   "was": "Is Ana drawing a picture?",
+   "options": [
+    "Yes, she is.",
+    "No, she isn't.",
+    "Yes, she does."
+   ]
+  },
+  "w2-rd-009": {
+   "was": "What is Sam doing?",
+   "options": [
+    "He is doing his homework.",
+    "He is cooking.",
+    "He is listening to music."
+   ]
+  },
+  "w2-rd-010": {
+   "was": "Who is cooking pancakes?",
+   "options": [
+    "Mom.",
+    "Mia.",
+    "Sam."
+   ],
+   "explain": "Mom is cooking pancakes."
+  },
+  "w2-rd-011": {
+   "was": "True or false? Pepper is playing now.",
+   "hint": "What is Pepper doing now? Read the last two sentences."
+  },
+  "w2-rd-012": {
+   "was": "Is Pepper sleeping?",
+   "options": [
+    "Yes, it is.",
+    "No, it isn't.",
+    "Yes, it does."
+   ]
+  },
+  "w2-rd-013": {
+   "was": "Who is cheering?",
+   "options": [
+    "Grandpa.",
+    "Leo.",
+    "Sam."
+   ]
+  },
+  "w2-rd-014": {
+   "was": "What is Sam doing?",
+   "options": [
+    "He is running across the field.",
+    "He is cheering.",
+    "He is watching the game."
+   ],
+   "hint": "Find the word “Look!” and read the next sentence."
+  },
+  "w2-rd-015": {
+   "was": "True or false? Grandpa is playing football.",
+   "hint": "What is Grandpa doing? Find him in the text."
+  },
+  "w2-rd-016": {
+   "was": "Are the boys giving high fives?",
+   "options": [
+    "Yes, they are.",
+    "No, they aren't.",
+    "Yes, they do."
+   ]
+  },
+  "w2-bk-001": {
+   "was": "Look. Mia and Sam are putting the ___ in the basket.",
+   "options": [
+    "balls",
+    "bats",
+    "rackets"
+   ]
+  },
+  "w2-bk-002": {
+   "was": "Look. Leo is hitting the ball with a ___.",
+   "options": [
+    "bat",
+    "racket",
+    "hoop"
+   ]
+  },
+  "w2-bk-003": {
+   "was": "Look. Ana is throwing the ball into the ___.",
+   "options": [
+    "hoop",
+    "goal",
+    "pool"
+   ]
+  },
+  "w2-bk-004": {
+   "was": "Look. Sam is kicking the ball into the ___.",
+   "options": [
+    "goal",
+    "hoop",
+    "pool"
+   ]
+  },
+  "w2-bk-005": {
+   "was": "Look. Mia is playing tennis with a ___.",
+   "options": [
+    "racket",
+    "bat",
+    "hoop"
+   ]
+  },
+  "w2-bk-006": {
+   "was": "Look. Leo and Ana are playing volleyball over the ___.",
+   "options": [
+    "net",
+    "goal",
+    "hoop"
+   ]
+  },
+  "w2-bk-007": {
+   "was": "Look. Mia and Ana are doing exercises in the ___.",
+   "options": [
+    "gym",
+    "pool",
+    "court"
+   ]
+  },
+  "w2-bk-008": {
+   "was": "Look. Mia and Sam are running on the ___.",
+   "options": [
+    "field",
+    "court",
+    "pool"
+   ]
+  },
+  "w2-bk-009": {
+   "was": "Look. Sam and Leo are playing basketball on the ___.",
+   "options": [
+    "court",
+    "field",
+    "pool"
+   ]
+  },
+  "w2-bk-010": {
+   "was": "Look. Ana is swimming in the ___.",
+   "options": [
+    "pool",
+    "gym",
+    "field"
+   ]
+  },
+  "w2-bk-011": {
+   "was": "Mia and Sam ___ the balls in the basket.",
+   "hint": "Is it one person or two? Then check the ending of the verb."
+  },
+  "w2-bk-012": {
+   "was": "Leo ___ the ball with a bat.",
+   "hint": "You need two words: am / is / are for Leo, and the verb with its ending."
+  },
+  "w2-bk-013": {
+   "was": "Ana ___ the ball into the hoop.",
+   "hint": "Is it one person or two? Then check the ending of the verb."
+  },
+  "w2-bk-014": {
+   "was": "Sam ___ the ball into the goal.",
+   "hint": "You need two words: am / is / are for Sam, and the verb with its ending."
+  },
+  "w2-bk-015": {
+   "was": "Mia ___ tennis.",
+   "hint": "Is it one person or two? Then check the ending of the verb."
+  },
+  "w2-bk-016": {
+   "was": "Leo and Ana ___ volleyball.",
+   "hint": "You need two words: am / is / are for Leo and Ana, and the verb with its ending."
+  },
+  "w2-bk-017": {
+   "was": "Mia and Ana ___ exercises in the gym.",
+   "hint": "Is it one person or two? Then check the ending of the verb."
+  },
+  "w2-bk-018": {
+   "was": "Mia and Sam ___ on the field.",
+   "hint": "You need two words: am / is / are for Mia and Sam, and the verb with its ending."
+  },
+  "w2-bk-019": {
+   "was": "Sam and Leo ___ basketball.",
+   "hint": "Is it one person or two? Then check the ending of the verb."
+  },
+  "w2-bk-020": {
+   "was": "Ana ___ in the pool.",
+   "hint": "You need two words: am / is / are for Ana, and the verb with its ending."
+  },
+  "w2-bk-021": {
+   "was": "Mia ___ playing basketball. She is playing tennis.",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "hint": "Count first: Mia. One, or more than one? Remember: before an -ing verb we do not use do / does."
+  },
+  "w2-bk-022": {
+   "was": "Sam and Leo ___ playing football. They are playing basketball.",
+   "options": [
+    "aren't",
+    "isn't",
+    "don't"
+   ],
+   "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Sam and Leo."
+  },
+  "w2-bk-023": {
+   "was": "Ana isn't running on the field. She ___ in the pool.",
+   "options": [
+    "is swimming",
+    "swimming",
+    "is swim"
+   ],
+   "hint": "You need two words for “now”. Check the ending too."
+  },
+  "w2-bk-024": {
+   "was": "Mia and Ana aren't in the pool. They ___ exercises in the gym.",
+   "options": [
+    "are doing",
+    "is doing",
+    "doing"
+   ],
+   "hint": "Is it one person or two? Then check the ending of the verb."
+  },
+  "w2-bk-025": {
+   "was": "___ Ana swimming in the pool?",
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about Ana?"
+  },
+  "w2-bk-026": {
+   "was": "___ Sam and Leo playing basketball?",
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-bk-028": {
+   "was": "Are Leo and Ana playing tennis?",
+   "hint": "Is there a racket in the picture? Then use the first word of the question again."
+  },
+  "w2-vb-009": {
+   "was": "Mia is ___ her room.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-vb-010": {
+   "was": "Leo is ___ his hands.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-vb-011": {
+   "was": "Ana is ___ a tree.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-vb-012": {
+   "was": "Sam is ___ a kite.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-vb-013": {
+   "was": "Leo is ___ a ball.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-vb-014": {
+   "was": "Mia is ___ the window.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-vb-015": {
+   "was": "Ana is ___ to music.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-vb-016": {
+   "was": "Sam is ___ the cat.",
+   "hint": "Am / is / are is already there. What does the next verb need for “now”?"
+  },
+  "w2-vb-017": {
+   "was": "Leo ___ writing. He is running.",
+   "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Leo."
+  },
+  "w2-vb-018": {
+   "was": "Ana ___ cooking. She is jumping.",
+   "hint": "Count first: Ana. One, or more than one? Remember: before an -ing verb we do not use do / does."
+  },
+  "w2-vb-019": {
+   "was": "Sam ___ cleaning. He is swimming.",
+   "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Sam."
+  },
+  "w2-vb-020": {
+   "was": "Mia ___ washing. She is singing.",
+   "hint": "Count first: Mia. One, or more than one? Remember: before an -ing verb we do not use do / does."
+  },
+  "w2-ac-006": {
+   "was": "Look. What is Sam doing?",
+   "options": [
+    "skating",
+    "playing tag",
+    "bouncing a ball"
+   ],
+   "explain": "Sam is skating."
+  },
+  "w2-ac-008": {
+   "was": "Look. What is Ana doing?",
+   "options": [
+    "swimming",
+    "doing gymnastics",
+    "jumping rope"
+   ],
+   "explain": "Ana is swimming."
+  },
+  "w2-ac-011": {
+   "was": "Mia ___ gymnastics.",
+   "hint": "You need two words: am / is / are for Mia, and the verb with its ending."
+  },
+  "w2-ac-012": {
+   "was": "Leo is ___ baseball.",
+   "hint": "Baseball is a game with a ball. Which verb do we use with ball games?"
+  },
+  "w2-ac-013": {
+   "was": "Ana ___ a ball.",
+   "hint": "Is it one person or two? Then check the ending of the verb."
+  },
+  "w2-ac-014": {
+   "was": "Leo is ___ karate.",
+   "hint": "Karate is not a ball game. Which verb do we use with it?"
+  },
+  "w2-ac-015": {
+   "was": "Ana ___ rope.",
+   "hint": "You need two words: am / is / are for Ana, and the verb with its ending."
+  },
+  "w2-ac-016": {
+   "was": "Sam is ___ skating.",
+   "prompt": "Sam says: “Bye, Dad! I am ___ skating!”",
+   "hint": "Think of the pairs: play + a ball game, do + gymnastics. What about an activity that ends in -ing?",
+   "explain": "I am going skating!"
+  },
+  "w2-ac-017": {
+   "was": "Ana ___ a bike.",
+   "hint": "Is it one person or two? Then check the ending of the verb."
+  },
+  "w2-ac-018": {
+   "was": "Ana is ___ swimming.",
+   "prompt": "Ana says: “Bye, Dad! I am ___ swimming!”",
+   "hint": "Think of the pairs: play + a ball game, do + gymnastics. What about an activity that ends in -ing?",
+   "explain": "I am going swimming!"
+  },
+  "w2-ac-019": {
+   "was": "The children ___ tag.",
+   "hint": "Is it one child or more? Then check the ending of the verb."
+  },
+  "w2-ac-020": {
+   "was": "Mia and Sam ___ a race.",
+   "hint": "You need two words: am / is / are for Mia and Sam, and the verb with its ending."
+  },
+  "w2-ac-021": {
+   "was": "Leo ___ doing gymnastics. He is doing karate.",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "hint": "Count first: Leo. One, or more than one? Remember: before an -ing verb we do not use do / does."
+  },
+  "w2-ac-022": {
+   "was": "The children ___ playing baseball. They are playing tag.",
+   "options": [
+    "aren't",
+    "isn't",
+    "don't"
+   ],
+   "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about the children."
+  },
+  "w2-ac-023": {
+   "was": "Sam isn't going swimming. He ___ skating.",
+   "hint": "Tennis is a game with a ball. Which verb goes with it?",
+   "text": "Sam has his helmet and his skates. He isn't ___ tennis today!",
+   "options": [
+    "playing",
+    "doing",
+    "going"
+   ],
+   "explain": "He isn't playing tennis today. He is going skating."
+  },
+  "w2-ac-024": {
+   "was": "Mia isn't bouncing a ball. She ___ gymnastics.",
+   "options": [
+    "is doing",
+    "is playing",
+    "is going"
+   ],
+   "hint": "Gymnastics is not a ball game. Which verb do we use with it?"
+  },
+  "w2-ac-025": {
+   "was": "___ Ana bouncing a ball?",
+   "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?"
+  },
+  "w2-ac-026": {
+   "was": "___ the children playing tag?",
+   "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about the children?"
+  },
+  "w2-ac-028": {
+   "was": "Is Sam going swimming?",
+   "prompt": "Is Sam swimming?",
+   "explain": "No, he isn't. He is skating."
+  },
+  "w2-ac-029": {
+   "was": "What is Leo doing?",
+   "hint": "Which verb do we use with karate? And is it about now or every day?"
+  }
+ },
+ "passages": [],
+ "games": {
+  "questionDoor:1": {
+   "hint": "You need two things: am / is / are and the ending of the verb. Check both."
+  },
+  "questionDoor:2": {
+   "options": [
+    "Is Mia playing tennis?",
+    "Does Mia playing tennis?",
+    "Is Mia play tennis?"
+   ],
+   "hint": "You need two things: am / is / are and the ending of the verb. Check both."
+  },
+  "questionDoor:3": {
+   "options": [
+    "Are they watching TV?",
+    "Is they watching TV?",
+    "Do they watching TV?"
+   ],
+   "hint": "Is it one person or two? The verb ends in -ing. Do we need am / is / are, or do / does?"
+  },
+  "questionDoor:4": {
+   "hint": "You need two things: am / is / are and the ending of the verb. Check both."
+  },
+  "questionDoor:5": {
+   "clue": "Ms. Rosa speaks to Sam in class. Is he listening?",
+   "hint": "Ms. Rosa speaks to Sam. The verb ends in -ing. Do we need am / is / are, or do / does?"
+  },
+  "questionDoor:6": {
+   "options": [
+    "Is Leo hitting the ball?",
+    "Is Leo hiting the ball?",
+    "Is Leo hit the ball?"
+   ],
+   "hint": "Check the ending of the verb. How many times do you need the letter t?"
+  },
+  "questionDoor:7": {
+   "hint": "Check the first word. Then check the spelling: how many times do you need the letter m?"
+  },
+  "questionDoor:8": {
+   "hint": "Is it one person or two? The verb ends in -ing. Do we need am / is / are, or do / does?"
+  },
+  "questionDoor:9": {
+   "options": [
+    "Is Ana riding a bike?",
+    "Is Ana rideing a bike?",
+    "Does Ana riding a bike?"
+   ],
+   "hint": "Check the first word. Then check the spelling: what happens to the last letter of ride?"
+  },
+  "questionDoor:10": {
+   "clue": "Sam is kicking the ball. Ask about his action.",
+   "hint": "The question ends in doing. Which small word goes with one boy?"
+  },
+  "questionDoor:11": {
+   "hint": "You need two things: am / is / are and the ending of the verb. Check both."
+  },
+  "questionDoor:12": {
+   "options": [
+    "Are the children playing tag?",
+    "Is the children playing tag?",
+    "Do the children playing tag?"
+   ],
+   "hint": "Is it one child or more? The verb ends in -ing. Do we need am / is / are, or do / does?"
+  },
+  "yesNo:2": {
+   "clue": "Mia is playing tennis.",
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:6": {
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:10": {
+   "clue": "Mia and Ana are dancing.",
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:13": {
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "yesNo:17": {
+   "hint": "Who gives the answer? Does Sam speak about Sam or about a friend?"
+  },
+  "yesNo:18": {
+   "hint": "How many people is Ms. Rosa asking about? Is Mia one of them?"
+  },
+  "yesNo:22": {
+   "clue": "Sam is skating in the park.",
+   "question": "Is Sam skating?"
+  },
+  "yesNo:24": {
+   "hint": "Look at the picture: yes or no? Then use the first word of the question again."
+  },
+  "pictureReveal:19": {
+   "sentence": "He is skating in the park."
+  }
+ },
+ "learn": {
+  "now:1": {
+   "options": [
+    "is playing",
+    "plays",
+    "playing"
+   ]
+  },
+  "now:2": {
+   "options": [
+    "is sleeping",
+    "sleeps",
+    "sleep"
+   ]
+  },
+  "be-forms:1": {
+   "options": [
+    "is",
+    "are",
+    "am"
+   ]
+  },
+  "be-forms:2": {
+   "options": [
+    "are",
+    "is",
+    "am"
+   ]
+  },
+  "positive-he-she-it:1": {
+   "options": [
+    "is catching",
+    "are catching",
+    "is catch"
+   ]
+  },
+  "positive-he-she-it:2": {
+   "options": [
+    "is listening",
+    "is listen",
+    "listening"
+   ]
+  },
+  "positive-i-you-we-they:1": {
+   "options": [
+    "am drinking",
+    "is drinking",
+    "am drink"
+   ]
+  },
+  "positive-i-you-we-they:2": {
+   "options": [
+    "are playing",
+    "is playing",
+    "are play"
+   ]
+  },
+  "spelling:1": {
+   "options": [
+    "running",
+    "runing",
+    "runeing"
+   ]
+  },
+  "spelling:2": {
+   "options": [
+    "riding",
+    "rideing",
+    "ridding"
+   ]
+  },
+  "isnt:1": {
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ]
+  },
+  "isnt:2": {
+   "options": [
+    "singing",
+    "sing",
+    "sings"
+   ]
+  },
+  "arent:1": {
+   "options": [
+    "am not",
+    "isn't",
+    "don't"
+   ]
+  },
+  "arent:2": {
+   "options": [
+    "aren't",
+    "isn't",
+    "don't"
+   ]
+  },
+  "questions:1": {
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ]
+  },
+  "questions:2": {
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ]
+  },
+  "short-answers:2": {
+   "options": [
+    "Yes, I am.",
+    "Yes, you are.",
+    "Yes, I do."
+   ]
+  },
+  "sports-words:1": {
+   "options": [
+    "racket",
+    "bat",
+    "hoop"
+   ]
+  },
+  "sports-words:2": {
+   "options": [
+    "pool",
+    "court",
+    "field"
+   ]
+  },
+  "sports-activities:2": {
+   "prompt": "Sam says: “Bye, Dad! I am ___ skating!”",
+   "options": [
+    "going",
+    "doing",
+    "playing"
+   ],
+   "explain": "go skating → I am going skating."
+  },
+  "story-words:1": {
+   "options": [
+    "are cheering",
+    "is cheering",
+    "are cheer"
+   ]
+  },
+  "story-words:2": {
+   "options": [
+    "winning",
+    "wining",
+    "wineing"
+   ]
+  },
+  "every-day-or-now:1": {
+   "options": [
+    "plays",
+    "is playing",
+    "play"
+   ]
+  },
+  "every-day-or-now:2": {
+   "options": [
+    "is catching",
+    "catches",
+    "catching"
+   ]
+  }
+ },
+ "cards": {
+  "sports-hall": {
+   "title": "At the sports center now"
+  },
+  "home-now": {
+   "title": "At home now",
+   "text": "Mia and Sam are watching TV. Pepper is sleeping. Mom is cooking. Dad isn't cooking. He is reading."
+  }
+ },
+ "speaking": {
+  "17": {
+   "sample": "My mom is working. My brother is playing."
+  },
+  "21": {
+   "question": "Mime a sport! Your friends ask: “Are you skating?”",
+   "sample": "Are you skating? Yes, I am!"
+  },
+  "22": {
+   "question": "Look at Mia and Ana. What are they doing?",
+   "sample": "They are cheering for their team."
+  }
+ }
+}

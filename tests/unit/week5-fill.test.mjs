@@ -47,10 +47,12 @@ test('single gaps: three different cards, no sentence twice in the whole week', 
   const texts = data.questions.filter((q) => q.type === 'fill').map((q) => q.text);
   assert.equal(new Set(texts).size, texts.length);
   const others = new Set(data.questions.filter((q) => q.type === 'mcq').map((q) => q.prompt));
-  for (const [bank, rows] of Object.entries(FILLS)) for (const [text] of rows) {
-    const q = data.questions.find((x) => x.bank === bank && x.text === text);
-    assert.ok(q, `${bank}: ${text}`);
-    assert.equal(new Set(q.pool).size, 3, q.id);
-    assert.ok(!others.has(text), text);
+  for (const [bank, rows] of Object.entries(FILLS)) {
+    const mine = data.questions.filter((q) => q.bank === bank);
+    assert.ok(mine.length >= rows.length, bank);
+    for (const q of mine) {
+      assert.equal(new Set(q.pool).size, 3, q.id);
+      assert.ok(!others.has(q.text), q.text);
+    }
   }
 });

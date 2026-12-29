@@ -39,6 +39,7 @@ function itemEl(ctx, q, n, opts, rng) {
       break;
     case 'jumbled': {
       const toks = shuffledNotSame(q.tokens.map((t) => t.text), makeRng(hashString(q.id) ^ opts.seed));
+      if (q.prompt) parts.push(h('p', {}, q.prompt));
       parts.push(h('p', { class: 'ws-tokens' }, toks.map((t) => h('span', {}, t))), h('p', { class: 'ws-line' }, `${LINE}${q.end || ''}`));
       break;
     }

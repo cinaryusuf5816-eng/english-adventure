@@ -197,7 +197,7 @@ function jumbled(ctx, q, session) {
   const answerLine = h('p', { class: 'model-answer', hidden: true });
   return {
     el: h('div', { class: 'q-jumbled' },
-      h('div', { class: 'q-head' }, questionPicture(ctx, q.image), h('div', { class: 'q-prompt' }, h('p', { class: 'q-kicker' }, q.end === '?' ? 'Make a question.' : 'Make a sentence.'), q.time ? clock(q.time) : null)),
+      h('div', { class: 'q-head' }, questionPicture(ctx, q.image), h('div', { class: 'q-prompt' }, h('p', { class: 'q-kicker' }, q.prompt || (q.end === '?' ? 'Make a question.' : 'Make a sentence.')), q.time ? clock(q.time) : null)),
       tb.el, answerLine),
     getResponse: () => ({ value: tb.ids, text: tb.texts.join(' ') + (q.end || ''), empty: tb.ids.length === 0 }),
     evaluate: () => checkJumbled(tb.texts, q.answers),

@@ -1,0 +1,2746 @@
+{
+ "questions": {
+  "w5-can-gap-001": {
+   "was": "Leo wins every race. He ___ very fast.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-002": {
+   "was": "Mia is on the swimming team. She ___ well.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-003": {
+   "was": "A bird has strong wings. It ___.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-004": {
+   "was": "I know all the numbers in English. I ___ to one hundred.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-005": {
+   "was": "The teacher says yes to tablets today. We ___ our tablets.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-006": {
+   "was": "Sam doesn’t need help on two wheels. He ___ a bike.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-007": {
+   "was": "Ana has music lessons every Monday. She ___ the piano.",
+   "hint": "Read the first sentence again. Is it possible or OK?",
+   "text": "Ana knows ten piano songs. She ___ the piano.",
+   "explain": "Ana knows ten piano songs. She can play the piano."
+  },
+  "w5-can-gap-008": {
+   "was": "They use English at school and Turkish at home. They ___ two languages.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-009": {
+   "was": "Pepper the cat has sharp claws. It ___ trees.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-010": {
+   "was": "Everyone loves Dad’s food. He ___ very well.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-011": {
+   "was": "This chair is free. You ___ here.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-012": {
+   "was": "It is hot, and the teacher says OK. You ___ the window.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-013": {
+   "was": "A fish has no legs. It ___ on land.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-014": {
+   "was": "A penguin has very small wings. It ___.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-015": {
+   "was": "The sign says “Walk!” We ___ in the hall.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-016": {
+   "was": "Leo is still learning in the small pool. He ___ yet.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-017": {
+   "was": "The baby is three months old. She ___ yet.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-018": {
+   "was": "The sign says “No food.” You ___ in the library.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-019": {
+   "was": "I am too short. I ___ the top shelf.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-020": {
+   "was": "It is raining hard, and Mom says no. Sam ___ outside.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-021": {
+   "was": "The class is very noisy. Ana ___ the teacher.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-022": {
+   "was": "The school rule says “No phones.” They ___ their phones.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-023": {
+   "was": "The door is locked. Mia ___ the door.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-can-gap-024": {
+   "was": "The keys are not in Dad’s bag or on the table. He ___ his keys.",
+   "hint": "Read the first sentence again. Is it possible or OK?"
+  },
+  "w5-fill-001": {
+   "was": "Leo is fast. He ___ a lap without stopping.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-002": {
+   "was": "Mia knows the words. She ___ this story.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-003": {
+   "was": "The teacher says it is OK. We ___ a book.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-004": {
+   "was": "Mia has her card. The librarian says she ___ out a book.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-005": {
+   "was": "Ana knows every step. She ___ on stage.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-006": {
+   "was": "It is lunchtime. We ___ in the cafeteria now.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-007": {
+   "was": "The rule says walk. We ___ in the hall.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-009": {
+   "was": "Leo has never learned to swim. He ___ yet.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-010": {
+   "was": "We work alone in a quiz. We ___ answers.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-fill-012": {
+   "was": "The zoo sign says “Stay with your group.” We ___ it.",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb"
+  },
+  "w5-can-sentence-001": {
+   "was": "It is sunny, and Mom says yes. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-002": {
+   "was": "It is break time. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-003": {
+   "was": "Mom is a bus driver. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-004": {
+   "was": "My sister knows all the letters in her name. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-005": {
+   "was": "A fish lives in the sea. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-006": {
+   "was": "My brother is very strong. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-007": {
+   "was": "Mia and Sam know all the words. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-008": {
+   "was": "I have my new glasses. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-009": {
+   "was": "The library rule says “Two books each.” Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-010": {
+   "was": "The box is small, and Leo is good at sports. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-011": {
+   "was": "Ana’s pictures look real. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-012": {
+   "was": "There is birthday cake for everyone. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-013": {
+   "was": "The light is red. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-014": {
+   "was": "My brother is only ten. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-015": {
+   "was": "The sign says “Deep water! Danger!” Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-016": {
+   "was": "The word is too long and difficult for me. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-017": {
+   "was": "The museum sign says “Hands off!” Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-018": {
+   "was": "My sister always falls off. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes.",
+   "prompt": "My sister always falls off her bike. Which sentence is right?"
+  },
+  "w5-can-sentence-019": {
+   "was": "Pepper is a cat. It has paws, not hands. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-020": {
+   "was": "The box is much too heavy for Leo. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-021": {
+   "was": "The gym is closed today. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-022": {
+   "was": "The paint is wet. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-can-sentence-023": {
+   "was": "The dogs are very loud tonight. Which sentence is right?",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-mcq-001": {
+   "was": "Leo practises running and is very fast. Choose the correct sentence.",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-mcq-002": {
+   "was": "Leo has never learned to swim. Choose the correct sentence.",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-mcq-008": {
+   "was": "Mia knows how to make her own study plan. Choose the correct sentence.",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-mcq-010": {
+   "was": "The sign says “Walk in the hall.” Choose the correct sentence.",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-mcq-011": {
+   "was": "Ms. Rosa gives the class permission to talk in pairs. Choose the correct sentence.",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-mcq-012": {
+   "was": "The teacher says everyone must stay together. Choose the correct sentence.",
+   "hint": "can / can’t + base verb. The verb never changes."
+  },
+  "w5-mcq-006": {
+   "was": "Ask your friends if they can sing. Choose the correct sentence.",
+   "hint": "Can + who + base verb?"
+  },
+  "w5-mcq-007": {
+   "was": "Ask if Leo is able to read this story. Choose the correct sentence.",
+   "hint": "Can + who + base verb?"
+  },
+  "w5-fix-001": {
+   "was": "Leo can runs fast.",
+   "hint": "After can / can’t, use the base verb."
+  },
+  "w5-fix-005": {
+   "was": "You can’t running in the hall.",
+   "hint": "After can / can’t, use the base verb."
+  },
+  "w5-fix-007": {
+   "was": "Can Leo swims fast?",
+   "hint": "After can / can’t, use the base verb."
+  },
+  "w5-fix-008": {
+   "was": "Can Mia gives a speech?",
+   "hint": "After can / can’t, use the base verb."
+  },
+  "w5-fix-009": {
+   "was": "Can I checks out this book?",
+   "hint": "After can / can’t, use the base verb."
+  },
+  "w5-fix-010": {
+   "was": "Can you lends me a pencil?",
+   "hint": "After can / can’t, use the base verb."
+  },
+  "w5-fill-032": {
+   "was": "___ I check out this book? Yes, you can.",
+   "hint": "Look at the short answer."
+  },
+  "w5-have-gap-001": {
+   "was": "It is a school rule. I ___ a uniform.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-002": {
+   "was": "It is a rule for photo day. Leo ___ a tie.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-003": {
+   "was": "School starts at eight. I ___ up at seven.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-004": {
+   "was": "Mia lives far from school. She ___ the bus.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-005": {
+   "was": "We are riding our bikes. We ___ helmets.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-006": {
+   "was": "The homework is for tomorrow. Ana ___ her homework.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-007": {
+   "was": "The baby is sleeping. We ___ quiet.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-008": {
+   "was": "There are toys everywhere! Sam ___ his room.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-009": {
+   "was": "There are many people at the bus stop. They ___ in line.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-010": {
+   "was": "My brother has a match in the morning. He ___ to bed early.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-011": {
+   "was": "The film is starting. You ___ off your phone.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-012": {
+   "was": "My sister wants to see the board. She ___ her glasses.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-013": {
+   "was": "It is bedtime. You ___ your teeth.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-014": {
+   "was": "Dad’s restaurant is open all week. He ___ on Saturday.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-015": {
+   "was": "The zoo is big and busy. The children ___ with the teacher.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-016": {
+   "was": "There is no bus to Mom’s office. She ___ to work.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-017": {
+   "was": "The project is for tomorrow. My friends ___ their project.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-018": {
+   "was": "We gave Ms. Rosa our tests today. She ___ our tests.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-019": {
+   "was": "There is paint on the desks. Mia and Sam ___ their desks.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-020": {
+   "was": "Pepper the cat is very sick. It ___ at the vet.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-021": {
+   "was": "Pepper is hungry. I ___ the cat.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-022": {
+   "was": "The baby gets very tired. She ___ in the afternoon.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-023": {
+   "was": "There is a test tomorrow. I ___ tonight.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-024": {
+   "was": "Leo wants to ask a question in class. He ___ his hand.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-025": {
+   "was": "Our shoes are full of mud. We ___ off our shoes.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-gap-026": {
+   "was": "Today is the last day. Mia ___ her library book.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-001": {
+   "was": "Our shoes are full of mud. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-002": {
+   "was": "Today is the last day. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-003": {
+   "was": "The bus comes in two minutes. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-004": {
+   "was": "It is snowing. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-005": {
+   "was": "There is no milk at home. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-006": {
+   "was": "There aren’t enough books today. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-007": {
+   "was": "They want to learn the game. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-008": {
+   "was": "It is my brother’s turn today. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-009": {
+   "was": "The traffic light is red. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-010": {
+   "was": "My sister’s concert is on Sunday. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-011": {
+   "was": "The library needs it today. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "prompt": "It is very noisy here. Which sentence is right?",
+   "options": [
+    "You have to speak louder.",
+    "You has to speak louder.",
+    "You have to speaks louder."
+   ],
+   "explain": "You have to speak louder."
+  },
+  "w5-have-sentence-012": {
+   "was": "The car doesn’t start. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-013": {
+   "was": "Lunch is ready. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-014": {
+   "was": "There is no bread for breakfast. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "prompt": "The plants are very dry. Which sentence is right?",
+   "options": [
+    "Mom has to water the plants.",
+    "Mom have to water the plants.",
+    "Mom has water the plants."
+   ],
+   "explain": "Mom has to water the plants."
+  },
+  "w5-have-sentence-015": {
+   "was": "The class trip is on Friday. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-016": {
+   "was": "The light is red. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "prompt": "There is snow on the road. Which sentence is right?",
+   "options": [
+    "The bus driver has to drive slowly.",
+    "The bus driver have to drive slowly.",
+    "The bus driver has drive slowly."
+   ],
+   "explain": "The bus driver has to drive slowly."
+  },
+  "w5-have-sentence-017": {
+   "was": "Their show is next week. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-018": {
+   "was": "It is very hot today. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-019": {
+   "was": "Ten people are coming to dinner. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-020": {
+   "was": "It is Grandma’s birthday. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-021": {
+   "was": "It is a rule at our green school. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-022": {
+   "was": "Ana’s brother is still in class. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-023": {
+   "was": "The bus is moving. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-sentence-024": {
+   "was": "It is a rule on the class trip. Which sentence is right?",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fill-013": {
+   "was": "It is a school rule. We ___ uniforms.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fill-014": {
+   "was": "The teacher says we must stay together. We ___ with her.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fill-015": {
+   "was": "I need a signed form. I ___ it in.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fill-016": {
+   "was": "The bus driver says everyone must line up. You ___ in line.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fill-017": {
+   "was": "Ana must take the quiz. She ___ it before lunch.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fill-018": {
+   "was": "A uniform is required. Leo ___ one.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fill-019": {
+   "was": "The teacher says Ana must wipe the spill. She ___ her desk.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fill-020": {
+   "was": "Mia must use her card. She ___ it to the librarian.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-mcq-013": {
+   "was": "The school rule says Leo must wear a uniform. Choose the correct sentence.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-mcq-014": {
+   "was": "The bus driver says the children must wait in line. Choose the correct sentence.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-mcq-016": {
+   "was": "Taking a book home? The rule says pupils must show a library card. Choose the correct sentence.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-mcq-024": {
+   "was": "The rule says Ana must leave her desk clean. Choose the correct sentence.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fix-011": {
+   "was": "Leo have to wear a uniform.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-fix-012": {
+   "was": "We has to take a quiz.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-fix-001": {
+   "was": "Mia have to take the bus.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-002": {
+   "was": "I has to get up at seven.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-004": {
+   "was": "We has to be quiet.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-005": {
+   "was": "My sister have to wear her glasses.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-007": {
+   "was": "Mom have to drive to work.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-008": {
+   "was": "The children has to stay with the teacher.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-010": {
+   "was": "Mia and Sam has to clean their desks.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-011": {
+   "was": "Leo have to raise his hand.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-013": {
+   "was": "Ana have to wear a coat.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-014": {
+   "was": "We has to leave now.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-016": {
+   "was": "They has to listen to the coach.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-017": {
+   "was": "Dad have to fix the car.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-dialogue-001": {
+   "was": "Let’s play! / Sorry, I ___ finish my homework.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-dialogue-002": {
+   "was": "Where is Sam? / At home. He ___ clean his room.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-dialogue-005": {
+   "was": "Why are you up so early? / I ___ catch the bus at seven.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-dialogue-006": {
+   "was": "What’s the rule in the lab? / We ___ wear glasses.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-dialogue-009": {
+   "was": "Is Pepper OK? / It’s sick. It ___ take medicine.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-have-dialogue-010": {
+   "was": "Can Mia and Ana come? / Not now. They ___ study.",
+   "hint": "I / you / we / they → have to · he / she / it → has to (+ base verb)"
+  },
+  "w5-mcq-020": {
+   "was": "Ask if a signed form is required for your group. Choose the correct sentence.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-mcq-021": {
+   "was": "Ask if the school requires Leo to wear black shoes. Choose the correct sentence.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-mcq-022": {
+   "was": "Ask the students if they need to come by boat. Choose the correct sentence.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-025": {
+   "was": "Ask a new friend about school clothes. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-026": {
+   "was": "Ask about Leo in class. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-027": {
+   "was": "Ask the teacher about the class trip. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-028": {
+   "was": "Ask about Ana in the morning. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-029": {
+   "was": "Ask your teacher about your work. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-030": {
+   "was": "Ask about Mia on Sunday. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-031": {
+   "was": "Ask about the other class. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-032": {
+   "was": "Ask about Sam and housework. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-033": {
+   "was": "Ask your friend about Pepper. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-034": {
+   "was": "Ask about Dad. It is a holiday. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-035": {
+   "was": "Ask about the children at the door. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-sentence-036": {
+   "was": "Ask about Ms. Rosa and the weekend. Which question is right?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-fill-027": {
+   "was": "___ we have to bring the form on Friday?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-fill-028": {
+   "was": "___ they have to wait here?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-fill-029": {
+   "was": "___ Leo have to wear a tie?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-fill-030": {
+   "was": "___ Ana have to use a pencil?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-fix-019": {
+   "was": "Does you have to wear a uniform?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ]
+  },
+  "w5-have-fix-021": {
+   "was": "Does we have to bring lunch?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ]
+  },
+  "w5-have-fix-023": {
+   "was": "Does I have to finish this today?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ]
+  },
+  "w5-have-fix-025": {
+   "was": "Does they have to take a test?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ]
+  },
+  "w5-have-fix-027": {
+   "was": "Does you have to feed the cat?",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ]
+  },
+  "w5-have-dialogue-003": {
+   "was": "___ to wear a helmet? / Yes, you do. It’s a rule.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-dialogue-004": {
+   "was": "___ to go now? / Yes, she does. Her bus is here.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-dialogue-016": {
+   "was": "___ wait in line for the bus? / Yes, you do.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-009": {
+   "was": "Leo has to wear a tie.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-010": {
+   "was": "Mia has to take the bus.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-011": {
+   "was": "Ana has to finish her homework.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-012": {
+   "was": "Sam has to clean his room.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-013": {
+   "was": "My brother has to go to bed early.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?",
+   "addAnswer": [
+    "Does your brother have to go to bed early?"
+   ]
+  },
+  "w5-have-change-014": {
+   "was": "My sister has to wear her glasses.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?",
+   "addAnswer": [
+    "Does your sister have to wear her glasses?"
+   ]
+  },
+  "w5-have-change-015": {
+   "was": "Dad has to work on Saturday.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-016": {
+   "was": "Mom has to drive to work.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-017": {
+   "was": "They have to wait in line.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?",
+   "from": "They have to wear helmets.",
+   "sentence": "Do they have to wear helmets?",
+   "explain": "Do they have to wear helmets?"
+  },
+  "w5-have-change-018": {
+   "was": "The children have to stay with the teacher.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-019": {
+   "was": "Mia and Sam have to clean their desks.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-020": {
+   "was": "They have to buy some milk.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-change-021": {
+   "was": "They have to listen to the coach.",
+   "hint": "I / you / we / they → Do · he / she / it → Does … have to?"
+  },
+  "w5-have-fix-020": {
+   "was": "Does Leo has to wear glasses?",
+   "hint": "Does already shows he / she / it. What comes after it?",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-022": {
+   "was": "Does Ana has to walk to school?",
+   "hint": "Does already shows he / she / it. What comes after it?",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-024": {
+   "was": "Does Mia has to get up early?",
+   "hint": "Does already shows he / she / it. What comes after it?",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-026": {
+   "was": "Does Sam has to help at home?",
+   "hint": "Does already shows he / she / it. What comes after it?",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-have-fix-028": {
+   "was": "Does Dad has to work today?",
+   "hint": "Does already shows he / she / it. What comes after it?",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ]
+  },
+  "w5-fix-016": {
+   "was": "Does Leo has to wear a uniform?",
+   "hint": "Does already shows he / she / it. What comes after it?"
+  },
+  "w5-fix-018": {
+   "was": "Does Ana have to wears black shoes?",
+   "hint": "have to / has to + base verb"
+  },
+  "w5-have-dialogue-007": {
+   "was": "Do we have to write our names? / ___ Write them at the top.",
+   "hint": "Do …? → do / don’t · Does …? → does / doesn’t"
+  },
+  "w5-have-dialogue-008": {
+   "was": "Does your dad have to work today? / ___ His shop is open.",
+   "hint": "Do …? → do / don’t · Does …? → does / doesn’t"
+  },
+  "w5-dialogue-008": {
+   "was": "Does Leo have to wear a tie? / ___ Ties are required at his school.",
+   "hint": "required = it is a rule. Look at the first word of the question."
+  },
+  "w5-dialogue-010": {
+   "was": "___ bring a signed form? / Yes, you do.",
+   "hint": "Look at the answer: “Yes, you do.”"
+  },
+  "w5-mcq-009": {
+   "was": "Sam is in a seat on a moving bus. The rule says “Stay seated.” Choose the correct sentence.",
+   "prompt": "The bus rule says “No pushing in line.” Choose the correct sentence.",
+   "options": [
+    "We can’t push in line.",
+    "We can’t pushes in line.",
+    "We don’t can push in line."
+   ],
+   "hint": "can’t + base verb. The verb never changes.",
+   "explain": "We can’t push in line."
+  },
+  "w5-fill-008": {
+   "was": "The bus is moving. You ___ up.",
+   "text": "The driver says, “No pushing!” You ___ in line.",
+   "cue": "push",
+   "pool": [
+    "can’t push",
+    "can push",
+    "can’t pushes"
+   ],
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb",
+   "explain": "The driver says, “No pushing!” You can’t push in line."
+  },
+  "w5-fill-011": {
+   "was": "The library is closed today. You ___ a book.",
+   "text": "The library rule says “One book each.” Mia ___ two books.",
+   "cue": "get",
+   "hint": "Is it possible or OK? Read the clue again. can / can’t + base verb",
+   "explain": "The library rule says “One book each.” Mia can’t get two books."
+  },
+  "w5-fill-031": {
+   "was": "___ you lend me an eraser? Yes, I can.",
+   "text": "___ you lend me a pencil? Yes, I can.",
+   "hint": "Look at the short answer.",
+   "explain": "Can you lend me a pencil? Yes, I can."
+  },
+  "w5-jumbled-008": {
+   "was": "Sam can't stand up",
+   "sentence": "Sam can’t sit here.",
+   "explain": "Sam can’t sit here."
+  },
+  "w5-jumbled-009": {
+   "was": "Ana can't take a quiz",
+   "sentence": "Ana can’t talk to her friends.",
+   "explain": "Ana can’t talk to her friends."
+  },
+  "w5-jumbled-010": {
+   "was": "They can't eat lunch in the cafeteria",
+   "sentence": "They can’t run in the cafeteria.",
+   "explain": "They can’t run in the cafeteria."
+  },
+  "w5-jumbled-011": {
+   "was": "Mia can't check out a book",
+   "sentence": "Mia can’t write in the book.",
+   "explain": "Mia can’t write in the book."
+  },
+  "w5-fix-006": {
+   "was": "Sam can’t stands up now.",
+   "sentence": "Sam can’t sit here.",
+   "wrongWord": "sits",
+   "rightWord": "sit",
+   "pool": [
+    "sit",
+    "sitting",
+    "sat"
+   ],
+   "hint": "After can / can’t, use the base verb.",
+   "explain": "Sam can’t sit here."
+  },
+  "w5-change-003": {
+   "was": "They can walk in the hall.",
+   "from": "They can run in the hall.",
+   "sentence": "They can’t run in the hall.",
+   "explain": "They can’t run in the hall."
+  },
+  "w5-mcq-023": {
+   "was": "Ask if Ana needs to bring a notebook. Choose the correct sentence.",
+   "prompt": "Ask if Sam needs to bring a notebook. Choose the correct sentence.",
+   "options": [
+    "Does Sam have to bring a notebook?",
+    "Does Sam have to brings a notebook?",
+    "Do Sam have to bring a notebook?"
+   ],
+   "explain": "Does Sam have to bring a notebook?"
+  },
+  "w5-mcq-025": {
+   "was": "What is the use of can? “Leo can swim two lengths without help.”",
+   "prompt": "What is the use of can? “Sam can swim two lengths without help.”",
+   "options": [
+    "Ability",
+    "Permission",
+    "Request for help"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-can-story-008": {
+   "was": "What is the best lesson from the story?",
+   "options": [
+    "Stop and think before you do something dangerous.",
+    "Never go to the gym in the rain.",
+    "Small people can’t play basketball."
+   ]
+  },
+  "w5-mcq-028": {
+   "was": "What is the use of can? “Can Mia speak in front of the whole class? She has practised.”",
+   "prompt": "What is the use of can? “Mia can speak very well in front of the whole class.”",
+   "options": [
+    "Ability",
+    "Permission",
+    "Request for help"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-032": {
+   "was": "What is the use of can? “Can I have some more rice, please?”",
+   "prompt": "What is the use of can? “Can I eat my lunch outside today?”",
+   "options": [
+    "Permission",
+    "Ability",
+    "Request for help"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-jumbled-015": {
+   "was": "Can you help Leo carry his books",
+   "sentence": "Can you carry a book for me?",
+   "explain": "Can you carry a book for me?"
+  },
+  "w5-fix-017": {
+   "was": "Does we have to bring a form?",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "hint": "Look at we. Which word starts the question?"
+  },
+  "w5-have-change-006": {
+   "was": "We have to take off our shoes.",
+   "hint": "we have to → she has to · our → her"
+  },
+  "w5-can-change-001": {
+   "was": "Leo can run very fast.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-002": {
+   "was": "Mia can swim well.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-003": {
+   "was": "I can count to one hundred.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-004": {
+   "was": "We can use our tablets.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-005": {
+   "was": "Sam can ride a bike.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-006": {
+   "was": "Ana can play the piano.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-007": {
+   "was": "They can speak two languages.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-008": {
+   "was": "Dad can cook very well.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-009": {
+   "was": "You can sit here.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-010": {
+   "was": "You can open the window.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-011": {
+   "was": "We can play in the garden.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-change-012": {
+   "was": "The children can eat their snacks now.",
+   "prompt": "Make it negative with can’t."
+  },
+  "w5-can-order-002": {
+   "was": "The children can eat their snacks now",
+   "addAnswer": [
+    "The children can now eat their snacks"
+   ]
+  },
+  "w5-can-order-007": {
+   "was": "Mia and Sam can sing the new song",
+   "addAnswer": [
+    "Sam and Mia can sing the new song"
+   ]
+  },
+  "w5-can-order-012": {
+   "was": "Leo can’t swim yet",
+   "addAnswer": [
+    "Leo can’t yet swim"
+   ]
+  },
+  "w5-can-order-013": {
+   "was": "The baby can’t talk yet",
+   "addAnswer": [
+    "The baby can’t yet talk"
+   ]
+  },
+  "w5-can-order-027": {
+   "was": "Can I go home now",
+   "addAnswer": [
+    "Can I now go home"
+   ]
+  },
+  "w5-jumbled-013": {
+   "was": "Can I check out a book",
+   "addAnswer": [
+    "Can I check a book out"
+   ]
+  },
+  "w5-jumbled-034": {
+   "was": "Do you have to check out a book",
+   "addAnswer": [
+    "Do you have to check a book out"
+   ]
+  },
+  "w5-jumbled-024": {
+   "was": "You have to clean up the desk",
+   "addAnswer": [
+    "You have to clean the desk up"
+   ]
+  },
+  "w5-jumbled-020": {
+   "was": "They have to wait in line for the bus",
+   "addAnswer": [
+    "They have to wait for the bus in line"
+   ]
+  },
+  "w5-jumbled-032": {
+   "was": "Do we have to wait in line for the bus",
+   "addAnswer": [
+    "Do we have to wait for the bus in line"
+   ]
+  },
+  "w5-have-order-011": {
+   "was": "You have to turn off your phone",
+   "addAnswer": [
+    "You have to turn your phone off"
+   ]
+  },
+  "w5-have-order-025": {
+   "was": "Do you have to go now",
+   "addAnswer": [
+    "Do you now have to go"
+   ]
+  },
+  "w5-can-change-021": {
+   "was": "My sister can write her name.",
+   "addAnswer": [
+    "Can your sister write her name?"
+   ]
+  },
+  "w5-can-change-022": {
+   "was": "My brother can carry the heavy box.",
+   "addAnswer": [
+    "Can your brother carry the heavy box?"
+   ]
+  },
+  "w5-have-fill-018": {
+   "was": "The words in the newspaper are small, so Grandpa ___ his glasses.",
+   "cue": "wear",
+   "pool": [
+    "has to wear",
+    "have to wear",
+    "has to wears"
+   ],
+   "explain": "The words in the newspaper are small, so Grandpa has to wear his glasses."
+  },
+  "w5-have-reading-007": {
+   "was": "What does he have to clean?",
+   "options": [
+    "The pool.",
+    "The fence.",
+    "His car."
+   ],
+   "explain": "The pool."
+  },
+  "w5-have-reading-006": {
+   "was": "What does he have to do first?",
+   "options": [
+    "Feed the elephants.",
+    "Clean the pool.",
+    "Open the gate."
+   ]
+  },
+  "w5-have-reading-008": {
+   "was": "Where do visitors have to stay?",
+   "options": [
+    "Behind the fence.",
+    "In the pool.",
+    "On the bus."
+   ]
+  },
+  "w5-can-reading-003": {
+   "was": "Can Sam sing?",
+   "question": "What can’t Sam do?",
+   "options": [
+    "Sing.",
+    "Draw.",
+    "Make posters."
+   ],
+   "explain": "Sam can’t sing or dance."
+  },
+  "w5-can-reading-006": {
+   "was": "Can Kiki read?",
+   "question": "What can’t Kiki do?",
+   "options": [
+    "Read.",
+    "Fly.",
+    "Count to five."
+   ],
+   "explain": "Kiki can’t read."
+  },
+  "w5-can-situation-008": {
+   "was": "You are hungry, and there is one sandwich on the table. It isn’t yours.",
+   "options": [
+    "Can I have this sandwich, please?",
+    "I can eat it now. Bye!",
+    "Can you eat this sandwich, please?"
+   ]
+  },
+  "w5-can-situation-010": {
+   "was": "The lift has a sign: “4 people.” There are four people in it, and Dad arrives.",
+   "options": [
+    "He can’t get in now.",
+    "He can get in with two friends.",
+    "He can get in, but his friends can’t."
+   ]
+  },
+  "w5-have-situation-001": {
+   "was": "The library book is due today. It’s four o’clock, and the library closes at five.",
+   "options": [
+    "Mia has to return it now.",
+    "Mia has to return it next week.",
+    "Mia has to wait until six o’clock."
+   ]
+  },
+  "w5-have-situation-004": {
+   "was": "You are flying to another country. What do you have to show at the airport?",
+   "options": [
+    "Your passport.",
+    "Your library card.",
+    "Your school report."
+   ]
+  },
+  "w5-have-situation-005": {
+   "was": "The sign on the pool door says: “Shower first!”",
+   "options": [
+    "Swimmers have to take a shower before they swim.",
+    "Swimmers have to take a shower after they swim.",
+    "Swimmers can’t use the shower."
+   ]
+  },
+  "w5-have-situation-006": {
+   "was": "Ms. Rosa’s voice is very soft today, and the class is noisy.",
+   "options": [
+    "We have to be quiet to hear her.",
+    "We have to talk louder.",
+    "She has to leave the class."
+   ]
+  },
+  "w5-have-situation-007": {
+   "was": "Sam’s football shoes are very muddy, and Mom has just cleaned the floor.",
+   "options": [
+    "He has to take off his shoes at the door.",
+    "He has to wear his shoes in the kitchen.",
+    "He has to buy new football shoes."
+   ]
+  },
+  "w5-have-situation-008": {
+   "was": "The class play is on Friday. Ana has forty lines to learn.",
+   "options": [
+    "She has to practise every day.",
+    "She has to wait until Friday.",
+    "She has to write forty more lines."
+   ]
+  },
+  "w5-have-situation-011": {
+   "was": "It’s Leo’s turn to feed the class fish, but he is at the dentist.",
+   "options": [
+    "Somebody else has to feed them.",
+    "Leo has to feed them now.",
+    "The fish have to wait until next week."
+   ]
+  },
+  "w5-have-situation-012": {
+   "was": "Pilots, doctors and bus drivers: what is true for all of them?",
+   "options": [
+    "They have to be careful at work.",
+    "They have to fly a plane.",
+    "They have to work in a hospital."
+   ]
+  },
+  "w5-have-situation-014": {
+   "was": "A guest is coming, and there are four chairs for five people.",
+   "options": [
+    "We have to bring one more chair.",
+    "We have to take one chair away.",
+    "We have to bring five more chairs."
+   ]
+  },
+  "w5-have-same-010": {
+   "was": "Every player needs a number on his or her shirt.",
+   "options": [
+    "Players have to wear a number.",
+    "Players have to buy a new shirt.",
+    "Players have to choose a team."
+   ]
+  },
+  "w5-can-fix-002": {
+   "was": "I cans count to one hundred.",
+   "pool": [
+    "can",
+    "can to",
+    "canning"
+   ],
+   "hint": "Which word never takes -s, even after he or she?"
+  },
+  "w5-can-fix-004": {
+   "was": "Dad cans cook very well.",
+   "pool": [
+    "can",
+    "can to",
+    "canning"
+   ],
+   "hint": "Which word never takes -s, even after he or she?"
+  },
+  "w5-can-fix-006": {
+   "was": "My sister cans write her name.",
+   "pool": [
+    "can",
+    "can to",
+    "canning"
+   ],
+   "hint": "Which word never takes -s, even after he or she?"
+  },
+  "w5-can-fix-008": {
+   "was": "Leo cans jump over the box.",
+   "pool": [
+    "can",
+    "can to",
+    "canning"
+   ],
+   "hint": "Which word never takes -s, even after he or she?"
+  },
+  "w5-can-fix-003": {
+   "was": "Ana can plays the piano.",
+   "pool": [
+    "play",
+    "playing",
+    "played"
+   ]
+  },
+  "w5-can-fix-005": {
+   "was": "We can plays in the garden.",
+   "pool": [
+    "play",
+    "playing",
+    "played"
+   ]
+  },
+  "w5-can-fix-020": {
+   "was": "Can we plays outside?",
+   "pool": [
+    "play",
+    "playing",
+    "played"
+   ]
+  },
+  "w5-can-fix-023": {
+   "was": "Can Leo plays the guitar?",
+   "pool": [
+    "play",
+    "playing",
+    "played"
+   ]
+  },
+  "w5-can-fix-010": {
+   "was": "Leo can’t swims yet.",
+   "pool": [
+    "swim",
+    "swimming",
+    "swam"
+   ]
+  },
+  "w5-can-fix-017": {
+   "was": "Can you swims?",
+   "pool": [
+    "swim",
+    "swimming",
+    "swam"
+   ]
+  },
+  "w5-can-fix-015": {
+   "was": "Pepper can’t opens the tin.",
+   "pool": [
+    "open",
+    "opening",
+    "opened"
+   ]
+  },
+  "w5-can-fix-019": {
+   "was": "Can I opens the window?",
+   "pool": [
+    "open",
+    "opening",
+    "opened"
+   ]
+  },
+  "w5-can-fix-009": {
+   "was": "A fish can’t walks on land.",
+   "pool": [
+    "walk",
+    "walking",
+    "walked"
+   ]
+  },
+  "w5-have-fix-015": {
+   "was": "My brother has to walks the dog.",
+   "pool": [
+    "walk",
+    "walking",
+    "walked"
+   ]
+  },
+  "w5-can-fix-007": {
+   "was": "Mia and Sam can sings the new song.",
+   "pool": [
+    "sing",
+    "singing",
+    "sang"
+   ]
+  },
+  "w5-can-fix-011": {
+   "was": "I can’t reaches the top shelf.",
+   "pool": [
+    "reach",
+    "reaching",
+    "reached"
+   ]
+  },
+  "w5-can-fix-012": {
+   "was": "They can’t uses their phones.",
+   "pool": [
+    "use",
+    "using",
+    "used"
+   ]
+  },
+  "w5-can-fix-013": {
+   "was": "We can’t crosses the road now.",
+   "pool": [
+    "cross",
+    "crossing",
+    "crossed"
+   ]
+  },
+  "w5-can-fix-016": {
+   "was": "Mia and Sam can’t sits on this bench.",
+   "pool": [
+    "sit",
+    "sitting",
+    "sat"
+   ]
+  },
+  "w5-can-fix-018": {
+   "was": "Can you rides a horse?",
+   "pool": [
+    "ride",
+    "riding",
+    "rode"
+   ]
+  },
+  "w5-can-fix-021": {
+   "was": "Can you helps me?",
+   "pool": [
+    "help",
+    "helping",
+    "helped"
+   ]
+  },
+  "w5-can-fix-024": {
+   "was": "Can Ana speaks French?",
+   "pool": [
+    "speak",
+    "speaking",
+    "spoke"
+   ]
+  },
+  "w5-can-fix-014": {
+   "was": "I can’t reads this word.",
+   "pool": [
+    "read",
+    "reading",
+    "to read"
+   ]
+  },
+  "w5-have-fix-003": {
+   "was": "Sam has to cleans his room.",
+   "pool": [
+    "clean",
+    "cleaning",
+    "cleaned"
+   ]
+  },
+  "w5-have-fix-006": {
+   "was": "You have to turns off your phone.",
+   "pool": [
+    "turn",
+    "turning",
+    "turned"
+   ]
+  },
+  "w5-have-fix-009": {
+   "was": "Pepper has to stays at the vet.",
+   "pool": [
+    "stay",
+    "staying",
+    "stayed"
+   ]
+  },
+  "w5-have-fix-012": {
+   "was": "I have to studies tonight.",
+   "pool": [
+    "study",
+    "studying",
+    "studied"
+   ]
+  },
+  "w5-have-fix-018": {
+   "was": "You have to returns this book.",
+   "pool": [
+    "return",
+    "returning",
+    "returned"
+   ]
+  },
+  "w5-can-fix-001": {
+   "was": "Leo can runs very fast.",
+   "sentence": "Sam can draw funny animals.",
+   "wrongWord": "draws",
+   "rightWord": "draw",
+   "pool": [
+    "draw",
+    "drawing",
+    "drew"
+   ],
+   "explain": "Sam can draw funny animals."
+  },
+  "w5-can-fix-022": {
+   "was": "Can you lends me a pencil?",
+   "sentence": "Can you carry my bag?",
+   "wrongWord": "carries",
+   "rightWord": "carry",
+   "pool": [
+    "carry",
+    "carrying",
+    "carried"
+   ],
+   "explain": "Can you carry my bag?"
+  },
+  "w5-can-sentence-024": {
+   "was": "The bus is moving fast. Which sentence is right?",
+   "prompt": "The soup is too hot. Which sentence is right?",
+   "options": [
+    "You can’t eat it yet.",
+    "You don’t can eat it yet.",
+    "You can’t eats it yet."
+   ],
+   "hint": "can / can’t + base verb. The verb never changes.",
+   "explain": "You can’t eat it yet."
+  },
+  "w5-have-order-009": {
+   "was": "They have to wait in line",
+   "sentence": "They have to learn the rules.",
+   "explain": "They have to learn the rules."
+  },
+  "w5-dont-gap-001": {
+   "was": "It is Sunday. I ___ get up early.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-002": {
+   "was": "A tie is optional at Sam’s school. He ___ wear a tie.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-005": {
+   "was": "We are eating at a restaurant. I ___ cook tonight.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-006": {
+   "was": "It is sunny. Mia ___ take an umbrella.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-009": {
+   "was": "It is the first day of the holiday. We ___ do homework today.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-010": {
+   "was": "There is a room for everyone in our house. My brother ___ share his room.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-013": {
+   "was": "They live next to the school. They ___ take the bus.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-014": {
+   "was": "It is a holiday. Dad ___ work today.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-017": {
+   "was": "Lunch is free at their school. They ___ pay for lunch.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-018": {
+   "was": "The class is very quiet. Ms. Rosa ___ speak loudly.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-021": {
+   "was": "You can write your answer if you want. You ___ speak in front of the class.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-022": {
+   "was": "The baby has no teeth. She ___ brush her teeth.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?",
+   "text": "The baby has no teeth. She ___ use a toothbrush."
+  },
+  "w5-dont-gap-025": {
+   "was": "It is warm today. The children ___ wear coats.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-dont-gap-026": {
+   "was": "Pencils are fine too. Mia ___ write with a pen.",
+   "hint": "Is it necessary? Then look at the person: don’t or doesn’t?"
+  },
+  "w5-mcq-017": {
+   "was": "Sam can choose whether to wear a tie. Choose the correct sentence.",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-mcq-019": {
+   "was": "Mia can read at home or at school. Reading at home is optional. Choose the correct sentence.",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-001": {
+   "was": "It is warm today. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-002": {
+   "was": "Pencils are fine too. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-003": {
+   "was": "They can choose any place. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-004": {
+   "was": "Ana has one from last year. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs.",
+   "prompt": "Ana has a costume from last year. Which sentence is right?"
+  },
+  "w5-dont-sentence-005": {
+   "was": "Any time is fine for the party. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-006": {
+   "was": "Sam can choose his vegetables. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-007": {
+   "was": "Mia says, “Presents are optional.” Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-008": {
+   "was": "I gave Pepper some food. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-009": {
+   "was": "Their test is next month. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-010": {
+   "was": "My sister can keep it for two weeks. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs.",
+   "prompt": "My sister can keep her library book for two weeks. Which sentence is right?"
+  },
+  "w5-dont-sentence-011": {
+   "was": "There is a book for everyone. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-012": {
+   "was": "Dad works at home. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-013": {
+   "was": "Dad is washing them. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs.",
+   "prompt": "Dad is washing the dishes. Which sentence is right?"
+  },
+  "w5-dont-sentence-014": {
+   "was": "We know the way home. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-015": {
+   "was": "There is nobody here. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-016": {
+   "was": "The light is green. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-017": {
+   "was": "One part is enough. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-018": {
+   "was": "Leo is early today. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-019": {
+   "was": "You can choose five questions. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-020": {
+   "was": "Mia can dance or read a poem. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-021": {
+   "was": "My room is clean. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-022": {
+   "was": "The ground is dry. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-023": {
+   "was": "We are walking, not riding bikes. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-dont-sentence-024": {
+   "was": "Sam’s school starts at ten. Which sentence is right?",
+   "hint": "Check two things: the person, and the form of the verbs."
+  },
+  "w5-fill-024": {
+   "was": "A uniform is optional. Sam ___ wear one.",
+   "hint": "It is optional. Is it one person or more?"
+  },
+  "w5-fill-025": {
+   "was": "Mia can watch the show. She ___ give a speech.",
+   "hint": "It is optional. Is it one person or more?"
+  },
+  "w5-fill-026": {
+   "was": "Ana may wear a tie if she wants. She ___ wear one.",
+   "hint": "It is optional. Is it one person or more?"
+  },
+  "w5-dont-change-001": {
+   "was": "Sam has to wear a tie.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-002": {
+   "was": "I have to get up early.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-003": {
+   "was": "Leo has to go to school today.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-004": {
+   "was": "I have to wear a uniform.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-005": {
+   "was": "Mia has to take an umbrella.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-006": {
+   "was": "I have to cook tonight.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-007": {
+   "was": "Ana has to walk home.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-008": {
+   "was": "We have to bring pencils.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-009": {
+   "was": "My brother has to share his room.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-010": {
+   "was": "We have to do homework today.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-011": {
+   "was": "My sister has to go to school.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-012": {
+   "was": "We have to hurry.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-013": {
+   "was": "Dad has to work today.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-014": {
+   "was": "They have to take the bus.",
+   "hint": "Look at the person. Which negative word do you need? Check the next verb, too."
+  },
+  "w5-dont-change-015": {
+   "was": "I don’t have to get up early.",
+   "hint": "The person is new. Which word has to change?"
+  },
+  "w5-dont-change-016": {
+   "was": "I don’t have to wear a uniform.",
+   "hint": "The person is new. Which word has to change?"
+  },
+  "w5-dont-change-017": {
+   "was": "I don’t have to cook tonight.",
+   "hint": "The person is new. Which word has to change?"
+  },
+  "w5-dont-change-018": {
+   "was": "We don’t have to do homework today.",
+   "hint": "The person is new. Which word has to change?"
+  },
+  "w5-dont-change-019": {
+   "was": "We don’t have to hurry.",
+   "hint": "The person is new. Which word has to change?"
+  },
+  "w5-dont-change-020": {
+   "was": "I don’t have to wash the dishes.",
+   "hint": "The person is new. Which word has to change?"
+  },
+  "w5-dont-change-021": {
+   "was": "We don’t have to wait in line.",
+   "hint": "The person is new. Which word has to change?"
+  },
+  "w5-dont-change-022": {
+   "was": "I don’t have to clean my room today.",
+   "hint": "The person is new. Which word has to change?",
+   "from": "I don’t have to clean the kitchen today.",
+   "sentence": "Mia doesn’t have to clean the kitchen today."
+  },
+  "w5-dont-fix-001": {
+   "was": "Leo don’t have to go to school today.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "hasn’t"
+   ]
+  },
+  "w5-dont-fix-003": {
+   "was": "Ana don’t have to walk home.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "hasn’t"
+   ]
+  },
+  "w5-dont-fix-007": {
+   "was": "Mom don’t have to cook dinner.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "hasn’t"
+   ]
+  },
+  "w5-dont-fix-009": {
+   "was": "Pepper don’t have to take a bath.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "hasn’t"
+   ]
+  },
+  "w5-dont-fix-013": {
+   "was": "Ana don’t have to buy a costume.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "hasn’t"
+   ]
+  },
+  "w5-dont-fix-015": {
+   "was": "My brother don’t have to feed the cat.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "hasn’t"
+   ]
+  },
+  "w5-dont-fix-019": {
+   "was": "The bus driver don’t have to stop at the light.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "hasn’t"
+   ],
+   "sentence": "The bus driver doesn’t have to stop at the green light.",
+   "wrongWord": "don’t",
+   "rightWord": "doesn’t",
+   "explain": "The bus driver doesn’t have to stop at the green light."
+  },
+  "w5-dont-fix-021": {
+   "was": "Mia don’t have to sing in the show.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "hasn’t"
+   ]
+  },
+  "w5-dont-fix-002": {
+   "was": "I doesn’t have to wear a uniform.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "don’t",
+    "aren’t",
+    "haven’t"
+   ]
+  },
+  "w5-dont-fix-008": {
+   "was": "They doesn’t have to buy tickets.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "don’t",
+    "aren’t",
+    "haven’t"
+   ]
+  },
+  "w5-dont-fix-014": {
+   "was": "The children doesn’t have to sit in a circle.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "don’t",
+    "aren’t",
+    "haven’t"
+   ]
+  },
+  "w5-dont-fix-020": {
+   "was": "We doesn’t have to wait in line.",
+   "hint": "Look at the person. Does the negative word fit?",
+   "options": [
+    "don’t",
+    "aren’t",
+    "haven’t"
+   ]
+  },
+  "w5-dont-fix-004": {
+   "was": "We don’t has to bring pencils.",
+   "hint": "Look at the word after don’t / doesn’t.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ]
+  },
+  "w5-dont-fix-005": {
+   "was": "My sister doesn’t has to go to school.",
+   "hint": "Look at the word after don’t / doesn’t.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ]
+  },
+  "w5-dont-fix-010": {
+   "was": "You don’t has to finish the soup.",
+   "hint": "Look at the word after don’t / doesn’t.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ]
+  },
+  "w5-dont-fix-011": {
+   "was": "Leo doesn’t has to carry his books.",
+   "hint": "Look at the word after don’t / doesn’t.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ]
+  },
+  "w5-dont-fix-016": {
+   "was": "My friends don’t has to bring presents.",
+   "hint": "Look at the word after don’t / doesn’t.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ]
+  },
+  "w5-dont-fix-017": {
+   "was": "Dad doesn’t has to drive to work.",
+   "hint": "Look at the word after don’t / doesn’t.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ]
+  },
+  "w5-dont-fix-022": {
+   "was": "You don’t has to answer every question.",
+   "hint": "Look at the word after don’t / doesn’t.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ]
+  },
+  "w5-dont-fix-023": {
+   "was": "Sam doesn’t has to get up at six.",
+   "hint": "Look at the word after don’t / doesn’t.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ]
+  },
+  "w5-fix-014": {
+   "was": "Sam doesn’t has to wear a tie.",
+   "hint": "Look at the word after doesn’t."
+  },
+  "w5-fix-015": {
+   "was": "We doesn’t have to bring lunch.",
+   "hint": "Look at the person. Does the negative word fit?"
+  },
+  "w5-dont-fix-006": {
+   "was": "We don’t have to hurries.",
+   "options": [
+    "hurry",
+    "hurrying",
+    "hurried"
+   ]
+  },
+  "w5-dont-fix-012": {
+   "was": "You don’t have to helps me.",
+   "options": [
+    "help",
+    "helping",
+    "helped"
+   ]
+  },
+  "w5-dont-fix-018": {
+   "was": "Mia and Sam don’t have to shares a book.",
+   "options": [
+    "share",
+    "sharing",
+    "shared"
+   ]
+  },
+  "w5-dont-fix-024": {
+   "was": "We don’t have to wears helmets.",
+   "options": [
+    "wear",
+    "wearing",
+    "wore"
+   ]
+  },
+  "w5-mixed-compare-001": {
+   "was": "The sign says “No food.” We ___ eat here.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-002": {
+   "was": "Lunch is free. We ___ pay for it.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-003": {
+   "was": "The light is red. You ___ cross the road now.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-004": {
+   "was": "There are pencils on every desk. You ___ bring a pencil.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-005": {
+   "was": "The sign says “No phones.” You ___ use your phone here.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-006": {
+   "was": "It is Sunday. We ___ go to school today.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?",
+   "text": "It is Sunday. We ___ get up early today."
+  },
+  "w5-mixed-compare-007": {
+   "was": "The ice is very thin. We ___ walk on it.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-008": {
+   "was": "A costume is optional. You ___ wear one.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-009": {
+   "was": "The museum sign says “Don’t touch.” You ___ touch the paintings.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-010": {
+   "was": "Dad is washing the dishes. We ___ wash them.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?",
+   "text": "We have a dishwasher. We ___ wash the dishes by hand."
+  },
+  "w5-mixed-compare-011": {
+   "was": "The bus is moving. You ___ stand up now.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?",
+   "text": "The bus rule says “Stay seated.” You ___ stand up now."
+  },
+  "w5-mixed-compare-012": {
+   "was": "We have lots of time. We ___ hurry.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-013": {
+   "was": "It is a test. We ___ look at our books.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?",
+   "text": "It is a test. The teacher says “Close your books.” We ___ look at them."
+  },
+  "w5-mixed-compare-014": {
+   "was": "The game is easy. You ___ read all the rules.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-mixed-compare-015": {
+   "was": "The pool is closed. We ___ swim today.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?",
+   "text": "We want to swim, but the pool is closed. We ___ swim today."
+  },
+  "w5-mixed-compare-016": {
+   "was": "You can write or draw your answer. You ___ write it.",
+   "hint": "Ask two questions: Is it OK to do it? Is it necessary?"
+  },
+  "w5-dont-reading-001": {
+   "was": "Does Sam have to get up early?",
+   "options": [
+    "No, he doesn’t.",
+    "Yes, he does.",
+    "No, he can’t."
+   ]
+  },
+  "w5-dont-reading-003": {
+   "was": "Do his parents have to work?",
+   "options": [
+    "No, they don’t.",
+    "Yes, they do.",
+    "No, they can’t."
+   ]
+  },
+  "w5-dont-reading-007": {
+   "was": "Do children have to bring a card?",
+   "options": [
+    "No, they don’t.",
+    "Yes, they do.",
+    "No, they can’t."
+   ]
+  },
+  "w5-reading-016": {
+   "was": "Do they have to stay indoors?",
+   "options": [
+    "No, they don’t.",
+    "Yes, they do.",
+    "No, they can’t."
+   ]
+  },
+  "w5-reading-023": {
+   "was": "Do pupils have to bring a notebook?",
+   "options": [
+    "No, they don’t.",
+    "Yes, they do.",
+    "No, they can’t."
+   ]
+  },
+  "w5-dont-reading-005": {
+   "was": "Do you have to pay?",
+   "options": [
+    "No, you don’t.",
+    "Yes, you do.",
+    "No, you can’t."
+   ]
+  },
+  "w5-reading-008": {
+   "was": "Can Sam wear a different color shirt at his school?",
+   "options": [
+    "Yes, he can.",
+    "No, he can’t.",
+    "Yes, he does."
+   ]
+  },
+  "w5-mixed-fill-018": {
+   "was": "This water isn’t clean. We ___ drink it.",
+   "text": "The sign says “Not drinking water.” We ___ drink it."
+  },
+  "w5-school-actions-011": {
+   "was": "Look. What is the action?",
+   "options": [
+    "help",
+    "check out",
+    "sit down"
+   ]
+  },
+  "w5-school-life-002": {
+   "was": "Look. What can you see?",
+   "options": [
+    "a forest",
+    "a roof",
+    "a boat"
+   ]
+  },
+  "w5-mcq-046": {
+   "was": "What kind of rule is this? “You can’t take a library book home without checking it out.”",
+   "prompt": "What kind of rule is this? “You can’t eat or drink in the library.”"
+  },
+  "w5-fill-038": {
+   "was": "Don’t push ___ shove while you wait.",
+   "text": "We can take the bus ___ walk. Which one is better?",
+   "hint": "You can choose only one."
+  },
+  "w5-jumbled-027": {
+   "was": "Ana doesn't have to take a quiz",
+   "sentence": "Ana doesn’t have to work with a partner."
+  },
+  "w5-jumbled-028": {
+   "was": "They don't have to go to school by boat",
+   "sentence": "They don’t have to take a bus to school."
+  },
+  "w5-jumbled-029": {
+   "was": "Mia doesn't have to give a speech",
+   "sentence": "Sam doesn’t have to give a speech.",
+   "hint": "Start with Sam."
+  },
+  "w5-jumbled-030": {
+   "was": "Leo doesn't have to eat lunch in the cafeteria",
+   "sentence": "Leo doesn’t have to bring lunch from home."
+  },
+  "w5-change-011": {
+   "was": "Leo has to wear a school uniform.",
+   "from": "Leo has to wear a uniform at home.",
+   "sentence": "Leo doesn’t have to wear a uniform at home."
+  },
+  "w5-change-012": {
+   "was": "They have to wait in line for the bus.",
+   "from": "They have to walk to school.",
+   "sentence": "They don’t have to walk to school."
+  },
+  "w5-change-013": {
+   "was": "Ana has to take a quiz.",
+   "from": "Ana has to read her answers aloud.",
+   "sentence": "Ana doesn’t have to read her answers aloud."
+  },
+  "w5-change-014": {
+   "was": "We have to stay with the group.",
+   "from": "We have to bring a notebook.",
+   "sentence": "We don’t have to bring a notebook."
+  },
+  "w5-change-015": {
+   "was": "Mia has to make a plan.",
+   "from": "Mia has to finish the plan today.",
+   "sentence": "Mia doesn’t have to finish the plan today."
+  },
+  "w5-dialogue-004": {
+   "was": "Can I help you wipe the desk? / ___ I’ve finished.",
+   "lines": [
+    [
+     "Sam",
+     "Can I help you wipe the desk?"
+    ],
+    [
+     "Ana",
+     "___ I’ve finished."
+    ]
+   ],
+   "hint": "Ana has finished. Does she need help?"
+  },
+  "w5-dont-short-016": {
+   "was": "My sister is two. Does my sister have to go to school?",
+   "prompt": "Leo’s sister is two. Does she have to go to school?",
+   "explain": "Does Leo’s sister have to go to school? No, she doesn’t. She is only two."
+  },
+  "w5-school-actions-017": {
+   "was": "Get up from your chair.",
+   "prompt": "Sam gets up from his chair. What is the action?"
+  },
+  "w5-dont-situation-002": {
+   "was": "The bus is late, so the driver waits for everybody. Leo is running.",
+   "options": [
+    "You don’t have to run!",
+    "You have to run faster!",
+    "You can’t take this bus!"
+   ],
+   "text": "The bus leaves in twenty minutes, and the bus stop is very near. Leo is running."
+  },
+  "w5-dont-situation-001": {
+   "was": "The concert is free, and Mia is looking for her money.",
+   "options": [
+    "You don’t have to pay, Mia.",
+    "You have to pay at the door, Mia.",
+    "You can’t go in without money, Mia."
+   ]
+  },
+  "w5-dont-situation-003": {
+   "was": "Sam already has a pencil, a ruler and an eraser in his bag.",
+   "options": [
+    "He doesn’t have to borrow a pencil.",
+    "He has to buy a new ruler.",
+    "He can’t write in class today."
+   ]
+  },
+  "w5-dont-situation-004": {
+   "was": "The guide speaks Turkish and English. Dad doesn’t speak English.",
+   "options": [
+    "Dad doesn’t have to speak English to the guide.",
+    "Dad has to find another guide.",
+    "Dad can’t talk to the guide."
+   ]
+  },
+  "w5-dont-situation-006": {
+   "was": "Grandma has a dishwasher now.",
+   "options": [
+    "She doesn’t have to wash the dishes by hand.",
+    "She has to wash every plate by hand.",
+    "She can’t use her plates now."
+   ]
+  },
+  "w5-dont-situation-008": {
+   "was": "It’s warm and sunny. Ana’s little brother is putting on his gloves.",
+   "options": [
+    "He doesn’t have to wear gloves today.",
+    "He has to wear his winter coat today.",
+    "He can’t go out without gloves today."
+   ]
+  },
+  "w5-dont-situation-009": {
+   "was": "The museum has big lockers, and they are free.",
+   "options": [
+    "Visitors don’t have to carry their bags.",
+    "Visitors have to pay for a locker.",
+    "Visitors can’t bring a bag."
+   ]
+  },
+  "w5-dont-situation-010": {
+   "was": "Leo knows the song very well.",
+   "options": [
+    "He doesn’t have to look at the words.",
+    "He has to learn the words again.",
+    "He can’t sing without the words."
+   ]
+  },
+  "w5-dont-situation-011": {
+   "was": "Mia’s big sister is eighteen and has finished school.",
+   "options": [
+    "She doesn’t have to go to school anymore.",
+    "She has to take a school test tomorrow.",
+    "She can’t leave school this year."
+   ],
+   "hint": "She has finished. What stops now?"
+  },
+  "w5-dont-situation-012": {
+   "was": "“Bring a friend if you want!” says the invitation.",
+   "options": [
+    "You can go alone. You don’t have to bring a friend.",
+    "You have to bring a friend.",
+    "You can’t bring a friend."
+   ]
+  },
+  "w5-dont-same-001": {
+   "was": "It isn’t necessary to bring lunch.",
+   "hint": "Is it a rule, or can you choose?",
+   "options": [
+    "You don’t have to bring lunch.",
+    "You have to bring lunch.",
+    "You can’t bring lunch."
+   ]
+  },
+  "w5-dont-same-005": {
+   "was": "Is it OK if I don’t finish today?",
+   "options": [
+    "Do I have to finish today?",
+    "Can I finish today?",
+    "Do I have to start today?"
+   ]
+  },
+  "w5-dont-same-007": {
+   "was": "Children under six travel free.",
+   "options": [
+    "They don’t have to buy a ticket.",
+    "They have to buy a ticket.",
+    "They can’t travel alone."
+   ]
+  },
+  "w5-dont-same-009": {
+   "was": "The robot cleans the floor for us.",
+   "options": [
+    "We don’t have to clean the floor.",
+    "We have to help the robot.",
+    "We can’t walk on the floor."
+   ]
+  },
+  "w5-mixed-sign-008": {
+   "was": "On a bottle: “Keep away from children.”",
+   "options": [
+    "Children can’t touch this bottle.",
+    "Children don’t have to touch this bottle, but it’s OK.",
+    "Children have to keep this bottle."
+   ]
+  },
+  "w5-mixed-sign-015": {
+   "was": "Which one is a rule for safety?",
+   "options": [
+    "You have to wear a helmet on a bike.",
+    "You have to return library books on time.",
+    "You have to wear a white shirt for the photo."
+   ]
+  },
+  "w5-school-life-020": {
+   "was": "Which sentence gives two bus rules linked with and?",
+   "prompt": "You have to follow both bus rules. Which sentence is right?",
+   "hint": "Both rules are necessary."
+  },
+  "w5-dont-dialogue-002": {
+   "was": "Does Sam have to come at eight? / ___ He can come at ten.",
+   "hint": "He can come later. Is eight o’clock necessary?"
+  },
+  "w5-dont-dialogue-004": {
+   "was": "Is your sister at school? / No, she’s two. She ___ go to school.",
+   "hint": "Is school necessary for a two-year-old?"
+  },
+  "w5-fill-035": {
+   "was": "You can walk here, ___ you can’t run here.",
+   "hint": "One thing is OK. The other thing is not."
+  },
+  "w5-fill-036": {
+   "was": "We can wear jeans today, ___ not on photo day.",
+   "hint": "One thing is OK. The other thing is not."
+  },
+  "w5-fill-037": {
+   "was": "Pick just one: a story ___ a comic.",
+   "hint": "You can take only one."
+  },
+  "w5-words-riddles-012": {
+   "was": "Every pupil in the school wears the same one.",
+   "hint": "A shirt, a tie and pants can be part of it."
+  },
+  "w5-reading-018": {
+   "was": "Where does the tree grow through?",
+   "question": "What does the tree grow through?"
+  },
+  "w5-reading-024": {
+   "was": "Who can the children ask questions at the zoo?",
+   "question": "Who can answer the children’s questions at the zoo?"
+  },
+  "w5-words-riddles-009": {
+   "was": "It has two legs, but it can’t walk. You wear it in summer.",
+   "clue": "They have two legs, but they can’t walk. You wear them in summer.",
+   "hint": "Two legs, but no feet!",
+   "text": "They have two legs, but they can’t walk. You wear them in summer.",
+   "options": [
+    "shorts",
+    "sandals",
+    "socks"
+   ]
+  },
+  "w5-mcq-037": {
+   "was": "What kind of rule is this? “Leo must wear a uniform each morning.”",
+   "prompt": "What kind of rule is this? “Leo must wear a uniform every school day.”"
+  },
+  "w5-mcq-048": {
+   "was": "What kind of rule is this? “This rule says you can’t take food out of the cafeteria.”",
+   "prompt": "What kind of rule is this? “You can’t take food out of the cafeteria.”"
+  },
+  "w5-mixed-sign-011": {
+   "was": "In the park: “Dogs welcome. Keep them on a lead.”",
+   "text": "In the park: “Dogs welcome. Keep them on a leash.”",
+   "options": [
+    "You can bring a dog, but it has to be on a leash.",
+    "You can’t bring a dog.",
+    "You have to bring a dog."
+   ]
+  },
+  "w5-dont-order-018": {
+   "was": "Leo doesn’t have to hurry",
+   "sentence": "Leo doesn’t have to run to the bus."
+  },
+  "w5-dont-gap-011": {
+   "was": "We have lots of time. We ___ hurry.",
+   "prompt": "The film starts in an hour, and the cinema is next door. We ___ hurry.",
+   "options": [
+    "don’t have to",
+    "have to",
+    "doesn’t have to"
+   ],
+   "explain": "The film starts in an hour, and the cinema is next door. We don’t have to hurry."
+  },
+  "w5-school-actions-013": {
+   "was": "Mia takes a book home and will bring it back next week. She can ___ a book.",
+   "explain": "She can check out a book."
+  },
+  "w5-school-actions-015": {
+   "was": "Sam needs a pencil until the end of class. Mia can ___ him one.",
+   "explain": "Mia can lend him a pencil."
+  },
+  "w5-school-actions-019": {
+   "was": "There is water on the desk. Ana can ___ the spill.",
+   "explain": "Ana can clean up the spill."
+  },
+  "w5-dialogue-015": {
+   "was": "Let me ___ you carry that atlas. / Thanks, Mia!",
+   "hint": "After let me, which form of the verb do we need?"
+  },
+  "w5-mcq-026": {
+   "was": "What is the use of can? “Mia can read difficult books.”",
+   "options": [
+    "Ability",
+    "Permission",
+    "Request for help"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-027": {
+   "was": "What is the use of can? “Leo can run very fast.”",
+   "options": [
+    "Ability",
+    "Permission",
+    "Request for help"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-029": {
+   "was": "What is the use of can? “Can I take this book home, please?”",
+   "options": [
+    "Permission",
+    "Ability",
+    "Request for help"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-030": {
+   "was": "What is the use of can? “Can we sit here, please?”",
+   "options": [
+    "Permission",
+    "Ability",
+    "Request for help"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-031": {
+   "was": "What is the use of can? “Can I ask a question now?”",
+   "options": [
+    "Permission",
+    "Ability",
+    "Request for help"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-033": {
+   "was": "What is the use of can? “Can you lend me a ruler, please?”",
+   "options": [
+    "Request for help",
+    "Ability",
+    "Permission"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-034": {
+   "was": "What is the use of can? “Can you help me clean my desk?”",
+   "options": [
+    "Request for help",
+    "Ability",
+    "Permission"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-035": {
+   "was": "What is the use of can? “Can you carry this book for me, please?”",
+   "options": [
+    "Request for help",
+    "Ability",
+    "Permission"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  },
+  "w5-mcq-036": {
+   "was": "What is the use of can? “Can you please show me where the gym is?”",
+   "options": [
+    "Request for help",
+    "Ability",
+    "Permission"
+   ],
+   "hint": "Is it a skill, a question about a rule, or does the speaker need someone?"
+  }
+ },
+ "passages": [
+  [
+   "can-story-key",
+   "It is raining, and the volleyball team is standing outside the gym.",
+   "It is raining, and the basketball team is standing outside the gym."
+  ],
+  [
+   "can-story-key",
+   "Somebody is singing in the hall.",
+   "Somebody is singing behind them."
+  ],
+  [
+   "have-zoo",
+   "Then he has to clean the water.",
+   "Then he has to clean their pool."
+  ],
+  [
+   "dont-story-snow",
+   "Dad doesn’t have to drive to work today because the roads are closed.",
+   "Dad can’t drive to work today because the roads are closed, so he doesn’t have to go."
+  ],
+  [
+   "dont-story-club",
+   "“Sam doesn’t have to make something,” says Ms. Green.",
+   "“Sam doesn’t have to make anything,” says Ms. Green."
+  ]
+ ],
+ "games": {
+  "questionDoor:4": {
+   "hint": "Check the first word, the person and the verb."
+  },
+  "questionDoor:5": {
+   "hint": "Check the first word, the person and the verb."
+  },
+  "questionDoor:6": {
+   "hint": "Check the first word, the person and the verb."
+  },
+  "questionDoor:7": {
+   "hint": "Check the first word, the person and the verb."
+  },
+  "questionDoor:8": {
+   "hint": "Check the first word, the person and the verb."
+  },
+  "questionDoor:10": {
+   "hint": "Check the first word, the person and the verb."
+  },
+  "questionDoor:12": {
+   "hint": "Check the first word, the person and the verb."
+  },
+  "questionDoor:3": {
+   "hint": "Who is going to help: you or your classmate?"
+  },
+  "yesNo:2": {
+   "question": "Sam forgot his library card. The rule says “No card, no books.” Can Sam check out a book now?"
+  }
+ },
+ "learn": {
+  "ability-question:1": {
+   "options": [
+    "Can",
+    "Is"
+   ]
+  },
+  "connectors:2": {
+   "options": [
+    "but",
+    "or"
+   ]
+  }
+ },
+ "cards": {}
+}

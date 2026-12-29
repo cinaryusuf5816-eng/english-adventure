@@ -34,7 +34,7 @@ export const STORIES = {
   },
   'often-story-pepper': {
     bank: 'often-story', title: 'Who Eats the Fish?', image: 'v-sleep',
-    text: 'Every Friday, Mia’s mom cooks fish. She always puts one small piece in the fridge for Saturday. But on Saturday mornings, the fish is never there!\n\nMia wants to find the answer, so she asks some questions. “Dad, how often do you eat fish at night?” “Never,” says Dad. “I sometimes have an apple.” Grandma usually goes to bed at nine, and she always sleeps well. Mom gets up once or twice a night, but she only drinks water.\n\n“And Pepper?” thinks Mia. Pepper usually sleeps on the blue cushion. But on Friday nights the cushion is empty!\n\nThis Friday, Mia waits in the dark kitchen. At eleven, a grey paw opens the fridge door. Now Mia always closes it with tape.',
+    text: 'Every Friday, Mia’s mom cooks fish. She always puts one small piece in the fridge for Saturday. But on Saturday mornings, the fish is never there!\n\nMia wants to find the answer, so she asks some questions. “Dad, how often do you eat fish at night?” “Never,” says Dad. “I sometimes have an apple.” Grandma usually goes to bed at nine, and she always sleeps well. Mom gets up once or twice a night, but she only drinks water.\n\n“And Pepper?” thinks Mia. Pepper usually sleeps on the blue cushion. But on Friday nights the cushion is empty!\n\nThis Friday, Mia waits in the dark kitchen. At eleven, a gray paw opens the fridge door. Now Mia always closes it with tape.',
     questions: [
       ['What is Mia’s mystery?', ['The fish always goes away on Friday night.', 'Pepper never comes home.', 'Nobody cooks on Friday.'], 'Read the first part.'],
       ['How often does Mom cook fish?', ['Once a week.', 'Every day.', 'Twice a week.'], 'Every Friday = …'],
@@ -42,7 +42,7 @@ export const STORIES = {
       ['Why isn’t it Grandma?', ['She sleeps well all night.', 'She doesn’t like Mia.', 'She lives in another house.'], 'Read about nine o’clock.'],
       ['How often does Mom get up at night?', ['Once or twice.', 'Never.', 'Five times.'], 'Find gets up.'],
       ['What is different on Friday nights?', ['Pepper isn’t on the cushion.', 'Dad cooks dinner.', 'The fridge is empty.'], 'Read the third part.'],
-      ['Who opens the fridge?', ['The cat.', 'Grandma.', 'Mia.'], 'Who has a grey paw?'],
+      ['Who opens the fridge?', ['The cat.', 'Grandma.', 'Mia.'], 'Who has a gray paw?'],
       ['Why does Mia use tape?', ['So Pepper can’t open the door.', 'Because the fridge is broken.', 'So Dad can’t find an apple.'], 'Think about the paw.']
     ]
   },
@@ -75,7 +75,7 @@ export const STORIES = {
     ]
   },
   'health-story-monday': {
-    bank: 'health-story', title: 'A Strange Monday', image: 'd-feeling',
+    bank: 'health-story', title: 'A Strange Monday', image: 's-home',
     text: 'On Monday morning, Mia says, “Mom, I feel sick. My head hurts, my throat hurts and my leg hurts too!” Mom takes her temperature. It is normal. “Hmm,” says Mom. “What’s the matter with your leg?” Mia looks at the floor. “It’s … a cold in my leg.”\n\nMom sits on the bed. “Is there a test today?” she asks in a soft voice. Mia is quiet. Then she says, “Yes. Math. I’m scared.”\n\n“Thank you for being honest,” says Mom. “Let’s look at your notes at breakfast.”\n\nAfter school, Mia runs into the house. “Seven out of ten!” she shouts. “And how is your leg?” asks Mom. They both laugh. It is the first cold in the world that goes away with math.',
     questions: [
       ['What does Mia say in the morning?', ['Three parts of her body hurt.', 'She has a fever.', 'She wants breakfast in bed.'], 'Count: head, throat, …'],

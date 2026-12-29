@@ -970,7 +970,7 @@ if (mine()) {
     const count = await page.locator('.bank-card', { hasText: 'Book words' }).locator('.bank-count').innerText();
     await injectSession(page, 'book', ['w1-bk-001']);
     await openPlay(page, SUB, 'book');
-    await page.click('.question-card [data-option="a"]');
+    await page.click(`.question-card [data-option="${Q.questions.find((q) => q.id === 'w1-bk-001').answer}"]`);
     await page.click('.btn-check');
     const s = await getSession(page, 'book');
     return { ok: /30 questions/.test(count) && s.states['w1-bk-001'].status === 'correct-first', detail: count };
@@ -1058,7 +1058,7 @@ if (mine()) {
     const items = await page.locator('.ws-sheet .ws-item').count();
     const answers = await page.locator('.ws-key-list li').count();
     await page.screenshot({ path: join(SHOTS, 'worksheet-1366.png'), fullPage: true });
-    await page.locator('.ws-controls .chip', { hasText: 'H Mini reading' }).click();
+    await page.locator('.ws-controls .chip', { hasText: 'Mini reading' }).click();
     const items2 = await page.locator('.ws-sheet .ws-item').count();
     const answers2 = await page.locator('.ws-key-list li').count();
     const passages = await page.locator('.ws-passage').count();
@@ -1107,13 +1107,13 @@ if (mine()) {
   };
   const state2 = async (bank, id) => page.evaluate(([k, i]) => JSON.parse(localStorage.getItem(k)).states[i].status, [key2(bank), id]);
 
-  await check('Week 2', 'Week 2 opens with its own title, 292 questions and 11 activities', 'Present Continuous · 292 · 11', async () => {
+  await check('Week 2', 'Week 2 opens with its own title, 334 questions and 17 activities', 'Present Continuous · 334 · 17', async () => {
     await open(page, SUB, `#/week/${W2}/practise`);
     const t = await page.locator('.section-head').innerText();
     const cards = await page.locator('.bank-card').count();
     await open(page, SUB, `#/week/${W2}`);
     const hero = await page.locator('.dash-hero').innerText();
-    return { ok: /292 questions/.test(t) && cards === 11 && /Present\s+Continuous/.test(hero), detail: `${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
+    return { ok: /334 questions/.test(t) && cards === 17 && /Present\s+Continuous/.test(hero), detail: `${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
   });
   await check('Week 2', 'Change Machine: play → is playing, then the negative', 'He is swimming in the pool. · Ana isn\'t riding a bike.', async () => {
     await open(page, SUB, `#/week/${W2}/examples/ex-04/positive-ing`);
@@ -1186,13 +1186,13 @@ if (mine()) {
   };
   const state3 = async (bank, id) => page.evaluate(([k, i]) => JSON.parse(localStorage.getItem(k)).states[i].status, [key3(bank), id]);
 
-  await check('Week 3', 'Week 3 opens with its own title, 304 questions and 12 activities', 'Wh- Questions · 304 · 12', async () => {
+  await check('Week 3', 'Week 3 opens with its own title, 346 questions and 18 activities', 'Wh- Questions · 346 · 18', async () => {
     await open(page, SUB, `#/week/${W3}/practise`);
     const t = await page.locator('.section-head').innerText();
     const cards = await page.locator('.bank-card').count();
     await open(page, SUB, `#/week/${W3}`);
     const hero = await page.locator('.dash-hero').innerText();
-    return { ok: /304 questions/.test(t) && cards === 12 && /Wh- Questions/.test(hero), detail: `${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
+    return { ok: /346 questions/.test(t) && cards === 18 && /Wh- Questions/.test(hero), detail: `${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
   });
   await check('Week 3', 'Word sets: moving words first, then 7 more sets, every picture loads', '8 sets · no broken pictures', async () => {
     await open(page, SUB, `#/week/${W3}/words`);
@@ -1298,14 +1298,14 @@ if (mine()) {
     return page.locator('.m-row .sr-only').allInnerTexts();
   };
 
-  await check('Week 4', 'Week 4 opens with its own title; 42 activities in 3 topics, should first', 'Should and How Often · 932 · 42 · 3 topics', async () => {
+  await check('Week 4', 'Week 4 opens with its own title; 52 activities in 3 topics, should first', 'Should and How Often · 964 · 52 · 3 topics', async () => {
     await open(page, SUB, `#/week/${W4}/practise`);
     const t = await page.locator('.section-head').innerText();
     const cards = await page.locator('.bank-card').count();
     const topics = await page.locator('.topic-group h2').allInnerTexts();
     await open(page, SUB, `#/week/${W4}`);
     const hero = await page.locator('.dash-hero').innerText();
-    return { ok: /932 questions/.test(t) && cards === 42 && topics.length === 3 && /^Should/.test(topics[0]) && /^How often/.test(topics[1]) && /Should and How Often/.test(hero), detail: `${topics.join(' / ')} · ${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
+    return { ok: /964 questions/.test(t) && cards === 52 && topics.length === 3 && /^Should/.test(topics[0]) && /^How often/.test(topics[1]) && /Should and How Often/.test(hero), detail: `${topics.join(' / ')} · ${cards} cards · ${t.replace(/\s+/g, ' ').slice(0, 80)}` };
   });
   await check('Week 4', 'Word sets: health problems first, then 8 more sets, every picture loads', '9 sets · no broken pictures', async () => {
     await open(page, SUB, `#/week/${W4}/words`);
@@ -1374,6 +1374,29 @@ if (mine()) {
     return { ok: b.length === 4 && /Who/.test(b[1]), detail: b.join(' · ') };
   });
   await page.context().close();
+}
+
+// =====================================================================
+// 18d2. Whole texts, talks, cards, halves and riddles of Weeks 1–4
+// =====================================================================
+for (const n of [1, 2, 3, 4]) {
+  if (!mine()) continue;
+  const page = await newPage({}, `week${n}-texts`);
+  const { questions } = JSON.parse(readFileSync(join(READY, `data/weeks/week-0${n}/questions.json`), 'utf8'));
+  const banks = [...new Set(questions.filter((x) => x.type === 'cloze').map((x) => x.bank))];
+  await check(`Week ${n}`, 'Every activity with many gaps opens and shows its whole answer', `${n === 4 ? 10 : 5} activities, no empty gap after Show answer`, async () => {
+    const bad = [];
+    for (const b of banks) {
+      await open(page, SUB, `#/week/week-0${n}/practise/${b}?n=1`);
+      await page.getByRole('button', { name: 'Start', exact: true }).click();
+      await page.locator('.q-cloze').waitFor();
+      await page.locator('.q-controls button:has-text("Show answer")').click();
+      const texts = await page.locator('.cloze-gap').allTextContents();
+      if (!texts.length || texts.some((x) => !x.trim())) bad.push(b);
+    }
+    return { ok: banks.length === (n === 4 ? 10 : 5) && !bad.length, detail: `${banks.length} ${bad.join(', ')}` };
+  });
+  await page.close();
 }
 
 // =====================================================================
@@ -1557,10 +1580,19 @@ if (mine()) {
     return await phone.locator('h1').innerText() === 'School Rules' && await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
   });
   await check('Week 5', 'Phone: a text with many gaps fits, and the word box stays on screen', 'no sideways scrolling; box in view', async () => {
+    // A fixed text with a picture: that is the tall one.
+    const tall = q5all.find((x) => x.bank === 'can-text' && x.image);
     await openText(phone, 'can-text');
+    await phone.evaluate((id) => {
+      const k = 'eemc:v1:week-05:practise:can-text:practice';
+      localStorage.setItem(k, JSON.stringify({ ...JSON.parse(localStorage.getItem(k)), questionIds: [id], states: {} }));
+    }, tall.id);
+    await phone.reload();
+    await phone.locator('.q-cloze', { hasText: tall.title }).waitFor();
     const box = await phone.locator('.cloze-box').boundingBox();
+    const gap = await phone.locator('.cloze-gap').first().boundingBox();
     await phone.screenshot({ path: join(SHOTS, 'week-05-gaps-phone.png') });
-    return await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth) && box.y + box.height <= 846;
+    return await phone.evaluate(() => document.documentElement.scrollWidth <= innerWidth) && box.y + box.height <= 846 && gap.y > 0 && gap.y + gap.height <= box.y;
   });
   await phone.context().close();
 }

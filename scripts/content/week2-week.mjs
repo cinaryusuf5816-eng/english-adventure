@@ -347,7 +347,7 @@ export const SPEAKING = [
   ['What is Ana doing?', 'sp-hoop', ['She is …'], 'She is throwing the ball into the hoop.'],
   ['Is Sam cooking?', 'v-cook', ['Yes, he is.', "No, he isn't."], 'Yes, he is. He is cooking pancakes.'],
   ['What are Leo and Ana playing?', 'sp-net', ['They are playing …'], 'They are playing volleyball over the net.'],
-  ['What is your family doing now, do you think?', 'we-read', ['My mum is …', 'My brother is …'], 'My mum is working. My brother is playing.', true],
+  ['What is your family doing now, do you think?', 'we-read', ['My mom is …', 'My brother is …'], 'My mom is working. My brother is playing.', true],
   ['Every day or now? Say two sentences about Sam.', 'play-football', ['Sam plays … every …', 'Now he is …'], 'Sam plays football every Saturday. Now he is playing football.']
 ].map(([question, image, help, sample, personal], i) => ({ id: `w2-sp-${String(i + 1).padStart(2, '0')}`, question, image, help, sample, ...(personal ? { personal: true } : {}) }));
 

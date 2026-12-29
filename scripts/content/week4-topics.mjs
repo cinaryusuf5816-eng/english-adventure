@@ -6,9 +6,10 @@ import { LEARN as FIRST_LEARN, EXAMPLES as FIRST_EXAMPLES } from './week4-week.m
 import { VERBS } from './week4-data.mjs';
 import { items, createSet, makeBanks, move, inside, isSingle, ingForm, curly, harder, withPronoun, pronounQuestion } from './topic-kit.mjs';
 import * as MORE_CONTENT from './week4-more.mjs';
+import { CLOZES, CLOZE_HINTS, FILL_CARDS } from './week4-fill.mjs';
 
 const say = (item, form) => inside(buildSentence(item.who, item.verb, form).text, item.who);
-const { list, choose, jumble, fill, change, fix, decide, dialogue, reading, more } = createSet('w4');
+const { list, choose, jumble, fill, change, fix, decide, dialogue, reading, more, clozes } = createSet('w4');
 const { SAY, NOTES, LESSON_SAY } = MORE_CONTENT;
 const rest = (item) => item.verb.rest.replace('{poss}', item.who.poss);
 const tail = (item) => `${rest(item) ? ` ${rest(item)}` : ''}.`;
@@ -264,6 +265,7 @@ const sorted = FIRST.map((q) => {
 });
 
 const STORY_PASSAGES = more(MORE_CONTENT);
+for (const [bank, rows] of Object.entries(CLOZES)) clozes(bank, rows, CLOZE_HINTS[bank]);
 // A third answer for the two-answer questions of the first set.
 const THIRD = curly({
   'w4-hp-011': 'stomachache', 'w4-hp-012': 'toothache', 'w4-hp-013': 'earache', 'w4-hp-014': 'headache', 'w4-hp-015': 'ear', 'w4-hp-016': 'shirt', 'w4-hp-017': 'village', 'w4-hp-018': 'tissue',
@@ -274,7 +276,7 @@ const THIRD = curly({
   'w4-rd-009': 'Only at night.', 'w4-rd-010': 'Only on people.', 'w4-rd-011': 'Only on Sundays.', 'w4-rd-012': 'Open the window.', 'w4-rd-013': 'Once a week.', 'w4-rd-014': 'On Sunday.', 'w4-rd-015': 'Never.'
 });
 export const QUESTIONS = [...sorted, ...list].map((q) => harder(pronounQuestion(q), THIRD));
-export const ALL_CARDS = { ...FIRST_CARDS, ...curly(CARDS) };
+export const ALL_CARDS = { ...FIRST_CARDS, ...curly(CARDS), ...curly(FILL_CARDS) };
 export const ALL_PASSAGES = { ...FIRST_PASSAGES, ...curly(PASSAGES), ...STORY_PASSAGES };
 export const GROUPS = [
   { id: 'should', title: 'Should / Shouldn’t', description: 'Advice: a good idea or a bad idea?' },
@@ -286,6 +288,10 @@ export const BANKS = makeBanks([
   ['should', 'should-advice', 'The best advice', 'Choose the best advice.', 'Read the problem. What should they do?'],
   ['should', 'should-sentence', 'Which one is right?', 'Which sentence is right?', 'Only one sentence is right. Find it.'],
   ['should', 'should-fill', 'Fill in', 'Fill in the gap.', 'Use should or shouldn’t.', 'fill'],
+  ['should', 'should-text', 'Fill the story', 'Read. Fill in the gaps.', 'Stories, notes and emails with many gaps and one word box.', 'cloze', { unit: 'text' }],
+  ['should', 'should-talk', 'Finish the talk', 'Complete the conversation.', 'Questions, short answers and more. One word box for the whole talk.', 'cloze', { unit: 'talk' }],
+  ['should', 'should-chart', 'Read the card and write', 'Read the card. Complete the sentences.', 'Find the facts in the card. Then fill in the sentences.', 'cloze', { unit: 'card' }],
+  ['should', 'should-halves', 'Match the halves', 'Finish the sentences.', 'Which ending fits? Match the two halves.', 'cloze', { unit: 'set', typed: false }],
   ['should', 'should-order', 'Make a sentence', 'Make a sentence.', 'Put the words in order.', 'jumbled'],
   ['should', 'should-change', 'Change it', 'Change the sentence.', 'Give advice. Ask with Should.', 'change'],
   ['should', 'should-fix', 'Fix the mistake', 'Find the mistake. Fix it.', 'One word is wrong. Find it and fix it.', 'fix'],
@@ -302,6 +308,10 @@ export const BANKS = makeBanks([
   ['often', 'often-word', 'Fill in: always … never', 'Fill in the gap.', 'Read the clue. How often?', 'fill'],
   ['often', 'often-verb', 'Fill in: brush or brushes?', 'Fill in the gap.', 'He always brushes … · They always brush …', 'fill'],
   ['often', 'often-do', 'Fill in: do or does?', 'Fill in the gap.', 'How often do you …? · How often does she …?', 'fill'],
+  ['often', 'often-text', 'Fill the story', 'Read. Fill in the gaps.', 'Stories, notes and emails with many gaps and one word box.', 'cloze', { unit: 'text' }],
+  ['often', 'often-talk', 'Finish the talk', 'Complete the conversation.', 'Questions, short answers and more. One word box for the whole talk.', 'cloze', { unit: 'talk' }],
+  ['often', 'often-chart', 'Read the card and write', 'Read the card. Complete the sentences.', 'Find the facts in the card. Then fill in the sentences.', 'cloze', { unit: 'card' }],
+  ['often', 'often-halves', 'Match the halves', 'Finish the sentences.', 'Which ending fits? Match the two halves.', 'cloze', { unit: 'set', typed: false }],
   ['often', 'often-order', 'Make a sentence', 'Make a sentence.', 'Put the words in order.', 'jumbled'],
   ['often', 'often-change', 'Change it', 'Change the sentence.', 'Add the word. Ask with How often.', 'change'],
   ['often', 'often-fix', 'Fix the mistake', 'Find the mistake. Fix it.', 'One word is wrong. Find it and fix it.', 'fix'],
@@ -318,6 +328,8 @@ export const BANKS = makeBanks([
   ['health', 'doctor', 'Get better!', 'Look and choose.', 'go to the doctor, take medicine · What’s the matter?'],
   ['health', 'world', 'Germs, clean water and values', 'Look and choose.', 'germs, a well, a tap · honesty, kindness …'],
   ['health', 'health-more', 'a / an and . ? !', 'Read and answer.', 'an earache, a cold · Get well soon!'],
+  ['health', 'health-text', 'Fill the story', 'Read. Fill in the gaps.', 'Health words in whole stories. One word box for each text.', 'cloze', { unit: 'text', typed: false }],
+  ['health', 'health-who', 'Read and guess', 'Read the clues. Find the word.', 'What’s the matter? What is it? What are they like?', 'cloze', { unit: 'set', typed: false }],
   ['health', 'health-riddles', 'Riddles', 'Read the clue. What is it?', 'Which word is it? Read the clue.', 'mcq'],
   ['health', 'health-decide', 'True or false?', 'Read. True or false?', 'Germs, the school nurse, a new tap.', 'decide'],
   ['health', 'health-dialogue', 'At the doctor’s', 'Complete the dialogue.', 'Say what is wrong. Be kind.', 'dialogue'],

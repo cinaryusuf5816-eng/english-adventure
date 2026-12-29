@@ -1,6 +1,23 @@
 {
   "weekId": "week-03",
   "contentVersion": "1.0.0",
+  "groups": [
+    {
+      "id": "sentences",
+      "title": "Sentences",
+      "description": "Choose, build, change and fix one sentence at a time."
+    },
+    {
+      "id": "texts",
+      "title": "Stories and talks",
+      "description": "Whole stories, conversations, cards and riddles."
+    },
+    {
+      "id": "words",
+      "title": "Words",
+      "description": "Words from the book and useful verbs."
+    }
+  ],
   "banks": [
     {
       "id": "mcq",
@@ -8,6 +25,7 @@
       "title": "Choose",
       "instruction": "Choose.",
       "description": "Choose the question word or the answer.",
+      "group": "sentences",
       "expected": 60
     },
     {
@@ -16,6 +34,7 @@
       "title": "Make a sentence",
       "instruction": "Make a sentence.",
       "description": "Put the words in order.",
+      "group": "sentences",
       "expected": 36
     },
     {
@@ -24,23 +43,96 @@
       "title": "Fill in",
       "instruction": "Fill in the gap.",
       "description": "Write or choose the missing word.",
+      "group": "sentences",
       "expected": 30
     },
     {
-      "id": "change",
+      "id": "clues",
       "letter": "D",
+      "title": "Read the clue",
+      "instruction": "Fill in the gap.",
+      "description": "Think about the situation. Then find the missing words.",
+      "type": "fill",
+      "typed": false,
+      "group": "sentences",
+      "expected": 20
+    },
+    {
+      "id": "change",
+      "letter": "E",
       "title": "Change it",
       "instruction": "Change the sentence.",
       "description": "Make a question with Who, What, Where …",
+      "group": "sentences",
       "expected": 18
     },
     {
       "id": "fix",
-      "letter": "E",
+      "letter": "F",
       "title": "Fix the mistake",
       "instruction": "Find the mistake. Fix it.",
       "description": "One word is wrong. Find it and fix it.",
+      "group": "sentences",
       "expected": 18
+    },
+    {
+      "id": "text",
+      "letter": "A",
+      "title": "Fill the story",
+      "instruction": "Read. Fill in the gaps.",
+      "description": "Stories, notes and emails with many gaps and one word box.",
+      "type": "cloze",
+      "unit": "text",
+      "typed": false,
+      "group": "texts",
+      "expected": 6
+    },
+    {
+      "id": "talk",
+      "letter": "B",
+      "title": "Finish the talk",
+      "instruction": "Complete the conversation.",
+      "description": "Questions, short answers and more. One word box for the whole talk.",
+      "type": "cloze",
+      "unit": "talk",
+      "typed": false,
+      "group": "texts",
+      "expected": 5
+    },
+    {
+      "id": "chart",
+      "letter": "C",
+      "title": "Read the card and write",
+      "instruction": "Read the card. Complete the sentences.",
+      "description": "Find the facts in the card. Then fill in the sentences.",
+      "type": "cloze",
+      "unit": "card",
+      "group": "texts",
+      "expected": 4
+    },
+    {
+      "id": "halves",
+      "letter": "D",
+      "title": "Match the halves",
+      "instruction": "Finish the sentences.",
+      "description": "Which ending fits? Match the two halves.",
+      "type": "cloze",
+      "unit": "set",
+      "typed": false,
+      "group": "texts",
+      "expected": 4
+    },
+    {
+      "id": "who",
+      "letter": "E",
+      "title": "Who or what is it?",
+      "instruction": "Read the clues. Who or what is it?",
+      "description": "Riddles about people, animals, places and things.",
+      "type": "cloze",
+      "unit": "set",
+      "typed": false,
+      "group": "texts",
+      "expected": 3
     },
     {
       "id": "decide",
@@ -48,6 +140,7 @@
       "title": "Look and decide",
       "instruction": "Look. Read. True or false?",
       "description": "Look at the clue. Is it true or false?",
+      "group": "texts",
       "expected": 18
     },
     {
@@ -56,6 +149,7 @@
       "title": "Dialogues",
       "instruction": "Complete the dialogue.",
       "description": "Read the short talk. Choose the answer.",
+      "group": "texts",
       "expected": 12
     },
     {
@@ -64,38 +158,43 @@
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Read a short text. Answer 4 questions.",
+      "group": "texts",
       "expected": 16
     },
     {
       "id": "moving",
-      "letter": "I",
+      "letter": "A",
       "title": "Moving words",
       "instruction": "Look and choose.",
       "description": "around, through, over, under, up, down, across, past, into, out of, between.",
+      "group": "words",
       "expected": 30
     },
     {
       "id": "body",
-      "letter": "J",
+      "letter": "B",
       "title": "My body and strong words",
       "instruction": "Look and choose.",
       "description": "heart, lungs, brain, bones, muscles, energy, stretch, push, pull …",
+      "group": "words",
       "expected": 24
     },
     {
       "id": "activities",
-      "letter": "K",
+      "letter": "C",
       "title": "Sports and activities",
       "instruction": "Look and choose.",
       "description": "do gymnastics, play tag, go bowling, a relay race …",
+      "group": "words",
       "expected": 30
     },
     {
       "id": "bounce",
-      "letter": "L",
+      "letter": "D",
       "title": "Bounce back!",
       "instruction": "Look and choose.",
       "description": "keep trying, ask for help, stay positive.",
+      "group": "words",
       "expected": 12
     }
   ],
@@ -204,23 +303,39 @@
           "text": "quit the team"
         }
       ]
+    },
+    "fill-run": {
+      "title": "Fun Run",
+      "text": "Saturday, 10:00. City Park. Three kilometers. Wear a red T-shirt! Questions? Call Mr. Bell."
+    },
+    "fill-photo": {
+      "title": "Photo of the day",
+      "text": "Leo: on the stairs, with an apple. Mia and Ana: in the gym, yoga. Photo: Sam."
+    },
+    "fill-star": {
+      "title": "Star of the week: Elif",
+      "text": "Age: 12. City: Izmir. Sport: karate. Training: five days a week. Teacher: her mom! Her dream: the Olympics."
+    },
+    "fill-trip": {
+      "title": "Class trip",
+      "text": "8:30 the bus leaves (meet at the school gate). 10:00 climb the big wall. 12:30 picnic by the lake. 4:00 come home."
     }
   },
   "passages": {
     "rd-p1": {
       "title": "Move and Feel Good",
       "image": "w-energy",
-      "text": "Sam is running and jumping in the park. He feels great! Moving gives him energy. After the run, he is relaxed and happy. His body is growing too. Move every day and stay active!"
+      "text": "Mia is running and jumping in the park. She feels great! Moving gives her energy. After the run, she is relaxed and happy. Her body is growing too. Move every day and stay active!"
     },
     "rd-p2": {
       "title": "Heart and Lungs",
       "image": "w-breathe",
-      "text": "Look at Mia! She is riding her bike up a hill. Her heart is beating fast and she is breathing hard. Her heart and lungs are getting stronger, so she doesn't get tired quickly."
+      "text": "Look at Mia! Every day she runs up a hill. Now she is having a break. Her heart is beating fast and she is breathing hard. Her heart and lungs are getting stronger, so she doesn't get tired quickly."
     },
     "rd-p3": {
       "title": "Bones and Muscles",
       "image": "b-muscles",
-      "text": "Leo is at karate class. First, he is stretching his muscles. Then he is jumping and kicking. With strong muscles, he can push and pull. His bones are like a frame for his body. Exercise makes them strong."
+      "text": "Sam is at karate class. First, he is stretching his muscles. Then he is jumping and kicking. With strong muscles, he can push and pull. His bones are like a frame for his body. Exercise makes them strong."
     },
     "rd-p4": {
       "title": "Race Day",
@@ -452,7 +567,7 @@
     },
     {
       "id": "w3-mc-014",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -464,7 +579,7 @@
         "Who"
       ],
       "answer": "b",
-      "hint": "The answer is a thing.",
+      "hint": "The answer is an action.",
       "explain": "What is Leo doing? He is doing karate."
     },
     {
@@ -724,18 +839,18 @@
     },
     {
       "id": "w3-mc-030",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
       "prompt": "___ do runners win races? — They run fast!",
       "image": "r-track",
       "options": [
-        "Why",
-        "What",
-        "How"
+        "How",
+        "Where",
+        "When"
       ],
-      "answer": "c",
+      "answer": "a",
       "hint": "The answer is a way.",
       "explain": "How do runners win races? They run fast!"
     },
@@ -775,7 +890,7 @@
     },
     {
       "id": "w3-mc-033",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -787,7 +902,7 @@
         "He is doing karate."
       ],
       "answer": "c",
-      "hint": "What = a thing.",
+      "hint": "What … doing? asks about an action.",
       "explain": "What is Leo doing? He is doing karate."
     },
     {
@@ -928,35 +1043,35 @@
     },
     {
       "id": "w3-mc-042",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
-      "prompt": "How are Mia and Ana tying their legs?",
+      "prompt": "How are Mia and Ana tying their legs together?",
       "image": "r-tie",
       "options": [
-        "Mia is.",
-        "Sam is.",
-        "With a scarf."
+        "With a scarf.",
+        "In the park.",
+        "Because it is a race."
       ],
-      "answer": "c",
+      "answer": "a",
       "hint": "How = a way.",
-      "explain": "How are Mia and Ana tying their legs? With a scarf."
+      "explain": "How are Mia and Ana tying their legs together? With a scarf."
     },
     {
       "id": "w3-mc-043",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
       "prompt": "Why are their legs tied together?",
       "image": "r-three",
       "options": [
+        "With a scarf.",
         "Because it is a three-legged race.",
-        "Sam is.",
-        "Mia is."
+        "On the track."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Why = a reason.",
       "explain": "Why are their legs tied together? Because it is a three-legged race."
     },
@@ -996,7 +1111,7 @@
     },
     {
       "id": "w3-mc-046",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -1008,12 +1123,12 @@
         "Where does Leo jumping?"
       ],
       "answer": "a",
-      "hint": "is comes before Leo.",
+      "hint": "In a question, does is go before or after the name?",
       "explain": "Where is Leo jumping?"
     },
     {
       "id": "w3-mc-047",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -1025,12 +1140,12 @@
         "What are Mia passing?"
       ],
       "answer": "b",
-      "hint": "What + is + Mia.",
+      "hint": "Mia is one person. Which word comes right after What?",
       "explain": "What is Mia passing?"
     },
     {
       "id": "w3-mc-048",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -1042,12 +1157,12 @@
         "Why are they tied together?"
       ],
       "answer": "c",
-      "hint": "they → are.",
+      "hint": "Is they one person or more? Which word comes first: the verb or they?",
       "explain": "Why are they tied together?"
     },
     {
       "id": "w3-mc-049",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -1059,12 +1174,12 @@
         "Where you play tag?"
       ],
       "answer": "a",
-      "hint": "you → do.",
+      "hint": "Which helper verb goes with you?",
       "explain": "Where do you play tag?"
     },
     {
       "id": "w3-mc-050",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -1076,24 +1191,24 @@
         "When does Leo does karate?"
       ],
       "answer": "b",
-      "hint": "Leo = he → does + do.",
+      "hint": "Is Leo he or they? Then look at the last verb, too.",
       "explain": "When does Leo do karate?"
     },
     {
       "id": "w3-mc-051",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
       "prompt": "Which question is right?",
       "image": "a-bowling",
       "options": [
+        "Who is going bowling?",
         "Who going bowling?",
-        "Who are is going bowling?",
-        "Who is going bowling?"
+        "Who is go bowling?"
       ],
-      "answer": "c",
-      "hint": "Who + is + going.",
+      "answer": "a",
+      "hint": "You need a helper verb and an -ing word.",
       "explain": "Who is going bowling?"
     },
     {
@@ -1166,58 +1281,58 @@
     },
     {
       "id": "w3-mc-056",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 1,
-      "prompt": "Mia is ___ gymnastics.",
+      "prompt": "Mia ___ gymnastics after school.",
       "image": "act-gymnastics",
       "options": [
-        "playing",
-        "doing",
-        "going"
+        "plays",
+        "goes",
+        "does"
       ],
-      "answer": "b",
-      "hint": "do gymnastics.",
-      "explain": "Mia is doing gymnastics."
+      "answer": "c",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+      "explain": "Mia does gymnastics after school."
     },
     {
       "id": "w3-mc-057",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 1,
-      "prompt": "Sam is ___ bowling.",
+      "prompt": "Let’s ___ bowling on Saturday!",
       "image": "a-bowling",
       "options": [
-        "doing",
-        "playing",
-        "going"
+        "go",
+        "do",
+        "play"
       ],
-      "answer": "c",
-      "hint": "go bowling.",
-      "explain": "Sam is going bowling."
+      "answer": "a",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+      "explain": "Let’s go bowling on Saturday!"
     },
     {
       "id": "w3-mc-058",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 1,
-      "prompt": "The children are ___ tag.",
+      "prompt": "My friends ___ tag in the park every afternoon.",
       "image": "act-tag",
       "options": [
-        "playing",
-        "doing",
-        "going"
+        "do",
+        "play",
+        "go"
       ],
-      "answer": "a",
-      "hint": "play tag.",
-      "explain": "The children are playing tag."
+      "answer": "b",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+      "explain": "My friends play tag in the park every afternoon."
     },
     {
       "id": "w3-mc-059",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 1,
@@ -1229,7 +1344,7 @@
         "passing"
       ],
       "answer": "b",
-      "hint": "ask for help.",
+      "hint": "Leo has a question for his coach.",
       "explain": "Leo is asking his coach for help."
     },
     {
@@ -1494,7 +1609,7 @@
     },
     {
       "id": "w3-jb-012",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 2,
@@ -1511,7 +1626,8 @@
       ],
       "end": ".",
       "answers": [
-        "Sam and Leo are running a three-legged race"
+        "Sam and Leo are running a three-legged race",
+        "Leo and Sam are running a three-legged race"
       ],
       "hint": "Start with Sam.",
       "explain": "Sam and Leo are running a three-legged race."
@@ -2038,12 +2154,12 @@
     },
     {
       "id": "w3-fb-001",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "a-yoga",
-      "text": "___ is Ana doing yoga?",
+      "text": "___ is Ana doing yoga? — In the garden.",
       "answers": [
         "Where"
       ],
@@ -2055,17 +2171,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: In the garden.",
-      "explain": "Where is Ana doing yoga?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "Where is Ana doing yoga? — In the garden."
     },
     {
       "id": "w3-fb-002",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "prep-across",
-      "text": "___ is Mia walking?",
+      "text": "___ is Mia walking? — Across the bridge.",
       "answers": [
         "Where"
       ],
@@ -2077,17 +2193,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: Across the bridge.",
-      "explain": "Where is Mia walking?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "Where is Mia walking? — Across the bridge."
     },
     {
       "id": "w3-fb-003",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "a-stairs",
-      "text": "___ is Leo taking the stairs?",
+      "text": "___ is Leo taking the stairs? — At school.",
       "answers": [
         "Where"
       ],
@@ -2099,17 +2215,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: At school.",
-      "explain": "Where is Leo taking the stairs?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "Where is Leo taking the stairs? — At school."
     },
     {
       "id": "w3-fb-004",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "w-plan",
-      "text": "___ do you exercise?",
+      "text": "___ do you exercise? — After school.",
       "answers": [
         "When"
       ],
@@ -2121,17 +2237,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: After school.",
-      "explain": "When do you exercise?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "When do you exercise? — After school."
     },
     {
       "id": "w3-fb-005",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "act-tag",
-      "text": "___ do you play tag?",
+      "text": "___ do you play tag? — At break time.",
       "answers": [
         "When"
       ],
@@ -2143,17 +2259,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: At break time.",
-      "explain": "When do you play tag?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "When do you play tag? — At break time."
     },
     {
       "id": "w3-fb-006",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "w-break",
-      "text": "___ do they have a break?",
+      "text": "___ do they have a break? — After the game.",
       "answers": [
         "When"
       ],
@@ -2165,17 +2281,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: After the game.",
-      "explain": "When do they have a break?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "When do they have a break? — After the game."
     },
     {
       "id": "w3-fb-007",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "r-three",
-      "text": "___ are Sam and Leo running?",
+      "text": "___ are Sam and Leo running? — Together!",
       "answers": [
         "How"
       ],
@@ -2187,39 +2303,38 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: Together!",
-      "explain": "How are Sam and Leo running?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "How are Sam and Leo running? — Together!"
     },
     {
       "id": "w3-fb-008",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "r-track",
-      "text": "___ do runners win races?",
+      "text": "___ do runners win races? — They run fast!",
       "answers": [
         "How"
       ],
       "pool": [
+        "How",
         "Who",
         "What",
         "Where",
-        "When",
-        "How",
-        "Why"
+        "When"
       ],
-      "hint": "The answer: They run fast!",
-      "explain": "How do runners win races?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "How do runners win races? — They run fast!"
     },
     {
       "id": "w3-fb-009",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "r-tie",
-      "text": "___ are Mia and Ana tying their legs?",
+      "text": "___ are Mia and Ana tying their legs together? — With a scarf.",
       "answers": [
         "How"
       ],
@@ -2231,17 +2346,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: With a scarf.",
-      "explain": "How are Mia and Ana tying their legs?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "How are Mia and Ana tying their legs together?"
     },
     {
       "id": "w3-fb-010",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "r-three",
-      "text": "___ are their legs tied together?",
+      "text": "___ are their legs tied together? — Because it is a three-legged race.",
       "answers": [
         "Why"
       ],
@@ -2253,17 +2368,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: Because it is a three-legged race.",
-      "explain": "Why are their legs tied together?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "Why are their legs tied together? — Because it is a three-legged race."
     },
     {
       "id": "w3-fb-011",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "st-cheer",
-      "text": "___ are you cheering?",
+      "text": "___ are you cheering? — Because I want my team to win!",
       "answers": [
         "Why"
       ],
@@ -2275,17 +2390,17 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: Because I want my team to win!",
-      "explain": "Why are you cheering?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "Why are you cheering? — Because I want my team to win!"
     },
     {
       "id": "w3-fb-012",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "w-stretch",
-      "text": "___ is Sam stretching?",
+      "text": "___ is Sam stretching? — Because it is good for the body.",
       "answers": [
         "Why"
       ],
@@ -2297,8 +2412,8 @@
         "How",
         "Why"
       ],
-      "hint": "The answer: Because it is good for the body.",
-      "explain": "Why is Sam stretching?"
+      "hint": "What does the answer tell you: a person, a thing, a place, a time, a way or a reason?",
+      "explain": "Why is Sam stretching? — Because it is good for the body."
     },
     {
       "id": "w3-fb-013",
@@ -2402,7 +2517,7 @@
     },
     {
       "id": "w3-fb-018",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2413,9 +2528,9 @@
       ],
       "pool": [
         "across",
+        "under",
         "around",
-        "over",
-        "through"
+        "into"
       ],
       "hint": "Look at the picture.",
       "explain": "Mia is walking across the bridge."
@@ -2502,7 +2617,7 @@
     },
     {
       "id": "w3-fb-023",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2512,17 +2627,17 @@
         "between"
       ],
       "pool": [
-        "around",
         "between",
+        "around",
         "over",
-        "through"
+        "up"
       ],
       "hint": "Look at the picture.",
       "explain": "Mia is running between the trees."
     },
     {
       "id": "w3-fb-024",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2537,12 +2652,12 @@
         "do",
         "does"
       ],
-      "hint": "the swimmers = they → are.",
+      "hint": "Look at racing. Is it one swimmer or more?",
       "explain": "Where are the swimmers racing?"
     },
     {
       "id": "w3-fb-025",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2557,12 +2672,12 @@
         "do",
         "does"
       ],
-      "hint": "Ana = she → is.",
+      "hint": "Look at climbing. Is Ana one person or more?",
       "explain": "Where is Ana climbing?"
     },
     {
       "id": "w3-fb-026",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2577,12 +2692,12 @@
         "do",
         "does"
       ],
-      "hint": "the children = they → are.",
+      "hint": "Look at having. Is it one child or more?",
       "explain": "What are the children having?"
     },
     {
       "id": "w3-fb-027",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2597,12 +2712,12 @@
         "do",
         "does"
       ],
-      "hint": "Ana = she → is.",
+      "hint": "Look at pulling. Is Ana one person or more?",
       "explain": "How is Ana pulling the wagon?"
     },
     {
       "id": "w3-fb-028",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2617,12 +2732,12 @@
         "do",
         "does"
       ],
-      "hint": "Every day: you → do.",
+      "hint": "There is no -ing word here. Which helper verb goes with you?",
       "explain": "When do you exercise?"
     },
     {
       "id": "w3-fb-029",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2637,12 +2752,12 @@
         "do",
         "does"
       ],
-      "hint": "Every day: Leo = he → does.",
+      "hint": "There is no -ing word here. Is Leo he or they?",
       "explain": "When does Leo walk to school?"
     },
     {
       "id": "w3-fb-030",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 2,
@@ -2657,7 +2772,7 @@
         "do",
         "does"
       ],
-      "hint": "Every day: they → do.",
+      "hint": "There is no -ing word here. Which helper verb goes with they?",
       "explain": "Where do they play tag?"
     },
     {
@@ -2742,18 +2857,19 @@
     },
     {
       "id": "w3-cs-006",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
-      "cue": "Make a question with What.",
+      "cue": "Make a question with What … doing?",
       "level": 2,
       "image": "prep-across",
       "from": "Mia is walking across the bridge.",
       "answers": [
-        "What is Mia doing?"
+        "What is Mia doing?",
+        "What is Mia walking across?"
       ],
-      "hint": "Start with What.",
+      "hint": "Ask about the action, not about the bridge.",
       "explain": "What is Mia doing? She is walking across the bridge."
     },
     {
@@ -2774,35 +2890,36 @@
     },
     {
       "id": "w3-cs-008",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
-      "cue": "Make a question with What.",
+      "cue": "Make a question with What … doing?",
       "level": 2,
       "image": "prep-into",
       "from": "Ana is jumping into the sandbox.",
       "answers": [
-        "What is Ana doing?"
+        "What is Ana doing?",
+        "What is Ana jumping into?"
       ],
-      "hint": "Start with What.",
+      "hint": "Ask about the action, not about the sandbox.",
       "explain": "What is Ana doing? She is jumping into the sandbox."
     },
     {
       "id": "w3-cs-009",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
-      "cue": "Make a question with Where.",
+      "cue": "Make a question with Who.",
       "level": 2,
       "image": "prep-past",
       "from": "Leo is running past the goal.",
       "answers": [
-        "Where is Leo running?"
+        "Who is running past the goal?"
       ],
-      "hint": "Start with Where.",
-      "explain": "Where is Leo running? Past the goal."
+      "hint": "Start with Who.",
+      "explain": "Who is running past the goal? Leo is."
     },
     {
       "id": "w3-cs-010",
@@ -2822,16 +2939,17 @@
     },
     {
       "id": "w3-cs-011",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
-      "cue": "Make a question with What.",
+      "cue": "Make a question with What. Ask about the baton.",
       "level": 2,
       "image": "r-relay",
       "from": "Mia is passing the baton on the track.",
       "answers": [
-        "What is Mia passing on the track?"
+        "What is Mia passing on the track?",
+        "What is Mia passing?"
       ],
       "hint": "Start with What.",
       "explain": "What is Mia passing on the track? The baton."
@@ -2854,32 +2972,34 @@
     },
     {
       "id": "w3-cs-013",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
-      "cue": "Make a question with What.",
+      "cue": "Make a question with What. Ask about the ball.",
       "level": 2,
       "image": "w-push",
       "from": "Leo is pushing a big ball across the playground.",
       "answers": [
-        "What is Leo pushing across the playground?"
+        "What is Leo pushing across the playground?",
+        "What is Leo pushing?"
       ],
       "hint": "Start with What.",
       "explain": "What is Leo pushing across the playground? A big ball."
     },
     {
       "id": "w3-cs-014",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
-      "cue": "Make a question with What.",
+      "cue": "Make a question with What. Ask about the wagon.",
       "level": 2,
       "image": "w-pull",
       "from": "Ana is pulling a wagon in the park.",
       "answers": [
-        "What is Ana pulling in the park?"
+        "What is Ana pulling in the park?",
+        "What is Ana pulling?"
       ],
       "hint": "Start with What.",
       "explain": "What is Ana pulling in the park? A wagon."
@@ -2902,55 +3022,57 @@
     },
     {
       "id": "w3-cs-016",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
       "cue": "Make a question with Why.",
       "level": 2,
       "image": "w-break",
-      "from": "They are having a short break under a tree.",
+      "from": "They are having a short break because they are tired.",
       "answers": [
-        "Why are they having a short break under a tree?"
+        "Why are they having a short break?",
+        "Why are they having a break?"
       ],
       "hint": "Start with Why.",
-      "explain": "Why are they having a short break under a tree? Because everyone is tired."
+      "explain": "Why are they having a short break? Because they are tired."
     },
     {
       "id": "w3-cs-017",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
       "cue": "Make a question with Why.",
       "level": 2,
       "image": "w-stretch",
-      "from": "Sam is stretching his muscles on the field.",
+      "from": "Sam is stretching because it is good for the body.",
       "answers": [
-        "Why is Sam stretching his muscles on the field?"
+        "Why is Sam stretching?"
       ],
       "hint": "Start with Why.",
-      "explain": "Why is Sam stretching his muscles on the field? Because it is good for the body."
+      "explain": "Why is Sam stretching? Because it is good for the body."
     },
     {
       "id": "w3-cs-018",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
       "cue": "Make a question with How.",
       "level": 2,
       "image": "r-three",
-      "from": "They are running a three-legged race on the grass.",
+      "from": "They are running together.",
       "answers": [
-        "How are they running a three-legged race on the grass?"
+        "How are they running?",
+        "How are Sam and Leo running?"
       ],
       "hint": "Start with How.",
-      "explain": "How are they running a three-legged race on the grass? Together!"
+      "explain": "How are they running? Together!"
     },
     {
       "id": "w3-fx-001",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -2959,20 +3081,24 @@
         "Who",
         "is",
         "Leo",
-        "running?"
+        "running?",
+        "On",
+        "the",
+        "track."
       ],
       "wrong": 0,
       "fixes": [
+        "When",
         "Where",
-        "When"
+        "Why"
       ],
-      "fix": "a",
-      "hint": "The answer is a place: on the track.",
-      "explain": "Where is Leo running?"
+      "fix": "b",
+      "hint": "Read the answer. Is it a person, a time or a place?",
+      "explain": "Where is Leo running? On the track."
     },
     {
       "id": "w3-fx-002",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -2981,20 +3107,23 @@
         "Where",
         "is",
         "Mia",
-        "passing?"
+        "passing?",
+        "The",
+        "baton."
       ],
       "wrong": 0,
       "fixes": [
         "Who",
+        "When",
         "What"
       ],
-      "fix": "b",
-      "hint": "The answer is a thing: the baton.",
-      "explain": "What is Mia passing?"
+      "fix": "c",
+      "hint": "Read the answer. Is a baton a person, a place or a thing?",
+      "explain": "What is Mia passing? The baton."
     },
     {
       "id": "w3-fx-003",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3008,7 +3137,8 @@
       "wrong": 0,
       "fixes": [
         "Who",
-        "When"
+        "When",
+        "How"
       ],
       "fix": "a",
       "hint": "The answer is a person: Ana is.",
@@ -3016,7 +3146,7 @@
     },
     {
       "id": "w3-fx-004",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3025,20 +3155,26 @@
         "When",
         "is",
         "Leo",
-        "tired?"
+        "tired?",
+        "Because",
+        "running",
+        "is",
+        "hard",
+        "work."
       ],
       "wrong": 0,
       "fixes": [
         "Who",
-        "Why"
+        "Why",
+        "Where"
       ],
       "fix": "b",
-      "hint": "Because running is hard work → Why.",
-      "explain": "Why is Leo tired?"
+      "hint": "Read the answer. Is it a time or a reason?",
+      "explain": "Why is Leo tired? Because running is hard work."
     },
     {
       "id": "w3-fx-005",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3049,20 +3185,24 @@
         "Ana",
         "pulling",
         "the",
-        "wagon?"
+        "wagon?",
+        "With",
+        "a",
+        "rope."
       ],
       "wrong": 0,
       "fixes": [
-        "How",
-        "Who"
+        "Who",
+        "When",
+        "How"
       ],
-      "fix": "a",
-      "hint": "With a rope → How.",
-      "explain": "How is Ana pulling the wagon?"
+      "fix": "c",
+      "hint": "Read the answer. Is it a reason or a way?",
+      "explain": "How is Ana pulling the wagon? With a rope."
     },
     {
       "id": "w3-fx-006",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3075,16 +3215,17 @@
       ],
       "wrong": 1,
       "fixes": [
+        "is",
         "do",
-        "is"
+        "does"
       ],
-      "fix": "b",
-      "hint": "Mia = she → is.",
+      "fix": "a",
+      "hint": "Is Mia one person or more?",
       "explain": "Where is Mia walking?"
     },
     {
       "id": "w3-fx-007",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3097,16 +3238,17 @@
       ],
       "wrong": 1,
       "fixes": [
+        "does",
         "are",
-        "does"
+        "do"
       ],
-      "fix": "a",
-      "hint": "they → are.",
+      "fix": "b",
+      "hint": "Is they one person or more?",
       "explain": "What are they having?"
     },
     {
       "id": "w3-fx-008",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3121,15 +3263,16 @@
       "wrong": 1,
       "fixes": [
         "do",
+        "does",
         "are"
       ],
-      "fix": "b",
-      "hint": "the swimmers = they → are.",
+      "fix": "c",
+      "hint": "Is it one swimmer or more?",
       "explain": "Where are the swimmers racing?"
     },
     {
       "id": "w3-fx-009",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3138,20 +3281,22 @@
         "Where",
         "is",
         "Leo",
-        "jump?"
+        "jump",
+        "now?"
       ],
       "wrong": 3,
       "fixes": [
         "jumping",
-        "jumps"
+        "jumps",
+        "jumped"
       ],
       "fix": "a",
-      "hint": "is + jumping.",
-      "explain": "Where is Leo jumping?"
+      "hint": "Is it happening now? Which ending do we need after is?",
+      "explain": "Where is Leo jumping now?"
     },
     {
       "id": "w3-fx-010",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3165,15 +3310,16 @@
       "wrong": 2,
       "fixes": [
         "goes",
-        "going"
+        "going",
+        "went"
       ],
       "fix": "b",
-      "hint": "is + going.",
+      "hint": "Which ending do we need after is?",
       "explain": "Who is going bowling?"
     },
     {
       "id": "w3-fx-011",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3186,16 +3332,17 @@
       ],
       "wrong": 1,
       "fixes": [
-        "do",
-        "is"
+        "is",
+        "are",
+        "do"
       ],
-      "fix": "a",
-      "hint": "you → do.",
+      "fix": "c",
+      "hint": "Which helper verb goes with you?",
       "explain": "When do you exercise?"
     },
     {
       "id": "w3-fx-012",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3210,16 +3357,17 @@
       ],
       "wrong": 1,
       "fixes": [
+        "does",
         "are",
-        "does"
+        "is"
       ],
-      "fix": "b",
-      "hint": "Leo = he → does.",
+      "fix": "a",
+      "hint": "Is Leo he or they?",
       "explain": "When does Leo walk to school?"
     },
     {
       "id": "w3-fx-013",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -3234,16 +3382,17 @@
       ],
       "wrong": 3,
       "fixes": [
+        "into",
         "over",
-        "into"
+        "between"
       ],
-      "fix": "a",
+      "fix": "b",
       "hint": "He is above the hurdles.",
       "explain": "Leo is jumping over the hurdles."
     },
     {
       "id": "w3-fx-014",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -3259,15 +3408,16 @@
       "wrong": 3,
       "fixes": [
         "around",
+        "into",
         "under"
       ],
-      "fix": "b",
+      "fix": "c",
       "hint": "He is below the bench.",
       "explain": "Leo is crawling under the bench."
     },
     {
       "id": "w3-fx-015",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -3283,15 +3433,16 @@
       "wrong": 3,
       "fixes": [
         "down",
-        "between"
+        "between",
+        "around"
       ],
       "fix": "a",
-      "hint": "A slide goes down.",
+      "hint": "Is Sam going to the top or to the ground?",
       "explain": "Sam is sliding down the slide."
     },
     {
       "id": "w3-fx-016",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -3307,15 +3458,16 @@
       "wrong": 3,
       "fixes": [
         "under",
-        "into"
+        "into",
+        "between"
       ],
       "fix": "b",
-      "hint": "She is going in.",
+      "hint": "Where are Ana’s feet after the jump: on the grass or in the sand?",
       "explain": "Ana is jumping into the sandbox."
     },
     {
       "id": "w3-fx-017",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -3330,16 +3482,17 @@
       ],
       "wrong": 3,
       "fixes": [
-        "between",
-        "up"
+        "up",
+        "over",
+        "between"
       ],
-      "fix": "a",
+      "fix": "c",
       "hint": "A tree on each side.",
       "explain": "Mia is running between the trees."
     },
     {
       "id": "w3-fx-018",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -3354,84 +3507,85 @@
       ],
       "wrong": 3,
       "fixes": [
+        "through",
         "under",
-        "through"
+        "around"
       ],
-      "fix": "b",
+      "fix": "a",
       "hint": "In one side, out the other.",
       "explain": "Mia is climbing through the hoop."
     },
     {
       "id": "w3-ld-001",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "course",
       "statement": "Sam is running around the cone.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Find Sam on the card.",
       "explain": "True. Sam is running around the cone."
     },
     {
       "id": "w3-ld-002",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "course",
       "statement": "Mia is climbing through the hoop.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Find Mia on the card.",
       "explain": "True. Mia is climbing through the hoop."
     },
     {
       "id": "w3-ld-003",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "course",
       "statement": "Leo is crawling under the bridge.",
       "answer": false,
-      "hint": "Look at the ✗.",
-      "explain": "False. Leo is crawling under the bridge."
+      "hint": "Find Leo on the card.",
+      "explain": "False. Leo isn’t crawling under the bridge."
     },
     {
       "id": "w3-ld-004",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "moves",
       "statement": "Leo is jumping over the hurdles.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Is Leo above or below the hurdles?",
       "explain": "True. Leo is jumping over the hurdles."
     },
     {
       "id": "w3-ld-005",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "moves",
       "statement": "Leo is crawling under the hurdles.",
       "answer": false,
-      "hint": "Look at the ✗.",
-      "explain": "False. Leo is crawling under the hurdles."
+      "hint": "Is Leo above or below the hurdles?",
+      "explain": "False. Leo is jumping over the hurdles."
     },
     {
       "id": "w3-ld-006",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "moves",
       "statement": "Ana is climbing down the ladder.",
       "answer": false,
-      "hint": "Read: up the ladder.",
-      "explain": "False. Ana is climbing down the ladder."
+      "hint": "Find Ana on the card. Which way is she going?",
+      "explain": "False. Ana is climbing up the ladder."
     },
     {
       "id": "w3-ld-007",
@@ -3447,7 +3601,7 @@
     },
     {
       "id": "w3-ld-008",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "question",
       "level": 2,
@@ -3455,7 +3609,7 @@
       "statement": "Where are Mia and Sam? In the pool.",
       "answer": false,
       "hint": "Read the first sentence.",
-      "explain": "False. Where are Mia and Sam? In the pool."
+      "explain": "False. Mia and Sam are on the track."
     },
     {
       "id": "w3-ld-009",
@@ -3483,7 +3637,7 @@
     },
     {
       "id": "w3-ld-011",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "question",
       "level": 2,
@@ -3491,30 +3645,30 @@
       "statement": "What are their legs tied with? A rope.",
       "answer": false,
       "hint": "Read the second sentence.",
-      "explain": "False. What are their legs tied with? A rope."
+      "explain": "False. Their legs are tied together with a scarf."
     },
     {
       "id": "w3-ld-012",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "body",
       "statement": "I think with my bones.",
       "answer": false,
-      "hint": "Look at the ✗.",
-      "explain": "False. I think with my bones."
+      "hint": "Which part of your body do you think with?",
+      "explain": "False. I think with my brain."
     },
     {
       "id": "w3-ld-013",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "body",
       "statement": "I breathe with my lungs.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Find the word breathe on the card.",
       "explain": "True. I breathe with my lungs."
     },
     {
@@ -3543,7 +3697,7 @@
     },
     {
       "id": "w3-ld-016",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "question",
       "level": 2,
@@ -3551,30 +3705,30 @@
       "statement": "When does Mia go swimming? On Monday.",
       "answer": false,
       "hint": "Read the second line.",
-      "explain": "False. When does Mia go swimming? On Monday."
+      "explain": "False. Mia goes swimming on Tuesday."
     },
     {
       "id": "w3-ld-017",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "bounce",
-      "statement": "You can quit the team.",
+      "statement": "A good way to bounce back is to quit the team.",
       "answer": false,
-      "hint": "Look at the ✗.",
-      "explain": "False. You can quit the team."
+      "hint": "Does this help you try again?",
+      "explain": "False. Don’t quit. Keep trying and ask for help."
     },
     {
       "id": "w3-ld-018",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "bounce",
       "statement": "You can ask for help.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Does this help you try again?",
       "explain": "True. You can ask for help."
     },
     {
@@ -3709,7 +3863,7 @@
     },
     {
       "id": "w3-cd-006",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3730,7 +3884,7 @@
         "Because"
       ],
       "answer": "c",
-      "hint": "Why → Because.",
+      "hint": "Mia gives a reason. Which word starts a reason?",
       "explain": "Because I want my team to win!"
     },
     {
@@ -3761,7 +3915,7 @@
     },
     {
       "id": "w3-cd-008",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "affirmative",
       "level": 1,
@@ -3773,7 +3927,7 @@
         },
         {
           "who": "Sam",
-          "text": "OK! I am running around it."
+          "text": "OK! I am running in a circle!"
         }
       ],
       "options": [
@@ -3782,12 +3936,12 @@
         "under"
       ],
       "answer": "b",
-      "hint": "Sam says it.",
-      "explain": "Run around the cone."
+      "hint": "Sam is making a circle. Where is the cone?",
+      "explain": "Start at the gate. Run around the cone."
     },
     {
       "id": "w3-cd-009",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "affirmative",
       "level": 1,
@@ -3799,7 +3953,7 @@
         },
         {
           "who": "Ana",
-          "text": "I am climbing up!"
+          "text": "OK! I am nearly at the top!"
         }
       ],
       "options": [
@@ -3808,12 +3962,12 @@
         "up"
       ],
       "answer": "c",
-      "hint": "Ana says it.",
+      "hint": "Where is the top of a ladder?",
       "explain": "Now go up the ladder."
     },
     {
       "id": "w3-cd-010",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 1,
@@ -3834,7 +3988,7 @@
         "you aren't"
       ],
       "answer": "a",
-      "hint": "Ana talks about Ana → I'm not.",
+      "hint": "The question starts with Are you. Ana answers about herself.",
       "explain": "No, I'm not. My serve isn't very good."
     },
     {
@@ -3865,7 +4019,7 @@
     },
     {
       "id": "w3-cd-012",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "affirmative",
       "level": 1,
@@ -3881,118 +4035,123 @@
         }
       ],
       "options": [
+        "practise",
         "sleep",
-        "cry",
-        "practice"
+        "quit"
       ],
-      "answer": "c",
+      "answer": "a",
       "hint": "What makes you better?",
-      "explain": "That's OK. Let's practice more."
+      "explain": "That’s OK. Let’s practise more."
     },
     {
       "id": "w3-rd-001",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
       "subtarget": "wh",
       "level": 1,
-      "prompt": "Where is Sam running?",
+      "prompt": "Where is Mia running?",
       "options": [
+        "On the track.",
         "In the park.",
-        "On the track."
+        "At school."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Read the first sentence.",
-      "explain": "Sam is running in the park."
+      "explain": "Mia is running in the park."
     },
     {
       "id": "w3-rd-002",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
       "subtarget": "wh",
       "level": 1,
-      "prompt": "What gives Sam energy?",
+      "prompt": "What gives Mia energy?",
       "options": [
         "Sleeping.",
+        "Eating.",
         "Moving."
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Read the third sentence.",
-      "explain": "Moving gives him energy."
+      "explain": "Moving gives her energy."
     },
     {
       "id": "w3-rd-003",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
       "subtarget": "wh",
       "level": 1,
-      "prompt": "How does Sam feel after the run?",
+      "prompt": "How does Mia feel after the run?",
       "options": [
         "Relaxed and happy.",
-        "Sad and tired."
+        "Sad and tired.",
+        "Tired and hungry."
       ],
       "answer": "a",
       "hint": "Read the fourth sentence.",
-      "explain": "He is relaxed and happy."
+      "explain": "She is relaxed and happy."
     },
     {
       "id": "w3-rd-004",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "negative",
       "level": 1,
-      "prompt": "True or false? Sam feels bad.",
+      "prompt": "True or false? Mia feels bad.",
       "options": [
         "True",
         "False"
       ],
       "answer": "b",
-      "hint": "Read: He feels great!",
-      "explain": "False. He feels great!"
+      "hint": "Read the second sentence.",
+      "explain": "False. She feels great!"
     },
     {
       "id": "w3-rd-005",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
       "subtarget": "wh",
       "level": 1,
-      "prompt": "What is Mia riding?",
+      "prompt": "What does Mia do every day?",
       "options": [
-        "Her bike.",
-        "A horse."
+        "She rides a bike.",
+        "She swims.",
+        "She runs."
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "Read the second sentence.",
-      "explain": "She is riding her bike."
+      "explain": "Every day she runs up a hill."
     },
     {
       "id": "w3-rd-006",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
       "subtarget": "wh",
       "level": 1,
-      "prompt": "Where is Mia riding?",
+      "prompt": "Where does Mia run?",
       "options": [
-        "Into a pool.",
-        "Up a hill."
+        "Up a hill.",
+        "Around a track.",
+        "Across a bridge."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Read the second sentence.",
-      "explain": "She is riding up a hill."
+      "explain": "She runs up a hill."
     },
     {
       "id": "w3-rd-007",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
@@ -4000,16 +4159,17 @@
       "level": 1,
       "prompt": "What is beating fast?",
       "options": [
+        "Her bones.",
         "Her heart.",
-        "Her bones."
+        "Her lungs."
       ],
-      "answer": "a",
-      "hint": "Read the third sentence.",
+      "answer": "b",
+      "hint": "Read the fourth sentence.",
       "explain": "Her heart is beating fast."
     },
     {
       "id": "w3-rd-008",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "negative",
@@ -4020,38 +4180,40 @@
         "False"
       ],
       "answer": "b",
-      "hint": "Read: she doesn't get tired quickly.",
+      "hint": "Read the last sentence.",
       "explain": "False. She doesn't get tired quickly."
     },
     {
       "id": "w3-rd-009",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
       "subtarget": "wh",
       "level": 1,
-      "prompt": "Where is Leo?",
+      "prompt": "Where is Sam?",
       "options": [
         "At karate class.",
-        "At the pool."
+        "At the pool.",
+        "On the track."
       ],
       "answer": "a",
       "hint": "Read the first sentence.",
-      "explain": "Leo is at karate class."
+      "explain": "Sam is at karate class."
     },
     {
       "id": "w3-rd-010",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
       "subtarget": "wh",
       "level": 1,
-      "prompt": "What is Leo doing first?",
+      "prompt": "What is Sam doing first?",
       "options": [
         "He is jumping.",
-        "He is stretching his muscles."
+        "He is stretching his muscles.",
+        "He is kicking."
       ],
       "answer": "b",
       "hint": "Find First.",
@@ -4059,7 +4221,7 @@
     },
     {
       "id": "w3-rd-011",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
@@ -4067,16 +4229,17 @@
       "level": 1,
       "prompt": "What is like a frame for his body?",
       "options": [
-        "His bones.",
-        "His muscles."
+        "His muscles.",
+        "His heart.",
+        "His bones."
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "Read the fifth sentence.",
       "explain": "His bones are like a frame for his body."
     },
     {
       "id": "w3-rd-012",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
@@ -4084,16 +4247,17 @@
       "level": 1,
       "prompt": "What makes muscles and bones strong?",
       "options": [
+        "Exercise.",
         "Sleep.",
-        "Exercise."
+        "Water."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Read the last sentence.",
       "explain": "Exercise makes them strong."
     },
     {
       "id": "w3-rd-013",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -4101,16 +4265,17 @@
       "level": 1,
       "prompt": "Where does Ana start?",
       "options": [
+        "At the bridge.",
         "At the gate.",
-        "At the bridge."
+        "At the slide."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Read the second sentence.",
       "explain": "Ana starts at the gate."
     },
     {
       "id": "w3-rd-014",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -4119,15 +4284,16 @@
       "prompt": "How does she pass the cone?",
       "options": [
         "She crawls under it.",
+        "She jumps over it.",
         "She runs around it."
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Read the third sentence.",
       "explain": "She runs around the cone."
     },
     {
       "id": "w3-rd-015",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -4136,7 +4302,8 @@
       "prompt": "Where does she go after the hoop?",
       "options": [
         "Up the ladder.",
-        "Into the sandbox."
+        "Into the sandbox.",
+        "Past the goal."
       ],
       "answer": "a",
       "hint": "Find Next.",
@@ -4340,7 +4507,7 @@
     },
     {
       "id": "w3-mv-011",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "vocabulary",
@@ -4349,7 +4516,7 @@
       "prompt": "Look. Mia is running ___ the trees.",
       "options": [
         "over",
-        "through",
+        "around",
         "between"
       ],
       "answer": "c",
@@ -4556,7 +4723,7 @@
     },
     {
       "id": "w3-mv-023",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "mixed",
@@ -4564,16 +4731,17 @@
       "image": "prep-up",
       "prompt": "The opposite of up is ___.",
       "options": [
-        "down",
-        "past"
+        "past",
+        "over",
+        "down"
       ],
-      "answer": "a",
-      "hint": "up ↑ down ↓.",
+      "answer": "c",
+      "hint": "You are at the top of a ladder. Which way do you go now?",
       "explain": "The opposite of up is down."
     },
     {
       "id": "w3-mv-024",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "mixed",
@@ -4581,16 +4749,17 @@
       "image": "prep-over",
       "prompt": "The opposite of over is ___.",
       "options": [
+        "under",
         "around",
-        "under"
+        "through"
       ],
-      "answer": "b",
-      "hint": "over ↔ under.",
+      "answer": "a",
+      "hint": "You can jump over a bench. Where do you crawl?",
       "explain": "The opposite of over is under."
     },
     {
       "id": "w3-mv-025",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "mixed",
@@ -4598,67 +4767,71 @@
       "image": "prep-into",
       "prompt": "The opposite of into is ___.",
       "options": [
+        "between",
         "out of",
-        "between"
+        "across"
       ],
-      "answer": "a",
-      "hint": "into ↔ out of.",
+      "answer": "b",
+      "hint": "You go into a room. Then you leave it.",
       "explain": "The opposite of into is out of."
     },
     {
       "id": "w3-mv-026",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "mixed",
       "level": 2,
       "image": "prep-between",
-      "prompt": "There is a tree on each side. She is ___ the trees.",
+      "prompt": "Mia can touch one tree with her left hand and one tree with her right hand. She is ___ them.",
       "options": [
         "over",
+        "into",
         "between"
       ],
-      "answer": "b",
-      "hint": "One on each side.",
-      "explain": "She is between the trees."
+      "answer": "c",
+      "hint": "Is she in the middle or on top?",
+      "explain": "She is between them."
     },
     {
       "id": "w3-mv-027",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "mixed",
       "level": 2,
       "image": "prep-across",
-      "prompt": "He is walking to the other side of the street. He is walking ___ the street.",
+      "prompt": "From one side of the bridge to the other side = ___",
       "options": [
         "across",
-        "under"
+        "under",
+        "past"
       ],
       "answer": "a",
-      "hint": "To the other side.",
-      "explain": "He is walking across the street."
+      "hint": "Look at Mia. Where does she start, and where does she finish?",
+      "explain": "Across = from one side to the other side."
     },
     {
       "id": "w3-mv-028",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "mixed",
       "level": 2,
       "image": "prep-past",
-      "prompt": "She doesn't stop at the school. She is riding ___ the school.",
+      "prompt": "Leo sees the goal, but he doesn’t stop there. He is running ___ it.",
       "options": [
         "into",
-        "past"
+        "past",
+        "under"
       ],
       "answer": "b",
-      "hint": "She doesn't stop.",
-      "explain": "She is riding past the school."
+      "hint": "He runs by it and keeps running.",
+      "explain": "He is running past the goal."
     },
     {
       "id": "w3-mv-029",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "mixed",
@@ -4666,16 +4839,17 @@
       "image": "cover",
       "prompt": "Which one is a direction?",
       "options": [
-        "Run around the cone.",
-        "Sam runs around the cone."
+        "Sam runs around the cone.",
+        "Is Sam running around the cone?",
+        "Run around the cone."
       ],
-      "answer": "a",
-      "hint": "A direction has no who.",
+      "answer": "c",
+      "hint": "A direction tells you what to do.",
       "explain": "Run around the cone."
     },
     {
       "id": "w3-mv-030",
-      "v": 1,
+      "v": 2,
       "bank": "moving",
       "type": "mcq",
       "target": "mixed",
@@ -4683,16 +4857,17 @@
       "image": "cover",
       "prompt": "Which one is a direction?",
       "options": [
+        "Jump over the hurdles.",
         "Leo is jumping over the hurdles.",
-        "Jump over the hurdles."
+        "Is Leo jumping over the hurdles?"
       ],
-      "answer": "b",
-      "hint": "A direction has no who.",
+      "answer": "a",
+      "hint": "A direction tells you what to do.",
       "explain": "Jump over the hurdles."
     },
     {
       "id": "w3-bd-001",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -4700,9 +4875,9 @@
       "image": "b-heart",
       "prompt": "Look. What is it?",
       "options": [
-        "lungs",
+        "brain",
         "heart",
-        "bones"
+        "lungs"
       ],
       "answer": "b",
       "hint": "Look at the picture.",
@@ -4710,16 +4885,16 @@
     },
     {
       "id": "w3-bd-002",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "b-lungs",
-      "prompt": "Look. What is it?",
+      "prompt": "Look. What are they?",
       "options": [
-        "brain",
         "muscles",
+        "bones",
         "lungs"
       ],
       "answer": "c",
@@ -4746,13 +4921,13 @@
     },
     {
       "id": "w3-bd-004",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "b-bones",
-      "prompt": "Look. What is it?",
+      "prompt": "Look. What are they?",
       "options": [
         "muscles",
         "bones",
@@ -4764,16 +4939,16 @@
     },
     {
       "id": "w3-bd-005",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "b-muscles",
-      "prompt": "Look. What is it?",
+      "prompt": "Look. What are they?",
       "options": [
-        "heart",
-        "brain",
+        "lungs",
+        "bones",
         "muscles"
       ],
       "answer": "c",
@@ -4800,7 +4975,7 @@
     },
     {
       "id": "w3-bd-007",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -4808,7 +4983,7 @@
       "image": "w-relaxed",
       "prompt": "Ana is ___ under the tree.",
       "options": [
-        "tired",
+        "angry",
         "relaxed",
         "running"
       ],
@@ -4836,7 +5011,7 @@
     },
     {
       "id": "w3-bd-009",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -4845,8 +5020,8 @@
       "prompt": "Exercise makes my body ___.",
       "options": [
         "strong",
-        "tired",
-        "small"
+        "small",
+        "sick"
       ],
       "answer": "a",
       "hint": "Look at Ana.",
@@ -4962,7 +5137,7 @@
     },
     {
       "id": "w3-bd-016",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -4971,7 +5146,8 @@
       "prompt": "When I run, my heart beats ___.",
       "options": [
         "slower",
-        "faster"
+        "faster",
+        "quieter"
       ],
       "answer": "b",
       "hint": "Think about running.",
@@ -4979,7 +5155,7 @@
     },
     {
       "id": "w3-bd-017",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -4987,16 +5163,17 @@
       "image": "b-bones",
       "prompt": "My bones ___ up my body.",
       "options": [
-        "hold",
-        "run"
+        "stand",
+        "get",
+        "hold"
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "They are like a frame.",
       "explain": "My bones hold up my body."
     },
     {
       "id": "w3-bd-018",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -5004,16 +5181,17 @@
       "image": "w-stretch",
       "prompt": "Stretch before and after ___.",
       "options": [
+        "sport",
         "bones",
-        "sport"
+        "muscles"
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Sam is getting ready.",
       "explain": "Stretch before and after sport."
     },
     {
       "id": "w3-bd-019",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -5021,16 +5199,17 @@
       "image": "w-plan",
       "prompt": "Move your body for one ___ every day.",
       "options": [
+        "week",
         "hour",
-        "bone"
+        "year"
       ],
-      "answer": "a",
-      "hint": "A long time, every day.",
+      "answer": "b",
+      "hint": "Which one fits into a day?",
       "explain": "Move your body for one hour every day."
     },
     {
       "id": "w3-bd-020",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -5039,15 +5218,16 @@
       "prompt": "Leo is taking the ___.",
       "options": [
         "bench",
+        "ladder",
         "stairs"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Look at his feet.",
       "explain": "Leo is taking the stairs."
     },
     {
       "id": "w3-bd-021",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -5056,7 +5236,8 @@
       "prompt": "Mia is following an exercise ___.",
       "options": [
         "video",
-        "bridge"
+        "book",
+        "bike"
       ],
       "answer": "a",
       "hint": "Look at the TV.",
@@ -5064,7 +5245,7 @@
     },
     {
       "id": "w3-bd-022",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -5072,8 +5253,9 @@
       "image": "a-games",
       "prompt": "Sam is playing video ___.",
       "options": [
-        "trees",
-        "games"
+        "books",
+        "games",
+        "photos"
       ],
       "answer": "b",
       "hint": "Look at his hands.",
@@ -5081,7 +5263,7 @@
     },
     {
       "id": "w3-bd-023",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -5089,16 +5271,17 @@
       "image": "walk-to-school",
       "prompt": "Leo is walking ___ school.",
       "options": [
-        "to",
-        "over"
+        "on",
+        "under",
+        "to"
       ],
-      "answer": "a",
-      "hint": "walk to school.",
+      "answer": "c",
+      "hint": "Is Leo at school now, or is he on his way?",
       "explain": "Leo is walking to school."
     },
     {
       "id": "w3-bd-024",
-      "v": 1,
+      "v": 2,
       "bank": "body",
       "type": "mcq",
       "target": "vocabulary",
@@ -5106,16 +5289,17 @@
       "image": "dance",
       "prompt": "Mia and Ana are ___.",
       "options": [
+        "dancing",
         "sleeping",
-        "dancing"
+        "swimming"
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Look at the picture.",
       "explain": "Mia and Ana are dancing."
     },
     {
       "id": "w3-ac-001",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
@@ -5128,12 +5312,12 @@
         "going"
       ],
       "answer": "b",
-      "hint": "do gymnastics.",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
       "explain": "Mia is doing gymnastics."
     },
     {
       "id": "w3-ac-002",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
@@ -5146,12 +5330,12 @@
         "playing"
       ],
       "answer": "c",
-      "hint": "play baseball.",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
       "explain": "Leo is playing baseball."
     },
     {
       "id": "w3-ac-003",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
@@ -5164,48 +5348,48 @@
         "going"
       ],
       "answer": "a",
-      "hint": "do karate.",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
       "explain": "Leo is doing karate."
     },
     {
       "id": "w3-ac-004",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "act-skating",
-      "prompt": "Sam is ___ skating.",
+      "prompt": "Sam ___ skating every Saturday.",
       "options": [
-        "doing",
-        "going",
-        "playing"
+        "does",
+        "goes",
+        "plays"
       ],
       "answer": "b",
-      "hint": "go skating.",
-      "explain": "Sam is going skating."
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+      "explain": "Sam goes skating every Saturday."
     },
     {
       "id": "w3-ac-005",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "sp-pool",
-      "prompt": "Ana is ___ swimming.",
+      "prompt": "Ana ___ swimming every Saturday.",
       "options": [
-        "doing",
-        "playing",
-        "going"
+        "does",
+        "plays",
+        "goes"
       ],
       "answer": "c",
-      "hint": "go swimming.",
-      "explain": "Ana is going swimming."
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+      "explain": "Ana goes swimming every Saturday."
     },
     {
       "id": "w3-ac-006",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
@@ -5218,30 +5402,30 @@
         "going"
       ],
       "answer": "a",
-      "hint": "play tag.",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
       "explain": "The children are playing tag."
     },
     {
       "id": "w3-ac-007",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
       "level": 1,
       "image": "a-bowling",
-      "prompt": "Sam is ___ bowling.",
+      "prompt": "Sam ___ bowling every Saturday.",
       "options": [
-        "doing",
-        "going",
-        "playing"
+        "does",
+        "goes",
+        "plays"
       ],
       "answer": "b",
-      "hint": "go bowling.",
-      "explain": "Sam is going bowling."
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
+      "explain": "Sam goes bowling every Saturday."
     },
     {
       "id": "w3-ac-008",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
@@ -5254,12 +5438,12 @@
         "playing"
       ],
       "answer": "c",
-      "hint": "play tennis.",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
       "explain": "Mia is playing tennis."
     },
     {
       "id": "w3-ac-009",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
@@ -5272,7 +5456,7 @@
         "going"
       ],
       "answer": "a",
-      "hint": "do yoga.",
+      "hint": "Words that end in -ing: go. Games and ball sports: play. Other activities: do.",
       "explain": "Ana is doing yoga."
     },
     {
@@ -5367,7 +5551,7 @@
     },
     {
       "id": "w3-ac-015",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "question",
@@ -5375,13 +5559,13 @@
       "image": "act-skating",
       "prompt": "What is Sam doing?",
       "options": [
-        "He is going skating.",
-        "He is going swimming.",
-        "He is going bowling."
+        "He is skating.",
+        "He is swimming.",
+        "He is bowling."
       ],
       "answer": "a",
       "hint": "Look at the picture.",
-      "explain": "He is going skating."
+      "explain": "He is skating."
     },
     {
       "id": "w3-ac-016",
@@ -5655,7 +5839,7 @@
     },
     {
       "id": "w3-bb-001",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5663,16 +5847,17 @@
       "image": "s-sad",
       "prompt": "Ana looks sad. She is ___.",
       "options": [
+        "relaxed",
         "disappointed",
-        "relaxed"
+        "excited"
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Her serve is not very good.",
       "explain": "She is disappointed."
     },
     {
       "id": "w3-bb-002",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5681,15 +5866,16 @@
       "prompt": "Mia is ___ her friend.",
       "options": [
         "pushing",
+        "catching",
         "helping"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "She is showing Ana what to do.",
       "explain": "Mia is helping her friend."
     },
     {
       "id": "w3-bb-003",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5698,7 +5884,8 @@
       "prompt": "Leo can't catch the ball. He is ___ it.",
       "options": [
         "missing",
-        "winning"
+        "winning",
+        "holding"
       ],
       "answer": "a",
       "hint": "The ball is falling.",
@@ -5706,7 +5893,7 @@
     },
     {
       "id": "w3-bb-004",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5715,7 +5902,8 @@
       "prompt": "Sam falls. He is getting up to try ___.",
       "options": [
         "never",
-        "again"
+        "again",
+        "always"
       ],
       "answer": "b",
       "hint": "He does not stop.",
@@ -5723,7 +5911,7 @@
     },
     {
       "id": "w3-bb-005",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5731,16 +5919,17 @@
       "image": "s-coach",
       "prompt": "Leo is asking his ___ for help.",
       "options": [
-        "coach",
-        "cone"
+        "cone",
+        "doctor",
+        "coach"
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "She helps the team.",
       "explain": "Leo is asking his coach for help."
     },
     {
       "id": "w3-bb-006",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5748,16 +5937,17 @@
       "image": "s-sad",
       "prompt": "Which words help you bounce back?",
       "options": [
+        "I can practise more.",
         "I want to quit.",
-        "I can practice more."
+        "I am never good at this."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Keep trying.",
-      "explain": "I can practice more."
+      "explain": "I can practise more."
     },
     {
       "id": "w3-bb-007",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5765,16 +5955,17 @@
       "image": "s-miss",
       "prompt": "Which words help you bounce back?",
       "options": [
+        "I’m not good at anything.",
         "Sometimes we win and sometimes we lose.",
-        "I'm not good at anything."
+        "I never want to play again."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Stay positive.",
       "explain": "Sometimes we win and sometimes we lose."
     },
     {
       "id": "w3-bb-008",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5782,16 +5973,17 @@
       "image": "s-coach",
       "prompt": "Which words help you bounce back?",
       "options": [
-        "I don't want to play.",
+        "I don’t want to play.",
+        "Nobody can help me.",
         "I can ask my coach for help."
       ],
-      "answer": "b",
-      "hint": "Ask for help.",
+      "answer": "c",
+      "hint": "Who can show Leo what to do?",
       "explain": "I can ask my coach for help."
     },
     {
       "id": "w3-bb-009",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5800,7 +5992,8 @@
       "prompt": "Why is Sam getting up?",
       "options": [
         "Because he wants to try again.",
-        "Because he wants to quit."
+        "Because he wants to quit.",
+        "Because he is tired."
       ],
       "answer": "a",
       "hint": "Look at his face.",
@@ -5808,7 +6001,7 @@
     },
     {
       "id": "w3-bb-010",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5817,7 +6010,8 @@
       "prompt": "How does Ana feel now?",
       "options": [
         "She feels worse.",
-        "She feels better."
+        "She feels better.",
+        "She feels angry."
       ],
       "answer": "b",
       "hint": "She is smiling.",
@@ -5825,7 +6019,7 @@
     },
     {
       "id": "w3-bb-011",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5833,16 +6027,17 @@
       "image": "w-strong",
       "prompt": "Problems are part of life. Stay ___!",
       "options": [
-        "positive",
-        "tired"
+        "tired",
+        "disappointed",
+        "positive"
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "Think good thoughts.",
       "explain": "Stay positive!"
     },
     {
       "id": "w3-bb-012",
-      "v": 1,
+      "v": 2,
       "bank": "bounce",
       "type": "mcq",
       "target": "mixed",
@@ -5850,12 +6045,1482 @@
       "image": "teacher-class",
       "prompt": "Your friend is talking. What do you do?",
       "options": [
+        "Look at your friend and listen.",
         "Play a game and talk.",
-        "Look at your friend and listen."
+        "Look out of the window."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Pay attention.",
       "explain": "Look at your friend and listen."
+    },
+    {
+      "id": "w3-clues-001",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ is my racket?” “Under your bed.”",
+      "answers": [
+        "Where"
+      ],
+      "pool": [
+        "Where",
+        "When",
+        "Who"
+      ],
+      "hint": "The answer is a place.",
+      "explain": "“Where is my racket?” “Under your bed.”"
+    },
+    {
+      "id": "w3-clues-002",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ is that girl?” “She’s my cousin, Zoe.”",
+      "answers": [
+        "Who"
+      ],
+      "pool": [
+        "Who",
+        "Whose",
+        "Where"
+      ],
+      "hint": "The answer is a person.",
+      "explain": "“Who is that girl?” “She’s my cousin, Zoe.”"
+    },
+    {
+      "id": "w3-clues-003",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ are you laughing?” “Because Leo’s hat is on the cat!”",
+      "answers": [
+        "Why"
+      ],
+      "pool": [
+        "Why",
+        "What",
+        "When"
+      ],
+      "hint": "Look at the first word of the answer.",
+      "explain": "“Why are you laughing?” “Because Leo’s hat is on the cat!”"
+    },
+    {
+      "id": "w3-clues-004",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ does the match start?” “At half past four.”",
+      "answers": [
+        "When"
+      ],
+      "pool": [
+        "When",
+        "Where",
+        "Why"
+      ],
+      "hint": "The answer is a time.",
+      "explain": "“When does the match start?” “At half past four.”"
+    },
+    {
+      "id": "w3-clues-005",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ do you go to training?” “By bike.”",
+      "answers": [
+        "How"
+      ],
+      "pool": [
+        "How",
+        "Who",
+        "When"
+      ],
+      "hint": "The answer tells you the way: by bike.",
+      "explain": "“How do you go to training?” “By bike.”"
+    },
+    {
+      "id": "w3-clues-006",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ players are there in a football team?” “Eleven.”",
+      "answers": [
+        "How many"
+      ],
+      "pool": [
+        "How many",
+        "How much",
+        "How old"
+      ],
+      "hint": "The answer is a number, and we can count players.",
+      "explain": "“How many players are there in a football team?” “Eleven.”"
+    },
+    {
+      "id": "w3-clues-007",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ are they doing?” “They’re stretching.”",
+      "answers": [
+        "What"
+      ],
+      "pool": [
+        "What",
+        "Where",
+        "Who"
+      ],
+      "hint": "The answer is an action.",
+      "explain": "“What are they doing?” “They’re stretching.”"
+    },
+    {
+      "id": "w3-clues-008",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "The river is deep, so we walk ___ the bridge.",
+      "answers": [
+        "across"
+      ],
+      "pool": [
+        "across",
+        "under",
+        "into"
+      ],
+      "hint": "We want to be on the other side, and dry!",
+      "explain": "The river is deep, so we walk across the bridge."
+    },
+    {
+      "id": "w3-clues-009",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "The dog can’t open the gate, so it jumps ___ it.",
+      "answers": [
+        "over"
+      ],
+      "pool": [
+        "over",
+        "up",
+        "into"
+      ],
+      "hint": "The gate is closed. The dog goes higher than the gate.",
+      "explain": "The dog can’t open the gate, so it jumps over it."
+    },
+    {
+      "id": "w3-clues-010",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "It’s dark in the tunnel. The train goes ___ it with its lights on.",
+      "answers": [
+        "through"
+      ],
+      "pool": [
+        "through",
+        "over",
+        "around"
+      ],
+      "hint": "In at one end, out at the other end.",
+      "explain": "It’s dark in the tunnel. The train goes through it with its lights on."
+    },
+    {
+      "id": "w3-clues-011",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ does Ana do yoga?” “In the park.”",
+      "answers": [
+        "Where"
+      ],
+      "pool": [
+        "Where",
+        "When",
+        "Why"
+      ],
+      "hint": "The answer is a place.",
+      "explain": "“Where does Ana do yoga?” “In the park.”"
+    },
+    {
+      "id": "w3-clues-012",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“Where ___ your brother play basketball?” “At the sports hall.”",
+      "answers": [
+        "does"
+      ],
+      "pool": [
+        "does",
+        "do",
+        "is"
+      ],
+      "hint": "your brother = he. There is a verb: play.",
+      "explain": "“Where does your brother play basketball?” “At the sports hall.”"
+    },
+    {
+      "id": "w3-clues-013",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“What ___ the runners drinking?” “Water.”",
+      "answers": [
+        "are"
+      ],
+      "pool": [
+        "are",
+        "do",
+        "is"
+      ],
+      "hint": "the runners = they. There is a verb with -ing.",
+      "explain": "“What are the runners drinking?” “Water.”"
+    },
+    {
+      "id": "w3-clues-014",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "My house is number 5, and the school is number 9. I walk ___ number 7 every day.",
+      "answers": [
+        "past"
+      ],
+      "pool": [
+        "past",
+        "into",
+        "under"
+      ],
+      "hint": "I don’t stop at number 7.",
+      "explain": "My house is number 5, and the school is number 9. I walk past number 7 every day."
+    },
+    {
+      "id": "w3-clues-015",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ is your brother?” “He’s sixteen.”",
+      "answers": [
+        "How old"
+      ],
+      "pool": [
+        "How old",
+        "How many",
+        "How tall"
+      ],
+      "hint": "The answer is an age.",
+      "explain": "“How old is your brother?” “He’s sixteen.”"
+    },
+    {
+      "id": "w3-clues-016",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ bag is this?” “It’s Sam’s.”",
+      "answers": [
+        "Whose"
+      ],
+      "pool": [
+        "Whose",
+        "Who",
+        "What"
+      ],
+      "hint": "The answer says that it is Sam’s.",
+      "explain": "“Whose bag is this?” “It’s Sam’s.”"
+    },
+    {
+      "id": "w3-clues-017",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "The elevator is broken, so we run ___ the stairs to the fifth floor.",
+      "answers": [
+        "up"
+      ],
+      "pool": [
+        "up",
+        "down",
+        "across"
+      ],
+      "hint": "We start on the ground floor.",
+      "explain": "The elevator is broken, so we run up the stairs to the fifth floor."
+    },
+    {
+      "id": "w3-clues-018",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ do you train?” “Three times a week.”",
+      "answers": [
+        "How often"
+      ],
+      "pool": [
+        "How often",
+        "How long",
+        "How many"
+      ],
+      "hint": "once, twice, three times a week …",
+      "explain": "“How often do you train?” “Three times a week.”"
+    },
+    {
+      "id": "w3-clues-019",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“Who ___ the team?” “Ms. Lee. She’s a great coach.”",
+      "answers": [
+        "teaches"
+      ],
+      "pool": [
+        "teaches",
+        "teach",
+        "does teach"
+      ],
+      "hint": "Who + verb with -s. No do / does here.",
+      "explain": "“Who teaches the team?” “Ms. Lee. She’s a great coach.”"
+    },
+    {
+      "id": "w3-clues-020",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Leo is hiding ___ two big trees. One is on his left, and one is on his right.",
+      "answers": [
+        "between"
+      ],
+      "pool": [
+        "between",
+        "around",
+        "over"
+      ],
+      "hint": "He is in the middle.",
+      "explain": "Leo is hiding between two big trees. One is on his left, and one is on his right."
+    },
+    {
+      "id": "w3-text-001",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "The Obstacle Race",
+      "layout": "text",
+      "text": "The race starts at the big tree. First, Leo climbs ___ the ladder and slides ___ the other side. Then he crawls ___ the low net on his stomach.\n\nThere is a small river, so he walks ___ the bridge. He jumps ___ three hurdles and runs ___ the last cone. He is first!",
+      "answers": [
+        "up",
+        "down",
+        "under",
+        "across",
+        "over",
+        "around"
+      ],
+      "pool": [
+        "up",
+        "down",
+        "under",
+        "across",
+        "over",
+        "around",
+        "into",
+        "between"
+      ],
+      "hint": "Read the whole text first. Make a picture in your head. Then look at the words before and after each gap.",
+      "explain": "1. up · 2. down · 3. under · 4. across · 5. over · 6. around"
+    },
+    {
+      "id": "w3-text-002",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Your Amazing Body",
+      "layout": "text",
+      "text": "Your ___ is a muscle. It pushes blood around your body. When you breathe in, air goes into your ___. Your ___ tells your body what to do, and it works at night, too.\n\nAn adult has 206 ___. They are hard and strong. And more than 600 ___ help you walk, smile and jump!",
+      "answers": [
+        "heart",
+        "lungs",
+        "brain",
+        "bones",
+        "muscles"
+      ],
+      "pool": [
+        "heart",
+        "lungs",
+        "brain",
+        "bones",
+        "muscles",
+        "teeth",
+        "ears"
+      ],
+      "hint": "Read the whole text first. Make a picture in your head. Then look at the words before and after each gap.",
+      "explain": "1. heart · 2. lungs · 3. brain · 4. bones · 5. muscles"
+    },
+    {
+      "id": "w3-text-003",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Run, Pepper, Run!",
+      "layout": "text",
+      "text": "Pepper the cat is running away from a dog! It runs ___ the shop without a look, ___ the open door of the school and ___ the stairs to the second floor. Then it jumps ___ the window and ___ a box of old clothes in the garden.\n\nThe dog waits at the school door. Pepper is sleeping in the box, ___ a red hat and a blue sock.",
+      "answers": [
+        "past",
+        "through",
+        "up",
+        "out of",
+        "into",
+        "between"
+      ],
+      "pool": [
+        "past",
+        "through",
+        "up",
+        "out of",
+        "into",
+        "between",
+        "across"
+      ],
+      "hint": "Read the whole text first. Make a picture in your head. Then look at the words before and after each gap.",
+      "explain": "1. past · 2. through · 3. up · 4. out of · 5. into · 6. between"
+    },
+    {
+      "id": "w3-text-004",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Before the Big Match",
+      "layout": "text",
+      "text": "The match is in one hour. First, the players ___ their arms and legs. Then they ___ slowly, in and out. Now they feel ___.\n\nTheir coach has a ___. “Eat a banana,” she says. “It gives you ___.”\n\nThe first half is very fast. After it, everybody is ___, so they sit down and take a ___.",
+      "answers": [
+        "stretch",
+        "breathe",
+        "relaxed",
+        "plan",
+        "energy",
+        "tired",
+        "break"
+      ],
+      "pool": [
+        "stretch",
+        "breathe",
+        "relaxed",
+        "plan",
+        "energy",
+        "tired",
+        "break",
+        "push",
+        "sad"
+      ],
+      "hint": "Read the whole text first. Make a picture in your head. Then look at the words before and after each gap.",
+      "explain": "1. stretch · 2. breathe · 3. relaxed · 4. plan · 5. energy · 6. tired · 7. break"
+    },
+    {
+      "id": "w3-text-005",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "The Treasure Map",
+      "layout": "text",
+      "text": "Who wants the treasure? Read the map! Start at the school gate. Walk ___ the bakery, but don’t stop for a cake. Go ___ the road at the green light and ___ the steps to the beach.\n\nThere are two big rocks. Walk ___ them. Now look ___ the old boat. What is there? A letter! “Climb ___ the hill and put your hand ___ the hole in the tree.”",
+      "answers": [
+        "past",
+        "across",
+        "down",
+        "between",
+        "under",
+        "up",
+        "into"
+      ],
+      "pool": [
+        "past",
+        "across",
+        "down",
+        "between",
+        "under",
+        "up",
+        "into",
+        "out of"
+      ],
+      "hint": "Read the whole text first. Make a picture in your head. Then look at the words before and after each gap.",
+      "explain": "1. past · 2. across · 3. down · 4. between · 5. under · 6. up · 7. into"
+    },
+    {
+      "id": "w3-text-006",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Bad Luck, Good Team",
+      "layout": "text",
+      "text": "Sam ___ an easy goal, and his team loses. He feels very ___. “It’s OK,” says the ___. “Everybody makes mistakes. Now we ___ again!”\n\nAna and Leo ___ Sam. They practise with him every day after school. One month later, there is a new match. Sam kicks the ball … ___ the goal!",
+      "answers": [
+        "misses",
+        "sad",
+        "coach",
+        "try",
+        "help",
+        "into"
+      ],
+      "pool": [
+        "misses",
+        "sad",
+        "coach",
+        "try",
+        "help",
+        "into",
+        "around",
+        "happy"
+      ],
+      "hint": "Read the whole text first. Make a picture in your head. Then look at the words before and after each gap.",
+      "explain": "1. misses · 2. sad · 3. coach · 4. try · 5. help · 6. into"
+    },
+    {
+      "id": "w3-talk-001",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "The New Girl",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Mia",
+          "text": "Hi! ___ is your name?"
+        },
+        {
+          "who": "Zoe",
+          "text": "Zoe. I’m new here."
+        },
+        {
+          "who": "Mia",
+          "text": "___ are you from?"
+        },
+        {
+          "who": "Zoe",
+          "text": "Australia."
+        },
+        {
+          "who": "Mia",
+          "text": "Wow! And ___ do you come to school?"
+        },
+        {
+          "who": "Zoe",
+          "text": "By bike."
+        },
+        {
+          "who": "Mia",
+          "text": "___ is your teacher?"
+        },
+        {
+          "who": "Zoe",
+          "text": "Ms. Rosa."
+        }
+      ],
+      "answers": [
+        "What",
+        "Where",
+        "how",
+        "Who"
+      ],
+      "pool": [
+        "What",
+        "Where",
+        "how",
+        "Who",
+        "When",
+        "Why"
+      ],
+      "hint": "Read the answer first. A place → Where. A time → When. A person → Who. Because → Why.",
+      "explain": "1. What · 2. Where · 3. how · 4. Who"
+    },
+    {
+      "id": "w3-talk-002",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "At the Race",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Reporter",
+          "text": "___ runners are there today?"
+        },
+        {
+          "who": "Coach",
+          "text": "Eighty."
+        },
+        {
+          "who": "Reporter",
+          "text": "___ does the race start?"
+        },
+        {
+          "who": "Coach",
+          "text": "At ten."
+        },
+        {
+          "who": "Reporter",
+          "text": "___ is the girl in the red shirt?"
+        },
+        {
+          "who": "Coach",
+          "text": "That’s Ana, our best runner."
+        },
+        {
+          "who": "Reporter",
+          "text": "___ is she eating a banana?"
+        },
+        {
+          "who": "Coach",
+          "text": "Because it gives her energy."
+        }
+      ],
+      "answers": [
+        "How many",
+        "When",
+        "Who",
+        "Why"
+      ],
+      "pool": [
+        "How many",
+        "When",
+        "Who",
+        "Why",
+        "Where",
+        "How much"
+      ],
+      "hint": "Read the answer first. A place → Where. A time → When. A person → Who. Because → Why.",
+      "explain": "1. How many · 2. When · 3. Who · 4. Why"
+    },
+    {
+      "id": "w3-talk-003",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "In the Car",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "Dad, ___ are we going?"
+        },
+        {
+          "who": "Dad",
+          "text": "To the lake."
+        },
+        {
+          "who": "Sam",
+          "text": "___ is Mom sleeping?"
+        },
+        {
+          "who": "Dad",
+          "text": "Because she is tired."
+        },
+        {
+          "who": "Sam",
+          "text": "___ is lunch?"
+        },
+        {
+          "who": "Dad",
+          "text": "At one o’clock. No more questions, please!"
+        },
+        {
+          "who": "Sam",
+          "text": "OK, but ___ is that noise?"
+        },
+        {
+          "who": "Dad",
+          "text": "Oh no. The engine!"
+        },
+        {
+          "who": "Sam",
+          "text": "And ___ is that man?"
+        },
+        {
+          "who": "Dad",
+          "text": "He’s a police officer. Sit down, Sam!"
+        }
+      ],
+      "answers": [
+        "where",
+        "Why",
+        "When",
+        "what",
+        "who"
+      ],
+      "pool": [
+        "where",
+        "Why",
+        "When",
+        "what",
+        "who",
+        "How many",
+        "How old"
+      ],
+      "hint": "Read the answer first. A place → Where. A time → When. A person → Who. Because → Why.",
+      "explain": "1. where · 2. Why · 3. When · 4. what · 5. who"
+    },
+    {
+      "id": "w3-talk-004",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "The Lost Bag",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Woman",
+          "text": "Good morning. ___ are you looking for?"
+        },
+        {
+          "who": "Leo",
+          "text": "My bag. It’s blue and white."
+        },
+        {
+          "who": "Woman",
+          "text": "___ is it?"
+        },
+        {
+          "who": "Leo",
+          "text": "Small, like a lunch box."
+        },
+        {
+          "who": "Woman",
+          "text": "___ do you sit on the bus?"
+        },
+        {
+          "who": "Leo",
+          "text": "At the back, next to Sam."
+        },
+        {
+          "who": "Woman",
+          "text": "And ___ do you take the bus?"
+        },
+        {
+          "who": "Leo",
+          "text": "At eight."
+        },
+        {
+          "who": "Woman",
+          "text": "___ name is inside the bag?"
+        },
+        {
+          "who": "Leo",
+          "text": "My brother’s. It’s his old bag!"
+        }
+      ],
+      "answers": [
+        "What",
+        "How big",
+        "Where",
+        "what time",
+        "Whose"
+      ],
+      "pool": [
+        "What",
+        "How big",
+        "Where",
+        "what time",
+        "Whose",
+        "Who",
+        "How many"
+      ],
+      "hint": "Read the answer first. A place → Where. A time → When. A person → Who. Because → Why.",
+      "explain": "1. What · 2. How big · 3. Where · 4. what time · 5. Whose"
+    },
+    {
+      "id": "w3-talk-005",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Questions for an Astronaut",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Student",
+          "text": "___ do you sleep in space?"
+        },
+        {
+          "who": "Kim",
+          "text": "In a bag on the wall!"
+        },
+        {
+          "who": "Student",
+          "text": "___ people live with you?"
+        },
+        {
+          "who": "Kim",
+          "text": "Six."
+        },
+        {
+          "who": "Student",
+          "text": "___ do you miss?"
+        },
+        {
+          "who": "Kim",
+          "text": "Fresh bread!"
+        },
+        {
+          "who": "Student",
+          "text": "___ do you exercise every day?"
+        },
+        {
+          "who": "Kim",
+          "text": "Because my muscles get weak here."
+        },
+        {
+          "who": "Student",
+          "text": "___ are you coming home?"
+        },
+        {
+          "who": "Kim",
+          "text": "In May."
+        }
+      ],
+      "answers": [
+        "How",
+        "How many",
+        "What",
+        "Why",
+        "When"
+      ],
+      "pool": [
+        "How",
+        "How many",
+        "What",
+        "Why",
+        "When",
+        "Who",
+        "How old"
+      ],
+      "hint": "Read the answer first. A place → Where. A time → When. A person → Who. Because → Why.",
+      "explain": "1. How · 2. How many · 3. What · 4. Why · 5. When"
+    },
+    {
+      "id": "w3-chart-001",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Questions about the Run",
+      "card": "fill-run",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "“Where ___ the race?” “In City Park.”"
+        },
+        {
+          "text": "“When ___?” “At ten.”"
+        },
+        {
+          "text": "“How far ___?” “Three kilometers.”"
+        },
+        {
+          "text": "“What ___?” “A red T-shirt.”"
+        },
+        {
+          "text": "“Who ___?” “Mr. Bell.”"
+        }
+      ],
+      "answers": [
+        "is",
+        "does it start",
+        "do we run",
+        "do the runners wear",
+        "do I call"
+      ],
+      "cues": [
+        "be",
+        "it / start",
+        "we / run",
+        "the runners / wear",
+        "I / call"
+      ],
+      "pool": [
+        "is",
+        "does it start",
+        "do we run",
+        "do the runners wear",
+        "do I call",
+        "does we run",
+        "it starts"
+      ],
+      "hint": "Find the answer in the card. In a question, do / does / is / are comes before the person.",
+      "explain": "1. is · 2. does it start · 3. do we run · 4. do the runners wear · 5. do I call"
+    },
+    {
+      "id": "w3-chart-002",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Who Is in the Photo?",
+      "card": "fill-photo",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "“Where ___?” “On the stairs.”"
+        },
+        {
+          "text": "“What ___?” “An apple.”"
+        },
+        {
+          "text": "“Where ___?” “In the gym.”"
+        },
+        {
+          "text": "“What ___?” “Yoga.”"
+        },
+        {
+          "text": "“Who ___ the photo?” “Sam!”"
+        }
+      ],
+      "answers": [
+        "is Leo sitting",
+        "is he eating",
+        "are the girls",
+        "are they doing",
+        "is taking"
+      ],
+      "cues": [
+        "Leo / sit",
+        "he / eat",
+        "the girls / be",
+        "they / do",
+        "take"
+      ],
+      "pool": [
+        "is Leo sitting",
+        "is he eating",
+        "are the girls",
+        "are they doing",
+        "is taking",
+        "he is eating",
+        "are Leo sitting"
+      ],
+      "hint": "Find the answer in the card. In a question, do / does / is / are comes before the person.",
+      "explain": "1. is Leo sitting · 2. is he eating · 3. are the girls · 4. are they doing · 5. is taking"
+    },
+    {
+      "id": "w3-chart-003",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Meet Elif",
+      "card": "fill-star",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "“How old ___?” “Twelve.”"
+        },
+        {
+          "text": "“Where ___?” “In Izmir.”"
+        },
+        {
+          "text": "“What sport ___?” “Karate.”"
+        },
+        {
+          "text": "“How often ___?” “Five days a week.”"
+        },
+        {
+          "text": "“Who ___ her?” “Her mom!”"
+        },
+        {
+          "text": "“What ___ of?” “The Olympics.”"
+        }
+      ],
+      "answers": [
+        "is she",
+        "does she live",
+        "does she do",
+        "does she train",
+        "teaches",
+        "does she dream"
+      ],
+      "cues": [
+        "she / be",
+        "she / live",
+        "she / do",
+        "she / train",
+        "teach",
+        "she / dream"
+      ],
+      "pool": [
+        "is she",
+        "does she live",
+        "does she do",
+        "does she train",
+        "teaches",
+        "does she dream",
+        "does she lives",
+        "she is"
+      ],
+      "hint": "Find the answer in the card. In a question, do / does / is / are comes before the person.",
+      "explain": "1. is she · 2. does she live · 3. does she do · 4. does she train · 5. teaches · 6. does she dream"
+    },
+    {
+      "id": "w3-chart-004",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Questions about the Trip",
+      "card": "fill-trip",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "“When ___ the school?” “At half past eight.”"
+        },
+        {
+          "text": "“Where ___?” “At the school gate.”"
+        },
+        {
+          "text": "“What ___ at ten?” “We climb a big wall!”"
+        },
+        {
+          "text": "“Where ___?” “By the lake.”"
+        },
+        {
+          "text": "“When ___ home?” “At four.”"
+        }
+      ],
+      "answers": [
+        "does the bus leave",
+        "do we meet",
+        "do we do",
+        "is the picnic",
+        "do we come"
+      ],
+      "cues": [
+        "the bus / leave",
+        "we / meet",
+        "we / do",
+        "the picnic / be",
+        "we / come"
+      ],
+      "pool": [
+        "does the bus leave",
+        "do we meet",
+        "do we do",
+        "is the picnic",
+        "do we come",
+        "do the bus leave",
+        "we meet"
+      ],
+      "hint": "Find the answer in the card. In a question, do / does / is / are comes before the person.",
+      "explain": "1. does the bus leave · 2. do we meet · 3. do we do · 4. is the picnic · 5. do we come"
+    },
+    {
+      "id": "w3-halves-001",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Find the Answer",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Where do you play basketball? — ___"
+        },
+        {
+          "text": "When is your yoga lesson? — ___"
+        },
+        {
+          "text": "Why is the coach shouting? — ___"
+        },
+        {
+          "text": "Who is the boy with the racket? — ___"
+        },
+        {
+          "text": "How do you go to training? — ___"
+        },
+        {
+          "text": "What are you drinking? — ___"
+        }
+      ],
+      "answers": [
+        "In the gym.",
+        "On Tuesday at five.",
+        "Because we are too slow.",
+        "That’s my cousin, Tom.",
+        "By bus.",
+        "Orange juice."
+      ],
+      "pool": [
+        "In the gym.",
+        "On Tuesday at five.",
+        "Because we are too slow.",
+        "That’s my cousin, Tom.",
+        "By bus.",
+        "Orange juice.",
+        "It’s twenty meters long."
+      ],
+      "hint": "Read both halves together. What does the question word ask for?",
+      "explain": "1. In the gym. · 2. On Tuesday at five. · 3. Because we are too slow. · 4. That’s my cousin, Tom. · 5. By bus. · 6. Orange juice."
+    },
+    {
+      "id": "w3-halves-002",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Find the Question",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "___ — Under the bed."
+        },
+        {
+          "text": "___ — Because I’m late."
+        },
+        {
+          "text": "___ — Eleven."
+        },
+        {
+          "text": "___ — My sister!"
+        },
+        {
+          "text": "___ — At nine."
+        }
+      ],
+      "answers": [
+        "Where are your shoes?",
+        "Why are you running?",
+        "How many players are there?",
+        "Who is your favorite player?",
+        "When does the match finish?"
+      ],
+      "pool": [
+        "Where are your shoes?",
+        "Why are you running?",
+        "How many players are there?",
+        "Who is your favorite player?",
+        "When does the match finish?",
+        "When do the match finish?"
+      ],
+      "hint": "Read both halves together. What does the question word ask for?",
+      "explain": "1. Where are your shoes? · 2. Why are you running? · 3. How many players are there? · 4. Who is your favorite player? · 5. When does the match finish?"
+    },
+    {
+      "id": "w3-halves-003",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Where Does It Go?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "It’s hot. The swimmer jumps ___."
+        },
+        {
+          "text": "A dog is coming! The cat climbs ___."
+        },
+        {
+          "text": "Two points! The ball goes ___."
+        },
+        {
+          "text": "The road comes to a river. The bus drives ___."
+        },
+        {
+          "text": "There is a lot of snow. The skier goes ___."
+        }
+      ],
+      "answers": [
+        "into the pool",
+        "up the tree",
+        "through the hoop",
+        "across the bridge",
+        "down the mountain"
+      ],
+      "pool": [
+        "into the pool",
+        "up the tree",
+        "through the hoop",
+        "across the bridge",
+        "down the mountain",
+        "out of the pool"
+      ],
+      "hint": "Read both halves together. Where can the person, the animal or the thing go?",
+      "explain": "1. into the pool · 2. up the tree · 3. through the hoop · 4. across the bridge · 5. down the mountain"
+    },
+    {
+      "id": "w3-halves-004",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "What Happens in Your Body?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "When you run, ___."
+        },
+        {
+          "text": "When you are tired, ___."
+        },
+        {
+          "text": "When you breathe in, ___."
+        },
+        {
+          "text": "When you do yoga, ___."
+        },
+        {
+          "text": "When you learn something new, ___."
+        }
+      ],
+      "answers": [
+        "your heart beats faster",
+        "your body needs a break",
+        "your lungs fill with air",
+        "you stretch your muscles",
+        "your brain works hard"
+      ],
+      "pool": [
+        "your heart beats faster",
+        "your body needs a break",
+        "your lungs fill with air",
+        "you stretch your muscles",
+        "your brain works hard",
+        "your heart beat faster"
+      ],
+      "hint": "Read both halves together. What does your body do then?",
+      "explain": "1. your heart beats faster · 2. your body needs a break · 3. your lungs fill with air · 4. you stretch your muscles · 5. your brain works hard"
+    },
+    {
+      "id": "w3-who-001",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Which Part of the Body?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "It’s in your chest, and it beats all day and all night. It’s your ___."
+        },
+        {
+          "text": "You breathe with them. They’re your ___."
+        },
+        {
+          "text": "It’s in your head. You think with it. It’s your ___."
+        },
+        {
+          "text": "They are hard and white. You have more than 200 of them. They’re your ___."
+        },
+        {
+          "text": "They get bigger when you do a lot of sport. They’re your ___."
+        }
+      ],
+      "answers": [
+        "heart",
+        "lungs",
+        "brain",
+        "bones",
+        "muscles"
+      ],
+      "pool": [
+        "heart",
+        "lungs",
+        "brain",
+        "bones",
+        "muscles",
+        "teeth"
+      ],
+      "hint": "Read the whole clue. The last words help you most.",
+      "explain": "1. heart · 2. lungs · 3. brain · 4. bones · 5. muscles"
+    },
+    {
+      "id": "w3-who-002",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Which Sport Is It?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "You roll a heavy ball and hit ten pins. It’s ___."
+        },
+        {
+          "text": "You stretch and breathe slowly on a mat. It’s ___."
+        },
+        {
+          "text": "You wear a white suit and a belt. It’s ___."
+        },
+        {
+          "text": "You go fast on the ice in special shoes. It’s ___."
+        },
+        {
+          "text": "You run, and then you give a stick to the next runner. It’s a ___."
+        }
+      ],
+      "answers": [
+        "bowling",
+        "yoga",
+        "karate",
+        "skating",
+        "relay race"
+      ],
+      "pool": [
+        "bowling",
+        "yoga",
+        "karate",
+        "skating",
+        "relay race",
+        "swimming"
+      ],
+      "hint": "Read the whole clue. The last words help you most.",
+      "explain": "1. bowling · 2. yoga · 3. karate · 4. skating · 5. relay race"
+    },
+    {
+      "id": "w3-who-003",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "People at the Match",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Who stands in the goal and catches the ball? The ___."
+        },
+        {
+          "text": "Who teaches the team and makes the plan? The ___."
+        },
+        {
+          "text": "Who has a whistle and a yellow card? The ___."
+        },
+        {
+          "text": "Who watches the match and shouts? The ___."
+        },
+        {
+          "text": "Who helps a player with a broken leg? The ___."
+        }
+      ],
+      "answers": [
+        "goalkeeper",
+        "coach",
+        "referee",
+        "fans",
+        "doctor"
+      ],
+      "pool": [
+        "goalkeeper",
+        "coach",
+        "referee",
+        "fans",
+        "doctor",
+        "pilot"
+      ],
+      "hint": "Read the whole clue. The last words help you most.",
+      "explain": "1. goalkeeper · 2. coach · 3. referee · 4. fans · 5. doctor"
     }
   ]
 }

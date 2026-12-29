@@ -116,7 +116,7 @@ export const IMAGES = {
   'v-open': V('open', 'Mia is opening the window.'),
   'v-listen': V('listen', 'Ana is listening to music with headphones.'),
   'v-feed': V('feed', 'Sam is feeding Pepper the cat.'),
-  'sp-balls': SP('balls', 'Mia and Sam are putting many colourful balls into a big basket.'),
+  'sp-balls': SP('balls', 'Mia and Sam are putting many colorful balls into a big basket.'),
   'sp-bat': SP('bat', 'Leo is hitting a baseball with a big bat.'),
   'sp-hoop': SP('hoop', 'Ana is throwing a basketball into the hoop.'),
   'sp-goal': SP('goal', 'Sam is kicking a football into the goal.'),

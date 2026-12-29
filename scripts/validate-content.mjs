@@ -323,7 +323,7 @@ if (w1) {
   if (fq !== 10) err(`week-01 fill questions: ${fq} (spec 10)`);
   expect('change', 'negative', 9); expect('change', 'question', 9);
   expect('fix', 'affirmative', 6); expect('fix', 'negative', 6); expect('fix', 'question', 6);
-  if (w1.core !== 204) err(`week-01 core scored questions: ${w1.core} (spec 204)`);
+  if (w1.core !== 224) err(`week-01 core scored questions: ${w1.core} (spec 224)`);
   if (w1.speaking < 12) err(`week-01 speaking cards: ${w1.speaking} (spec ≥ 12)`);
   if (w1.learnTopics < 12) err(`week-01 learn topics: ${w1.learnTopics} (spec ≥ 12)`);
   const bank = readJSON('data/weeks/week-01/questions.json');

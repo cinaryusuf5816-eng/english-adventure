@@ -64,7 +64,7 @@ const P = (name, alt, w = 1400, h = 1050) => ({ src: `assets/images/week-03/${na
 export const IMAGES = {
   cover: P('week-03-cover', 'A big obstacle course: Sam, Mia, Leo and Ana are moving along the path.', 1400, 788),
   'prep-around': P('around', 'Sam is running around an orange cone.'),
-  'prep-through': P('through', 'Mia is climbing through a big colourful hoop.'),
+  'prep-through': P('through', 'Mia is climbing through a big colorful hoop.'),
   'prep-over': P('over', 'Leo is jumping over the hurdles.'),
   'prep-up': P('up', 'Ana is climbing up a wooden ladder.'),
   'prep-down': P('down', 'Sam is sliding down a red slide.'),
@@ -96,7 +96,7 @@ export const IMAGES = {
   'w-strong': P('strong', 'Ana is standing on a hill. She looks strong and proud.'),
   'a-bowling': P('bowling', 'Sam is bowling. A blue ball is rolling towards the pins.'),
   'a-yoga': P('yoga', 'Ana is doing yoga on a purple mat in a garden.'),
-  'a-stairs': P('stairs', 'Leo is walking up the colourful stairs at school.'),
+  'a-stairs': P('stairs', 'Leo is walking up the colorful stairs at school.'),
   'a-video': P('exercise-video', 'Mia is following an exercise video on the TV at home.'),
   'a-games': P('video-games', 'Sam is sitting on the sofa and playing video games.'),
   's-sad': P('disappointed', 'Ana is standing by the net. She looks disappointed.'),

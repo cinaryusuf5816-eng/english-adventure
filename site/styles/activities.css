@@ -213,6 +213,7 @@
 .cloze-gap.is-wrong::before { content: "✗ "; }
 .q-cloze .answer-input { font-size: 1em; width: 9em; max-width: 70vw; }
 .cloze-cue { margin-left: 0.3em; color: var(--ink-soft); font-size: 0.85em; }
+.question-card { scroll-margin-top: 84px; } /* under the sticky top bar */
 .cloze-box { position: sticky; bottom: 8px; z-index: 5; display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0.7rem; border: 3px dashed var(--teal-600); border-radius: 12px; background: var(--teal-100); box-shadow: 0 -6px 16px rgba(40, 30, 10, 0.12); }
 .cloze-box[hidden] { display: none; }
 .cloze-box .token { min-height: 46px; font-size: clamp(1rem, 0.9rem + 0.45vw, 1.25rem); text-align: left; }

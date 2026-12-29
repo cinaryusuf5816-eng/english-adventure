@@ -1,0 +1,2968 @@
+{
+ "questions": {
+  "w4-hp-011": {
+   "was": "head + ache = ___",
+   "hint": "Put the two words together."
+  },
+  "w4-hp-012": {
+   "was": "ear + ache = ___",
+   "text": "Mia can’t hear well today. One side of her head hurts. What’s the matter?",
+   "options": [
+    "She has an earache.",
+    "She has a toothache.",
+    "She has a sore throat."
+   ],
+   "hint": "What do you hear with?",
+   "explain": "Mia has an earache."
+  },
+  "w4-hp-013": {
+   "was": "tooth + ache = ___",
+   "text": "Leo can’t eat his apple. His cheek hurts. What’s the matter?",
+   "options": [
+    "He has a toothache.",
+    "He has an earache.",
+    "He has a headache."
+   ],
+   "hint": "What do you use to eat an apple?",
+   "explain": "Leo has a toothache."
+  },
+  "w4-hp-014": {
+   "was": "stomach + ache = ___",
+   "text": "Leo doesn’t want his lunch. His tummy hurts. What’s the matter?",
+   "options": [
+    "He has a stomachache.",
+    "He has an earache.",
+    "He has a headache."
+   ],
+   "hint": "Where does your food go?",
+   "explain": "Leo has a stomachache."
+  },
+  "w4-hp-015": {
+   "was": "My throat hurts. I have a sore ___.",
+   "text": "It hurts when Mia eats or talks. She has a sore ___.",
+   "hint": "Look at Mia’s hand.",
+   "explain": "Mia has a sore throat."
+  },
+  "w4-hp-016": {
+   "was": "Ouch! My ___ hurts.",
+   "options": [
+    "leg",
+    "arm",
+    "head"
+   ]
+  },
+  "w4-hp-017": {
+   "was": "Mia’s nose is red. She has a ___.",
+   "options": [
+    "cold",
+    "toothache",
+    "headache"
+   ],
+   "hint": "Why does she need tissues?"
+  },
+  "w4-hp-018": {
+   "was": "Ana is very hot. She has a ___.",
+   "options": [
+    "fever",
+    "toothache",
+    "runny nose"
+   ],
+   "hint": "What does the thermometer show?"
+  },
+  "w4-hp-019": {
+   "was": "Achoo! Ana is ___.",
+   "options": [
+    "sneezing",
+    "coughing",
+    "drinking"
+   ],
+   "hint": "Air comes out of her nose very fast."
+  },
+  "w4-hp-020": {
+   "was": "Sam is ___ into his elbow.",
+   "hint": "His throat makes a loud noise."
+  },
+  "w4-hp-021": {
+   "was": "Mia has ___ earache.",
+   "hint": "Listen to the first sound in earache."
+  },
+  "w4-hp-022": {
+   "was": "Leo ___ a stomachache.",
+   "hint": "Is Leo he or they?"
+  },
+  "w4-hp-023": {
+   "was": "The doctor asks: What’s ___?",
+   "hint": "He asks about the problem. There is no the before the gap."
+  },
+  "w4-hp-024": {
+   "was": "Which one is a health problem?",
+   "options": [
+    "a headache",
+    "a hairbrush",
+    "a thermometer"
+   ],
+   "hint": "Which one hurts?"
+  },
+  "w4-hp-025": {
+   "was": "Too much candy can give you a ___.",
+   "hint": "Where does sugar stay after you eat?"
+  },
+  "w4-hy-010": {
+   "was": "I ___ my hair.",
+   "options": [
+    "comb",
+    "wipe",
+    "take"
+   ]
+  },
+  "w4-dr-001": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-002": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-003": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-004": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-005": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-006": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-007": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-008": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-009": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-010": {
+   "was": "Look. What is it?",
+   "text": "Look. Which action is this?"
+  },
+  "w4-dr-018": {
+   "was": "The patient asks for advice:",
+   "options": [
+    "What should I do?",
+    "What do you do?",
+    "What are you doing?"
+   ]
+  },
+  "w4-wv-005": {
+   "was": "Sam has dirty hands. He should ___ them.",
+   "hint": "You need water and soap for this."
+  },
+  "w4-wv-007": {
+   "was": "The children fill bottles at the ___.",
+   "options": [
+    "river",
+    "school",
+    "shop"
+   ],
+   "hint": "Look at the picture. Where is the water?"
+  },
+  "w4-wv-008": {
+   "was": "She is ___ a heavy bottle.",
+   "hint": "The bottle is in her arms, and she is walking."
+  },
+  "w4-wv-009": {
+   "was": "A ___ takes water from deep under the ground.",
+   "text": "People get water from deep under the ground. They use a ___.",
+   "options": [
+    "well",
+    "river",
+    "bottle"
+   ],
+   "hint": "It is a deep hole, often with a bucket.",
+   "explain": "People get water from a well."
+  },
+  "w4-wv-010": {
+   "was": "A solar panel uses the ___ to make power.",
+   "hint": "You can’t see it at night."
+  },
+  "w4-wv-016": {
+   "was": "Leo shares his crayons. He is being ___.",
+   "hint": "Leo thinks about Ana, too."
+  },
+  "w4-mc-050": {
+   "was": "Which sentence is right?",
+   "delete": true
+  },
+  "w4-mc-057": {
+   "was": "head + ache = ___",
+   "delete": true
+  },
+  "w4-fb-030": {
+   "was": "Get well soon___",
+   "text": "Write it with a strong feeling: Get well soon___"
+  },
+  "w4-fb-031": {
+   "was": "I have a cold___",
+   "text": "Say it in a normal voice: I have a cold___"
+  },
+  "w4-fx-017": {
+   "was": "Mia has a earache.",
+   "options": [
+    "an",
+    "some",
+    "two"
+   ],
+   "hint": "Listen to the first sound in earache."
+  },
+  "w4-fx-018": {
+   "was": "Sam have a headache.",
+   "options": [
+    "has",
+    "is",
+    "having"
+   ],
+   "hint": "Is Sam he or they?"
+  },
+  "w4-health-riddles-009": {
+   "was": "It changes sunlight into energy.",
+   "hint": "It is often on a roof."
+  },
+  "w4-health-riddles-013": {
+   "was": "You find something that isn’t yours, and you give it back.",
+   "options": [
+    "honesty",
+    "gratefulness",
+    "hygiene"
+   ]
+  },
+  "w4-health-riddles-014": {
+   "was": "You do your jobs at home, and nobody has to remind you.",
+   "options": [
+    "responsibility",
+    "gratefulness",
+    "hygiene"
+   ]
+  },
+  "w4-health-riddles-015": {
+   "was": "You say thank you, and you really mean it.",
+   "text": "Someone helps you, and you say thank you from your heart.",
+   "hint": "How do you feel when someone helps you?"
+  },
+  "w4-ld-012": {
+   "was": "We can see germs with our eyes.",
+   "explain": "False. Germs are very small. We can’t see them."
+  },
+  "w4-ld-014": {
+   "was": "What should Leo do today? He should run.",
+   "explain": "False. He shouldn’t run today."
+  },
+  "w4-ld-017": {
+   "was": "The water from the tap is dirty.",
+   "explain": "False. The water from the tap is clean."
+  },
+  "w4-ld-018": {
+   "was": "Mia is a kind friend.",
+   "hint": "What does Mia do for Sam?"
+  },
+  "w4-cd-007": {
+   "was": "How are you ___, Mia? / Not very well. I have a headache.",
+   "options": [
+    "feeling",
+    "going",
+    "having"
+   ],
+   "hint": "The nurse asks about Mia’s body."
+  },
+  "w4-cd-012": {
+   "was": "This card is for you, Sam. Get well ___! / Thanks, Mia!",
+   "hint": "Sam is sick. When does Mia want him to get better?"
+  },
+  "w4-mc-001": {
+   "was": "Ana ___ in bed.",
+   "hint": "Is this good or bad for Ana? Then check the verb after should.",
+   "text": "Ana is sick. She ___ in bed.",
+   "explain": "Ana is sick. She should rest in bed."
+  },
+  "w4-mc-002": {
+   "was": "Sam ___ lots of water.",
+   "hint": "Is this good or bad for Sam? Then check the verb after should."
+  },
+  "w4-mc-003": {
+   "was": "Leo ___ to the doctor.",
+   "hint": "Is this good or bad for Leo? Then check the verb after should."
+  },
+  "w4-mc-004": {
+   "was": "Leo ___ to the dentist.",
+   "hint": "Is this good or bad for Leo? Then check the verb after should."
+  },
+  "w4-mc-005": {
+   "was": "Mia ___ to the school nurse.",
+   "hint": "Is this good or bad for Mia? Then check the verb after should."
+  },
+  "w4-mc-006": {
+   "was": "Ana ___ some medicine.",
+   "hint": "Is this good or bad for Ana? Then check the verb after should.",
+   "text": "Ana has a bad cough. She ___ some medicine.",
+   "explain": "Ana has a bad cough. She should take some medicine."
+  },
+  "w4-mc-007": {
+   "was": "Mia ___ a tissue.",
+   "hint": "Is this good or bad for Mia? Then check the verb after should."
+  },
+  "w4-mc-008": {
+   "was": "Ana ___ her mouth.",
+   "hint": "Is this good or bad for Ana? Then check the verb after should."
+  },
+  "w4-mc-009": {
+   "was": "Sam ___ his temperature.",
+   "hint": "Is this good or bad for Sam? Then check the verb after should.",
+   "text": "Sam feels hot. Dad ___ Sam’s temperature.",
+   "explain": "Sam feels hot. Dad should take Sam’s temperature."
+  },
+  "w4-mc-010": {
+   "was": "Leo ___ on a bandage.",
+   "hint": "Is this good or bad for Leo? Then check the verb after should."
+  },
+  "w4-mc-011": {
+   "was": "Mia ___ at home.",
+   "hint": "Is this good or bad for Mia? Then check the verb after should.",
+   "text": "Mia has a fever. She ___ at home.",
+   "explain": "Mia has a fever. She should stay at home."
+  },
+  "w4-mc-012": {
+   "was": "Ana ___ her hands.",
+   "hint": "Is this good or bad for Ana? Then check the verb after should."
+  },
+  "w4-mc-013": {
+   "was": "Mia ___ her teeth.",
+   "hint": "Is this good or bad for Mia? Then check the verb after should."
+  },
+  "w4-mc-014": {
+   "was": "Sam ___ his hair.",
+   "hint": "Is this good or bad for Sam? Then check the verb after should."
+  },
+  "w4-mc-015": {
+   "was": "Leo ___ his face.",
+   "hint": "Is this good or bad for Leo? Then check the verb after should."
+  },
+  "w4-mc-016": {
+   "was": "Ana ___ hand gel.",
+   "hint": "Is this good or bad for Ana? Then check the verb after should."
+  },
+  "w4-mc-017": {
+   "was": "Leo ___ his nails.",
+   "hint": "Is this good or bad for Leo? Then check the verb after should.",
+   "prompt": "Leo's nails are very long. He ___ them.",
+   "options": [
+    "should cut",
+    "shouldn't cut",
+    "should cuts"
+   ],
+   "explain": "Leo's nails are very long. He should cut them."
+  },
+  "w4-mc-018": {
+   "was": "Sam ___ a shower.",
+   "hint": "Is this good or bad for Sam? Then check the verb after should."
+  },
+  "w4-mc-019": {
+   "was": "Mia ___ her mouth.",
+   "hint": "Is this good or bad for Mia? Then check the verb after should."
+  },
+  "w4-mc-020": {
+   "was": "Ana ___ used tissues away.",
+   "hint": "Is this good or bad for Ana? Then check the verb after should."
+  },
+  "w4-mc-021": {
+   "was": "Leo ___ a drink.",
+   "hint": "What can go from Leo to Ana? Then check the verb after should."
+  },
+  "w4-mc-022": {
+   "was": "Ana ___ to school with a fever.",
+   "hint": "Can the other children get sick too? Then check the verb after should."
+  },
+  "w4-mc-023": {
+   "was": "Sam ___ football today.",
+   "hint": "Is running good for a leg that hurts? Then check the verb after should."
+  },
+  "w4-mc-024": {
+   "was": "Leo ___ lots of candy.",
+   "hint": "What does a lot of candy do to teeth? Then check the verb after should."
+  },
+  "w4-mc-025": {
+   "was": "Ana ___ on people.",
+   "hint": "Where do the germs go? Then check the verb after should."
+  },
+  "w4-mc-026": {
+   "was": "Sam ___ with dirty hands.",
+   "hint": "What goes into his mouth with the food? Then check the verb after should."
+  },
+  "w4-mc-027": {
+   "was": "Ana ___ used tissues.",
+   "hint": "What is on a used tissue? Then check the verb after should."
+  },
+  "w4-mc-028": {
+   "was": "Leo ___ his nails.",
+   "hint": "What is under his nails? Then check the verb after should."
+  },
+  "w4-should-gap-001": {
+   "was": "I am thirsty. I ___ some water.",
+   "hint": "What does a thirsty person need? Check the verb ending, too."
+  },
+  "w4-should-gap-002": {
+   "was": "Leo’s tooth hurts. He ___ to the dentist.",
+   "hint": "Who can help with a bad tooth? Check the verb ending, too."
+  },
+  "w4-should-gap-003": {
+   "was": "Mia has a fever. She ___ in bed.",
+   "hint": "Does rest help when you are sick? Check the verb ending, too."
+  },
+  "w4-should-gap-004": {
+   "was": "We are going to eat lunch. We ___ our hands.",
+   "hint": "What is on your hands before lunch? Check the verb ending, too."
+  },
+  "w4-should-gap-005": {
+   "was": "Ana has a bad cough. She ___ some medicine.",
+   "prompt": "Ana’s nose is running. She ___ a tissue.",
+   "options": [
+    "should use",
+    "shouldn’t use",
+    "should uses"
+   ],
+   "hint": "Is it a good idea for a running nose? Check the verb ending, too.",
+   "explain": "Ana’s nose is running. She should use a tissue."
+  },
+  "w4-should-gap-006": {
+   "was": "There is a cut on Sam’s finger. He ___ on a bandage.",
+   "hint": "How can he keep the cut clean? Check the verb ending, too."
+  },
+  "w4-should-gap-007": {
+   "was": "You are sneezing. You ___ a tissue.",
+   "hint": "Where do the germs go when you sneeze? Check the verb ending, too."
+  },
+  "w4-should-gap-008": {
+   "was": "It is very cold outside. They ___ warm clothes.",
+   "hint": "What keeps your body warm? Check the verb ending, too."
+  },
+  "w4-should-gap-009": {
+   "was": "My brother is always tired. He ___ to bed early.",
+   "hint": "What does a tired person need? Check the verb ending, too."
+  },
+  "w4-should-gap-010": {
+   "was": "My sister only eats candy. She ___ more fruit.",
+   "hint": "Is candy enough for a healthy body? Check the verb ending, too."
+  },
+  "w4-should-gap-011": {
+   "was": "Dad’s back hurts a lot. He ___ a doctor.",
+   "hint": "Who knows a lot about bad backs? Check the verb ending, too."
+  },
+  "w4-should-gap-012": {
+   "was": "You are coughing. You ___ your mouth.",
+   "hint": "Where do the germs go when you cough? Check the verb ending, too."
+  },
+  "w4-should-gap-013": {
+   "was": "The sun is very hot. The children ___ hats.",
+   "hint": "What can the hot sun do to your head? Check the verb ending, too."
+  },
+  "w4-should-gap-014": {
+   "was": "It is bedtime. I ___ my teeth.",
+   "hint": "What do teeth need before you sleep? Check the verb ending, too."
+  },
+  "w4-should-gap-015": {
+   "was": "Leo’s tooth hurts. He ___ more candy.",
+   "hint": "What does candy do to a bad tooth? Check the verb ending, too."
+  },
+  "w4-should-gap-016": {
+   "was": "Ana has a fever. She ___ to school today.",
+   "hint": "Can the other children get sick too? Check the verb ending, too."
+  },
+  "w4-should-gap-017": {
+   "was": "Our hands are full of mud. We ___ with dirty hands.",
+   "hint": "What goes into your mouth with the food? Check the verb ending, too."
+  },
+  "w4-should-gap-018": {
+   "was": "Sneezing sends germs everywhere. You ___ on people.",
+   "hint": "Do other people want your germs? Check the verb ending, too."
+  },
+  "w4-should-gap-019": {
+   "was": "Sam’s leg hurts. He ___ today.",
+   "hint": "Is running good for a leg that hurts? Check the verb ending, too."
+  },
+  "w4-should-gap-020": {
+   "was": "Mia has a sore throat. She ___.",
+   "hint": "Does shouting help a sore throat? Check the verb ending, too."
+  },
+  "w4-should-gap-021": {
+   "was": "One of them has a cold. They ___ a bottle.",
+   "hint": "What can go from mouth to mouth? Check the verb ending, too."
+  },
+  "w4-should-gap-022": {
+   "was": "I have school in the morning. I ___ TV all night.",
+   "hint": "How do you feel at school after no sleep? Check the verb ending, too."
+  },
+  "w4-should-gap-023": {
+   "was": "My brother can’t sleep. He ___ cola at night.",
+   "hint": "Does cola help you sleep? Check the verb ending, too."
+  },
+  "w4-should-gap-024": {
+   "was": "The pan is very hot! My sister ___ the pan.",
+   "hint": "What can happen to her hand? Check the verb ending, too."
+  },
+  "w4-should-gap-025": {
+   "was": "There are lots of cars. The children ___ in the road.",
+   "hint": "Is it a safe place to play? Check the verb ending, too."
+  },
+  "w4-should-gap-026": {
+   "was": "Dad’s back hurts. He ___ heavy boxes.",
+   "hint": "What can heavy boxes do to his back? Check the verb ending, too."
+  },
+  "w4-should-gap-027": {
+   "was": "There are germs under your nails. You ___ your nails.",
+   "hint": "What goes into your mouth with your nails? Check the verb ending, too."
+  },
+  "w4-should-gap-028": {
+   "was": "Clean water is important. We ___ the tap open.",
+   "hint": "What happens to all that water? Check the verb ending, too.",
+   "text": "Clean water is important. We ___ the tap on.",
+   "explain": "Clean water is important. We shouldn’t leave the tap on."
+  },
+  "w4-should-sentence-014": {
+   "was": "Clean water is important. Which sentence is right?",
+   "options": [
+    "We shouldn’t leave the tap on.",
+    "We shouldn’t to leave the tap on.",
+    "We don’t should leave the tap on."
+   ],
+   "explain": "We shouldn’t leave the tap on.",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-fill-020": {
+   "was": "Clean water is important. We ___ the tap open.",
+   "text": "Clean water is important. We ___ the tap on.",
+   "explain": "Clean water is important. We shouldn’t leave the tap on."
+  },
+  "w4-should-change-012": {
+   "was": "We leave the tap open.",
+   "from": "We leave the tap on.",
+   "addAnswer": [
+    "We should not leave the tap on."
+   ],
+   "explain": "We shouldn’t leave the tap on.",
+   "hint": "Where does shouldn’t go: before or after the verb?",
+   "sentence": "We shouldn’t leave the tap on."
+  },
+  "w4-mc-031": {
+   "was": "Ana is sneezing. What is the best advice?",
+   "options": [
+    "She should use a tissue.",
+    "She should share her drink.",
+    "She should sneeze into her hands."
+   ]
+  },
+  "w4-mc-032": {
+   "was": "Sam is coughing. What is the best advice?",
+   "options": [
+    "He should cover his mouth.",
+    "He should turn to his friends.",
+    "He should share his water bottle."
+   ]
+  },
+  "w4-mc-035": {
+   "was": "Mia has a sore throat. What is the best advice?",
+   "options": [
+    "She should drink warm water.",
+    "She should shout and sing.",
+    "She should talk on the phone for an hour."
+   ]
+  },
+  "w4-mc-041": {
+   "was": "Ana feels very hot. What is the best advice?",
+   "options": [
+    "She should take her temperature.",
+    "She should put on a thick coat.",
+    "She should cut her nails."
+   ]
+  },
+  "w4-mc-043": {
+   "was": "Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-mc-044": {
+   "was": "Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-001": {
+   "was": "The sun is very hot. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-002": {
+   "was": "It is bedtime. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-003": {
+   "was": "Leo feels sick. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-004": {
+   "was": "Mia feels sick in class. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-005": {
+   "was": "The air in this room is bad. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-006": {
+   "was": "My friends sit on the sofa all day. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-007": {
+   "was": "Ana’s throat hurts. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-008": {
+   "was": "Sam is very dirty after football. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-009": {
+   "was": "Mom has a headache. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-010": {
+   "was": "You are always hungry at school. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-011": {
+   "was": "The doctor says walking is good for Grandpa. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-should-sentence-012": {
+   "was": "There is mud in the cut on my knee. Which sentence is right?",
+   "hint": "Look at should and the verb after it. Does anything change? Do we need “to”?"
+  },
+  "w4-mc-045": {
+   "was": "Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-013": {
+   "was": "There are germs under your nails. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-015": {
+   "was": "Too many chips are bad for you. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-016": {
+   "was": "Ana has an earache. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-017": {
+   "was": "Sam feels hot and his head hurts. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-018": {
+   "was": "Mia has a bad cold. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-019": {
+   "was": "This medicine is for me, not for you. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-020": {
+   "was": "I need energy for school. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-021": {
+   "was": "Leo’s feet are cold. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-022": {
+   "was": "The river is dirty. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-023": {
+   "was": "It is snowing. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-should-sentence-024": {
+   "was": "The baby puts everything in her mouth. Which sentence is right?",
+   "hint": "How do we make should negative? Then look at the verb after it."
+  },
+  "w4-mc-046": {
+   "was": "Which sentence is right?",
+   "hint": "It is a question. Which word moves, and where does it go?"
+  },
+  "w4-mc-047": {
+   "was": "Which sentence is right?",
+   "hint": "Which word starts the question? Does the verb change after Ana?"
+  },
+  "w4-fb-023": {
+   "was": "___ I go to the doctor?",
+   "pool": [
+    "Should",
+    "Am",
+    "Does"
+   ]
+  },
+  "w4-fb-024": {
+   "was": "___ Ana go to school with a fever?",
+   "pool": [
+    "Should",
+    "Do",
+    "Is"
+   ]
+  },
+  "w4-jb-008": {
+   "was": "Leo should put on a bandage",
+   "addAnswer": [
+    "Leo should put a bandage on"
+   ]
+  },
+  "w4-jb-023": {
+   "was": "Should Leo put on a bandage",
+   "addAnswer": [
+    "Should Leo put a bandage on"
+   ]
+  },
+  "w4-should-order-024": {
+   "was": "Should we throw the tissue away",
+   "addAnswer": [
+    "Should we throw away the tissue"
+   ]
+  },
+  "w4-should-order-011": {
+   "was": "We shouldn’t eat with dirty hands",
+   "sentence": "We shouldn’t shout in the library",
+   "explain": "We shouldn’t shout in the library."
+  },
+  "w4-should-order-012": {
+   "was": "You shouldn’t sneeze on people",
+   "sentence": "You shouldn’t run in the classroom",
+   "explain": "You shouldn’t run in the classroom."
+  },
+  "w4-cs-001": {
+   "was": "Ana rests in bed.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-002": {
+   "was": "Sam drinks lots of water.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-003": {
+   "was": "Leo goes to the dentist.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-004": {
+   "was": "Mia uses a tissue.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-005": {
+   "was": "Ana covers her mouth.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-006": {
+   "was": "Leo puts on a bandage.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-007": {
+   "was": "Leo shares a drink.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-008": {
+   "was": "Ana goes to school with a fever.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-009": {
+   "was": "Leo eats lots of candy.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-010": {
+   "was": "Ana sneezes on people.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-cs-011": {
+   "was": "Sam eats with dirty hands.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-should-change-001": {
+   "was": "The children wear hats.",
+   "hint": "Where does should go: before or after the verb?"
+  },
+  "w4-should-change-002": {
+   "was": "I brush my teeth.",
+   "hint": "Where does should go: before or after the verb?"
+  },
+  "w4-should-change-003": {
+   "was": "Leo rests for an hour.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-should-change-004": {
+   "was": "Mia tells the teacher.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-should-change-005": {
+   "was": "We open the window.",
+   "hint": "Where does should go: before or after the verb?"
+  },
+  "w4-should-change-006": {
+   "was": "My friends play outside.",
+   "hint": "Where does should go: before or after the verb?"
+  },
+  "w4-should-change-007": {
+   "was": "Ana drinks warm tea.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-should-change-008": {
+   "was": "Sam takes a shower.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-should-change-009": {
+   "was": "Mom rests on the sofa.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?"
+  },
+  "w4-should-change-010": {
+   "was": "You eat breakfast.",
+   "hint": "Where does should go: before or after the verb?"
+  },
+  "w4-should-change-011": {
+   "was": "You bite your nails.",
+   "hint": "Where does shouldn’t go: before or after the verb?",
+   "addAnswer": [
+    "You should not bite your nails."
+   ]
+  },
+  "w4-should-change-013": {
+   "was": "My friends eat chips every day.",
+   "hint": "Where does shouldn’t go: before or after the verb?",
+   "addAnswer": [
+    "My friends should not eat chips every day."
+   ]
+  },
+  "w4-should-change-014": {
+   "was": "Ana listens to loud music.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?",
+   "addAnswer": [
+    "Ana should not listen to loud music."
+   ]
+  },
+  "w4-should-change-015": {
+   "was": "Sam sits in the hot sun.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?",
+   "addAnswer": [
+    "Sam should not sit in the hot sun."
+   ]
+  },
+  "w4-should-change-016": {
+   "was": "Mia swims today.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?",
+   "addAnswer": [
+    "Mia should not swim with a fever."
+   ],
+   "from": "Mia swims with a fever.",
+   "sentence": "Mia shouldn’t swim with a fever.",
+   "explain": "Mia shouldn’t swim with a fever."
+  },
+  "w4-should-change-017": {
+   "was": "You take my medicine.",
+   "hint": "Where does shouldn’t go: before or after the verb?",
+   "addAnswer": [
+    "You should not take my medicine."
+   ]
+  },
+  "w4-should-change-018": {
+   "was": "I skip breakfast.",
+   "hint": "Where does shouldn’t go: before or after the verb?",
+   "addAnswer": [
+    "I should not skip breakfast."
+   ]
+  },
+  "w4-should-change-019": {
+   "was": "Leo wears wet socks.",
+   "hint": "Which word goes before the verb? What happens to the verb ending?",
+   "addAnswer": [
+    "Leo should not wear wet socks."
+   ]
+  },
+  "w4-should-change-020": {
+   "was": "They drink river water.",
+   "hint": "Where does shouldn’t go: before or after the verb?",
+   "addAnswer": [
+    "They should not drink river water."
+   ]
+  },
+  "w4-should-change-023": {
+   "was": "Ana should take some medicine.",
+   "delete": true
+  },
+  "w4-fx-001": {
+   "was": "Mia should rests in bed.",
+   "hint": "Look at the verb after should. Is the ending right?",
+   "pool": [
+    "rest",
+    "resting",
+    "to rest"
+   ]
+  },
+  "w4-fx-002": {
+   "was": "Leo should goes to the doctor.",
+   "hint": "Look at the verb after should. Is the ending right?",
+   "pool": [
+    "go",
+    "going",
+    "to go"
+   ]
+  },
+  "w4-fx-003": {
+   "was": "Ana should takes some medicine.",
+   "hint": "Look at the verb after should. Is the ending right?",
+   "pool": [
+    "take",
+    "took",
+    "to take"
+   ]
+  },
+  "w4-fx-007": {
+   "was": "Leo shouldn't eats candy.",
+   "hint": "Look at the verb after shouldn’t. Is the ending right?",
+   "pool": [
+    "eat",
+    "eating",
+    "to eat"
+   ]
+  },
+  "w4-fx-009": {
+   "was": "Should Leo goes to the dentist?",
+   "hint": "The question starts with Should. Which form of the verb comes after Leo?",
+   "pool": [
+    "go",
+    "went",
+    "to go"
+   ]
+  },
+  "w4-fx-008": {
+   "was": "We don't sneeze on people.",
+   "sentence": "We shouldn't sneeze on people.",
+   "wrongWord": "should",
+   "rightWord": "shouldn't",
+   "hint": "Look at the germs. Is this good advice?",
+   "pool": [
+    "shouldn't",
+    "does",
+    "are"
+   ]
+  },
+  "w4-fx-010": {
+   "was": "Do I go to the doctor?",
+   "sentence": "Should I go to the doctor?",
+   "wrongWord": "going",
+   "rightWord": "go",
+   "hint": "The question starts with Should. Which form of the verb comes after I?",
+   "pool": [
+    "go",
+    "went",
+    "to go"
+   ]
+  },
+  "w4-should-fix-002": {
+   "was": "We shoulds wash our hands.",
+   "hint": "One word has an ending that it never takes. Which one?",
+   "pool": [
+    "should",
+    "should to",
+    "is should"
+   ]
+  },
+  "w4-should-fix-004": {
+   "was": "My sister shoulds eat more fruit.",
+   "hint": "One word has an ending that it never takes. Which one?",
+   "pool": [
+    "should",
+    "should to",
+    "is should"
+   ]
+  },
+  "w4-should-fix-006": {
+   "was": "Mia shoulds tell the teacher.",
+   "hint": "One word has an ending that it never takes. Which one?",
+   "pool": [
+    "should",
+    "should to",
+    "is should"
+   ]
+  },
+  "w4-should-fix-008": {
+   "was": "You shoulds eat breakfast.",
+   "hint": "One word has an ending that it never takes. Which one?",
+   "pool": [
+    "should",
+    "should to",
+    "is should"
+   ]
+  },
+  "w4-should-fix-023": {
+   "was": "Should Sam rests?",
+   "sentence": "Should Sam rest now?",
+   "wrongWord": "rests",
+   "rightWord": "rest",
+   "explain": "Should Sam rest now?",
+   "pool": [
+    "rest",
+    "resting",
+    "to rest"
+   ]
+  },
+  "w4-should-situation-001": {
+   "was": "Leo wants to help a friend who fell down and is crying. What should he do first?",
+   "options": [
+    "He should ask, “Are you OK?”",
+    "He should take a photo.",
+    "He should finish his game first."
+   ]
+  },
+  "w4-should-situation-003": {
+   "was": "Sam finds a phone on a bench in the park.",
+   "options": [
+    "He should look for the owner or tell an adult.",
+    "He should keep it.",
+    "He should play a game on it."
+   ]
+  },
+  "w4-should-situation-004": {
+   "was": "Ana’s eyes hurt. She is on her tablet for four hours every day.",
+   "options": [
+    "She shouldn’t look at a screen for so long.",
+    "She should sit closer to the screen.",
+    "She should use her phone, not her tablet."
+   ]
+  },
+  "w4-should-situation-005": {
+   "was": "The soup is boiling hot, and Leo’s little brother wants to eat it now.",
+   "options": [
+    "He should wait a few minutes.",
+    "He should eat it very fast.",
+    "He should drink it from the bowl."
+   ]
+  },
+  "w4-should-situation-007": {
+   "was": "Dad is driving, and his phone rings.",
+   "options": [
+    "He shouldn’t answer it while he is driving.",
+    "He should write a short message.",
+    "He should look at the phone to see who it is."
+   ]
+  },
+  "w4-should-situation-008": {
+   "was": "A new boy in class doesn’t speak much, and he sits alone at lunch.",
+   "options": [
+    "You should invite him to your table.",
+    "You should laugh at him.",
+    "You should talk about him with your friends."
+   ]
+  },
+  "w4-should-situation-009": {
+   "was": "Grandpa can’t find his glasses, and he wants to take his medicine.",
+   "options": [
+    "He should ask someone to read the label.",
+    "He should choose a bottle by its color.",
+    "He should take a little from every bottle."
+   ]
+  },
+  "w4-should-situation-011": {
+   "was": "There is a lot of snow, and Ana wants to walk to school in sandals.",
+   "options": [
+    "She should wear boots.",
+    "She should wear socks with her sandals.",
+    "She should wear her slippers."
+   ]
+  },
+  "w4-should-situation-012": {
+   "was": "Your friend tells you a secret. She isn’t in danger.",
+   "options": [
+    "You shouldn’t tell the class.",
+    "You should tell only one or two friends.",
+    "You should write it in the class chat."
+   ]
+  },
+  "w4-should-situation-013": {
+   "was": "Leo cuts his finger on some paper. There is a little blood.",
+   "options": [
+    "He should wash it and put on a bandage.",
+    "He should clean it with a used tissue.",
+    "He should put his finger in his mouth."
+   ]
+  },
+  "w4-should-situation-014": {
+   "was": "Mia wants to pet a big dog she doesn’t know.",
+   "options": [
+    "She should ask the owner first.",
+    "She should run to it and hug it.",
+    "She should touch it when it isn’t looking."
+   ]
+  },
+  "w4-should-situation-015": {
+   "was": "It is hot, and the class is on a long walk. Sam’s bottle is empty.",
+   "options": [
+    "He should fill it at a clean tap.",
+    "He should drink from the river.",
+    "He should wait for water until he gets home."
+   ]
+  },
+  "w4-should-situation-020": {
+   "was": "Mom has a headache, and Sam wants to practise the drums.",
+   "options": [
+    "He should play later.",
+    "He should play next to her bed.",
+    "He should play with the door open."
+   ]
+  },
+  "w4-should-finish-006": {
+   "was": "Ana should eat something before school. If she doesn’t, ___.",
+   "options": [
+    "she can’t think well",
+    "she has more energy",
+    "she is never hungry"
+   ]
+  },
+  "w4-should-finish-011": {
+   "was": "Sam should practise more, but he ___.",
+   "options": [
+    "shouldn’t play when his arm hurts",
+    "should practise",
+    "shouldn’t plays today"
+   ]
+  },
+  "w4-should-finish-013": {
+   "was": "You should put the milk in the fridge, or ___.",
+   "options": [
+    "it can go bad",
+    "it can get better",
+    "it is cold"
+   ],
+   "explain": "You should put the milk in the fridge, or it can go bad."
+  },
+  "w4-should-same-010": {
+   "was": "Ana needs a warm coat today.",
+   "options": [
+    "Ana should wear a warm coat.",
+    "Ana should take off her coat.",
+    "Ana shouldn’t wear a coat today."
+   ]
+  },
+  "w4-ld-002": {
+   "was": "Mia should go to school.",
+   "explain": "False. Mia shouldn't go to school."
+  },
+  "w4-ld-005": {
+   "was": "Leo shouldn't go to the dentist.",
+   "explain": "False. Leo should go to the dentist."
+  },
+  "w4-ld-008": {
+   "was": "Sam always cuts his nails.",
+   "explain": "False. Sam isn't cutting his nails this week.",
+   "hint": "Find the line about his nails."
+  },
+  "w4-ld-011": {
+   "was": "Ana never washes her hands.",
+   "explain": "False. Ana always washes her hands.",
+   "hint": "Find the line about her hands."
+  },
+  "w4-should-decide-005": {
+   "was": "You should go to bed at nine.",
+   "statement": "You shouldn’t stay up until eleven.",
+   "explain": "True. You should go to bed at nine."
+  },
+  "w4-should-decide-007": {
+   "was": "You shouldn’t take your tablet to bed.",
+   "statement": "You shouldn’t use a tablet in bed.",
+   "explain": "True. Read the last sentence."
+  },
+  "w4-should-decide-009": {
+   "was": "Children should wear a hat.",
+   "statement": "Children shouldn’t go out without a hat.",
+   "explain": "True. They should wear a hat."
+  },
+  "w4-should-decide-011": {
+   "was": "Dogs should stay at home.",
+   "statement": "Dogs shouldn’t go out today.",
+   "explain": "True. They should stay at home."
+  },
+  "w4-should-decide-013": {
+   "was": "You should brush your teeth twice a day.",
+   "statement": "You should brush your teeth in the morning and in the evening.",
+   "explain": "True. That is twice a day."
+  },
+  "w4-often-decide-005": {
+   "was": "Dad always makes breakfast.",
+   "statement": "Dad makes breakfast every day.",
+   "explain": "True. Always = every day."
+  },
+  "w4-often-decide-007": {
+   "was": "Leo never gets up late on school days.",
+   "statement": "Leo is always up on time on school days.",
+   "explain": "True. He never gets up late."
+  },
+  "w4-often-decide-009": {
+   "was": "They always wash their hands before lunch.",
+   "statement": "They never have lunch with dirty hands.",
+   "explain": "True. They always wash their hands before lunch."
+  },
+  "w4-often-decide-011": {
+   "was": "They sometimes have pizza.",
+   "statement": "They have pizza on some days, but not every day.",
+   "explain": "True. Read the third sentence."
+  },
+  "w4-often-decide-015": {
+   "was": "Pepper sometimes sits on Mia’s homework.",
+   "statement": "Some days, Pepper sits on Mia’s homework.",
+   "explain": "True. Read the third sentence."
+  },
+  "w4-cd-006": {
+   "was": "My leg hurts. / That's too ___. You should go to the nurse.",
+   "hint": "Mia feels sorry for Sam. What does she say?"
+  },
+  "w4-cd-003": {
+   "was": "___ I go to the dentist? / Yes, you should.",
+   "hint": "Read Mom’s answer. The question starts with the same word."
+  },
+  "w4-should-dialogue-003": {
+   "was": "___ I wear my boots? / Yes, you should. It’s raining.",
+   "hint": "Read Mom’s answer. The question starts with the same word."
+  },
+  "w4-should-dialogue-005": {
+   "was": "Mia has a fever. What ___ she do? / She should rest.",
+   "hint": "Read the nurse’s answer. Is it about every day, or is it advice?"
+  },
+  "w4-should-dialogue-010": {
+   "was": "It’s very cold. / We should ___ a coat.",
+   "lines": [
+    [
+     "Leo",
+     "It’s very cold."
+    ],
+    [
+     "Mom",
+     "You should ___ a coat."
+    ]
+   ],
+   "explain": "It’s very cold. You should wear a coat."
+  },
+  "w4-should-reading-004": {
+   "was": "Should Leo play games in bed?",
+   "options": [
+    "No, he shouldn’t.",
+    "Yes, he should.",
+    "Yes, but only before nine."
+   ]
+  },
+  "w4-should-reading-008": {
+   "was": "Should they give bread to the ducks?",
+   "options": [
+    "No, they shouldn’t.",
+    "Yes, they should.",
+    "Yes, but only after lunch."
+   ]
+  },
+  "w4-often-reading-004": {
+   "was": "Are Mia and Sam late for school?",
+   "options": [
+    "No, never.",
+    "Yes, always.",
+    "Yes, sometimes."
+   ]
+  },
+  "w4-rd-016": {
+   "was": "True or false? Leo eats with dirty hands.",
+   "question": "How often does Leo eat with dirty hands?",
+   "options": [
+    "Never.",
+    "Sometimes.",
+    "Once a week."
+   ],
+   "explain": "He never eats with dirty hands!"
+  },
+  "w4-mc-051": {
+   "was": "Every time = ___",
+   "hint": "Look at the chart. Is there a day without a tick?"
+  },
+  "w4-mc-052": {
+   "was": "Not one time = ___",
+   "hint": "Look at the chart. How many ticks can you see?"
+  },
+  "w4-mc-053": {
+   "was": "Most times = ___",
+   "text": "Most of the time = ___",
+   "explain": "Most of the time = usually.",
+   "hint": "Five of seven days: is it all of them, or nearly all?"
+  },
+  "w4-mc-054": {
+   "was": "Some times, not always = ___",
+   "text": "Two days of seven = ___",
+   "explain": "Two days of seven = sometimes.",
+   "hint": "Is it zero? Is it every day? Think of the middle."
+  },
+  "w4-mc-058": {
+   "was": "Leo cuts his nails ___ a week.",
+   "options": [
+    "once",
+    "twice",
+    "three times"
+   ],
+   "hint": "Count the ticks on the chart."
+  },
+  "w4-often-gap-001": {
+   "was": "Every night, seven nights a week! Mia ___ brushes her teeth.",
+   "hint": "Is there a night when Mia doesn’t brush?"
+  },
+  "w4-often-gap-002": {
+   "was": "Four days by foot, one day by bus. Sam ___ walks to school.",
+   "hint": "How many days of five does he walk? Is it all of them?",
+   "text": "Four days on foot, one day by bus. Sam ___ walks to school.",
+   "explain": "Four days on foot, one day by bus. Sam usually walks to school."
+  },
+  "w4-often-gap-003": {
+   "was": "Some days yes, some days no. Ana ___ uses hand gel.",
+   "hint": "Is it every day? Is it zero days? Think of the middle."
+  },
+  "w4-often-gap-004": {
+   "was": "Not one time! Leo ___ bites his nails.",
+   "hint": "Count the times. Is there even one?"
+  },
+  "w4-often-gap-005": {
+   "was": "Before every meal! I ___ wash my hands.",
+   "hint": "Is there a meal when I don’t wash them?"
+  },
+  "w4-often-gap-006": {
+   "was": "Most days, but not on Sunday. We ___ have dinner at seven.",
+   "hint": "How many days of seven: all, or nearly all?"
+  },
+  "w4-often-gap-007": {
+   "was": "Two or three days a month. They ___ ride bikes to school.",
+   "hint": "A month has about 30 days. Are two or three days a lot?"
+  },
+  "w4-often-gap-008": {
+   "was": "Zero times! We ___ eat with dirty hands.",
+   "hint": "On how many days do we do it?"
+  },
+  "w4-often-gap-009": {
+   "was": "Monday to Sunday, every day! Dad ___ makes breakfast.",
+   "hint": "Is there a day when Dad doesn’t do it?"
+  },
+  "w4-often-gap-010": {
+   "was": "Six nights a week. Mia ___ reads in bed.",
+   "hint": "Six of seven nights: is one night missing?"
+  },
+  "w4-often-gap-011": {
+   "was": "Some weekends, not all. Sam ___ plays chess.",
+   "hint": "It isn’t zero, and it isn’t nearly every weekend."
+  },
+  "w4-often-gap-012": {
+   "was": "Pepper is a cat! Zero times. It ___ drinks cola.",
+   "hint": "Does a cat like cola?",
+   "text": "Zero times! Pepper is a cat. It ___ drinks cola.",
+   "explain": "Zero times! Pepper is a cat. It never drinks cola."
+  },
+  "w4-often-gap-013": {
+   "was": "Every time he rides his bike. Leo ___ wears a helmet.",
+   "hint": "Does he ride without it, even once?"
+  },
+  "w4-often-gap-014": {
+   "was": "Most mornings. My sister ___ combs her hair.",
+   "hint": "It is more than half of the mornings, but is it all of them?"
+  },
+  "w4-often-gap-015": {
+   "was": "One or two times a month. Mom ___ cooks fish.",
+   "hint": "Is it a lot in one month? Is it zero?"
+  },
+  "w4-often-gap-016": {
+   "was": "Not one time! They ___ share toothbrushes.",
+   "hint": "On how many days do they do it?"
+  },
+  "w4-often-gap-017": {
+   "was": "Every morning! Ana ___ makes her bed.",
+   "hint": "Is there a morning when Ana forgets?"
+  },
+  "w4-often-gap-018": {
+   "was": "Most afternoons. My friends ___ play in the park.",
+   "hint": "It is more than half of the afternoons, but is it all of them?"
+  },
+  "w4-often-gap-019": {
+   "was": "Some evenings, not all. I ___ help in the kitchen.",
+   "hint": "It isn’t zero, and it isn’t nearly every evening."
+  },
+  "w4-often-gap-020": {
+   "was": "Not one night! My brother ___ goes to bed late.",
+   "hint": "Count the late nights. How many are there?"
+  },
+  "w4-often-gap-021": {
+   "was": "Every time! We ___ say thank you.",
+   "hint": "Do we forget it, even once?"
+  },
+  "w4-often-gap-022": {
+   "was": "Five or six evenings a week. Leo ___ takes a shower.",
+   "hint": "Is it all seven evenings, or nearly all?"
+  },
+  "w4-often-gap-023": {
+   "was": "Some nights yes, some nights no. Grandpa ___ watches TV.",
+   "hint": "Is it zero? Is it more than half? Think of the middle."
+  },
+  "w4-often-gap-024": {
+   "was": "Zero times! Sam ___ throws paper on the floor.",
+   "hint": "Count the times. Is there even one?"
+  },
+  "w4-mc-049": {
+   "was": "Which sentence is right?",
+   "hint": "Is Sam he or they? Which verb form comes after do / does?"
+  },
+  "w4-hy-022": {
+   "was": "Which sentence is right?",
+   "hint": "Where does usually go? Does the verb need an ending after he?"
+  },
+  "w4-hy-023": {
+   "was": "Which sentence is right?",
+   "hint": "Where does sometimes go? Does the verb need an ending after she?"
+  },
+  "w4-hy-025": {
+   "was": "Which sentence is right?",
+   "hint": "A question needs a helper word before “you”. Which one?"
+  },
+  "w4-hy-024": {
+   "was": "Which sentence is right?",
+   "options": [
+    "He never cuts his nails.",
+    "He cuts never his nails.",
+    "Never he cuts his nails."
+   ],
+   "explain": "He never cuts his nails.",
+   "hint": "Leo bites them! Does never go before or after the verb?"
+  },
+  "w4-hy-026": {
+   "was": "Which sentence is right?",
+   "options": [
+    "How often does he wash his hair?",
+    "How often does he washes his hair?",
+    "How often he washes his hair?"
+   ],
+   "explain": "How often does he wash his hair?",
+   "hint": "Which helper word do we need? Then check the verb ending."
+  },
+  "w4-often-sentence-001": {
+   "was": "Which sentence is right?",
+   "options": [
+    "Mia always feeds her cat.",
+    "Mia feeds always her cat.",
+    "Mia always feed her cat."
+   ],
+   "explain": "Mia always feeds her cat."
+  },
+  "w4-often-sentence-003": {
+   "was": "Which sentence is right?",
+   "options": [
+    "Ana sometimes forgets her homework.",
+    "Ana forgets sometimes her homework.",
+    "Ana sometimes forget her homework."
+   ],
+   "explain": "Ana sometimes forgets her homework."
+  },
+  "w4-often-sentence-005": {
+   "was": "Which sentence is right?",
+   "options": [
+    "I always do my homework.",
+    "I do always my homework.",
+    "I always does my homework."
+   ],
+   "explain": "I always do my homework."
+  },
+  "w4-often-sentence-010": {
+   "was": "Which sentence is right?",
+   "options": [
+    "Mia usually goes to bed at nine.",
+    "Mia goes usually to bed at nine.",
+    "Mia usually go to bed at nine."
+   ],
+   "explain": "Mia usually goes to bed at nine."
+  },
+  "w4-often-sentence-017": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-018": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-019": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-020": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?",
+   "options": [
+    "How often does Pepper drink milk?",
+    "How often do Pepper drink milk?",
+    "How often Pepper drink milk?"
+   ],
+   "explain": "How often does Pepper drink milk?"
+  },
+  "w4-often-sentence-021": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-022": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-023": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-024": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?",
+   "options": [
+    "How often do they share their snacks?",
+    "How often they share their snacks?",
+    "How often do they shares their snacks?"
+   ],
+   "explain": "How often do they share their snacks?"
+  },
+  "w4-often-sentence-025": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-026": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-027": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?",
+   "options": [
+    "How often do you help in the kitchen?",
+    "How often you help in the kitchen?",
+    "How often do you helps in the kitchen?"
+   ],
+   "explain": "How often do you help in the kitchen?"
+  },
+  "w4-often-sentence-028": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-029": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-030": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-031": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-sentence-032": {
+   "was": "Which question is right?",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-fb-011": {
+   "was": "Mia brushes her teeth every morning and every night. She ___ brushes her teeth.",
+   "hint": "Is there a morning or a night without brushing?"
+  },
+  "w4-fb-012": {
+   "was": "We ___ eat with dirty hands. Not one time!",
+   "hint": "Look at the chart. How many ticks can you see?"
+  },
+  "w4-fb-013": {
+   "was": "Sam takes a shower most evenings. He ___ takes a shower in the evening.",
+   "hint": "Five of seven evenings: is it all of them, or nearly all?"
+  },
+  "w4-fb-014": {
+   "was": "Ana uses hand gel two or three days a week. She ___ uses hand gel.",
+   "hint": "Is it zero days? Is it more than half of the week?"
+  },
+  "w4-fb-015": {
+   "was": "Ana washes her hands before every meal. She ___ washes her hands before meals.",
+   "hint": "Is there a meal when Ana doesn’t wash her hands?"
+  },
+  "w4-fb-016": {
+   "was": "Leo doesn’t bite his nails. Not one time! He ___ bites his nails.",
+   "text": "Leo bites his nails, but his sister doesn’t. Not one time! She ___ bites her nails.",
+   "explain": "Leo bites his nails, but his sister doesn’t. She never bites her nails.",
+   "hint": "Count the times his sister does it."
+  },
+  "w4-fb-017": {
+   "was": "Leo washes his face most mornings. He ___ washes his face in the morning.",
+   "hint": "It is more than half of the mornings, but is it all of them?"
+  },
+  "w4-fb-018": {
+   "was": "Sam drinks juice some days and water other days. He ___ drinks juice.",
+   "hint": "Does he drink juice every day? Is it zero days?"
+  },
+  "w4-often-verb-010": {
+   "was": "Mia usually ___ in bed.",
+   "text": "Mia usually ___ to music in bed.",
+   "cue": "listen",
+   "pool": [
+    "listens",
+    "listen",
+    "listening"
+   ],
+   "explain": "Mia usually listens to music in bed."
+  },
+  "w4-fb-019": {
+   "was": "How often ___ you brush your teeth?",
+   "hint": "Does “you” go with the same word as “he”, or as “we”?"
+  },
+  "w4-fb-020": {
+   "was": "How often ___ Sam take a shower?",
+   "hint": "Can you say he, she, it or they for “Sam”? Then choose."
+  },
+  "w4-fb-021": {
+   "was": "How often ___ Ana use hand gel?",
+   "hint": "Can you say he, she, it or they for “Ana”? Then choose."
+  },
+  "w4-fb-022": {
+   "was": "How often ___ they wash their hands?",
+   "hint": "Are “they” one person, or more than one?"
+  },
+  "w4-often-do-001": {
+   "was": "How often ___ Mia brush her teeth?",
+   "hint": "Can you say he, she, it or they for “Mia”? Then choose."
+  },
+  "w4-often-do-002": {
+   "was": "How often ___ Sam walk to school?",
+   "hint": "Can you say he, she, it or they for “Sam”? Then choose."
+  },
+  "w4-often-do-003": {
+   "was": "How often ___ Ana use hand gel?",
+   "hint": "Can you say he, she, it or they for “Ana”? Then choose.",
+   "text": "How often ___ Ana forget her homework?",
+   "explain": "How often does Ana forget her homework?"
+  },
+  "w4-often-do-004": {
+   "was": "How often ___ Leo bite his nails?",
+   "hint": "Can you say he, she, it or they for “Leo”? Then choose."
+  },
+  "w4-often-do-005": {
+   "was": "How often ___ I wash my hands?",
+   "hint": "Does “you” go with the same word as “he”, or as “we”?",
+   "text": "How often ___ you wash your hands?",
+   "explain": "How often do you wash your hands?"
+  },
+  "w4-often-do-006": {
+   "was": "How often ___ we have dinner at seven?",
+   "hint": "Are “we” one person, or more than one?"
+  },
+  "w4-often-do-007": {
+   "was": "How often ___ they ride bikes to school?",
+   "hint": "Are “they” one person, or more than one?"
+  },
+  "w4-often-do-008": {
+   "was": "How often ___ we eat with dirty hands?",
+   "hint": "Are “we” one person, or more than one?"
+  },
+  "w4-often-do-009": {
+   "was": "How often ___ Dad make breakfast?",
+   "hint": "Can you say he, she, it or they for “Dad”? Then choose."
+  },
+  "w4-often-do-010": {
+   "was": "How often ___ Mia read in bed?",
+   "hint": "Can you say he, she, it or they for “Mia”? Then choose."
+  },
+  "w4-often-do-011": {
+   "was": "How often ___ Sam play chess?",
+   "hint": "Can you say he, she, it or they for “Sam”? Then choose."
+  },
+  "w4-often-do-012": {
+   "was": "How often ___ Pepper drink cola?",
+   "hint": "Can you say he, she, it or they for “Pepper”? Then choose.",
+   "text": "How often ___ Pepper drink milk?",
+   "explain": "How often does Pepper drink milk?"
+  },
+  "w4-often-do-013": {
+   "was": "How often ___ Leo wear a helmet?",
+   "hint": "Can you say he, she, it or they for “Leo”? Then choose."
+  },
+  "w4-often-do-014": {
+   "was": "How often ___ my sister comb her hair?",
+   "hint": "Can you say he, she, it or they for “my sister”? Then choose."
+  },
+  "w4-often-do-015": {
+   "was": "How often ___ Mom cook fish?",
+   "hint": "Can you say he, she, it or they for “Mom”? Then choose."
+  },
+  "w4-often-do-016": {
+   "was": "How often ___ they share toothbrushes?",
+   "hint": "Are “they” one person, or more than one?",
+   "text": "How often ___ they share their snacks?",
+   "explain": "How often do they share their snacks?"
+  },
+  "w4-often-do-017": {
+   "was": "How often ___ Ana make her bed?",
+   "hint": "Can you say he, she, it or they for “Ana”? Then choose."
+  },
+  "w4-often-do-018": {
+   "was": "How often ___ my friends play in the park?",
+   "hint": "“My friends”: one person, or more than one?"
+  },
+  "w4-often-do-019": {
+   "was": "How often ___ I help in the kitchen?",
+   "hint": "Does “you” go with the same word as “he”, or as “we”?",
+   "text": "How often ___ you help in the kitchen?",
+   "explain": "How often do you help in the kitchen?"
+  },
+  "w4-often-do-020": {
+   "was": "How often ___ my brother go to bed late?",
+   "hint": "Can you say he, she, it or they for “my brother”? Then choose."
+  },
+  "w4-often-do-021": {
+   "was": "How often ___ we say thank you?",
+   "hint": "Are “we” one person, or more than one?"
+  },
+  "w4-often-do-022": {
+   "was": "How often ___ Leo take a shower?",
+   "hint": "Can you say he, she, it or they for “Leo”? Then choose."
+  },
+  "w4-often-do-023": {
+   "was": "How often ___ Grandpa watch TV?",
+   "hint": "Can you say he, she, it or they for “Grandpa”? Then choose."
+  },
+  "w4-often-do-024": {
+   "was": "How often ___ Sam throw paper on the floor?",
+   "hint": "Can you say he, she, it or they for “Sam”? Then choose."
+  },
+  "w4-often-order-023": {
+   "was": "How often do I help in the kitchen",
+   "sentence": "How often do you help in the kitchen",
+   "explain": "How often do you help in the kitchen?"
+  },
+  "w4-often-fix-023": {
+   "was": "How often do I helps in the kitchen?",
+   "sentence": "How often do you help in the kitchen?",
+   "wrongWord": "helps",
+   "rightWord": "help",
+   "explain": "How often do you help in the kitchen?",
+   "pool": [
+    "help",
+    "helping",
+    "to help"
+   ]
+  },
+  "w4-often-answer-005": {
+   "was": "How often do I wash my hands? (7 days a week)",
+   "text": "How often do you wash your hands? (7 days a week)",
+   "explain": "How often do you wash your hands? I always wash my hands.",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-019": {
+   "was": "How often do I help in the kitchen? (2 or 3 days a week)",
+   "text": "How often do you help in the kitchen? (2 or 3 days a week)",
+   "explain": "How often do you help in the kitchen? I sometimes help in the kitchen.",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-order-016": {
+   "was": "How often does Pepper drink cola",
+   "sentence": "How often does Pepper drink milk",
+   "explain": "How often does Pepper drink milk?"
+  },
+  "w4-often-change-027": {
+   "was": "Pepper drinks cola.",
+   "from": "Pepper drinks milk.",
+   "addAnswer": [],
+   "explain": "How often does Pepper drink milk?",
+   "hint": "How often + do or does? + who + which verb form?",
+   "sentence": "How often does Pepper drink milk?"
+  },
+  "w4-often-fix-016": {
+   "was": "How often do Pepper drink cola?",
+   "sentence": "How often does Pepper drink milk?",
+   "wrongWord": "do",
+   "rightWord": "does",
+   "explain": "How often does Pepper drink milk?",
+   "hint": "Is “Pepper” one or more than one? Check the helper word.",
+   "pool": [
+    "does",
+    "is",
+    "are"
+   ]
+  },
+  "w4-often-answer-012": {
+   "was": "How often does Pepper drink cola? (0 days a week)",
+   "text": "How often does Pepper take a bath? (0 days a week)",
+   "options": [
+    "Pepper never takes a bath.",
+    "Pepper usually takes a bath.",
+    "Pepper always takes a bath."
+   ],
+   "explain": "How often does Pepper take a bath? Pepper never takes a bath.",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-order-020": {
+   "was": "How often do they share toothbrushes",
+   "sentence": "How often do they share their snacks",
+   "explain": "How often do they share their snacks?"
+  },
+  "w4-often-fix-020": {
+   "was": "How often does they share toothbrushes?",
+   "sentence": "How often do they share their snacks?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "explain": "How often do they share their snacks?",
+   "hint": "Is “they” one person or more? Check the helper word.",
+   "pool": [
+    "do",
+    "are",
+    "is"
+   ]
+  },
+  "w4-jb-026": {
+   "was": "How often do you wash your hands",
+   "explain": "How often do you wash your hands? I always wash my hands."
+  },
+  "w4-jb-035": {
+   "was": "They never bite their nails",
+   "sentence": "He never cuts his nails",
+   "explain": "He never cuts his nails."
+  },
+  "w4-jb-033": {
+   "was": "Ana sometimes uses hand gel",
+   "prompt": "Make a sentence. Start with Ana.",
+   "addAnswer": [
+    "Ana uses hand gel sometimes"
+   ]
+  },
+  "w4-often-order-007": {
+   "was": "They sometimes ride bikes to school",
+   "addAnswer": [
+    "They ride bikes to school sometimes"
+   ]
+  },
+  "w4-often-order-011": {
+   "was": "Sam sometimes plays chess",
+   "prompt": "Make a sentence. Start with Sam.",
+   "addAnswer": [
+    "Sam plays chess sometimes"
+   ]
+  },
+  "w4-jb-031": {
+   "was": "Sam usually takes a shower",
+   "prompt": "Make a sentence. Start with Sam."
+  },
+  "w4-jb-032": {
+   "was": "Leo usually washes his face",
+   "prompt": "Make a sentence. Start with Leo."
+  },
+  "w4-often-order-002": {
+   "was": "Sam usually walks to school",
+   "prompt": "Make a sentence. Start with Sam."
+  },
+  "w4-often-order-010": {
+   "was": "Mia usually reads in bed",
+   "prompt": "Make a sentence. Start with Mia."
+  },
+  "w4-often-order-001": {
+   "was": "Mia always brushes her teeth",
+   "sentence": "Mia always feeds her cat",
+   "explain": "Mia always feeds her cat."
+  },
+  "w4-often-order-003": {
+   "was": "Ana sometimes uses hand gel",
+   "prompt": "Make a sentence. Start with Ana.",
+   "sentence": "Ana sometimes forgets her homework",
+   "addAnswer": [
+    "Ana forgets her homework sometimes"
+   ],
+   "explain": "Ana sometimes forgets her homework."
+  },
+  "w4-often-order-008": {
+   "was": "We never eat with dirty hands",
+   "sentence": "We never run in the classroom",
+   "explain": "We never run in the classroom."
+  },
+  "w4-often-change-002": {
+   "was": "We have dinner at seven.",
+   "addAnswer": [
+    "Usually we have dinner at seven."
+   ]
+  },
+  "w4-often-change-006": {
+   "was": "Mia reads in bed.",
+   "addAnswer": [
+    "Usually Mia reads in bed."
+   ]
+  },
+  "w4-often-change-010": {
+   "was": "My sister combs her hair.",
+   "addAnswer": [
+    "Usually my sister combs her hair."
+   ]
+  },
+  "w4-often-change-014": {
+   "was": "My friends play in the park.",
+   "addAnswer": [
+    "Usually my friends play in the park."
+   ]
+  },
+  "w4-often-change-003": {
+   "was": "They ride bikes to school.",
+   "addAnswer": [
+    "Sometimes they ride bikes to school.",
+    "They ride bikes to school sometimes."
+   ]
+  },
+  "w4-often-change-007": {
+   "was": "Sam plays chess.",
+   "addAnswer": [
+    "Sometimes Sam plays chess.",
+    "Sam plays chess sometimes."
+   ]
+  },
+  "w4-often-change-011": {
+   "was": "Mom cooks fish.",
+   "addAnswer": [
+    "Sometimes Mom cooks fish.",
+    "Mom cooks fish sometimes."
+   ]
+  },
+  "w4-often-change-015": {
+   "was": "I help in the kitchen.",
+   "addAnswer": [
+    "Sometimes I help in the kitchen.",
+    "I help in the kitchen sometimes."
+   ]
+  },
+  "w4-often-change-017": {
+   "was": "Mia brushes her teeth.",
+   "delete": true
+  },
+  "w4-often-change-019": {
+   "was": "Ana uses hand gel.",
+   "delete": true
+  },
+  "w4-cs-016": {
+   "was": "Leo washes his face.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-cs-017": {
+   "was": "Ana uses hand gel.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-cs-018": {
+   "was": "Mia brushes her teeth.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-change-018": {
+   "was": "Sam walks to school.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-change-020": {
+   "was": "Leo bites his nails.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-change-021": {
+   "was": "We have dinner at seven.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-change-022": {
+   "was": "They ride bikes to school.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-change-023": {
+   "was": "We eat with dirty hands.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-change-024": {
+   "was": "Dad makes breakfast.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-change-025": {
+   "was": "Mia reads in bed.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-change-026": {
+   "was": "Sam plays chess.",
+   "hint": "How often + do or does? + who + which verb form?"
+  },
+  "w4-often-fix-010": {
+   "was": "Mia usually read in bed.",
+   "sentence": "Mia usually writes in her diary.",
+   "wrongWord": "write",
+   "rightWord": "writes",
+   "explain": "Mia usually writes in her diary.",
+   "pool": [
+    "writes",
+    "writing",
+    "to write"
+   ]
+  },
+  "w4-fx-011": {
+   "was": "How often do Sam take a shower?",
+   "hint": "Is Sam he, she or they? Check the helper word.",
+   "pool": [
+    "does",
+    "is",
+    "are"
+   ]
+  },
+  "w4-fx-012": {
+   "was": "How often does you brush your teeth?",
+   "hint": "Which helper word goes with “you”?",
+   "pool": [
+    "do",
+    "are",
+    "is"
+   ]
+  },
+  "w4-fx-013": {
+   "was": "How often does Ana uses hand gel?",
+   "hint": "“does” already has the -s. Now look at the other verb.",
+   "pool": [
+    "use",
+    "using",
+    "to use"
+   ]
+  },
+  "w4-fx-014": {
+   "was": "Ana always wash her hands.",
+   "hint": "Is Ana I, she or they? Check the verb ending.",
+   "pool": [
+    "washes",
+    "washing",
+    "to wash"
+   ]
+  },
+  "w4-often-fix-018": {
+   "was": "How often do my sister comb her hair?",
+   "hint": "Is “my sister” one or more than one? Check the helper word.",
+   "pool": [
+    "does",
+    "is",
+    "are"
+   ]
+  },
+  "w4-often-fix-024": {
+   "was": "How often do my brother go to bed late?",
+   "hint": "Is “my brother” one or more than one? Check the helper word.",
+   "pool": [
+    "does",
+    "is",
+    "are"
+   ]
+  },
+  "w4-often-fix-026": {
+   "was": "How often do Leo take a shower?",
+   "hint": "Is “Leo” one or more than one? Check the helper word.",
+   "pool": [
+    "does",
+    "is",
+    "are"
+   ]
+  },
+  "w4-often-fix-028": {
+   "was": "How often do Sam throw paper on the floor?",
+   "hint": "Is “Sam” one or more than one? Check the helper word.",
+   "pool": [
+    "does",
+    "is",
+    "are"
+   ]
+  },
+  "w4-often-fix-022": {
+   "was": "How often does my friends play in the park?",
+   "hint": "Is “my friends” one person or more? Check the helper word.",
+   "pool": [
+    "do",
+    "are",
+    "is"
+   ]
+  },
+  "w4-often-answer-001": {
+   "was": "How often does Mia brush her teeth? (7 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-002": {
+   "was": "How often does Sam walk to school? (5 or 6 days a week)",
+   "hint": "Look at the number. Is it all the school days, nearly all, a few, or zero?",
+   "text": "How often does Sam walk to school? (4 of 5 school days)"
+  },
+  "w4-often-answer-003": {
+   "was": "How often does Ana use hand gel? (2 or 3 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-004": {
+   "was": "How often does Leo bite his nails? (0 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-006": {
+   "was": "How often do we have dinner at seven? (5 or 6 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-007": {
+   "was": "How often do they ride bikes to school? (2 or 3 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-008": {
+   "was": "How often do we eat with dirty hands? (0 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-009": {
+   "was": "How often does Dad make breakfast? (7 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-010": {
+   "was": "How often does Mia read in bed? (5 or 6 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-011": {
+   "was": "How often does Sam play chess? (2 or 3 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-013": {
+   "was": "How often does Leo wear a helmet? (7 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-014": {
+   "was": "How often does my sister comb her hair? (5 or 6 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-015": {
+   "was": "How often does Mom cook fish? (2 or 3 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-016": {
+   "was": "How often do they share toothbrushes? (0 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-017": {
+   "was": "How often does Ana make her bed? (7 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-018": {
+   "was": "How often do my friends play in the park? (5 or 6 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-020": {
+   "was": "How often does my brother go to bed late? (0 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-021": {
+   "was": "How often do we say thank you? (7 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-022": {
+   "was": "How often does Leo take a shower? (5 or 6 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-023": {
+   "was": "How often does Grandpa watch TV? (2 or 3 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-often-answer-024": {
+   "was": "How often does Sam throw paper on the floor? (0 days a week)",
+   "hint": "Look at the number. Is it all seven days, nearly all, a few, or zero?"
+  },
+  "w4-hy-015": {
+   "was": "Mia brushes her teeth every morning and every night. How often?",
+   "hint": "Look at the chart. Is there a day without a tick?"
+  },
+  "w4-hy-016": {
+   "was": "We don’t eat with dirty hands. Not one time. How often?",
+   "hint": "Look at the chart. How many ticks can you see?"
+  },
+  "w4-hy-017": {
+   "was": "Sam takes a shower five evenings a week. How often?",
+   "hint": "Five of seven evenings: is it all of them, or nearly all?"
+  },
+  "w4-hy-018": {
+   "was": "Ana uses hand gel two days a week. How often?",
+   "hint": "Is it zero days? Is it more than half of the week?"
+  },
+  "w4-hy-019": {
+   "was": "Leo cuts his nails one time every week. How often?",
+   "hint": "Count the ticks on the chart. How long is the chart: a day or a week?"
+  },
+  "w4-hy-020": {
+   "was": "Mia brushes her teeth in the morning and at night. How often?",
+   "hint": "How many times? Is that in one day or in one week?"
+  },
+  "w4-often-times-002": {
+   "was": "Only on Friday = ___",
+   "hint": "How many times? Is that in a day, a week, a month or a year?"
+  },
+  "w4-often-times-003": {
+   "was": "On Monday and on Thursday = ___",
+   "hint": "How many times? Is that in a day, a week, a month or a year?"
+  },
+  "w4-often-times-004": {
+   "was": "In the morning and at night = ___",
+   "hint": "How many times? Is that in a day, a week, a month or a year?"
+  },
+  "w4-often-times-005": {
+   "was": "Ana swims on Tuesday and Saturday. She swims ___.",
+   "hint": "How many times? Is that in a day, a week, a month or a year?"
+  },
+  "w4-often-times-008": {
+   "was": "Mia feeds Pepper at eight and at six. She feeds the cat ___.",
+   "hint": "How many times? Is that in a day, a week, a month or a year?"
+  },
+  "w4-often-times-009": {
+   "was": "Grandma visits on the first day of the month. She visits ___.",
+   "hint": "How many times? Is that in a day, a week, a month or a year?"
+  },
+  "w4-often-times-010": {
+   "was": "My birthday is on 5 May. I have a birthday ___.",
+   "hint": "How many times? Is that in a day, a week, a month or a year?",
+   "text": "My birthday is on May 5. I have a birthday ___.",
+   "explain": "My birthday is on May 5. I have a birthday once a year."
+  },
+  "w4-often-times-006": {
+   "was": "Leo cuts his nails on Sunday. He cuts them ___.",
+   "text": "Dad washes the car on Saturday. He washes it ___.",
+   "explain": "Dad washes the car on Saturday. He washes it once a week.",
+   "hint": "How many times? Is that in a day or in a week?"
+  },
+  "w4-often-times-011": {
+   "was": "Sam brushes his teeth in the morning and before bed. He brushes them ___.",
+   "text": "On school days, Leo takes the bus to school and back home. He takes the bus ___.",
+   "explain": "Leo takes the bus to school and back home. He takes the bus twice a day.",
+   "hint": "Count the bus trips. Is that in a day or in a week?"
+  },
+  "w4-often-think-010": {
+   "was": "Library books are for two weeks. Mia takes a new book each time. How many books does she read in four weeks?",
+   "text": "Mia takes one new book from the library every two weeks. How many new books does she take in four weeks?",
+   "hint": "Draw four weeks. When does she go to the library?"
+  },
+  "w4-often-same-005": {
+   "was": "Mia brushes her teeth in the morning and at night.",
+   "hint": "How many times? Is that in a day or in a week?"
+  },
+  "w4-often-same-006": {
+   "was": "We visit our cousins in July every year. We don’t see them in other months.",
+   "hint": "How many Julys are there in a year?"
+  },
+  "w4-often-same-008": {
+   "was": "There is no day without a story before bed.",
+   "hint": "Is there a night with no story?"
+  },
+  "w4-often-same-014": {
+   "was": "It’s Sunday again, and Mia is calling Grandma. She does it every Sunday.",
+   "hint": "How many Sundays are there in a week?"
+  },
+  "w4-ld-006": {
+   "was": "Sam always brushes his teeth.",
+   "hint": "Find the line about his teeth. Is a day missing?"
+  },
+  "w4-ld-007": {
+   "was": "Sam usually takes a shower.",
+   "hint": "Count the days in the shower line."
+  },
+  "w4-ld-009": {
+   "was": "Ana sometimes uses hand gel.",
+   "hint": "Count the days in the hand gel line."
+  },
+  "w4-cd-009": {
+   "was": "How often ___ Sam take a shower? / He usually takes a shower in the evening.",
+   "hint": "Is Sam he, she or they? Look at the verb “take”, too."
+  },
+  "w4-often-dialogue-001": {
+   "was": "How often ___ you play football? / Twice a week.",
+   "hint": "Which helper word goes with “you”?"
+  },
+  "w4-often-dialogue-002": {
+   "was": "How often ___ your mom cook fish? / Once a week.",
+   "hint": "Is “your mom” he, she or they? Then choose the helper word."
+  },
+  "w4-often-dialogue-009": {
+   "was": "How often do you eat fruit? / I ___ an apple every day.",
+   "hint": "Look at the word before the gap. Does the verb need an ending?"
+  },
+  "w4-often-dialogue-008": {
+   "was": "Does Pepper sleep in your bed? / ___ Some nights it sleeps on the sofa.",
+   "lines": [
+    [
+     "Sam",
+     "Does Pepper sleep in your bed?"
+    ],
+    [
+     "Mia",
+     "___ On the other nights, it sleeps on the sofa."
+    ]
+   ],
+   "explain": "Does Pepper sleep in your bed? Sometimes. On the other nights, it sleeps on the sofa.",
+   "hint": "How many places does Pepper sleep in?"
+  },
+  "w4-often-story-001": {
+   "was": "What is Mia’s mystery?",
+   "options": [
+    "The fish is always gone on Saturday morning.",
+    "Pepper never comes home.",
+    "Nobody cooks on Friday."
+   ],
+   "explain": "The fish is always gone on Saturday morning."
+  },
+  "w4-often-story-007": {
+   "was": "Who opens the fridge?",
+   "hint": "Who has a gray paw?"
+  },
+  "w4-fx-004": {
+   "was": "You shouldn’t use a tissue.",
+   "pool": [
+    "should",
+    "does",
+    "are"
+   ]
+  },
+  "w4-fx-005": {
+   "was": "You should share a drink.",
+   "pool": [
+    "shouldn't",
+    "do",
+    "are"
+   ]
+  },
+  "w4-fx-006": {
+   "was": "Ana should go to school with a fever.",
+   "pool": [
+    "shouldn't",
+    "does",
+    "is"
+   ]
+  },
+  "w4-fx-015": {
+   "was": "Mia never brushes her teeth before bed.",
+   "pool": [
+    "always",
+    "sometimes",
+    "twice"
+   ]
+  },
+  "w4-fx-016": {
+   "was": "We always eat with dirty hands.",
+   "pool": [
+    "never",
+    "usually",
+    "every day"
+   ]
+  },
+  "w4-should-fix-001": {
+   "was": "I should drinks some water.",
+   "pool": [
+    "drink",
+    "drinking",
+    "to drink"
+   ]
+  },
+  "w4-should-fix-003": {
+   "was": "You should uses a tissue.",
+   "pool": [
+    "use",
+    "using",
+    "to use"
+   ]
+  },
+  "w4-should-fix-005": {
+   "was": "The children should wears hats.",
+   "pool": [
+    "wear",
+    "wearing",
+    "to wear"
+   ]
+  },
+  "w4-should-fix-007": {
+   "was": "Ana should drinks warm tea.",
+   "pool": [
+    "drink",
+    "drinking",
+    "to drink"
+   ]
+  },
+  "w4-should-fix-009": {
+   "was": "Leo shouldn’t eats more candy.",
+   "pool": [
+    "eat",
+    "eating",
+    "to eat"
+   ]
+  },
+  "w4-should-fix-010": {
+   "was": "You shouldn’t sneezes on people.",
+   "pool": [
+    "sneeze",
+    "sneezing",
+    "to sneeze"
+   ]
+  },
+  "w4-should-fix-011": {
+   "was": "They shouldn’t shares a bottle.",
+   "pool": [
+    "share",
+    "sharing",
+    "to share"
+   ]
+  },
+  "w4-should-fix-012": {
+   "was": "My sister shouldn’t touches the pan.",
+   "pool": [
+    "touch",
+    "touching",
+    "to touch"
+   ]
+  },
+  "w4-should-fix-013": {
+   "was": "You shouldn’t bites your nails.",
+   "pool": [
+    "bite",
+    "biting",
+    "to bite"
+   ]
+  },
+  "w4-should-fix-014": {
+   "was": "Ana shouldn’t listens to loud music.",
+   "pool": [
+    "listen",
+    "listening",
+    "to listen"
+   ]
+  },
+  "w4-should-fix-015": {
+   "was": "You shouldn’t takes my medicine.",
+   "pool": [
+    "take",
+    "taking",
+    "to take"
+   ]
+  },
+  "w4-should-fix-016": {
+   "was": "They shouldn’t drinks river water.",
+   "pool": [
+    "drink",
+    "drinking",
+    "to drink"
+   ]
+  },
+  "w4-should-fix-017": {
+   "was": "Should I sees a doctor?",
+   "pool": [
+    "see",
+    "seeing",
+    "to see"
+   ]
+  },
+  "w4-should-fix-018": {
+   "was": "Should Leo eats candy now?",
+   "pool": [
+    "eat",
+    "eating",
+    "to eat"
+   ]
+  },
+  "w4-should-fix-019": {
+   "was": "Should we washes the apples?",
+   "pool": [
+    "wash",
+    "washing",
+    "to wash"
+   ]
+  },
+  "w4-should-fix-020": {
+   "was": "Should Ana goes to school?",
+   "pool": [
+    "go",
+    "going",
+    "to go"
+   ]
+  },
+  "w4-should-fix-021": {
+   "was": "Should I uses a tissue?",
+   "pool": [
+    "use",
+    "using",
+    "to use"
+   ]
+  },
+  "w4-should-fix-022": {
+   "was": "Should they shares a cup?",
+   "pool": [
+    "share",
+    "sharing",
+    "to share"
+   ]
+  },
+  "w4-should-fix-024": {
+   "was": "Should Mia plays football?",
+   "pool": [
+    "play",
+    "playing",
+    "to play"
+   ]
+  },
+  "w4-often-fix-001": {
+   "was": "Mia always brush her teeth.",
+   "pool": [
+    "brushes",
+    "brushing",
+    "to brush"
+   ]
+  },
+  "w4-often-fix-002": {
+   "was": "Sam usually walk to school.",
+   "pool": [
+    "walks",
+    "walking",
+    "to walk"
+   ]
+  },
+  "w4-often-fix-003": {
+   "was": "Ana sometimes use hand gel.",
+   "pool": [
+    "uses",
+    "using",
+    "to use"
+   ]
+  },
+  "w4-often-fix-004": {
+   "was": "Leo never bite his nails.",
+   "pool": [
+    "bites",
+    "biting",
+    "to bite"
+   ]
+  },
+  "w4-often-fix-005": {
+   "was": "I always washes my hands.",
+   "pool": [
+    "wash",
+    "washing",
+    "to wash"
+   ]
+  },
+  "w4-often-fix-006": {
+   "was": "We usually has dinner at seven.",
+   "pool": [
+    "have",
+    "having",
+    "to have"
+   ]
+  },
+  "w4-often-fix-007": {
+   "was": "They sometimes rides bikes to school.",
+   "pool": [
+    "ride",
+    "riding",
+    "to ride"
+   ]
+  },
+  "w4-often-fix-008": {
+   "was": "We never eats with dirty hands.",
+   "pool": [
+    "eat",
+    "eating",
+    "to eat"
+   ]
+  },
+  "w4-often-fix-009": {
+   "was": "Dad always make breakfast.",
+   "pool": [
+    "makes",
+    "making",
+    "to make"
+   ]
+  },
+  "w4-often-fix-011": {
+   "was": "Sam sometimes play chess.",
+   "pool": [
+    "plays",
+    "playing",
+    "to play"
+   ]
+  },
+  "w4-often-fix-012": {
+   "was": "Pepper never drink cola.",
+   "pool": [
+    "drinks",
+    "drinking",
+    "to drink"
+   ]
+  },
+  "w4-often-fix-013": {
+   "was": "Leo always wear a helmet.",
+   "pool": [
+    "wears",
+    "wearing",
+    "to wear"
+   ]
+  },
+  "w4-often-fix-014": {
+   "was": "My sister usually comb her hair.",
+   "pool": [
+    "combs",
+    "combing",
+    "to comb"
+   ]
+  },
+  "w4-often-fix-015": {
+   "was": "How often does Sam plays chess?",
+   "pool": [
+    "play",
+    "playing",
+    "to play"
+   ]
+  },
+  "w4-often-fix-017": {
+   "was": "How often does Leo wears a helmet?",
+   "pool": [
+    "wear",
+    "wearing",
+    "to wear"
+   ]
+  },
+  "w4-often-fix-019": {
+   "was": "How often does Mom cooks fish?",
+   "pool": [
+    "cook",
+    "cooking",
+    "to cook"
+   ]
+  },
+  "w4-often-fix-021": {
+   "was": "How often does Ana makes her bed?",
+   "pool": [
+    "make",
+    "making",
+    "to make"
+   ]
+  },
+  "w4-often-fix-025": {
+   "was": "How often do we says thank you?",
+   "pool": [
+    "say",
+    "saying",
+    "to say"
+   ]
+  },
+  "w4-often-fix-027": {
+   "was": "How often does Grandpa watches TV?",
+   "pool": [
+    "watch",
+    "watching",
+    "to watch"
+   ]
+  }
+ },
+ "passages": [
+  [
+   "should-story-candy",
+   "“You shouldn’t stop eating candy forever,” she says and smiles.",
+   "“You can still eat candy sometimes,” she says and smiles."
+  ]
+ ],
+ "games": {
+  "questionDoor:1": {
+   "hint": "After should, does the verb change?"
+  },
+  "questionDoor:2": {
+   "hint": "Is it good or bad for Ana?"
+  },
+  "questionDoor:3": {
+   "hint": "Which word comes first in a question?"
+  },
+  "questionDoor:4": {
+   "hint": "What comes first in a question? Do we say go or goes after should?"
+  },
+  "questionDoor:5": {
+   "hint": "Is Sam he or they? Then look at the last verb, too."
+  },
+  "questionDoor:6": {
+   "hint": "Which helper verb goes with you?"
+  },
+  "questionDoor:7": {
+   "clue": "Mia brushes her teeth after every meal.",
+   "hint": "Does always go before or after the verb?"
+  },
+  "questionDoor:8": {
+   "hint": "How many times? Then check the place of the word."
+  },
+  "questionDoor:9": {
+   "hint": "Which question asks about a problem?"
+  },
+  "questionDoor:11": {
+   "hint": "Listen to the first sound in earache. Is Mia she or they?"
+  },
+  "questionDoor:12": {
+   "hint": "After should, does the verb change?"
+  },
+  "yesNo:3": {
+   "options": [
+    "Yes, he should.",
+    "Yes, he does.",
+    "No, he shouldn’t."
+   ],
+   "hint": "The question starts with Should. Which answer matches?"
+  },
+  "yesNo:14": {
+   "hint": "How many ticks are on the chart?"
+  },
+  "yesNo:18": {
+   "clue": "The children drink from the new tap. They don’t get sick now.",
+   "hint": "Why don’t they get sick?"
+  },
+  "pictureReveal:11": {
+   "sentence": "He is at the dentist."
+  }
+ },
+ "learn": {
+  "should:1": {
+   "options": [
+    "go to the dentist",
+    "eat candy",
+    "comb your hair"
+   ]
+  },
+  "should:2": {
+   "options": [
+    "rest",
+    "play football",
+    "go swimming"
+   ]
+  },
+  "shouldnt:1": {
+   "options": [
+    "shouldn’t",
+    "should",
+    "doesn’t"
+   ]
+  },
+  "shouldnt:2": {
+   "options": [
+    "shouldn’t",
+    "should",
+    "doesn’t"
+   ]
+  },
+  "no-s:1": {
+   "options": [
+    "He should go to the doctor.",
+    "He should goes to the doctor.",
+    "He shoulds go to the doctor."
+   ]
+  },
+  "no-s:2": {
+   "options": [
+    "She should take medicine.",
+    "She should takes medicine.",
+    "She shoulds take medicine."
+   ]
+  },
+  "should-question:1": {
+   "options": [
+    "Yes, you should.",
+    "Yes, you do.",
+    "No, you shouldn’t."
+   ]
+  },
+  "should-question:2": {
+   "options": [
+    "No, she shouldn’t.",
+    "Yes, she should.",
+    "No, she doesn’t."
+   ]
+  },
+  "advice:1": {
+   "options": [
+    "You should put on a bandage.",
+    "You should comb your hair.",
+    "You should run a race."
+   ]
+  },
+  "advice:2": {
+   "options": [
+    "You should cover your mouth.",
+    "You should share a drink.",
+    "You should cut your nails."
+   ]
+  },
+  "often-words:1": {
+   "options": [
+    "always",
+    "never",
+    "sometimes"
+   ]
+  },
+  "often-words:2": {
+   "options": [
+    "never",
+    "sometimes",
+    "usually"
+   ]
+  },
+  "often-place:1": {
+   "options": [
+    "I always wash my hands.",
+    "I wash always my hands.",
+    "I always washes my hands."
+   ]
+  },
+  "often-place:2": {
+   "options": [
+    "Sam usually combs his hair.",
+    "Sam combs usually his hair.",
+    "Sam usually comb his hair."
+   ]
+  },
+  "how-often:1": {
+   "options": [
+    "do",
+    "does",
+    "are"
+   ]
+  },
+  "how-often:2": {
+   "options": [
+    "does",
+    "do",
+    "is"
+   ]
+  },
+  "every:1": {
+   "options": [
+    "once a week",
+    "twice a week",
+    "every day"
+   ]
+  },
+  "every:2": {
+   "options": [
+    "twice a day",
+    "never",
+    "usually"
+   ]
+  },
+  "problems:1": {
+   "options": [
+    "stomachache",
+    "toothache",
+    "sore throat"
+   ]
+  },
+  "problems:2": {
+   "options": [
+    "fever",
+    "toothache",
+    "stomachache"
+   ]
+  },
+  "have-a:1": {
+   "options": [
+    "an",
+    "a",
+    "some"
+   ]
+  },
+  "have-a:2": {
+   "options": [
+    "a",
+    "an",
+    "some"
+   ]
+  },
+  "hygiene:1": {
+   "options": [
+    "brush",
+    "comb",
+    "cut"
+   ]
+  },
+  "hygiene:2": {
+   "options": [
+    "comb",
+    "wipe",
+    "take"
+   ]
+  },
+  "doctor-talk:1": {
+   "options": [
+    "That’s too bad.",
+    "That’s great!",
+    "Thank you."
+   ]
+  },
+  "doctor-talk:2": {
+   "options": [
+    "What’s the matter?",
+    "What’s your name?",
+    "How old are you?"
+   ]
+  },
+  "germs:2": {
+   "options": [
+    "Everywhere.",
+    "Only outside.",
+    "Only in the bathroom."
+   ]
+  },
+  "story-order:1": {
+   "options": [
+    "First",
+    "Last",
+    "Next"
+   ]
+  },
+  "story-order:2": {
+   "options": [
+    "Last",
+    "Next",
+    "First"
+   ]
+  },
+  "clean-water:1": {
+   "options": [
+    "heavy",
+    "light",
+    "tiny"
+   ]
+  },
+  "clean-water:2": {
+   "options": [
+    "tap",
+    "roof",
+    "tissue"
+   ]
+  },
+  "punctuation:1": {
+   "options": [
+    "?",
+    ".",
+    "!"
+   ]
+  },
+  "punctuation:2": {
+   "options": [
+    "!",
+    "?",
+    ","
+   ]
+  },
+  "values:1": {
+   "options": [
+    "honesty",
+    "kindness",
+    "responsibility"
+   ]
+  },
+  "values:2": {
+   "options": [
+    "gratefulness",
+    "responsibility",
+    "honesty"
+   ]
+  }
+ },
+ "cards": {}
+}

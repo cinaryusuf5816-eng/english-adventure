@@ -1,6 +1,23 @@
 {
   "weekId": "week-02",
   "contentVersion": "1.0.0",
+  "groups": [
+    {
+      "id": "sentences",
+      "title": "Sentences",
+      "description": "Choose, build, change and fix one sentence at a time."
+    },
+    {
+      "id": "texts",
+      "title": "Stories and talks",
+      "description": "Whole stories, conversations, cards and riddles."
+    },
+    {
+      "id": "words",
+      "title": "Words",
+      "description": "Words from the book and useful verbs."
+    }
+  ],
   "banks": [
     {
       "id": "mcq",
@@ -8,6 +25,7 @@
       "title": "Choose",
       "instruction": "Choose.",
       "description": "Choose the right word or sentence.",
+      "group": "sentences",
       "expected": 60
     },
     {
@@ -16,6 +34,7 @@
       "title": "Make a sentence",
       "instruction": "Make a sentence.",
       "description": "Put the words in order.",
+      "group": "sentences",
       "expected": 36
     },
     {
@@ -24,23 +43,93 @@
       "title": "Fill in",
       "instruction": "Fill in the gap.",
       "description": "Write or choose the missing word.",
+      "group": "sentences",
       "expected": 30
     },
     {
-      "id": "change",
+      "id": "clues",
       "letter": "D",
+      "title": "Read the clue",
+      "instruction": "Fill in the gap.",
+      "description": "Think about the situation. Then find the missing words.",
+      "type": "fill",
+      "group": "sentences",
+      "expected": 20
+    },
+    {
+      "id": "change",
+      "letter": "E",
       "title": "Change it",
       "instruction": "Change the sentence.",
       "description": "Make it negative or make a question.",
+      "group": "sentences",
       "expected": 18
     },
     {
       "id": "fix",
-      "letter": "E",
+      "letter": "F",
       "title": "Fix the mistake",
       "instruction": "Find the mistake. Fix it.",
       "description": "One word is wrong. Find it and fix it.",
+      "group": "sentences",
       "expected": 18
+    },
+    {
+      "id": "text",
+      "letter": "A",
+      "title": "Fill the story",
+      "instruction": "Read. Fill in the gaps.",
+      "description": "Stories, notes and emails with many gaps and one word box.",
+      "type": "cloze",
+      "unit": "text",
+      "group": "texts",
+      "expected": 6
+    },
+    {
+      "id": "talk",
+      "letter": "B",
+      "title": "Finish the talk",
+      "instruction": "Complete the conversation.",
+      "description": "Questions, short answers and more. One word box for the whole talk.",
+      "type": "cloze",
+      "unit": "talk",
+      "group": "texts",
+      "expected": 5
+    },
+    {
+      "id": "chart",
+      "letter": "C",
+      "title": "Read the card and write",
+      "instruction": "Read the card. Complete the sentences.",
+      "description": "Find the facts in the card. Then fill in the sentences.",
+      "type": "cloze",
+      "unit": "card",
+      "group": "texts",
+      "expected": 4
+    },
+    {
+      "id": "halves",
+      "letter": "D",
+      "title": "Match the halves",
+      "instruction": "Finish the sentences.",
+      "description": "Which ending fits? Match the two halves.",
+      "type": "cloze",
+      "unit": "set",
+      "typed": false,
+      "group": "texts",
+      "expected": 4
+    },
+    {
+      "id": "who",
+      "letter": "E",
+      "title": "Who or what is it?",
+      "instruction": "Read the clues. Who or what is it?",
+      "description": "Riddles about people, animals, places and things.",
+      "type": "cloze",
+      "unit": "set",
+      "typed": false,
+      "group": "texts",
+      "expected": 3
     },
     {
       "id": "decide",
@@ -48,6 +137,7 @@
       "title": "Look and decide",
       "instruction": "Look. Read. True or false?",
       "description": "Look at the clue. Is it true or false?",
+      "group": "texts",
       "expected": 18
     },
     {
@@ -56,6 +146,7 @@
       "title": "Dialogues",
       "instruction": "Complete the dialogue.",
       "description": "Read the short talk. Choose the answer.",
+      "group": "texts",
       "expected": 12
     },
     {
@@ -64,30 +155,34 @@
       "title": "Mini reading",
       "instruction": "Read. Answer.",
       "description": "Read a short text. Answer 4 questions.",
+      "group": "texts",
       "expected": 16
     },
     {
       "id": "book",
-      "letter": "I",
+      "letter": "A",
       "title": "Book words: sports",
       "instruction": "Look and choose.",
       "description": "balls, bat, hoop, goal, racket, net, gym, field, court, pool.",
+      "group": "words",
       "expected": 30
     },
     {
       "id": "verbs",
-      "letter": "J",
+      "letter": "B",
       "title": "A1 action verbs + -ing",
       "instruction": "Look and choose.",
       "description": "running, jumping, swimming … with am / is / are.",
+      "group": "words",
       "expected": 24
     },
     {
       "id": "activities",
-      "letter": "K",
+      "letter": "C",
       "title": "Book words: activities",
       "instruction": "Look and choose.",
       "description": "do gymnastics, play baseball, go skating, play tag, run a race …",
+      "group": "words",
       "expected": 30
     }
   ],
@@ -111,7 +206,7 @@
       ]
     },
     "sports-hall": {
-      "title": "At the sports centre now",
+      "title": "At the sports center now",
       "image": "sp-gym",
       "lines": [
         {
@@ -131,7 +226,7 @@
     "home-now": {
       "title": "At home now",
       "image": "they-watch-tv",
-      "text": "Mia and Sam are watching TV. Pepper is sleeping. Mum is cooking. Dad isn't cooking. He is reading."
+      "text": "Mia and Sam are watching TV. Pepper is sleeping. Mom is cooking. Dad isn't cooking. He is reading."
     },
     "ana": {
       "title": "Ana now",
@@ -219,13 +314,50 @@
           "text": "drinking water"
         }
       ]
+    },
+    "fill-park": {
+      "title": "At the park now",
+      "lines": [
+        {
+          "mark": "yes",
+          "text": "Mia: ride her bike"
+        },
+        {
+          "mark": "no",
+          "text": "Mia: wear a helmet"
+        },
+        {
+          "mark": "yes",
+          "text": "Sam and Leo: fly a kite"
+        },
+        {
+          "mark": "yes",
+          "text": "Grandpa: feed the ducks"
+        },
+        {
+          "mark": "no",
+          "text": "Pepper: sleep"
+        }
+      ]
+    },
+    "fill-rooms": {
+      "title": "Who is where?",
+      "text": "Kitchen: Mom and Leo, a big cake. Bathroom: Dad, a shower. Living room: the twins, a cartoon on TV. Bedroom: Ana, music and headphones."
+    },
+    "fill-world": {
+      "title": "One world, one moment",
+      "text": "London, 10:00 – Emma, math lesson. Istanbul, 13:00 – Elif, lunch. Tokyo, 19:00 – Yuki and Ken, TV. New York, 5:00 – Jack, in bed."
+    },
+    "fill-spot": {
+      "title": "Two pictures",
+      "text": "Picture A: the girl (read), the boy (draw), two dogs (run). Picture B: the girl (sleep), the boy (draw), two dogs (sit under the table)."
     }
   },
   "passages": {
     "rd-p1": {
-      "title": "Saturday at the Sports Centre",
+      "title": "Saturday at the Sports Center",
       "image": "sp-gym",
-      "text": "It's Saturday morning. Mia and Ana are at the sports centre. They are doing exercises in the gym. Sam isn't in the gym. He is playing basketball on the court with Leo. They are laughing."
+      "text": "It's Saturday morning. Mia and Ana are at the sports center. They are doing exercises in the gym. Sam isn't in the gym. He is playing basketball on the court with Leo. They are laughing."
     },
     "rd-p2": {
       "title": "In the Park",
@@ -235,7 +367,7 @@
     "rd-p3": {
       "title": "Pepper at Home",
       "image": "v-sleep",
-      "text": "It's evening. Sam is doing his homework. Mia is listening to music. Mum is cooking pancakes in the kitchen. And Pepper? Pepper isn't playing now. It is sleeping on a cushion."
+      "text": "It's evening. Sam is doing his homework. Mia is listening to music. Mom is cooking pancakes in the kitchen. And Pepper? Pepper isn't playing now. It is sleeping on a cushion."
     },
     "rd-p4": {
       "title": "A Good Game",
@@ -246,7 +378,7 @@
   "questions": [
     {
       "id": "w2-mc-001",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -258,12 +390,12 @@
         "are"
       ],
       "answer": "a",
-      "hint": "He → is.",
+      "hint": "Count first: “He”. One, or more than one? Then choose am, is or are.",
       "explain": "He is playing football."
     },
     {
       "id": "w2-mc-002",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -275,12 +407,12 @@
         "plays"
       ],
       "answer": "b",
-      "hint": "are + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "The children are playing football."
     },
     {
       "id": "w2-mc-003",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -292,12 +424,12 @@
         "is watching"
       ],
       "answer": "c",
-      "hint": "Two parts: is + watching.",
+      "hint": "“Now” needs two words together. Which option has both, in the right form?",
       "explain": "Look! He is watching TV now."
     },
     {
       "id": "w2-mc-004",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -309,12 +441,12 @@
         "is"
       ],
       "answer": "a",
-      "hint": "They → are.",
+      "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “They”: am, is or are?",
       "explain": "They are playing chess."
     },
     {
       "id": "w2-mc-005",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -326,12 +458,12 @@
         "drinks"
       ],
       "answer": "b",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Sam is drinking water."
     },
     {
       "id": "w2-mc-006",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -343,12 +475,12 @@
         "are speaking"
       ],
       "answer": "c",
-      "hint": "Two parts: are + speaking.",
+      "hint": "“Now” needs two words together. Which option has both, in the right form?",
       "explain": "Look! We are speaking English now."
     },
     {
       "id": "w2-mc-007",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -360,12 +492,12 @@
         "are"
       ],
       "answer": "a",
-      "hint": "He → is.",
+      "hint": "Count first: “He”. One, or more than one? Then choose am, is or are.",
       "explain": "He is doing his homework."
     },
     {
       "id": "w2-mc-008",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -377,12 +509,12 @@
         "plays"
       ],
       "answer": "b",
-      "hint": "are + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Leo and Ana are playing volleyball."
     },
     {
       "id": "w2-mc-009",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -394,12 +526,12 @@
         "is drinking"
       ],
       "answer": "c",
-      "hint": "Two parts: is + drinking.",
+      "hint": "“Now” needs two words together. Which option has both, in the right form?",
       "explain": "Look! It is drinking water now."
     },
     {
       "id": "w2-mc-010",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -411,12 +543,12 @@
         "is"
       ],
       "answer": "a",
-      "hint": "They → are.",
+      "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “They”: am, is or are?",
       "explain": "They are running on the field."
     },
     {
       "id": "w2-mc-011",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -428,12 +560,12 @@
         "rideing"
       ],
       "answer": "b",
-      "hint": "is + verb-ing.",
+      "hint": "What does the verb need for “now”? Be careful with the last letter of ride.",
       "explain": "Ana is riding a bike."
     },
     {
       "id": "w2-mc-012",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -445,12 +577,12 @@
         "are playing"
       ],
       "answer": "c",
-      "hint": "Two parts: are + playing.",
+      "hint": "“Now” needs two words together. Which option has both, in the right form?",
       "explain": "Look! They are playing tag now."
     },
     {
       "id": "w2-mc-013",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -462,12 +594,12 @@
         "are"
       ],
       "answer": "a",
-      "hint": "He → is.",
+      "hint": "Count first: “He”. One, or more than one? Then choose am, is or are.",
       "explain": "He is eating pizza."
     },
     {
       "id": "w2-mc-014",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -479,12 +611,12 @@
         "cheers"
       ],
       "answer": "b",
-      "hint": "are + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Mia and Ana are cheering for the team."
     },
     {
       "id": "w2-mc-015",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -496,12 +628,12 @@
         "is jumping"
       ],
       "answer": "c",
-      "hint": "Two parts: is + jumping.",
+      "hint": "“Now” needs two words together. Which option has both, in the right form?",
       "explain": "Look! She is jumping with a rope now."
     },
     {
       "id": "w2-mc-016",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -513,12 +645,12 @@
         "is"
       ],
       "answer": "a",
-      "hint": "We → are.",
+      "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “We”: am, is or are?",
       "explain": "We are passing the ball."
     },
     {
       "id": "w2-mc-017",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
@@ -530,12 +662,12 @@
         "sings"
       ],
       "answer": "b",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Mia is singing a song."
     },
     {
       "id": "w2-mc-018",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "affirmative",
       "level": 2,
@@ -547,12 +679,12 @@
         "are playing"
       ],
       "answer": "c",
-      "hint": "Two parts: are + playing.",
+      "hint": "“Now” needs two words together. Which option has both, in the right form?",
       "explain": "Look! You are playing football now."
     },
     {
       "id": "w2-mc-019",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -564,12 +696,12 @@
         "don't"
       ],
       "answer": "a",
-      "hint": "Mia and Ana → aren't. Look at the picture: Mia and Ana are speaking English.",
+      "hint": "Count first: Mia and Ana. One, or more than one? Remember: before an -ing verb we do not use do / does.",
       "explain": "Mia and Ana aren't swimming in the pool."
     },
     {
       "id": "w2-mc-020",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -577,15 +709,16 @@
       "image": "do-homework",
       "options": [
         "watch",
+        "watches",
         "watching"
       ],
-      "answer": "b",
-      "hint": "isn't + verb-ing. Look at the picture: Sam is doing his homework.",
+      "answer": "c",
+      "hint": "Isn't / aren't is already there. Which form of the verb comes next?",
       "explain": "He isn't watching TV."
     },
     {
       "id": "w2-mc-021",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
@@ -597,12 +730,12 @@
         "They aren't playing volleyball."
       ],
       "answer": "c",
-      "hint": "Add not after are.",
+      "hint": "Find am / is / are in the first sentence. Only that part becomes negative.",
       "explain": "They aren't playing volleyball."
     },
     {
       "id": "w2-mc-022",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -614,28 +747,29 @@
         "doesn't"
       ],
       "answer": "a",
-      "hint": "Pepper → isn't. Look at the picture: Pepper is drinking water.",
+      "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Pepper.",
       "explain": "Pepper isn't jumping with a rope."
     },
     {
       "id": "w2-mc-023",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "We aren't ___ pancakes.",
       "image": "sp-field",
       "options": [
-        "cooking",
-        "cook"
+        "cook",
+        "cooks",
+        "cooking"
       ],
-      "answer": "a",
-      "hint": "aren't + verb-ing. Look at the picture: Mia and Sam are running on the field.",
+      "answer": "c",
+      "hint": "Isn't / aren't is already there. Which form of the verb comes next?",
       "explain": "We aren't cooking pancakes."
     },
     {
       "id": "w2-mc-024",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
@@ -647,12 +781,12 @@
         "She isn't riding a bike."
       ],
       "answer": "c",
-      "hint": "Add not after is.",
+      "hint": "Find am / is / are in the first sentence. Only that part becomes negative.",
       "explain": "She isn't riding a bike."
     },
     {
       "id": "w2-mc-025",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -664,12 +798,12 @@
         "don't"
       ],
       "answer": "a",
-      "hint": "The children → aren't. Look at the picture: The children are playing tag.",
+      "hint": "Count first: The children. One, or more than one? Remember: before an -ing verb we do not use do / does.",
       "explain": "The children aren't eating pizza."
     },
     {
       "id": "w2-mc-026",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -677,15 +811,16 @@
       "image": "eat-pizza",
       "options": [
         "draw",
+        "draws",
         "drawing"
       ],
-      "answer": "b",
-      "hint": "isn't + verb-ing. Look at the picture: Leo is eating pizza.",
+      "answer": "c",
+      "hint": "Isn't / aren't is already there. Which form of the verb comes next?",
       "explain": "He isn't drawing a picture."
     },
     {
       "id": "w2-mc-027",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
@@ -697,12 +832,12 @@
         "They aren't cheering for the team."
       ],
       "answer": "c",
-      "hint": "Add not after are.",
+      "hint": "Find am / is / are in the first sentence. Only that part becomes negative.",
       "explain": "They aren't cheering for the team."
     },
     {
       "id": "w2-mc-028",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -714,28 +849,29 @@
         "doesn't"
       ],
       "answer": "a",
-      "hint": "Ana → isn't. Look at the picture: Ana is jumping with a rope.",
+      "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Ana.",
       "explain": "Ana isn't riding a bike."
     },
     {
       "id": "w2-mc-029",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "They aren't ___ a letter.",
       "image": "they-play-football",
       "options": [
-        "writing",
-        "write"
+        "write",
+        "writeing",
+        "writing"
       ],
-      "answer": "a",
-      "hint": "aren't + verb-ing. Look at the picture: The children are passing the ball.",
+      "answer": "c",
+      "hint": "Isn't / aren't is already there. Now be careful with the last letter of write.",
       "explain": "They aren't writing a letter."
     },
     {
       "id": "w2-mc-030",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
@@ -747,16 +883,16 @@
         "She isn't singing a song."
       ],
       "answer": "c",
-      "hint": "Add not after is.",
+      "hint": "Find am / is / are in the first sentence. Only that part becomes negative.",
       "explain": "She isn't singing a song."
     },
     {
       "id": "w2-mc-031",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
-      "prompt": "The children ___ swimming in the pool.",
+      "prompt": "The children ___ sitting in class.",
       "image": "they-play-football",
       "options": [
         "aren't",
@@ -764,12 +900,12 @@
         "don't"
       ],
       "answer": "a",
-      "hint": "The children → aren't. Look at the picture: The children are playing football.",
-      "explain": "The children aren't swimming in the pool."
+      "hint": "Are the children in class in the picture? The verb ends in -ing. Do we need am / is / are, or do / does?",
+      "explain": "The children aren't sitting in class."
     },
     {
       "id": "w2-mc-032",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -777,15 +913,16 @@
       "image": "v-sleep",
       "options": [
         "play",
+        "plays",
         "playing"
       ],
-      "answer": "b",
-      "hint": "isn't + verb-ing. Look at the picture: Pepper is sleeping on a cushion.",
+      "answer": "c",
+      "hint": "Isn't / aren't is already there. Which form of the verb comes next?",
       "explain": "It isn't playing with a ball."
     },
     {
       "id": "w2-mc-033",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
@@ -797,12 +934,12 @@
         "We aren't playing chess."
       ],
       "answer": "c",
-      "hint": "Add not after are.",
+      "hint": "Find am / is / are in the first sentence. Only that part becomes negative.",
       "explain": "We aren't playing chess."
     },
     {
       "id": "w2-mc-034",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
@@ -814,28 +951,29 @@
         "doesn't"
       ],
       "answer": "a",
-      "hint": "Sam → isn't. Look at the picture: Sam is cooking pancakes.",
+      "hint": "Count first: Sam. One, or more than one? Remember: before an -ing verb we do not use do / does.",
       "explain": "Sam isn't sleeping on a cushion."
     },
     {
       "id": "w2-mc-035",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 1,
       "prompt": "You aren't ___ on a cushion.",
       "image": "speak-english",
       "options": [
-        "sleeping",
-        "sleep"
+        "sleep",
+        "sleeps",
+        "sleeping"
       ],
-      "answer": "a",
-      "hint": "aren't + verb-ing. Look at the picture: Mia and Ana are speaking English.",
+      "answer": "c",
+      "hint": "Isn't / aren't is already there. Which form of the verb comes next?",
       "explain": "You aren't sleeping on a cushion."
     },
     {
       "id": "w2-mc-036",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "negative",
       "level": 2,
@@ -847,12 +985,12 @@
         "He isn't washing his hands."
       ],
       "answer": "c",
-      "hint": "Add not after is.",
+      "hint": "Find am / is / are in the first sentence. Only that part becomes negative.",
       "explain": "He isn't washing his hands."
     },
     {
       "id": "w2-mc-037",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -864,12 +1002,12 @@
         "Does"
       ],
       "answer": "a",
-      "hint": "He → Is.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “he”?",
       "explain": "Is he walking to school?"
     },
     {
       "id": "w2-mc-038",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -881,12 +1019,12 @@
         "No, they aren't."
       ],
       "answer": "b",
-      "hint": "Look at the picture. Short answer: Yes, … am / is / are.",
+      "hint": "Look at the picture: yes or no? Then use the first word of the question again.",
       "explain": "Yes, they are."
     },
     {
       "id": "w2-mc-039",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -898,12 +1036,12 @@
         "is"
       ],
       "answer": "c",
-      "hint": "Leo → is.",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "What is Leo doing? Leo is running in the park."
     },
     {
       "id": "w2-mc-040",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -915,12 +1053,12 @@
         "Do"
       ],
       "answer": "a",
-      "hint": "We → Are.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “we”?",
       "explain": "Are we giving high fives?"
     },
     {
       "id": "w2-mc-041",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -932,12 +1070,12 @@
         "No, he isn't."
       ],
       "answer": "b",
-      "hint": "Look at the picture. Short answer: Yes, … am / is / are.",
+      "hint": "Look at the picture: yes or no? Then use the first word of the question again.",
       "explain": "Yes, he is."
     },
     {
       "id": "w2-mc-042",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
@@ -949,12 +1087,12 @@
         "are"
       ],
       "answer": "c",
-      "hint": "Mia and Sam → are.",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "What are Mia and Sam doing? Mia and Sam are watching TV."
     },
     {
       "id": "w2-mc-043",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -966,12 +1104,12 @@
         "Does"
       ],
       "answer": "a",
-      "hint": "She → Is.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “she”?",
       "explain": "Is she drawing a picture?"
     },
     {
       "id": "w2-mc-044",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -983,29 +1121,29 @@
         "No, they aren't."
       ],
       "answer": "b",
-      "hint": "Look at the picture. Short answer: Yes, … am / is / are.",
+      "hint": "Look at the picture: yes or no? Then use the first word of the question again.",
       "explain": "Yes, they are."
     },
     {
       "id": "w2-mc-045",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
-      "prompt": "What ___ Leo doing?",
+      "prompt": "What is Leo ___?",
       "image": "v-write",
       "options": [
-        "are",
-        "does",
-        "is"
+        "writing",
+        "write",
+        "writes"
       ],
-      "answer": "c",
-      "hint": "Leo → is.",
-      "explain": "What is Leo doing? Leo is writing a letter."
+      "answer": "a",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
+      "explain": "What is Leo writing? Leo is writing a letter."
     },
     {
       "id": "w2-mc-046",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -1017,12 +1155,12 @@
         "Do"
       ],
       "answer": "a",
-      "hint": "They → Are.",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "Are they dancing in the hall?"
     },
     {
       "id": "w2-mc-047",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -1034,29 +1172,29 @@
         "No, she isn't."
       ],
       "answer": "b",
-      "hint": "Look at the picture. Short answer: Yes, … am / is / are.",
+      "hint": "Look at the picture: yes or no? Then use the first word of the question again.",
       "explain": "Yes, she is."
     },
     {
       "id": "w2-mc-048",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
-      "prompt": "What ___ Mia and Sam doing?",
+      "prompt": "What are Mia and Sam ___ in the basket?",
       "image": "sp-balls",
       "options": [
-        "is",
-        "do",
-        "are"
+        "putting",
+        "puting",
+        "puts"
       ],
-      "answer": "c",
-      "hint": "Mia and Sam → are.",
-      "explain": "What are Mia and Sam doing? Mia and Sam are putting the balls in the basket."
+      "answer": "a",
+      "hint": "What does the verb need for “now”? Think about the letter t.",
+      "explain": "What are Mia and Sam putting in the basket? They are putting the balls in the basket."
     },
     {
       "id": "w2-mc-049",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -1068,12 +1206,12 @@
         "Does"
       ],
       "answer": "a",
-      "hint": "She → Is.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “she”?",
       "explain": "Is she climbing a tree?"
     },
     {
       "id": "w2-mc-050",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -1085,29 +1223,29 @@
         "No, we aren't."
       ],
       "answer": "b",
-      "hint": "Look at the picture. Short answer: Yes, … am / is / are.",
+      "hint": "Look at the picture: yes or no? Then use the first word of the question again.",
       "explain": "Yes, we are."
     },
     {
       "id": "w2-mc-051",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
-      "prompt": "What ___ Leo doing?",
+      "prompt": "Leo is catching a ball. Which is the question?",
       "image": "v-catch",
       "options": [
-        "are",
-        "does",
-        "is"
+        "What is Leo catching?",
+        "What does Leo catching?",
+        "What is Leo catch?"
       ],
-      "answer": "c",
-      "hint": "Leo → is.",
-      "explain": "What is Leo doing? Leo is catching a ball."
+      "answer": "a",
+      "hint": "You need two things: am / is / are and the right ending on the verb.",
+      "explain": "What is Leo catching? Leo is catching a ball."
     },
     {
       "id": "w2-mc-052",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -1119,12 +1257,12 @@
         "Do"
       ],
       "answer": "a",
-      "hint": "You → Are.",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "Are you playing basketball?"
     },
     {
       "id": "w2-mc-053",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 1,
@@ -1136,45 +1274,46 @@
         "No, she isn't."
       ],
       "answer": "b",
-      "hint": "Look at the picture. Short answer: Yes, … am / is / are.",
+      "hint": "Look at the picture: yes or no? Then use the first word of the question again.",
       "explain": "Yes, she is."
     },
     {
       "id": "w2-mc-054",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "question",
       "level": 2,
-      "prompt": "What ___ Mia and Sam doing?",
+      "prompt": "Where ___ Mia and Sam running?",
       "image": "sp-field",
       "options": [
+        "are",
         "is",
-        "do",
-        "are"
+        "do"
       ],
-      "answer": "c",
-      "hint": "Mia and Sam → are.",
-      "explain": "What are Mia and Sam doing? Mia and Sam are running a race."
+      "answer": "a",
+      "hint": "How many people are running? The verb ends in -ing. Do we need am / is / are, or do / does?",
+      "explain": "Where are Mia and Sam running? They are running on the field."
     },
     {
       "id": "w2-mc-055",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 3,
       "prompt": "Look! Sam ___ football now.",
       "image": "play-football",
       "options": [
+        "plays",
         "is playing",
-        "plays"
+        "playing"
       ],
-      "answer": "a",
-      "hint": "Now → is playing.",
+      "answer": "b",
+      "hint": "Look at the time words. Is it a habit, or can you see it happen?",
       "explain": "Look! Sam is playing football now."
     },
     {
       "id": "w2-mc-056",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 3,
@@ -1182,15 +1321,16 @@
       "image": "play-football",
       "options": [
         "is playing",
+        "play",
         "plays"
       ],
-      "answer": "b",
-      "hint": "Every Saturday → plays.",
+      "answer": "c",
+      "hint": "Look at the time words. Is it one time, or again and again?",
       "explain": "Sam plays football every Saturday."
     },
     {
       "id": "w2-mc-057",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 3,
@@ -1198,15 +1338,16 @@
       "image": "read-a-book",
       "options": [
         "is reading",
-        "reads"
+        "reads",
+        "reading"
       ],
       "answer": "a",
-      "hint": "At the moment → is reading.",
+      "hint": "Why does the speaker say “Shh!”? When does it happen?",
       "explain": "Shh! Mia is reading a book at the moment."
     },
     {
       "id": "w2-mc-058",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 3,
@@ -1214,15 +1355,16 @@
       "image": "sp-pool",
       "options": [
         "is swimming",
-        "swims"
+        "swims",
+        "swim"
       ],
       "answer": "b",
-      "hint": "On Mondays → swims.",
+      "hint": "Look at the time words. Is it one time, or again and again?",
       "explain": "Ana swims in the pool on Mondays."
     },
     {
       "id": "w2-mc-059",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 3,
@@ -1234,12 +1376,12 @@
         "Is Mia and Ana dancing?"
       ],
       "answer": "b",
-      "hint": "Start with Are.",
+      "hint": "Which word moves to the front of the question? Is it for one person or two?",
       "explain": "Are Mia and Ana dancing?"
     },
     {
       "id": "w2-mc-060",
-      "v": 1,
+      "v": 2,
       "type": "mcq",
       "target": "mixed",
       "level": 3,
@@ -1251,7 +1393,7 @@
         "Leo isn't hitting the ball."
       ],
       "answer": "c",
-      "hint": "Leo → isn't + hitting.",
+      "hint": "Find am / is / are. Make it negative. Is it for one person or more?",
       "explain": "Leo isn't hitting the ball."
     },
     {
@@ -1277,7 +1419,7 @@
     },
     {
       "id": "w2-jb-002",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
@@ -1294,7 +1436,8 @@
       ],
       "end": ".",
       "answers": [
-        "Mia and Ana are dancing in the hall"
+        "Mia and Ana are dancing in the hall",
+        "Ana and Mia are dancing in the hall"
       ],
       "hint": "Start with Mia and Ana.",
       "explain": "Mia and Ana are dancing in the hall."
@@ -1411,7 +1554,7 @@
     },
     {
       "id": "w2-jb-008",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "affirmative",
       "level": 1,
@@ -1426,7 +1569,8 @@
       ],
       "end": ".",
       "answers": [
-        "Sam and Leo are playing basketball"
+        "Sam and Leo are playing basketball",
+        "Leo and Sam are playing basketball"
       ],
       "hint": "Start with Sam and Leo.",
       "explain": "Sam and Leo are playing basketball."
@@ -1518,7 +1662,7 @@
     },
     {
       "id": "w2-jb-013",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "negative",
       "level": 1,
@@ -1534,7 +1678,8 @@
       ],
       "end": ".",
       "answers": [
-        "Leo and Ana aren't singing a song"
+        "Leo and Ana aren't singing a song",
+        "Ana and Leo aren't singing a song"
       ],
       "hint": "Leo and Ana aren't … Look at the picture: Leo and Ana are playing volleyball.",
       "explain": "Leo and Ana aren't singing a song."
@@ -1646,7 +1791,7 @@
     },
     {
       "id": "w2-jb-019",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "negative",
       "level": 1,
@@ -1662,7 +1807,8 @@
       ],
       "end": ".",
       "answers": [
-        "Mia and Ana aren't riding a bike"
+        "Mia and Ana aren't riding a bike",
+        "Ana and Mia aren't riding a bike"
       ],
       "hint": "Mia and Ana aren't … Look at the picture: Mia and Ana are cheering for the team.",
       "explain": "Mia and Ana aren't riding a bike."
@@ -1881,7 +2027,7 @@
     },
     {
       "id": "w2-jb-030",
-      "v": 1,
+      "v": 2,
       "type": "jumbled",
       "target": "question",
       "level": 1,
@@ -1896,7 +2042,8 @@
       ],
       "end": "?",
       "answers": [
-        "Are Mia and Sam reading books"
+        "Are Mia and Sam reading books",
+        "Are Sam and Mia reading books"
       ],
       "hint": "Start with Are.",
       "explain": "Are Mia and Sam reading books?"
@@ -2031,7 +2178,7 @@
     },
     {
       "id": "w2-fb-001",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2046,12 +2193,12 @@
         "is playing",
         "are play"
       ],
-      "hint": "We → are + playing.",
+      "hint": "You need two words: am / is / are for “We”, and play with its ending.",
       "explain": "We are playing football."
     },
     {
       "id": "w2-fb-002",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2066,12 +2213,12 @@
         "are sleeping",
         "is sleep"
       ],
-      "hint": "Pepper → is + sleeping.",
+      "hint": "You need two words: am / is / are for Pepper, and sleep with its ending.",
       "explain": "Pepper is sleeping on a cushion."
     },
     {
       "id": "w2-fb-003",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2086,12 +2233,12 @@
         "is playing",
         "are play"
       ],
-      "hint": "You → are + playing.",
+      "hint": "You need two words: am / is / are for “You”, and play with its ending.",
       "explain": "You are playing chess."
     },
     {
       "id": "w2-fb-004",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2106,12 +2253,12 @@
         "is cooking",
         "am cook"
       ],
-      "hint": "I → am + cooking.",
+      "hint": "You need two words: am / is / are for “I”, and cook with its ending.",
       "explain": "I am cooking pancakes."
     },
     {
       "id": "w2-fb-005",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2126,12 +2273,12 @@
         "is speaking",
         "are speak"
       ],
-      "hint": "Mia and Ana → are + speaking.",
+      "hint": "You need two words: am / is / are for Mia and Ana, and speak with its ending.",
       "explain": "Mia and Ana are speaking English."
     },
     {
       "id": "w2-fb-006",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2146,12 +2293,12 @@
         "are washing",
         "is wash"
       ],
-      "hint": "He → is + washing.",
+      "hint": "You need two words: am / is / are for “He”, and wash with its ending.",
       "explain": "He is washing his hands."
     },
     {
       "id": "w2-fb-007",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2166,12 +2313,12 @@
         "is playing",
         "are play"
       ],
-      "hint": "They → are + playing.",
+      "hint": "You need two words: am / is / are for “They”, and play with its ending.",
       "explain": "They are playing volleyball."
     },
     {
       "id": "w2-fb-008",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2186,12 +2333,12 @@
         "are flying",
         "is fly"
       ],
-      "hint": "Sam → is + flying.",
+      "hint": "You need two words: am / is / are for Sam, and fly with its ending.",
       "explain": "Sam is flying a kite."
     },
     {
       "id": "w2-fb-009",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2206,12 +2353,12 @@
         "is running",
         "are run"
       ],
-      "hint": "They → are + running.",
+      "hint": "You need two words: am / is / are for “They”, and run with its ending. Think about the letter n.",
       "explain": "They are running on the field."
     },
     {
       "id": "w2-fb-010",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "affirmative",
       "level": 1,
@@ -2226,12 +2373,12 @@
         "are opening",
         "is open"
       ],
-      "hint": "She → is + opening.",
+      "hint": "You need two words: am / is / are for “She”, and open with its ending.",
       "explain": "She is opening the window."
     },
     {
       "id": "w2-fb-011",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2246,12 +2393,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "Mia → isn't. Look at the picture: Mia is cleaning her room.",
+      "hint": "Say it in order: I …, you …, he …, they …. Which one goes with Mia: am, is or are?",
       "explain": "Mia isn't climbing a tree."
     },
     {
       "id": "w2-fb-012",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2266,12 +2413,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "You → aren't. Look at the picture: Mia and Sam are putting the balls in the basket.",
+      "hint": "Think of a question you know: “How ___ you?” Use the same word here.",
       "explain": "You aren't eating pizza."
     },
     {
       "id": "w2-fb-013",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2285,12 +2432,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "I → am not. Look at the picture: Ana is climbing a tree.",
+      "hint": "Say it in order: I …, he …, they …. One of them has a special form.",
       "explain": "I am not riding a bike."
     },
     {
       "id": "w2-fb-014",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2305,12 +2452,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "Mia and Ana → aren't. Look at the picture: Mia and Ana are doing exercises in the gym.",
+      "hint": "Say it in order: I …, you …, he …, they …. Which one goes with Mia and Ana: am, is or are?",
       "explain": "Mia and Ana aren't riding a bike."
     },
     {
       "id": "w2-fb-015",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2325,12 +2472,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "He → isn't. Look at the picture: Leo is catching a ball.",
+      "hint": "Count first: “He”. One, or more than one? Then choose am, is or are.",
       "explain": "He isn't writing a letter."
     },
     {
       "id": "w2-fb-016",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2345,12 +2492,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "They → aren't. Look at the picture: Sam and Leo are playing basketball.",
+      "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “They”: am, is or are?",
       "explain": "They aren't flying a kite."
     },
     {
       "id": "w2-fb-017",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2365,17 +2512,17 @@
         "aren't",
         "am not"
       ],
-      "hint": "Ana → isn't. Look at the picture: Ana is listening to music.",
+      "hint": "Count first: Ana. One, or more than one? Then choose am, is or are.",
       "explain": "Ana isn't playing tennis."
     },
     {
       "id": "w2-fb-018",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
       "image": "sp-field",
-      "text": "They ___ flying a kite.",
+      "text": "They ___ sitting on a sofa.",
       "answers": [
         "aren't",
         "are not"
@@ -2385,12 +2532,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "They → aren't. Look at the picture: Mia and Sam are running a race.",
-      "explain": "They aren't flying a kite."
+      "hint": "How many people are in the picture? Choose am / is / are for that.",
+      "explain": "They aren't sitting on a sofa."
     },
     {
       "id": "w2-fb-019",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2405,12 +2552,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "She → isn't. Look at the picture: Mia is studying English.",
+      "hint": "Say it in order: I …, you …, he …, they …. Which one goes with “She”: am, is or are?",
       "explain": "She isn't swimming in the pool."
     },
     {
       "id": "w2-fb-020",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "negative",
       "level": 1,
@@ -2425,12 +2572,12 @@
         "aren't",
         "am not"
       ],
-      "hint": "Sam and Leo → aren't. Look at the picture: Sam and Leo are giving high fives.",
+      "hint": "Count first: Sam and Leo. One, or more than one? Then choose am, is or are.",
       "explain": "Sam and Leo aren't watching TV."
     },
     {
       "id": "w2-fb-021",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2444,17 +2591,17 @@
         "Is",
         "Are"
       ],
-      "hint": "You → Are.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “you”?",
       "explain": "Are you running on the field?"
     },
     {
       "id": "w2-fb-022",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "v-open",
-      "text": "___ I opening the window?",
+      "text": "___ I opening the right window?",
       "answers": [
         "Am"
       ],
@@ -2463,17 +2610,17 @@
         "Is",
         "Are"
       ],
-      "hint": "I → Am.",
-      "explain": "Am I opening the window?"
+      "hint": "Mia speaks about Mia. One of am / is / are is only for “I”.",
+      "explain": "Am I opening the right window?"
     },
     {
       "id": "w2-fb-023",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "act-tag",
-      "text": "___ The children playing tag?",
+      "text": "___ the children playing tag?",
       "answers": [
         "Are"
       ],
@@ -2482,12 +2629,12 @@
         "Is",
         "Are"
       ],
-      "hint": "The children → Are.",
-      "explain": "Are The children playing tag?"
+      "hint": "How many children are there: one or more?",
+      "explain": "Are the children playing tag?"
     },
     {
       "id": "w2-fb-024",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2501,12 +2648,12 @@
         "Is",
         "Are"
       ],
-      "hint": "He → Is.",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "Is he feeding the cat?"
     },
     {
       "id": "w2-fb-025",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2520,12 +2667,12 @@
         "Is",
         "Are"
       ],
-      "hint": "They → Are.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “they”?",
       "explain": "Are they cheering for the team?"
     },
     {
       "id": "w2-fb-026",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2539,12 +2686,12 @@
         "Is",
         "Are"
       ],
-      "hint": "Sam → Is.",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "Is Sam getting up?"
     },
     {
       "id": "w2-fb-027",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2558,12 +2705,12 @@
         "Is",
         "Are"
       ],
-      "hint": "They → Are.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “they”?",
       "explain": "Are they passing the ball?"
     },
     {
       "id": "w2-fb-028",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2577,17 +2724,17 @@
         "Is",
         "Are"
       ],
-      "hint": "She → Is.",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "Is she throwing the ball into the hoop?"
     },
     {
       "id": "w2-fb-029",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
       "image": "they-play-football",
-      "text": "___ The children playing football?",
+      "text": "___ the children playing football?",
       "answers": [
         "Are"
       ],
@@ -2596,12 +2743,12 @@
         "Is",
         "Are"
       ],
-      "hint": "The children → Are.",
-      "explain": "Are The children playing football?"
+      "hint": "Look at the word after the gap. Is it one child or more?",
+      "explain": "Are the children playing football?"
     },
     {
       "id": "w2-fb-030",
-      "v": 1,
+      "v": 2,
       "type": "fill",
       "target": "question",
       "level": 1,
@@ -2615,12 +2762,12 @@
         "Is",
         "Are"
       ],
-      "hint": "She → Is.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about “she”?",
       "explain": "Is she playing tennis?"
     },
     {
       "id": "w2-cs-001",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2631,12 +2778,12 @@
         "We aren't cheering for the team.",
         "We are not cheering for the team."
       ],
-      "hint": "Add not: are not / aren't.",
+      "hint": "Find am / is / are. Make only that part negative. Keep the other words.",
       "explain": "We aren't cheering for the team."
     },
     {
       "id": "w2-cs-002",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2647,12 +2794,12 @@
         "Sam isn't getting up.",
         "Sam is not getting up."
       ],
-      "hint": "Add not: is not / isn't.",
+      "hint": "Find am / is / are. Make only that part negative. Keep the other words.",
       "explain": "Sam isn't getting up."
     },
     {
       "id": "w2-cs-003",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2663,12 +2810,12 @@
         "You aren't passing the ball.",
         "You are not passing the ball."
       ],
-      "hint": "Add not: are not / aren't.",
+      "hint": "Find am / is / are. Make only that part negative. Keep the other words.",
       "explain": "You aren't passing the ball."
     },
     {
       "id": "w2-cs-004",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2678,12 +2825,12 @@
       "answers": [
         "I am not throwing the ball into the hoop."
       ],
-      "hint": "Add not: am not / am not.",
+      "hint": "Find the word after “I”. Where does the negative word go?",
       "explain": "I am not throwing the ball into the hoop."
     },
     {
       "id": "w2-cs-005",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2694,12 +2841,12 @@
         "The children aren't playing football.",
         "The children are not playing football."
       ],
-      "hint": "Add not: are not / aren't.",
+      "hint": "Find am / is / are. Make only that part negative. Keep the other words.",
       "explain": "The children aren't playing football."
     },
     {
       "id": "w2-cs-006",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2710,12 +2857,12 @@
         "She isn't playing tennis.",
         "She is not playing tennis."
       ],
-      "hint": "Add not: is not / isn't.",
+      "hint": "Find am / is / are. Make only that part negative. Keep the other words.",
       "explain": "She isn't playing tennis."
     },
     {
       "id": "w2-cs-007",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2726,12 +2873,12 @@
         "They aren't playing chess.",
         "They are not playing chess."
       ],
-      "hint": "Add not: are not / aren't.",
+      "hint": "Find am / is / are. Make only that part negative. Keep the other words.",
       "explain": "They aren't playing chess."
     },
     {
       "id": "w2-cs-008",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2742,12 +2889,12 @@
         "Mia isn't doing gymnastics.",
         "Mia is not doing gymnastics."
       ],
-      "hint": "Add not: is not / isn't.",
+      "hint": "Find am / is / are. Make only that part negative. Keep the other words.",
       "explain": "Mia isn't doing gymnastics."
     },
     {
       "id": "w2-cs-009",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "negative",
       "task": "negative",
@@ -2758,7 +2905,7 @@
         "They aren't speaking English.",
         "They are not speaking English."
       ],
-      "hint": "Add not: are not / aren't.",
+      "hint": "Find am / is / are. Make only that part negative. Keep the other words.",
       "explain": "They aren't speaking English."
     },
     {
@@ -2883,22 +3030,22 @@
     },
     {
       "id": "w2-cs-018",
-      "v": 1,
+      "v": 2,
       "type": "change",
       "target": "question",
       "task": "question",
       "level": 1,
       "image": "act-skating",
-      "from": "Sam is going skating.",
+      "from": "Sam is skating in the park.",
       "answers": [
-        "Is Sam going skating?"
+        "Is Sam skating in the park?"
       ],
-      "hint": "Start with Is.",
-      "explain": "Is Sam going skating?"
+      "hint": "Which two parts change places in a question? Check the big letter too.",
+      "explain": "Is Sam skating in the park?"
     },
     {
       "id": "w2-fx-001",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -2912,16 +3059,17 @@
       ],
       "wrong": 1,
       "fixes": [
+        "am",
         "is",
-        "am"
+        "be"
       ],
-      "fix": "a",
-      "hint": "She → is.",
+      "fix": "b",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for “She”?",
       "explain": "She is singing a song."
     },
     {
       "id": "w2-fx-002",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -2937,15 +3085,16 @@
       "wrong": 2,
       "fixes": [
         "runs",
+        "runeing",
         "running"
       ],
-      "fix": "b",
-      "hint": "run → running (double n).",
+      "fix": "c",
+      "hint": "One verb has a spelling mistake. How many times do you need the letter n?",
       "explain": "Leo is running in the park."
     },
     {
       "id": "w2-fx-003",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -2959,15 +3108,16 @@
       "wrong": 1,
       "fixes": [
         "are",
-        "am"
+        "am",
+        "be"
       ],
       "fix": "a",
-      "hint": "They → are.",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for “They”?",
       "explain": "They are watching TV."
     },
     {
       "id": "w2-fx-004",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -2982,15 +3132,16 @@
       "wrong": 2,
       "fixes": [
         "rides",
-        "riding"
+        "riding",
+        "ridding"
       ],
       "fix": "b",
-      "hint": "ride → riding (the e goes).",
+      "hint": "One verb has a spelling mistake. What happens to the last letter of ride?",
       "explain": "Ana is riding a bike."
     },
     {
       "id": "w2-fx-005",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -3003,16 +3154,17 @@
       ],
       "wrong": 1,
       "fixes": [
-        "am",
-        "are"
+        "are",
+        "be",
+        "am"
       ],
-      "fix": "a",
-      "hint": "I → am.",
+      "fix": "c",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for “I”?",
       "explain": "I am cooking pancakes."
     },
     {
       "id": "w2-fx-006",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "affirmative",
       "level": 1,
@@ -3027,16 +3179,17 @@
       ],
       "wrong": 2,
       "fixes": [
+        "swimming",
         "swims",
-        "swimming"
+        "swiming"
       ],
-      "fix": "b",
-      "hint": "is + swimming.",
+      "fix": "a",
+      "hint": "There are two verb words. Is the second one ready for “now”?",
       "explain": "Ana is swimming in the pool."
     },
     {
       "id": "w2-fx-007",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -3049,16 +3202,17 @@
       ],
       "wrong": 1,
       "fixes": [
+        "don't",
         "isn't",
-        "don't"
+        "doesn't"
       ],
-      "fix": "a",
-      "hint": "He → isn't.",
+      "fix": "b",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for “He”?",
       "explain": "He isn't watching TV."
     },
     {
       "id": "w2-fx-008",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -3071,15 +3225,16 @@
       "wrong": 1,
       "fixes": [
         "doesn't",
+        "don't",
         "aren't"
       ],
-      "fix": "b",
-      "hint": "They → aren't.",
+      "fix": "c",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for “They”?",
       "explain": "They aren't swimming."
     },
     {
       "id": "w2-fx-009",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -3088,20 +3243,22 @@
         "Mia",
         "doesn't",
         "playing",
-        "basketball."
+        "basketball",
+        "now."
       ],
       "wrong": 1,
       "fixes": [
         "isn't",
-        "aren't"
+        "aren't",
+        "don't"
       ],
       "fix": "a",
-      "hint": "is + not = isn't. No does!",
-      "explain": "Mia isn't playing basketball."
+      "hint": "It is about now and the last verb ends in -ing. Which small word does not fit?",
+      "explain": "Mia isn't playing basketball now."
     },
     {
       "id": "w2-fx-010",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -3114,15 +3271,16 @@
       "wrong": 1,
       "fixes": [
         "aren't",
-        "am not"
+        "am not",
+        "don't"
       ],
       "fix": "b",
-      "hint": "I → am not.",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for “I”?",
       "explain": "I am not sleeping."
     },
     {
       "id": "w2-fx-011",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -3132,20 +3290,22 @@
         "isn't",
         "read",
         "a",
-        "book."
+        "book",
+        "now."
       ],
       "wrong": 2,
       "fixes": [
-        "reading",
-        "reads"
+        "reads",
+        "readding",
+        "reading"
       ],
-      "fix": "a",
-      "hint": "isn't + reading.",
-      "explain": "Leo isn't reading a book."
+      "fix": "c",
+      "hint": "It is about now. Is every verb word ready for “now”?",
+      "explain": "Leo isn't reading a book now."
     },
     {
       "id": "w2-fx-012",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "negative",
       "level": 1,
@@ -3158,16 +3318,17 @@
       ],
       "wrong": 1,
       "fixes": [
+        "aren't",
         "not",
-        "aren't"
+        "don't"
       ],
-      "fix": "b",
-      "hint": "We → aren't.",
+      "fix": "a",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for “We”?",
       "explain": "We aren't playing football."
     },
     {
       "id": "w2-fx-013",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3179,16 +3340,17 @@
       ],
       "wrong": 0,
       "fixes": [
+        "Does",
         "Is",
-        "Does"
+        "Do"
       ],
-      "fix": "a",
-      "hint": "Mia = she → Is.",
+      "fix": "b",
+      "hint": "Look at the first word. Is it for one person or more?",
       "explain": "Is Mia reading?"
     },
     {
       "id": "w2-fx-014",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3202,15 +3364,16 @@
       "wrong": 0,
       "fixes": [
         "Do",
+        "Does",
         "Are"
       ],
-      "fix": "b",
-      "hint": "they → Are.",
+      "fix": "c",
+      "hint": "Look at the first word. Is it for one person or more?",
       "explain": "Are they playing basketball?"
     },
     {
       "id": "w2-fx-015",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3218,43 +3381,48 @@
       "words": [
         "Does",
         "she",
-        "swimming?"
+        "swimming",
+        "now?"
       ],
       "wrong": 0,
       "fixes": [
         "Is",
-        "Are"
+        "Are",
+        "Do"
       ],
       "fix": "a",
-      "hint": "No does! Start with Is.",
-      "explain": "Is she swimming?"
+      "hint": "It is about now and the verb ends in -ing. Does the first word fit?",
+      "explain": "Is she swimming now?"
     },
     {
       "id": "w2-fx-016",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
       "image": "v-fly",
       "words": [
+        "Look!",
         "Is",
         "Sam",
         "fly",
         "a",
-        "kite?"
+        "kite",
+        "now?"
       ],
-      "wrong": 2,
+      "wrong": 3,
       "fixes": [
         "flies",
-        "flying"
+        "flying",
+        "flys"
       ],
       "fix": "b",
-      "hint": "Is … flying?",
-      "explain": "Is Sam flying a kite?"
+      "hint": "It is about now. Is every verb word ready for “now”?",
+      "explain": "Look! Is Sam flying a kite now?"
     },
     {
       "id": "w2-fx-017",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3266,16 +3434,17 @@
       ],
       "wrong": 0,
       "fixes": [
-        "Are",
-        "Am"
+        "Am",
+        "Do",
+        "Are"
       ],
-      "fix": "a",
-      "hint": "you → Are.",
+      "fix": "c",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for “you”?",
       "explain": "Are you listening?"
     },
     {
       "id": "w2-fx-018",
-      "v": 1,
+      "v": 2,
       "type": "fix",
       "target": "question",
       "level": 1,
@@ -3288,36 +3457,37 @@
       ],
       "wrong": 1,
       "fixes": [
+        "is",
         "does",
-        "is"
+        "do"
       ],
-      "fix": "b",
-      "hint": "Leo = he → is.",
+      "fix": "a",
+      "hint": "Look at am / is / are in this sentence. Is it the right one for Leo?",
       "explain": "What is Leo doing?"
     },
     {
       "id": "w2-ld-001",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "park-now",
       "statement": "Mia and Sam are running.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Find running on the card. Which sign is next to it?",
       "explain": "True. Mia and Sam are running."
     },
     {
       "id": "w2-ld-002",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "park-now",
       "statement": "Mia and Sam are swimming.",
       "answer": false,
-      "hint": "Look at the ✗: they aren't swimming.",
-      "explain": "False. Mia and Sam are swimming."
+      "hint": "Find swimming on the card. Which sign is next to it?",
+      "explain": "False. Mia and Sam aren't swimming. They are running."
     },
     {
       "id": "w2-ld-003",
@@ -3345,175 +3515,175 @@
     },
     {
       "id": "w2-ld-005",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "sports-hall",
       "statement": "Ana is swimming.",
       "answer": false,
-      "hint": "Look at the ✗: Ana isn't swimming.",
-      "explain": "False. Ana is swimming."
+      "hint": "Find Ana on the card. Which sign is next to it?",
+      "explain": "False. Ana isn't swimming."
     },
     {
       "id": "w2-ld-006",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "home-now",
-      "statement": "Mum is cooking.",
+      "statement": "Mom is cooking.",
       "answer": true,
       "hint": "Read the text.",
-      "explain": "True. Mum is cooking."
+      "explain": "True. Mom is cooking."
     },
     {
       "id": "w2-ld-007",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "home-now",
       "statement": "Dad is cooking.",
       "answer": false,
-      "hint": "Read: Dad isn't cooking. He is reading.",
-      "explain": "False. Dad is cooking."
+      "hint": "Find Mom and Dad in the text. What is each person doing?",
+      "explain": "False. Dad isn't cooking. He is reading."
     },
     {
       "id": "w2-ld-008",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "ana",
       "statement": "Ana is riding a bike.",
       "answer": false,
-      "hint": "Look at the ✗.",
-      "explain": "False. Ana is riding a bike."
+      "hint": "Find a bike on the card. Which sign is next to it?",
+      "explain": "False. Ana isn't riding a bike. She is throwing the ball into the hoop."
     },
     {
       "id": "w2-ld-009",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "leo",
       "statement": "Leo is playing tennis.",
       "answer": false,
-      "hint": "Look at the ✗.",
-      "explain": "False. Leo is playing tennis."
+      "hint": "Find tennis on the card. Which sign is next to it?",
+      "explain": "False. Leo isn't playing tennis. He is hitting the ball with a bat."
     },
     {
       "id": "w2-ld-010",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "mia",
       "statement": "Mia is playing tennis.",
       "answer": true,
-      "hint": "Look at the ✓.",
+      "hint": "Find tennis on the card. Which sign is next to it?",
       "explain": "True. Mia is playing tennis."
     },
     {
       "id": "w2-ld-011",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 2,
       "card": "mia",
       "statement": "Mia is singing.",
       "answer": false,
-      "hint": "Look at the ✗.",
-      "explain": "False. Mia is singing."
+      "hint": "Find singing on the card. Which sign is next to it?",
+      "explain": "False. Mia isn't singing. She is playing tennis."
     },
     {
       "id": "w2-ld-012",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "affirmative",
       "level": 1,
       "card": "class",
-      "statement": "Ms. Rosa is asking a question.",
+      "statement": "The teacher is asking a question.",
       "answer": true,
-      "hint": "Read the first sentence.",
-      "explain": "True. Ms. Rosa is asking a question."
+      "hint": "Who is the teacher? Find the name on the card.",
+      "explain": "True. Ms. Rosa is the teacher. She is asking a question."
     },
     {
       "id": "w2-ld-013",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 1,
       "card": "pepper",
       "statement": "Pepper isn't playing with a ball.",
       "answer": true,
-      "hint": "Look at the ✗.",
+      "hint": "Find a ball on the card. Which sign is next to it? Now look at the verb in the sentence.",
       "explain": "True. Pepper isn't playing with a ball."
     },
     {
       "id": "w2-ld-014",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 2,
       "card": "pepper",
       "statement": "Pepper isn't sleeping.",
       "answer": false,
-      "hint": "Look at the ✓: Pepper is sleeping.",
-      "explain": "False. Pepper isn't sleeping."
+      "hint": "Find sleeping on the card. Which sign is next to it?",
+      "explain": "False. Pepper is sleeping on a cushion."
     },
     {
       "id": "w2-ld-015",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 1,
       "card": "sam",
       "statement": "Sam isn't watching TV.",
       "answer": true,
-      "hint": "Look at the ✗.",
+      "hint": "Find TV on the card. Which sign is next to it? Now look at the verb in the sentence.",
       "explain": "True. Sam isn't watching TV."
     },
     {
       "id": "w2-ld-016",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 1,
       "card": "class",
-      "statement": "Mia and Sam aren't sleeping.",
+      "statement": "Mia and Sam aren't asking a question.",
       "answer": true,
-      "hint": "Read: They aren't sleeping!",
-      "explain": "True. Mia and Sam aren't sleeping."
+      "hint": "Who is asking a question? What are Mia and Sam doing?",
+      "explain": "True. Ms. Rosa is asking a question. Mia and Sam are putting their hands up."
     },
     {
       "id": "w2-ld-017",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 2,
       "card": "ana",
       "statement": "Ana isn't throwing the ball.",
       "answer": false,
-      "hint": "Look at the ✓.",
-      "explain": "False. Ana isn't throwing the ball."
+      "hint": "Find the ball on the card. Which sign is next to it? Now look at the verb in the sentence.",
+      "explain": "False. Ana is throwing the ball into the hoop."
     },
     {
       "id": "w2-ld-018",
-      "v": 1,
+      "v": 2,
       "type": "decide",
       "target": "negative",
       "level": 2,
       "card": "home-now",
       "statement": "Mia and Sam aren't watching TV.",
       "answer": false,
-      "hint": "Read: Mia and Sam are watching TV.",
-      "explain": "False. Mia and Sam aren't watching TV."
+      "hint": "Find Mia and Sam on the card. What are they doing?",
+      "explain": "False. Mia and Sam are watching TV."
     },
     {
       "id": "w2-cd-001",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3534,12 +3704,12 @@
         "Yes, I do."
       ],
       "answer": "a",
-      "hint": "Sam talks about Sam → I am.",
+      "hint": "Who gives the answer? Then look at the first word of the question. Is it from am / is / are, or do / does?",
       "explain": "Yes, I am."
     },
     {
       "id": "w2-cd-002",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 1,
@@ -3560,12 +3730,12 @@
         "I don't"
       ],
       "answer": "b",
-      "hint": "Sam talks about Sam → I'm not.",
+      "hint": "Who gives the answer: Sam or Mia? Look at the next sentence too.",
       "explain": "No, I'm not. I'm reading."
     },
     {
       "id": "w2-cd-003",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3586,12 +3756,12 @@
         "Is"
       ],
       "answer": "c",
-      "hint": "Sam = he → Is.",
+      "hint": "Read Mia's answer. Use the same word to open the question.",
       "explain": "Is Sam swimming? Yes, he is."
     },
     {
       "id": "w2-cd-004",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3612,12 +3782,12 @@
         "Yes, they are."
       ],
       "answer": "a",
-      "hint": "What are they doing now? They are …",
+      "hint": "Is the question about now or about every day? Is it a yes/no question?",
       "explain": "They are playing basketball."
     },
     {
       "id": "w2-cd-005",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 1,
@@ -3638,12 +3808,12 @@
         "they don't"
       ],
       "answer": "b",
-      "hint": "Mia and Ana = they → aren't.",
+      "hint": "How many people are in the question? Look at the first word. Is it from am / is / are, or do / does?",
       "explain": "No, they aren't. They're dancing."
     },
     {
       "id": "w2-cd-006",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3664,12 +3834,12 @@
         "Are"
       ],
       "answer": "c",
-      "hint": "you → Are.",
+      "hint": "Read the children's answer. You need the same word at the front of the question.",
       "explain": "Are you listening, children? Yes, we are!"
     },
     {
       "id": "w2-cd-007",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "affirmative",
       "level": 1,
@@ -3690,12 +3860,12 @@
         "playing"
       ],
       "answer": "a",
-      "hint": "I → am playing.",
+      "hint": "Mia speaks about Mia. You need two words for “now”.",
       "explain": "I am playing tennis."
     },
     {
       "id": "w2-cd-008",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3716,12 +3886,12 @@
         "swimming"
       ],
       "answer": "b",
-      "hint": "Ana = she → is swimming.",
+      "hint": "Is Ana one person or more? You need two words for “now”.",
       "explain": "She is swimming in the pool."
     },
     {
       "id": "w2-cd-009",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 1,
@@ -3742,7 +3912,7 @@
         "it isn't"
       ],
       "answer": "c",
-      "hint": "Pepper = it → isn't.",
+      "hint": "Look at the first word of the question. Make it negative for one cat.",
       "explain": "No, it isn't. It's sleeping."
     },
     {
@@ -3773,7 +3943,7 @@
     },
     {
       "id": "w2-cd-011",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "negative",
       "level": 1,
@@ -3794,12 +3964,12 @@
         "we don't"
       ],
       "answer": "b",
-      "hint": "you, Mia and Sam → we aren't.",
+      "hint": "Mia speaks for herself and Sam. Look at the first word of the question.",
       "explain": "No, we aren't. We're reading."
     },
     {
       "id": "w2-cd-012",
-      "v": 1,
+      "v": 2,
       "type": "dialogue",
       "target": "question",
       "level": 1,
@@ -3820,12 +3990,12 @@
         "What"
       ],
       "answer": "c",
-      "hint": "They are doing … → What?",
+      "hint": "Does the answer tell us a place, a person or an action?",
       "explain": "What are Mia and Ana doing?"
     },
     {
       "id": "w2-rd-001",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
@@ -3833,16 +4003,17 @@
       "level": 1,
       "prompt": "Where are Mia and Ana?",
       "options": [
-        "At the sports centre.",
-        "At school."
+        "At home.",
+        "At the sports center.",
+        "In the park."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Read the second sentence.",
-      "explain": "They are at the sports centre."
+      "explain": "They are at the sports center."
     },
     {
       "id": "w2-rd-002",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
@@ -3851,15 +4022,16 @@
       "prompt": "What are Mia and Ana doing?",
       "options": [
         "They are swimming.",
+        "They are playing basketball.",
         "They are doing exercises."
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Read the third sentence.",
       "explain": "They are doing exercises in the gym."
     },
     {
       "id": "w2-rd-003",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "negative",
@@ -3870,12 +4042,12 @@
         "True"
       ],
       "answer": "a",
-      "hint": "Read: Sam isn't in the gym.",
+      "hint": "Where is Sam playing? Find his name in the text.",
       "explain": "False. Sam isn't in the gym."
     },
     {
       "id": "w2-rd-004",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p1",
       "target": "question",
@@ -3883,7 +4055,8 @@
       "prompt": "Is Sam playing basketball?",
       "options": [
         "No, he isn't.",
-        "Yes, he is."
+        "Yes, he is.",
+        "Yes, he does."
       ],
       "answer": "b",
       "hint": "Read the fifth sentence.",
@@ -3891,7 +4064,7 @@
     },
     {
       "id": "w2-rd-005",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
@@ -3899,16 +4072,17 @@
       "level": 1,
       "prompt": "Where are Mia and Sam running?",
       "options": [
-        "On the field.",
-        "In the gym."
+        "In the gym.",
+        "Under a tree.",
+        "On the field."
       ],
-      "answer": "a",
+      "answer": "c",
       "hint": "Read the third sentence.",
       "explain": "They are running on the field."
     },
     {
       "id": "w2-rd-006",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
@@ -3916,16 +4090,17 @@
       "level": 1,
       "prompt": "What is Leo doing?",
       "options": [
+        "He is flying a kite.",
         "He is running.",
-        "He is flying a kite."
+        "He is drawing a picture."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Find Leo in the text.",
       "explain": "Leo is flying a kite."
     },
     {
       "id": "w2-rd-007",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "negative",
@@ -3936,12 +4111,12 @@
         "True"
       ],
       "answer": "a",
-      "hint": "Read: Ana isn't running.",
+      "hint": "What is Ana doing? Find her name in the text.",
       "explain": "False. Ana isn't running."
     },
     {
       "id": "w2-rd-008",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p2",
       "target": "question",
@@ -3949,15 +4124,16 @@
       "prompt": "Is Ana drawing a picture?",
       "options": [
         "No, she isn't.",
+        "Yes, she does.",
         "Yes, she is."
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Read the last sentence.",
       "explain": "Yes, she is."
     },
     {
       "id": "w2-rd-009",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
@@ -3966,7 +4142,8 @@
       "prompt": "What is Sam doing?",
       "options": [
         "He is doing his homework.",
-        "He is cooking."
+        "He is cooking.",
+        "He is listening to music."
       ],
       "answer": "a",
       "hint": "Read the second sentence.",
@@ -3974,7 +4151,7 @@
     },
     {
       "id": "w2-rd-010",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
@@ -3983,15 +4160,16 @@
       "prompt": "Who is cooking pancakes?",
       "options": [
         "Mia.",
-        "Mum."
+        "Mom.",
+        "Sam."
       ],
       "answer": "b",
       "hint": "Read the fourth sentence.",
-      "explain": "Mum is cooking pancakes."
+      "explain": "Mom is cooking pancakes."
     },
     {
       "id": "w2-rd-011",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "negative",
@@ -4002,28 +4180,29 @@
         "True"
       ],
       "answer": "a",
-      "hint": "Read: Pepper isn't playing now.",
+      "hint": "What is Pepper doing now? Read the last two sentences.",
       "explain": "False. Pepper isn't playing now."
     },
     {
       "id": "w2-rd-012",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p3",
       "target": "question",
       "level": 1,
       "prompt": "Is Pepper sleeping?",
       "options": [
+        "Yes, it is.",
         "No, it isn't.",
-        "Yes, it is."
+        "Yes, it does."
       ],
-      "answer": "b",
+      "answer": "a",
       "hint": "Read the last sentence.",
       "explain": "Yes, it is. It is sleeping on a cushion."
     },
     {
       "id": "w2-bk-001",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4031,17 +4210,17 @@
       "image": "sp-balls",
       "prompt": "Look. Mia and Sam are putting the ___ in the basket.",
       "options": [
+        "bats",
         "balls",
-        "goal",
-        "gym"
+        "rackets"
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at the picture.",
       "explain": "Mia and Sam are putting the balls in the basket."
     },
     {
       "id": "w2-bk-002",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4050,16 +4229,16 @@
       "prompt": "Look. Leo is hitting the ball with a ___.",
       "options": [
         "racket",
-        "bat",
-        "field"
+        "hoop",
+        "bat"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Look at the picture.",
       "explain": "Leo is hitting the ball with a bat."
     },
     {
       "id": "w2-bk-003",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4067,17 +4246,17 @@
       "image": "sp-hoop",
       "prompt": "Look. Ana is throwing the ball into the ___.",
       "options": [
-        "net",
-        "court",
-        "hoop"
+        "hoop",
+        "goal",
+        "pool"
       ],
-      "answer": "c",
+      "answer": "a",
       "hint": "Look at the picture.",
       "explain": "Ana is throwing the ball into the hoop."
     },
     {
       "id": "w2-bk-004",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4085,17 +4264,17 @@
       "image": "sp-goal",
       "prompt": "Look. Sam is kicking the ball into the ___.",
       "options": [
+        "hoop",
         "goal",
-        "gym",
         "pool"
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at the picture.",
       "explain": "Sam is kicking the ball into the goal."
     },
     {
       "id": "w2-bk-005",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4103,17 +4282,17 @@
       "image": "sp-racket",
       "prompt": "Look. Mia is playing tennis with a ___.",
       "options": [
-        "field",
-        "racket",
-        "balls"
+        "bat",
+        "hoop",
+        "racket"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Look at the picture.",
       "explain": "Mia is playing tennis with a racket."
     },
     {
       "id": "w2-bk-006",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4121,17 +4300,17 @@
       "image": "sp-net",
       "prompt": "Look. Leo and Ana are playing volleyball over the ___.",
       "options": [
-        "court",
-        "bat",
-        "net"
+        "net",
+        "goal",
+        "hoop"
       ],
-      "answer": "c",
+      "answer": "a",
       "hint": "Look at the picture.",
       "explain": "Leo and Ana are playing volleyball over the net."
     },
     {
       "id": "w2-bk-007",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4139,17 +4318,17 @@
       "image": "sp-gym",
       "prompt": "Look. Mia and Ana are doing exercises in the ___.",
       "options": [
-        "gym",
         "pool",
-        "hoop"
+        "gym",
+        "court"
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at the picture.",
       "explain": "Mia and Ana are doing exercises in the gym."
     },
     {
       "id": "w2-bk-008",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4157,17 +4336,17 @@
       "image": "sp-field",
       "prompt": "Look. Mia and Sam are running on the ___.",
       "options": [
-        "balls",
-        "field",
-        "goal"
+        "court",
+        "pool",
+        "field"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Look at the picture.",
       "explain": "Mia and Sam are running on the field."
     },
     {
       "id": "w2-bk-009",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4175,17 +4354,17 @@
       "image": "sp-court",
       "prompt": "Look. Sam and Leo are playing basketball on the ___.",
       "options": [
-        "bat",
-        "racket",
-        "court"
+        "court",
+        "field",
+        "pool"
       ],
-      "answer": "c",
+      "answer": "a",
       "hint": "Look at the picture.",
       "explain": "Sam and Leo are playing basketball on the court."
     },
     {
       "id": "w2-bk-010",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "vocabulary",
@@ -4193,17 +4372,17 @@
       "image": "sp-pool",
       "prompt": "Look. Ana is swimming in the ___.",
       "options": [
+        "gym",
         "pool",
-        "hoop",
-        "net"
+        "field"
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Look at the picture.",
       "explain": "Ana is swimming in the pool."
     },
     {
       "id": "w2-bk-011",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4216,12 +4395,12 @@
         "are put"
       ],
       "answer": "b",
-      "hint": "Mia and Sam → are.",
+      "hint": "Is it one person or two? Then check the ending of the verb.",
       "explain": "Mia and Sam are putting the balls in the basket."
     },
     {
       "id": "w2-bk-012",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4234,12 +4413,12 @@
         "is hitting"
       ],
       "answer": "c",
-      "hint": "Leo → is.",
+      "hint": "You need two words: am / is / are for Leo, and the verb with its ending.",
       "explain": "Leo is hitting the ball with a bat."
     },
     {
       "id": "w2-bk-013",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4252,12 +4431,12 @@
         "is throw"
       ],
       "answer": "a",
-      "hint": "Ana → is.",
+      "hint": "Is it one person or two? Then check the ending of the verb.",
       "explain": "Ana is throwing the ball into the hoop."
     },
     {
       "id": "w2-bk-014",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4270,12 +4449,12 @@
         "is kick"
       ],
       "answer": "b",
-      "hint": "Sam → is.",
+      "hint": "You need two words: am / is / are for Sam, and the verb with its ending.",
       "explain": "Sam is kicking the ball into the goal."
     },
     {
       "id": "w2-bk-015",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4288,12 +4467,12 @@
         "is playing"
       ],
       "answer": "c",
-      "hint": "Mia → is.",
+      "hint": "Is it one person or two? Then check the ending of the verb.",
       "explain": "Mia is playing tennis."
     },
     {
       "id": "w2-bk-016",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4306,12 +4485,12 @@
         "are play"
       ],
       "answer": "a",
-      "hint": "Leo and Ana → are.",
+      "hint": "You need two words: am / is / are for Leo and Ana, and the verb with its ending.",
       "explain": "Leo and Ana are playing volleyball."
     },
     {
       "id": "w2-bk-017",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4324,12 +4503,12 @@
         "are do"
       ],
       "answer": "b",
-      "hint": "Mia and Ana → are.",
+      "hint": "Is it one person or two? Then check the ending of the verb.",
       "explain": "Mia and Ana are doing exercises in the gym."
     },
     {
       "id": "w2-bk-018",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4342,12 +4521,12 @@
         "are running"
       ],
       "answer": "c",
-      "hint": "Mia and Sam → are.",
+      "hint": "You need two words: am / is / are for Mia and Sam, and the verb with its ending.",
       "explain": "Mia and Sam are running on the field."
     },
     {
       "id": "w2-bk-019",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4360,12 +4539,12 @@
         "are play"
       ],
       "answer": "a",
-      "hint": "Sam and Leo → are.",
+      "hint": "Is it one person or two? Then check the ending of the verb.",
       "explain": "Sam and Leo are playing basketball."
     },
     {
       "id": "w2-bk-020",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "affirmative",
@@ -4378,12 +4557,12 @@
         "is swim"
       ],
       "answer": "b",
-      "hint": "Ana → is.",
+      "hint": "You need two words: am / is / are for Ana, and the verb with its ending.",
       "explain": "Ana is swimming in the pool."
     },
     {
       "id": "w2-bk-021",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "negative",
@@ -4392,15 +4571,16 @@
       "prompt": "Mia ___ playing basketball. She is playing tennis.",
       "options": [
         "isn't",
-        "aren't"
+        "aren't",
+        "doesn't"
       ],
       "answer": "a",
-      "hint": "Mia = she → isn't.",
+      "hint": "Count first: Mia. One, or more than one? Remember: before an -ing verb we do not use do / does.",
       "explain": "Mia isn't playing basketball."
     },
     {
       "id": "w2-bk-022",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "negative",
@@ -4409,15 +4589,16 @@
       "prompt": "Sam and Leo ___ playing football. They are playing basketball.",
       "options": [
         "isn't",
-        "aren't"
+        "aren't",
+        "don't"
       ],
       "answer": "b",
-      "hint": "Sam and Leo = they → aren't.",
+      "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Sam and Leo.",
       "explain": "Sam and Leo aren't playing football."
     },
     {
       "id": "w2-bk-023",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "negative",
@@ -4425,16 +4606,17 @@
       "image": "sp-pool",
       "prompt": "Ana isn't running on the field. She ___ in the pool.",
       "options": [
-        "is swimming",
-        "swimming"
+        "swimming",
+        "is swim",
+        "is swimming"
       ],
-      "answer": "a",
-      "hint": "She is + swimming.",
+      "answer": "c",
+      "hint": "You need two words for “now”. Check the ending too.",
       "explain": "She is swimming in the pool."
     },
     {
       "id": "w2-bk-024",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "negative",
@@ -4442,16 +4624,17 @@
       "image": "sp-gym",
       "prompt": "Mia and Ana aren't in the pool. They ___ exercises in the gym.",
       "options": [
+        "are doing",
         "is doing",
-        "are doing"
+        "doing"
       ],
-      "answer": "b",
-      "hint": "They → are doing.",
+      "answer": "a",
+      "hint": "Is it one person or two? Then check the ending of the verb.",
       "explain": "They are doing exercises in the gym."
     },
     {
       "id": "w2-bk-025",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "question",
@@ -4459,16 +4642,17 @@
       "image": "sp-pool",
       "prompt": "___ Ana swimming in the pool?",
       "options": [
+        "Are",
         "Is",
-        "Are"
+        "Does"
       ],
-      "answer": "a",
-      "hint": "Ana = she → Is.",
+      "answer": "b",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about Ana?",
       "explain": "Is Ana swimming in the pool?"
     },
     {
       "id": "w2-bk-026",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "question",
@@ -4477,10 +4661,11 @@
       "prompt": "___ Sam and Leo playing basketball?",
       "options": [
         "Is",
+        "Do",
         "Are"
       ],
-      "answer": "b",
-      "hint": "Two people → Are.",
+      "answer": "c",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "Are Sam and Leo playing basketball?"
     },
     {
@@ -4503,7 +4688,7 @@
     },
     {
       "id": "w2-bk-028",
-      "v": 1,
+      "v": 2,
       "bank": "book",
       "type": "mcq",
       "target": "question",
@@ -4516,7 +4701,7 @@
         "No, they don't."
       ],
       "answer": "a",
-      "hint": "Look: a ball and a big net → volleyball.",
+      "hint": "Is there a racket in the picture? Then use the first word of the question again.",
       "explain": "No, they aren't. They are playing volleyball."
     },
     {
@@ -4701,7 +4886,7 @@
     },
     {
       "id": "w2-vb-009",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4714,12 +4899,12 @@
         "cleaning"
       ],
       "answer": "c",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Mia is cleaning her room."
     },
     {
       "id": "w2-vb-010",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4732,12 +4917,12 @@
         "wash"
       ],
       "answer": "a",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Leo is washing his hands."
     },
     {
       "id": "w2-vb-011",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4750,12 +4935,12 @@
         "climb"
       ],
       "answer": "b",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Ana is climbing a tree."
     },
     {
       "id": "w2-vb-012",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4768,12 +4953,12 @@
         "flying"
       ],
       "answer": "c",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Sam is flying a kite."
     },
     {
       "id": "w2-vb-013",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4786,12 +4971,12 @@
         "catch"
       ],
       "answer": "a",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Leo is catching a ball."
     },
     {
       "id": "w2-vb-014",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4804,12 +4989,12 @@
         "open"
       ],
       "answer": "b",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Mia is opening the window."
     },
     {
       "id": "w2-vb-015",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4822,12 +5007,12 @@
         "listening"
       ],
       "answer": "c",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Ana is listening to music."
     },
     {
       "id": "w2-vb-016",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "affirmative",
@@ -4840,12 +5025,12 @@
         "feed"
       ],
       "answer": "a",
-      "hint": "is + verb-ing.",
+      "hint": "Am / is / are is already there. What does the next verb need for “now”?",
       "explain": "Sam is feeding the cat."
     },
     {
       "id": "w2-vb-017",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "negative",
@@ -4858,12 +5043,12 @@
         "doesn't"
       ],
       "answer": "b",
-      "hint": "Leo → isn't.",
+      "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Leo.",
       "explain": "Leo isn't writing."
     },
     {
       "id": "w2-vb-018",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "negative",
@@ -4876,12 +5061,12 @@
         "isn't"
       ],
       "answer": "c",
-      "hint": "Ana → isn't.",
+      "hint": "Count first: Ana. One, or more than one? Remember: before an -ing verb we do not use do / does.",
       "explain": "Ana isn't cooking."
     },
     {
       "id": "w2-vb-019",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "negative",
@@ -4894,12 +5079,12 @@
         "doesn't"
       ],
       "answer": "a",
-      "hint": "Sam → isn't.",
+      "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about Sam.",
       "explain": "Sam isn't cleaning."
     },
     {
       "id": "w2-vb-020",
-      "v": 1,
+      "v": 2,
       "bank": "verbs",
       "type": "mcq",
       "target": "negative",
@@ -4912,7 +5097,7 @@
         "doesn't"
       ],
       "answer": "b",
-      "hint": "Mia → isn't.",
+      "hint": "Count first: Mia. One, or more than one? Remember: before an -ing verb we do not use do / does.",
       "explain": "Mia isn't washing."
     },
     {
@@ -5079,7 +5264,7 @@
     },
     {
       "id": "w2-ac-006",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
@@ -5087,13 +5272,13 @@
       "image": "act-skating",
       "prompt": "Look. What is Sam doing?",
       "options": [
+        "skating",
         "playing tag",
-        "bouncing a ball",
-        "going skating"
+        "bouncing a ball"
       ],
-      "answer": "c",
+      "answer": "a",
       "hint": "Look at the picture.",
-      "explain": "Sam is going skating."
+      "explain": "Sam is skating."
     },
     {
       "id": "w2-ac-007",
@@ -5115,7 +5300,7 @@
     },
     {
       "id": "w2-ac-008",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "vocabulary",
@@ -5124,12 +5309,12 @@
       "prompt": "Look. What is Ana doing?",
       "options": [
         "doing gymnastics",
-        "going swimming",
-        "jumping rope"
+        "jumping rope",
+        "swimming"
       ],
-      "answer": "b",
+      "answer": "c",
       "hint": "Look at the picture.",
-      "explain": "Ana is going swimming."
+      "explain": "Ana is swimming."
     },
     {
       "id": "w2-ac-009",
@@ -5169,7 +5354,7 @@
     },
     {
       "id": "w2-ac-011",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
@@ -5182,12 +5367,12 @@
         "is do"
       ],
       "answer": "b",
-      "hint": "Mia → is.",
+      "hint": "You need two words: am / is / are for Mia, and the verb with its ending.",
       "explain": "Mia is doing gymnastics."
     },
     {
       "id": "w2-ac-012",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
@@ -5200,12 +5385,12 @@
         "playing"
       ],
       "answer": "c",
-      "hint": "play baseball → playing baseball.",
+      "hint": "Baseball is a game with a ball. Which verb do we use with ball games?",
       "explain": "Leo is playing baseball."
     },
     {
       "id": "w2-ac-013",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
@@ -5218,12 +5403,12 @@
         "is bounce"
       ],
       "answer": "a",
-      "hint": "Ana → is.",
+      "hint": "Is it one person or two? Then check the ending of the verb.",
       "explain": "Ana is bouncing a ball."
     },
     {
       "id": "w2-ac-014",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
@@ -5236,12 +5421,12 @@
         "going"
       ],
       "answer": "b",
-      "hint": "do karate → doing karate.",
+      "hint": "Karate is not a ball game. Which verb do we use with it?",
       "explain": "Leo is doing karate."
     },
     {
       "id": "w2-ac-015",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
@@ -5254,30 +5439,30 @@
         "is jumping"
       ],
       "answer": "c",
-      "hint": "Ana → is.",
+      "hint": "You need two words: am / is / are for Ana, and the verb with its ending.",
       "explain": "Ana is jumping rope."
     },
     {
       "id": "w2-ac-016",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
       "image": "act-skating",
-      "prompt": "Sam is ___ skating.",
+      "prompt": "Sam says: “Bye, Dad! I am ___ skating!”",
       "options": [
         "going",
         "doing",
         "playing"
       ],
       "answer": "a",
-      "hint": "go skating → going skating.",
-      "explain": "Sam is going skating."
+      "hint": "Think of the pairs: play + a ball game, do + gymnastics. What about an activity that ends in -ing?",
+      "explain": "I am going skating!"
     },
     {
       "id": "w2-ac-017",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
@@ -5290,30 +5475,30 @@
         "is ride"
       ],
       "answer": "b",
-      "hint": "Ana → is.",
+      "hint": "Is it one person or two? Then check the ending of the verb.",
       "explain": "Ana is riding a bike."
     },
     {
       "id": "w2-ac-018",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
       "level": 1,
       "image": "sp-pool",
-      "prompt": "Ana is ___ swimming.",
+      "prompt": "Ana says: “Bye, Dad! I am ___ swimming!”",
       "options": [
         "doing",
         "playing",
         "going"
       ],
       "answer": "c",
-      "hint": "go swimming → going swimming.",
-      "explain": "Ana is going swimming."
+      "hint": "Think of the pairs: play + a ball game, do + gymnastics. What about an activity that ends in -ing?",
+      "explain": "I am going swimming!"
     },
     {
       "id": "w2-ac-019",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
@@ -5326,12 +5511,12 @@
         "are play"
       ],
       "answer": "a",
-      "hint": "The children → are.",
+      "hint": "Is it one child or more? Then check the ending of the verb.",
       "explain": "The children are playing tag."
     },
     {
       "id": "w2-ac-020",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "affirmative",
@@ -5344,12 +5529,12 @@
         "are run"
       ],
       "answer": "b",
-      "hint": "Mia and Sam → are.",
+      "hint": "You need two words: am / is / are for Mia and Sam, and the verb with its ending.",
       "explain": "Mia and Sam are running a race."
     },
     {
       "id": "w2-ac-021",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "negative",
@@ -5358,15 +5543,16 @@
       "prompt": "Leo ___ doing gymnastics. He is doing karate.",
       "options": [
         "isn't",
-        "aren't"
+        "aren't",
+        "doesn't"
       ],
       "answer": "a",
-      "hint": "Leo = he → isn't.",
+      "hint": "Count first: Leo. One, or more than one? Remember: before an -ing verb we do not use do / does.",
       "explain": "Leo isn't doing gymnastics."
     },
     {
       "id": "w2-ac-022",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "negative",
@@ -5375,32 +5561,34 @@
       "prompt": "The children ___ playing baseball. They are playing tag.",
       "options": [
         "isn't",
-        "aren't"
+        "aren't",
+        "don't"
       ],
       "answer": "b",
-      "hint": "The children = they → aren't.",
+      "hint": "The next verb ends in -ing. Do we need am / is / are, or do / does? Then think about the children.",
       "explain": "The children aren't playing baseball."
     },
     {
       "id": "w2-ac-023",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "negative",
       "level": 2,
       "image": "act-skating",
-      "prompt": "Sam isn't going swimming. He ___ skating.",
+      "prompt": "Sam has his helmet and his skates. He isn't ___ tennis today!",
       "options": [
-        "is going",
-        "is doing"
+        "doing",
+        "going",
+        "playing"
       ],
-      "answer": "a",
-      "hint": "go skating → is going skating.",
-      "explain": "He is going skating."
+      "answer": "c",
+      "hint": "Tennis is a game with a ball. Which verb goes with it?",
+      "explain": "He isn't playing tennis today. He is going skating."
     },
     {
       "id": "w2-ac-024",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "negative",
@@ -5408,16 +5596,17 @@
       "image": "act-gymnastics",
       "prompt": "Mia isn't bouncing a ball. She ___ gymnastics.",
       "options": [
+        "is doing",
         "is playing",
-        "is doing"
+        "is going"
       ],
-      "answer": "b",
-      "hint": "do gymnastics → is doing gymnastics.",
+      "answer": "a",
+      "hint": "Gymnastics is not a ball game. Which verb do we use with it?",
       "explain": "She is doing gymnastics."
     },
     {
       "id": "w2-ac-025",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "question",
@@ -5430,12 +5619,12 @@
         "Does"
       ],
       "answer": "a",
-      "hint": "Ana = she → Is.",
+      "hint": "Look at the word after the gap and at the -ing verb. Do we need am / is / are, or do / does?",
       "explain": "Is Ana bouncing a ball?"
     },
     {
       "id": "w2-ac-026",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "question",
@@ -5448,7 +5637,7 @@
         "Do"
       ],
       "answer": "b",
-      "hint": "the children = they → Are.",
+      "hint": "The verb ends in -ing. Am, Is or Are: which one opens a question about the children?",
       "explain": "Are the children playing tag?"
     },
     {
@@ -5471,13 +5660,13 @@
     },
     {
       "id": "w2-ac-028",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "question",
       "level": 1,
       "image": "act-skating",
-      "prompt": "Is Sam going swimming?",
+      "prompt": "Is Sam swimming?",
       "options": [
         "No, he isn't.",
         "Yes, he is.",
@@ -5485,11 +5674,11 @@
       ],
       "answer": "a",
       "hint": "Look: skates, not a pool.",
-      "explain": "No, he isn't. He is going skating."
+      "explain": "No, he isn't. He is skating."
     },
     {
       "id": "w2-ac-029",
-      "v": 1,
+      "v": 2,
       "bank": "activities",
       "type": "mcq",
       "target": "question",
@@ -5502,7 +5691,7 @@
         "He does karate now."
       ],
       "answer": "b",
-      "hint": "do karate.",
+      "hint": "Which verb do we use with karate? And is it about now or every day?",
       "explain": "He is doing karate."
     },
     {
@@ -5525,7 +5714,7 @@
     },
     {
       "id": "w2-rd-013",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -5533,16 +5722,17 @@
       "level": 1,
       "prompt": "Who is cheering?",
       "options": [
+        "Leo.",
         "Grandpa.",
-        "Leo."
+        "Sam."
       ],
-      "answer": "a",
+      "answer": "b",
       "hint": "Read the third sentence.",
       "explain": "Grandpa is watching and cheering."
     },
     {
       "id": "w2-rd-014",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -5551,15 +5741,16 @@
       "prompt": "What is Sam doing?",
       "options": [
         "He is cheering.",
+        "He is watching the game.",
         "He is running across the field."
       ],
-      "answer": "b",
-      "hint": "Read the fourth sentence.",
+      "answer": "c",
+      "hint": "Find the word “Look!” and read the next sentence.",
       "explain": "Sam is running across the field."
     },
     {
       "id": "w2-rd-015",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "negative",
@@ -5570,12 +5761,12 @@
         "True"
       ],
       "answer": "a",
-      "hint": "Grandpa is watching.",
+      "hint": "What is Grandpa doing? Find him in the text.",
       "explain": "False. Grandpa isn't playing football. He is watching."
     },
     {
       "id": "w2-rd-016",
-      "v": 1,
+      "v": 2,
       "type": "reading",
       "passage": "rd-p4",
       "target": "question",
@@ -5583,11 +5774,1513 @@
       "prompt": "Are the boys giving high fives?",
       "options": [
         "No, they aren't.",
-        "Yes, they are."
+        "Yes, they are.",
+        "Yes, they do."
       ],
       "answer": "b",
       "hint": "Read the last sentence.",
       "explain": "Yes, they are."
+    },
+    {
+      "id": "w2-clues-001",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Shh! The baby ___.",
+      "answers": [
+        "is sleeping"
+      ],
+      "pool": [
+        "is sleeping",
+        "are sleeping",
+        "is sleep"
+      ],
+      "hint": "the baby = he or she. am / is / are + -ing",
+      "explain": "Shh! The baby is sleeping.",
+      "base": "sleep"
+    },
+    {
+      "id": "w2-clues-002",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Take an umbrella! It ___.",
+      "answers": [
+        "is raining"
+      ],
+      "pool": [
+        "is raining",
+        "is rain",
+        "are raining"
+      ],
+      "hint": "it → am, is or are? Then -ing.",
+      "explain": "Take an umbrella! It is raining.",
+      "base": "rain"
+    },
+    {
+      "id": "w2-clues-003",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "“Where are the boys?” “In the garden. They ___ football.”",
+      "answers": [
+        "are playing"
+      ],
+      "pool": [
+        "are playing",
+        "is playing",
+        "are play"
+      ],
+      "hint": "they → am, is or are?",
+      "explain": "“Where are the boys?” “In the garden. They are playing football.”",
+      "base": "play"
+    },
+    {
+      "id": "w2-clues-004",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "negative",
+      "text": "Mia ___ TV. The TV is off!",
+      "answers": [
+        "isn’t watching"
+      ],
+      "pool": [
+        "isn’t watching",
+        "is watching",
+        "aren’t watching"
+      ],
+      "hint": "The TV is off. Is she watching it?",
+      "explain": "Mia isn’t watching TV. The TV is off!",
+      "base": "watch"
+    },
+    {
+      "id": "w2-clues-005",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "question",
+      "text": "“___ you listening to me, Sam?” “Sorry! Say it again, please.”",
+      "answers": [
+        "Are"
+      ],
+      "pool": [
+        "Are",
+        "Is",
+        "Do"
+      ],
+      "hint": "There is a verb with -ing: listening.",
+      "explain": "“Are you listening to me, Sam?” “Sorry! Say it again, please.”"
+    },
+    {
+      "id": "w2-clues-006",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Look at Dad! He ___ on the ice, and he’s very good!",
+      "answers": [
+        "is skating"
+      ],
+      "pool": [
+        "is skating",
+        "is skateing",
+        "is skate"
+      ],
+      "hint": "skate + ing: what happens to the e?",
+      "explain": "Look at Dad! He is skating on the ice, and he’s very good!",
+      "base": "skate"
+    },
+    {
+      "id": "w2-clues-007",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "I can’t open the door now. I ___ a shower.",
+      "answers": [
+        "am taking"
+      ],
+      "pool": [
+        "am taking",
+        "is taking",
+        "am take"
+      ],
+      "hint": "I → am, is or are?",
+      "explain": "I can’t open the door now. I am taking a shower.",
+      "base": "take"
+    },
+    {
+      "id": "w2-clues-008",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "negative",
+      "text": "The bus ___, so sit down again.",
+      "answers": [
+        "isn’t coming"
+      ],
+      "pool": [
+        "isn’t coming",
+        "aren’t coming",
+        "is coming"
+      ],
+      "hint": "Why do we sit down again?",
+      "explain": "The bus isn’t coming, so sit down again.",
+      "base": "come"
+    },
+    {
+      "id": "w2-clues-009",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "negative",
+      "text": "“Is Leo doing his homework?” “No, he ___.”",
+      "answers": [
+        "isn’t"
+      ],
+      "pool": [
+        "isn’t",
+        "doesn’t",
+        "aren’t"
+      ],
+      "hint": "An Is question → an is answer.",
+      "explain": "“Is Leo doing his homework?” “No, he isn’t.”"
+    },
+    {
+      "id": "w2-clues-010",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 1,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Run! The train ___!",
+      "answers": [
+        "is leaving"
+      ],
+      "pool": [
+        "is leaving",
+        "is leaveing",
+        "are leaving"
+      ],
+      "hint": "leave + ing: what happens to the e?",
+      "explain": "Run! The train is leaving!",
+      "base": "leave"
+    },
+    {
+      "id": "w2-clues-011",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“What ___ your parents doing?” “They’re painting my room.”",
+      "answers": [
+        "are"
+      ],
+      "pool": [
+        "are",
+        "is",
+        "do"
+      ],
+      "hint": "your parents = they. There is a verb with -ing.",
+      "explain": "“What are your parents doing?” “They’re painting my room.”"
+    },
+    {
+      "id": "w2-clues-012",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "negative",
+      "text": "The children are very quiet. They ___ anything. They’re reading.",
+      "answers": [
+        "aren’t saying"
+      ],
+      "pool": [
+        "aren’t saying",
+        "are saying",
+        "isn’t saying"
+      ],
+      "hint": "Quiet children: do they talk?",
+      "explain": "The children are very quiet. They aren’t saying anything. They’re reading.",
+      "base": "say"
+    },
+    {
+      "id": "w2-clues-013",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Our team ___! It’s 3–0, and there are two minutes left.",
+      "answers": [
+        "is winning"
+      ],
+      "pool": [
+        "is winning",
+        "is wining",
+        "are win"
+      ],
+      "hint": "win: one short vowel + one letter → double it.",
+      "explain": "Our team is winning! It’s 3–0, and there are two minutes left.",
+      "base": "win"
+    },
+    {
+      "id": "w2-clues-014",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“Why ___ Ana wearing a coat in the house?” “Because the window is open.”",
+      "answers": [
+        "is"
+      ],
+      "pool": [
+        "is",
+        "are",
+        "does"
+      ],
+      "hint": "Ana = she. There is a verb with -ing.",
+      "explain": "“Why is Ana wearing a coat in the house?” “Because the window is open.”"
+    },
+    {
+      "id": "w2-clues-015",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "Don’t turn off the computer! I ___ it.",
+      "answers": [
+        "am using"
+      ],
+      "pool": [
+        "am using",
+        "am useing",
+        "are using"
+      ],
+      "hint": "use + ing: what happens to the e?",
+      "explain": "Don’t turn off the computer! I am using it.",
+      "base": "use"
+    },
+    {
+      "id": "w2-clues-016",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "negative",
+      "text": "“Are you two fighting?” “No, we ___. We’re dancing!”",
+      "answers": [
+        "aren’t"
+      ],
+      "pool": [
+        "aren’t",
+        "don’t",
+        "isn’t"
+      ],
+      "hint": "An Are question → an are answer.",
+      "explain": "“Are you two fighting?” “No, we aren’t. We’re dancing!”"
+    },
+    {
+      "id": "w2-clues-017",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "affirmative",
+      "text": "The dog ___ in the lake, and all the ducks are flying away.",
+      "answers": [
+        "is swimming"
+      ],
+      "pool": [
+        "is swimming",
+        "is swiming",
+        "are swimming"
+      ],
+      "hint": "swim: one short vowel + one letter → double it.",
+      "explain": "The dog is swimming in the lake, and all the ducks are flying away.",
+      "base": "swim"
+    },
+    {
+      "id": "w2-clues-018",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "negative",
+      "text": "My cousins are on holiday, so they ___ a uniform today.",
+      "answers": [
+        "aren’t wearing"
+      ],
+      "pool": [
+        "aren’t wearing",
+        "are wearing",
+        "isn’t wearing"
+      ],
+      "hint": "Is there school on holiday?",
+      "explain": "My cousins are on holiday, so they aren’t wearing a uniform today.",
+      "base": "wear"
+    },
+    {
+      "id": "w2-clues-019",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "Something smells terrible! ___ burning?",
+      "answers": [
+        "Is the cake"
+      ],
+      "pool": [
+        "Is the cake",
+        "Does the cake",
+        "Are the cake"
+      ],
+      "hint": "A question: Is comes before the name.",
+      "explain": "Something smells terrible! Is the cake burning?",
+      "base": "the cake"
+    },
+    {
+      "id": "w2-clues-020",
+      "v": 1,
+      "bank": "clues",
+      "core": true,
+      "level": 2,
+      "type": "fill",
+      "target": "question",
+      "text": "“Who ___ that noise?” “It’s Leo. He’s learning the drums.”",
+      "answers": [
+        "is making"
+      ],
+      "pool": [
+        "is making",
+        "are making",
+        "makes is"
+      ],
+      "hint": "Who + is + -ing",
+      "explain": "“Who is making that noise?” “It’s Leo. He’s learning the drums.”",
+      "base": "make"
+    },
+    {
+      "id": "w2-text-001",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Photo from the Beach",
+      "layout": "text",
+      "text": "Look at this photo! We ___ on the beach. Mom ___ a book under the umbrella. Dad ___. He ___ in the sun, and his face is red!\n\nMy brothers ___ a castle. A big wave ___. Oh no!",
+      "answers": [
+        "are sitting",
+        "is reading",
+        "isn’t swimming",
+        "is sleeping",
+        "are building",
+        "is coming"
+      ],
+      "cues": [
+        "sit",
+        "read",
+        "not / swim",
+        "sleep",
+        "build",
+        "come"
+      ],
+      "pool": [
+        "are sitting",
+        "is reading",
+        "isn’t swimming",
+        "is sleeping",
+        "are building",
+        "is coming",
+        "am reading",
+        "is building"
+      ],
+      "hint": "Read the whole text first. I → am. he / she / it → is. you / we / they → are. Then verb + -ing.",
+      "explain": "1. are sitting · 2. is reading · 3. isn’t swimming · 4. is sleeping · 5. are building · 6. is coming"
+    },
+    {
+      "id": "w2-text-002",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Message from the Bus",
+      "layout": "text",
+      "text": "Hi Mom!\n\nI ___ this on the school bus. We ___ to the museum. It ___, so everyone is wet. Ms. Rosa ___ us again! Leo and Sam ___ in their seats, so she isn’t happy.\n\nAna ___ her lunch now. It’s only nine o’clock!\n\nLove, Mia",
+      "answers": [
+        "am writing",
+        "are going",
+        "is raining",
+        "is counting",
+        "aren’t sitting",
+        "is eating"
+      ],
+      "cues": [
+        "write",
+        "go",
+        "rain",
+        "count",
+        "not / sit",
+        "eat"
+      ],
+      "pool": [
+        "am writing",
+        "are going",
+        "is raining",
+        "is counting",
+        "aren’t sitting",
+        "is eating",
+        "am going",
+        "isn’t sitting"
+      ],
+      "hint": "Read the whole text first. I → am. he / she / it → is. you / we / they → are. Then verb + -ing.",
+      "explain": "1. am writing · 2. are going · 3. is raining · 4. is counting · 5. aren’t sitting · 6. is eating"
+    },
+    {
+      "id": "w2-text-003",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Live from the Stadium",
+      "image": "sp-goal",
+      "layout": "text",
+      "text": "Good evening, everybody! It’s 2–2, and there is one minute left. Sam ___ very fast with the ball. Two players ___ him. The fans ___ his name!\n\nWait! He ___ … No, he ___! GOAL!\n\nLook at his team. They ___ up and down!",
+      "answers": [
+        "is running",
+        "are following",
+        "are shouting",
+        "is falling",
+        "isn’t stopping",
+        "are jumping"
+      ],
+      "cues": [
+        "run",
+        "follow",
+        "shout",
+        "fall",
+        "not / stop",
+        "jump"
+      ],
+      "pool": [
+        "is running",
+        "are following",
+        "are shouting",
+        "is falling",
+        "isn’t stopping",
+        "are jumping",
+        "is shouting",
+        "doesn’t stopping"
+      ],
+      "hint": "Read the whole text first. I → am. he / she / it → is. you / we / they → are. Then verb + -ing.",
+      "explain": "1. is running · 2. are following · 3. are shouting · 4. is falling · 5. isn’t stopping · 6. are jumping"
+    },
+    {
+      "id": "w2-text-004",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "The Noisy House",
+      "layout": "text",
+      "text": "I ___ to study, but it is impossible! My sister ___ the drums. Dad ___ the door with a hammer. In the garden, two dogs ___.\n\n“What ___?” asks Mom. “I ___ for a quiet place,” I say. “Try the bathroom!”",
+      "answers": [
+        "am trying",
+        "is playing",
+        "is fixing",
+        "are barking",
+        "are you doing",
+        "am looking"
+      ],
+      "cues": [
+        "try",
+        "play",
+        "fix",
+        "bark",
+        "you / do",
+        "look"
+      ],
+      "pool": [
+        "am trying",
+        "is playing",
+        "is fixing",
+        "are barking",
+        "are you doing",
+        "am looking",
+        "is barking",
+        "you are doing"
+      ],
+      "hint": "Read the whole text first. I → am. he / she / it → is. you / we / they → are. Then verb + -ing.",
+      "explain": "1. am trying · 2. is playing · 3. is fixing · 4. are barking · 5. are you doing · 6. am looking"
+    },
+    {
+      "id": "w2-text-005",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "The Robot Cook",
+      "layout": "text",
+      "text": "“Is dinner ready?” asks Dad. “Not yet. The robot ___ soup,” says Mia. But there is a problem. The robot ___ water. It ___ orange juice in the pot! The onions ___, and black smoke ___ out of the kitchen.\n\n“Stop!” says Dad. “What ___?” “Orange soup,” says the robot. “Do you want some?”",
+      "answers": [
+        "is making",
+        "isn’t using",
+        "is putting",
+        "are burning",
+        "is coming",
+        "are you cooking"
+      ],
+      "cues": [
+        "make",
+        "not / use",
+        "put",
+        "burn",
+        "come",
+        "you / cook"
+      ],
+      "pool": [
+        "is making",
+        "isn’t using",
+        "is putting",
+        "are burning",
+        "is coming",
+        "are you cooking",
+        "is burning",
+        "aren’t using"
+      ],
+      "hint": "Read the whole text first. I → am. he / she / it → is. you / we / they → are. Then verb + -ing.",
+      "explain": "1. is making · 2. isn’t using · 3. is putting · 4. are burning · 5. is coming · 6. are you cooking"
+    },
+    {
+      "id": "w2-text-006",
+      "v": 1,
+      "bank": "text",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Detective Fox",
+      "layout": "text",
+      "text": "It’s midnight. Detective Fox ___ behind a tree. A man in a black coat ___ to the museum. He ___ a bag, but he has a key. Two cats ___ him, too.\n\nNow he ___ the door. The detective jumps out. “Stop!”\n\n“Good evening,” says the man. “I’m the cleaner. Why ___ me?”",
+      "answers": [
+        "is standing",
+        "is walking",
+        "isn’t carrying",
+        "are watching",
+        "is opening",
+        "are you following"
+      ],
+      "cues": [
+        "stand",
+        "walk",
+        "not / carry",
+        "watch",
+        "open",
+        "you / follow"
+      ],
+      "pool": [
+        "is standing",
+        "is walking",
+        "isn’t carrying",
+        "are watching",
+        "is opening",
+        "are you following",
+        "are opening",
+        "you are following"
+      ],
+      "hint": "Read the whole text first. I → am. he / she / it → is. you / we / they → are. Then verb + -ing.",
+      "explain": "1. is standing · 2. is walking · 3. isn’t carrying · 4. are watching · 5. is opening · 6. are you following"
+    },
+    {
+      "id": "w2-talk-001",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Birthday Cake",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Ana",
+          "text": "Hi, Leo! What ___?"
+        },
+        {
+          "who": "Leo",
+          "text": "I ___ a cake for Mom. It’s her birthday."
+        },
+        {
+          "who": "Ana",
+          "text": "___ you?"
+        },
+        {
+          "who": "Leo",
+          "text": "No, ___. He ___ all the chocolate!"
+        }
+      ],
+      "answers": [
+        "are you doing",
+        "am making",
+        "Is Sam helping",
+        "he isn’t",
+        "is eating"
+      ],
+      "cues": [
+        "you / do",
+        "make",
+        "Sam / help",
+        "✗",
+        "eat"
+      ],
+      "pool": [
+        "are you doing",
+        "am making",
+        "Is Sam helping",
+        "he isn’t",
+        "is eating",
+        "Are Sam helping",
+        "he doesn’t"
+      ],
+      "hint": "Question: Am / Is / Are + who + -ing. Short answer: am / is / are.",
+      "explain": "1. are you doing · 2. am making · 3. Is Sam helping · 4. he isn’t · 5. is eating"
+    },
+    {
+      "id": "w2-talk-002",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Hide-and-Seek",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Dad",
+          "text": "It’s very quiet. ___?"
+        },
+        {
+          "who": "Mom",
+          "text": "No, ___. They ___ hide-and-seek."
+        },
+        {
+          "who": "Dad",
+          "text": "And where is Mia?"
+        },
+        {
+          "who": "Mom",
+          "text": "Shh! She ___ behind your chair."
+        },
+        {
+          "who": "Dad",
+          "text": "And Sam? ___?"
+        },
+        {
+          "who": "Mom",
+          "text": "Yes, ___. He’s at ninety-eight!"
+        }
+      ],
+      "answers": [
+        "Are the children sleeping",
+        "they aren’t",
+        "are playing",
+        "is hiding",
+        "Is he counting",
+        "he is"
+      ],
+      "cues": [
+        "the children / sleep",
+        "✗",
+        "play",
+        "hide",
+        "he / count",
+        "✓"
+      ],
+      "pool": [
+        "Are the children sleeping",
+        "they aren’t",
+        "are playing",
+        "is hiding",
+        "Is he counting",
+        "he is",
+        "they don’t",
+        "is hideing"
+      ],
+      "hint": "Question: Am / Is / Are + who + -ing. Short answer: am / is / are.",
+      "explain": "1. Are the children sleeping · 2. they aren’t · 3. are playing · 4. is hiding · 5. Is he counting · 6. he is"
+    },
+    {
+      "id": "w2-talk-003",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Call from Grandma",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Grandma",
+          "text": "Is it cold there? ___?"
+        },
+        {
+          "who": "Mia",
+          "text": "Yes, ___! Dad and I ___ a snowman."
+        },
+        {
+          "who": "Grandma",
+          "text": "___ your warm coat?"
+        },
+        {
+          "who": "Mia",
+          "text": "Yes, ___. But Dad ___ his hat."
+        },
+        {
+          "who": "Grandma",
+          "text": "Tell him to put it on!"
+        }
+      ],
+      "answers": [
+        "Is it snowing",
+        "it is",
+        "are making",
+        "Are you wearing",
+        "I am",
+        "isn’t wearing"
+      ],
+      "cues": [
+        "it / snow",
+        "✓",
+        "make",
+        "you / wear",
+        "✓",
+        "not / wear"
+      ],
+      "pool": [
+        "Is it snowing",
+        "it is",
+        "are making",
+        "Are you wearing",
+        "I am",
+        "isn’t wearing",
+        "Is you wearing",
+        "I do"
+      ],
+      "hint": "Question: Am / Is / Are + who + -ing. Short answer: am / is / are.",
+      "explain": "1. Is it snowing · 2. it is · 3. are making · 4. Are you wearing · 5. I am · 6. isn’t wearing"
+    },
+    {
+      "id": "w2-talk-004",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Before the Match",
+      "image": "sp-gym",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Coach",
+          "text": "Where is your team, Ana?"
+        },
+        {
+          "who": "Ana",
+          "text": "Zoe and Emma ___ dressed. Leo ___ for his shoes."
+        },
+        {
+          "who": "Coach",
+          "text": "And Sam? ___?"
+        },
+        {
+          "who": "Ana",
+          "text": "Yes, he is. Look! He ___ from the bus stop."
+        },
+        {
+          "who": "Coach",
+          "text": "And what ___?"
+        },
+        {
+          "who": "Ana",
+          "text": "They ___ anything. They’re the other team. They’re waiting for us!"
+        }
+      ],
+      "answers": [
+        "are getting",
+        "is looking",
+        "Is he coming",
+        "is running",
+        "are those boys doing",
+        "aren’t doing"
+      ],
+      "cues": [
+        "get",
+        "look",
+        "he / come",
+        "run",
+        "those boys / do",
+        "not / do"
+      ],
+      "pool": [
+        "are getting",
+        "is looking",
+        "Is he coming",
+        "is running",
+        "are those boys doing",
+        "aren’t doing",
+        "is getting",
+        "are those boys do"
+      ],
+      "hint": "Question: Am / Is / Are + who + -ing. Short answer: am / is / are.",
+      "explain": "1. are getting · 2. is looking · 3. Is he coming · 4. is running · 5. are those boys doing · 6. aren’t doing"
+    },
+    {
+      "id": "w2-talk-005",
+      "v": 1,
+      "bank": "talk",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Strange Call",
+      "layout": "talk",
+      "lines": [
+        {
+          "who": "Police",
+          "text": "Hello, police. What ___?"
+        },
+        {
+          "who": "Man",
+          "text": "A monkey ___ in my kitchen!"
+        },
+        {
+          "who": "Police",
+          "text": "___ things?"
+        },
+        {
+          "who": "Man",
+          "text": "No, ___. It ___ the dishes with soap."
+        },
+        {
+          "who": "Police",
+          "text": "So what’s the problem?"
+        },
+        {
+          "who": "Man",
+          "text": "It ___ them!"
+        }
+      ],
+      "answers": [
+        "is happening",
+        "is sitting",
+        "Is it breaking",
+        "it isn’t",
+        "is washing",
+        "isn’t drying"
+      ],
+      "cues": [
+        "happen",
+        "sit",
+        "it / break",
+        "✗",
+        "wash",
+        "not / dry"
+      ],
+      "pool": [
+        "is happening",
+        "is sitting",
+        "Is it breaking",
+        "it isn’t",
+        "is washing",
+        "isn’t drying",
+        "it doesn’t",
+        "are sitting"
+      ],
+      "hint": "Question: Am / Is / Are + who + -ing. Short answer: am / is / are.",
+      "explain": "1. is happening · 2. is sitting · 3. Is it breaking · 4. it isn’t · 5. is washing · 6. isn’t drying"
+    },
+    {
+      "id": "w2-chart-001",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "A Sunny Afternoon",
+      "card": "fill-park",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Mia ___ her bike, but she ___ a helmet."
+        },
+        {
+          "text": "Sam and Leo ___ a kite. It’s very high!"
+        },
+        {
+          "text": "Grandpa ___ the ducks."
+        },
+        {
+          "text": "Pepper ___. It is looking at the ducks!"
+        }
+      ],
+      "answers": [
+        "is riding",
+        "isn’t wearing",
+        "are flying",
+        "is feeding",
+        "isn’t sleeping"
+      ],
+      "cues": [
+        "ride",
+        "not / wear",
+        "fly",
+        "feed",
+        "not / sleep"
+      ],
+      "pool": [
+        "is riding",
+        "isn’t wearing",
+        "are flying",
+        "is feeding",
+        "isn’t sleeping",
+        "is flying",
+        "aren’t wearing"
+      ],
+      "hint": "Find the person in the card. One person → is. Two or more → are.",
+      "explain": "1. is riding · 2. isn’t wearing · 3. are flying · 4. is feeding · 5. isn’t sleeping"
+    },
+    {
+      "id": "w2-chart-002",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Our House at Six O’clock",
+      "card": "fill-rooms",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Something smells good! Mom and Leo ___ a cake."
+        },
+        {
+          "text": "Dad doesn’t hear the phone, because he ___ a shower."
+        },
+        {
+          "text": "The twins ___ a cartoon."
+        },
+        {
+          "text": "Ana ___ to music."
+        },
+        {
+          "text": "“___?” “No, ___.”"
+        }
+      ],
+      "answers": [
+        "are baking",
+        "is taking",
+        "are watching",
+        "is listening",
+        "Is Ana studying",
+        "she isn’t"
+      ],
+      "cues": [
+        "bake",
+        "take",
+        "watch",
+        "listen",
+        "Ana / study",
+        "✗"
+      ],
+      "pool": [
+        "are baking",
+        "is taking",
+        "are watching",
+        "is listening",
+        "Is Ana studying",
+        "she isn’t",
+        "is watching",
+        "Are Ana studying"
+      ],
+      "hint": "Find the person in the card. One person → is. Two or more → are.",
+      "explain": "1. are baking · 2. is taking · 3. are watching · 4. is listening · 5. Is Ana studying · 6. she isn’t"
+    },
+    {
+      "id": "w2-chart-003",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "What Are They Doing Now?",
+      "card": "fill-world",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "It’s ten o’clock in London, and Emma ___ math."
+        },
+        {
+          "text": "In Istanbul, Elif ___ lunch."
+        },
+        {
+          "text": "In Tokyo, Yuki and Ken ___ TV."
+        },
+        {
+          "text": "In New York, it’s five in the morning, and Jack ___."
+        },
+        {
+          "text": "“___ breakfast?” “No, it’s evening there!”"
+        }
+      ],
+      "answers": [
+        "is studying",
+        "is having",
+        "are watching",
+        "is sleeping",
+        "Are Yuki and Ken eating"
+      ],
+      "cues": [
+        "study",
+        "have",
+        "watch",
+        "sleep",
+        "Yuki and Ken / eat"
+      ],
+      "pool": [
+        "is studying",
+        "is having",
+        "are watching",
+        "is sleeping",
+        "Are Yuki and Ken eating",
+        "is watching",
+        "is studing"
+      ],
+      "hint": "Find the person in the card. One person → is. Two or more → are.",
+      "explain": "1. is studying · 2. is having · 3. are watching · 4. is sleeping · 5. Are Yuki and Ken eating"
+    },
+    {
+      "id": "w2-chart-004",
+      "v": 1,
+      "bank": "chart",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Find the Differences",
+      "card": "fill-spot",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "In Picture A, the girl ___."
+        },
+        {
+          "text": "In Picture B, she ___ a book. She ___."
+        },
+        {
+          "text": "In Picture A, the dogs ___."
+        },
+        {
+          "text": "In Picture B, they ___ under the table."
+        },
+        {
+          "text": "And the boy? He ___ in both pictures."
+        }
+      ],
+      "answers": [
+        "is reading",
+        "isn’t reading",
+        "is sleeping",
+        "are running",
+        "are sitting",
+        "is drawing"
+      ],
+      "cues": [
+        "read",
+        "not / read",
+        "sleep",
+        "run",
+        "sit",
+        "draw"
+      ],
+      "pool": [
+        "is reading",
+        "isn’t reading",
+        "is sleeping",
+        "are running",
+        "are sitting",
+        "is drawing",
+        "are siting",
+        "aren’t reading"
+      ],
+      "hint": "Find the person in the card. One person → is. Two or more → are.",
+      "explain": "1. is reading · 2. isn’t reading · 3. is sleeping · 4. are running · 5. are sitting · 6. is drawing"
+    },
+    {
+      "id": "w2-halves-001",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Look! Listen!",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Look! The cat ___."
+        },
+        {
+          "text": "Listen! Somebody ___."
+        },
+        {
+          "text": "Be careful! The cars ___."
+        },
+        {
+          "text": "Be quiet! The students ___."
+        },
+        {
+          "text": "Hurry up! The train ___."
+        }
+      ],
+      "answers": [
+        "is climbing the curtain",
+        "is singing in the shower",
+        "are coming fast",
+        "are taking an exam",
+        "is leaving"
+      ],
+      "pool": [
+        "is climbing the curtain",
+        "is singing in the shower",
+        "are coming fast",
+        "are taking an exam",
+        "is leaving",
+        "are climbing the curtain"
+      ],
+      "hint": "Read both halves together. Look for he, she, it, we and they.",
+      "explain": "1. is climbing the curtain · 2. is singing in the shower · 3. are coming fast · 4. are taking an exam · 5. is leaving"
+    },
+    {
+      "id": "w2-halves-002",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "so …",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "There is a good film on TV, so ___."
+        },
+        {
+          "text": "The baby is sleeping, so ___."
+        },
+        {
+          "text": "Sam is hungry, so ___."
+        },
+        {
+          "text": "The bus isn’t coming, so ___."
+        },
+        {
+          "text": "I am cold, so ___."
+        }
+      ],
+      "answers": [
+        "we are sitting on the sofa",
+        "Mom is speaking quietly",
+        "he is making a sandwich",
+        "the children are walking to school",
+        "I am putting on my coat"
+      ],
+      "pool": [
+        "we are sitting on the sofa",
+        "Mom is speaking quietly",
+        "he is making a sandwich",
+        "the children are walking to school",
+        "I am putting on my coat",
+        "he is makeing a sandwich"
+      ],
+      "hint": "Read both halves together. Look for he, she, it, we and they.",
+      "explain": "1. we are sitting on the sofa · 2. Mom is speaking quietly · 3. he is making a sandwich · 4. the children are walking to school · 5. I am putting on my coat"
+    },
+    {
+      "id": "w2-halves-003",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Short Answers",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Is Sam doing his homework? — ___"
+        },
+        {
+          "text": "Are the girls swimming? — ___"
+        },
+        {
+          "text": "Is it raining? — ___"
+        },
+        {
+          "text": "Are you using this pen? — ___"
+        },
+        {
+          "text": "Is your sister cooking? — ___"
+        }
+      ],
+      "answers": [
+        "No, he isn’t. He’s playing a game.",
+        "Yes, they are. The water is warm!",
+        "Yes, it is. Take your umbrella.",
+        "No, I’m not. Take it!",
+        "No, she isn’t. She’s ordering a pizza."
+      ],
+      "pool": [
+        "No, he isn’t. He’s playing a game.",
+        "Yes, they are. The water is warm!",
+        "Yes, it is. Take your umbrella.",
+        "No, I’m not. Take it!",
+        "No, she isn’t. She’s ordering a pizza.",
+        "No, he doesn’t. He’s playing a game."
+      ],
+      "hint": "Read both halves together. Look for he, she, it, we and they.",
+      "explain": "1. No, he isn’t. He’s playing a game. · 2. Yes, they are. The water is warm! · 3. Yes, it is. Take your umbrella. · 4. No, I’m not. Take it! · 5. No, she isn’t. She’s ordering a pizza."
+    },
+    {
+      "id": "w2-halves-004",
+      "v": 1,
+      "bank": "halves",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Why?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Why are you laughing? — ___"
+        },
+        {
+          "text": "Why is Dad wearing gloves? — ___"
+        },
+        {
+          "text": "Why are the fans jumping? — ___"
+        },
+        {
+          "text": "Why is Mia whispering? — ___"
+        },
+        {
+          "text": "Why aren’t you eating? — ___"
+        }
+      ],
+      "answers": [
+        "Because Leo is telling a funny story.",
+        "Because he is making a snowman.",
+        "Because their team is winning.",
+        "Because the baby is sleeping.",
+        "Because my soup is too hot."
+      ],
+      "pool": [
+        "Because Leo is telling a funny story.",
+        "Because he is making a snowman.",
+        "Because their team is winning.",
+        "Because the baby is sleeping.",
+        "Because my soup is too hot.",
+        "Because he making a snowman."
+      ],
+      "hint": "Read both halves together. Look for he, she, it, we and they.",
+      "explain": "1. Because Leo is telling a funny story. · 2. Because he is making a snowman. · 3. Because their team is winning. · 4. Because the baby is sleeping. · 5. Because my soup is too hot."
+    },
+    {
+      "id": "w2-who-001",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 1,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "What Are They Doing?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "She is wearing a swimsuit, and she is moving her arms in the water. She is ___."
+        },
+        {
+          "text": "He is holding a brush, and there is blue on his shirt. He is ___."
+        },
+        {
+          "text": "They are moving fast on the ice. They are ___."
+        },
+        {
+          "text": "He is mixing eggs and milk in a bowl. He is ___."
+        },
+        {
+          "text": "Her eyes are closed, and she is dreaming. She is ___."
+        }
+      ],
+      "answers": [
+        "swimming",
+        "painting",
+        "skating",
+        "cooking",
+        "sleeping"
+      ],
+      "pool": [
+        "swimming",
+        "painting",
+        "skating",
+        "cooking",
+        "sleeping",
+        "driving"
+      ],
+      "hint": "Make a picture in your head. What do you see?",
+      "explain": "1. swimming · 2. painting · 3. skating · 4. cooking · 5. sleeping"
+    },
+    {
+      "id": "w2-who-002",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 2,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Which Game Is It?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Ten players are running on a court. One is throwing the ball into a hoop. They’re playing ___."
+        },
+        {
+          "text": "Two players are standing on two sides of a net. They are holding rackets. They’re playing ___."
+        },
+        {
+          "text": "A player is kicking the ball, and the goalkeeper is jumping. They’re playing ___."
+        },
+        {
+          "text": "A boy is holding a bat. He is waiting for a small, hard ball. They’re playing ___."
+        },
+        {
+          "text": "Nobody is talking. Two people are looking at a board with 64 squares. They’re playing ___."
+        }
+      ],
+      "answers": [
+        "basketball",
+        "tennis",
+        "football",
+        "baseball",
+        "chess"
+      ],
+      "pool": [
+        "basketball",
+        "tennis",
+        "football",
+        "baseball",
+        "chess",
+        "volleyball"
+      ],
+      "hint": "Make a picture in your head. What do you see?",
+      "explain": "1. basketball · 2. tennis · 3. football · 4. baseball · 5. chess"
+    },
+    {
+      "id": "w2-who-003",
+      "v": 1,
+      "bank": "who",
+      "core": false,
+      "level": 3,
+      "type": "cloze",
+      "target": "mixed",
+      "title": "Where Are They?",
+      "layout": "list",
+      "lines": [
+        {
+          "text": "Sam is eating popcorn and looking at a big screen. He’s at the ___."
+        },
+        {
+          "text": "Mia is choosing a book, and nobody is talking. She’s at the ___."
+        },
+        {
+          "text": "Leo is looking at the lions. A monkey is taking his banana! He’s at the ___."
+        },
+        {
+          "text": "Dad is putting milk and eggs in his basket. He’s at the ___."
+        },
+        {
+          "text": "Ana is opening her mouth, and a man is looking at her teeth. She’s at the ___."
+        }
+      ],
+      "answers": [
+        "cinema",
+        "library",
+        "zoo",
+        "supermarket",
+        "dentist’s"
+      ],
+      "pool": [
+        "cinema",
+        "library",
+        "zoo",
+        "supermarket",
+        "dentist’s",
+        "airport"
+      ],
+      "hint": "Make a picture in your head. What do you see?",
+      "explain": "1. cinema · 2. library · 3. zoo · 4. supermarket · 5. dentist’s"
     }
   ]
 }

@@ -116,23 +116,23 @@ export function createSet(prefix) {
      * [sentence, right, [wrong, wrong], hint] is used as it is. The first half is easier (level 1).
      */
     fills(bank, rows, v = 1) {
-      rows.forEach(([text, form, base, note], i) => {
+      rows.forEach(([text, form, base, note, verb], i) => {
         const free = Array.isArray(base);
         const right = free ? form : `${form} ${base}`;
         const other = OTHER_FORMS[form];
         const wrongs = free ? base : [`${other[i % other.length]} ${base}`, `${form} ${sForm(base)}`];
         const hint = note || FORM_HINTS[form];
-        add(bank, { type: 'fill', v, level: i < rows.length / 2 ? 1 : 2, target: /^(Can|Do|Does)\b|^do(es)?$/.test(right) ? 'question' : /n’t/.test(right) ? 'negative' : 'affirmative', text, answers: [right], pool: [right, ...wrongs], hint, explain: text.replace('___', right), ...(free ? {} : { base }) });
+        add(bank, { type: 'fill', v, level: i < rows.length / 2 ? 1 : 2, target: /^(Can|Do|Does)\b|^do(es)?$/.test(right) || (free && /___[^.!?”]*\?/.test(text)) ? 'question' : /n’t/.test(right) ? 'negative' : 'affirmative', text, answers: [right], pool: [right, ...wrongs], hint, explain: text.replace('___', right), ...(free ? (verb ? { base: verb } : {}) : { base }) });
       });
     },
     /** Many gaps and one word box. A gap is written as [answer|cue]. Not in the Challenge: a text takes more time. */
     clozes(bank, rows, hint) {
-      rows.forEach(({ title, text, talk, list: lines, extra = [], card, image }, i) => {
+      rows.forEach(({ title, text, talk, list: lines, extra = [], card, image, hint: own }, i) => {
         const answers = [];
         const cues = [];
         const cut = (s) => s.replace(/\[([^\]|]+)(?:\|([^\]]+))?\]/g, (_, answer, cue = '') => { answers.push(answer); cues.push(cue); return '___'; });
         const body = text ? { layout: 'text', text: cut(text) } : talk ? { layout: 'talk', lines: talk.map(([who, line]) => ({ who, text: cut(line) })) } : { layout: 'list', lines: lines.map((line) => ({ text: cut(line) })) };
-        add(bank, { type: 'cloze', core: false, level: 1 + Math.floor((i * 3) / rows.length), target: 'mixed', title, ...(image ? { image } : {}), ...(card ? { card } : {}), ...body, answers, ...(cues.every(Boolean) ? { cues } : {}), pool: [...answers, ...extra], hint, explain: answers.map((a, n) => `${n + 1}. ${a}`).join(' · ') });
+        add(bank, { type: 'cloze', core: false, level: 1 + Math.floor((i * 3) / rows.length), target: 'mixed', title, ...(image ? { image } : {}), ...(card ? { card } : {}), ...body, answers, ...(cues.every(Boolean) ? { cues } : {}), pool: [...answers, ...extra], hint: own ?? hint, explain: answers.map((a, n) => `${n + 1}. ${a}`).join(' · ') });
       });
     },
     change(bank, from, cue, answer, hint, target, task) {
