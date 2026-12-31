@@ -19,11 +19,11 @@
     "I can encourage a classmate and make a study plan."
   ],
   "teacherGoals": [
-    "Teach can + base verb for ability, permission and requests. Practise Can I …?, Can you …? and short answers.",
+    "Teach can + base verb for ability, permission and requests. Practice Can I …?, Can you …? and short answers.",
     "Use have to / has to for a requirement, don’t / doesn’t have to for an option. Compare optional with can’t (not allowed).",
     "Compare fictional schools and draw connections to your own school. Use details from the text to describe characters.",
     "Make a short list of informative rules. Use and for additions, but for contrasts and or for alternatives.",
-    "Practise polite requests, accepting or declining help, positive feedback, encouragement and a goal with a date and a plan."
+    "Practice polite requests, accepting or declining help, positive feedback, encouragement and a goal with a date and a plan."
   ],
   "teacherNote": "Compass Be Language Log 2, Unit 4, pages 62–79. Use this week alongside the green school project (63), Actions at School (64), can (65), school places and character description (66–67), school workers and polite requests (68–70), rules and connectors (71), clothes and obligation (72–73), unusual schools and connections (74–75), trip rules (76), encouragement (77), goals (78), and reflection (79). The digital activities use new sentences, stories and pictures.",
   "characters": [
@@ -245,7 +245,7 @@
       "src": "assets/images/week-05/encourage",
       "w": 1400,
       "h": 1050,
-      "alt": "Ana practises a dance step while Leo cheers her on."
+      "alt": "Ana practices a dance step while Leo cheers her on."
     },
     "school-day": {
       "src": "assets/images/week-05/school-day",
@@ -419,7 +419,7 @@
       "src": "assets/images/week-05/practice",
       "w": 1400,
       "h": 1050,
-      "alt": "Mia practises her speech in front of a mirror."
+      "alt": "Mia practices her speech in front of a mirror."
     },
     "on-time": {
       "src": "assets/images/week-05/on-time",
@@ -1493,7 +1493,7 @@
           "My tooth hurts. I **have to** see the dentist.",
           "**Why** does she **have to** leave so early?",
           "Everyone **has to** wear a helmet in the skate park.",
-          "If you want to win, you **have to** practise.",
+          "If you want to win, you **have to** practice.",
           "Our plane is at six, so we **have to** get up at three!",
           "**Who has to** clean the board today?",
           "He **has to** speak slowly because we are learning.",
@@ -2257,7 +2257,7 @@
           "image": "help-friend"
         },
         {
-          "q": "Can I help you practise your dance?",
+          "q": "Can I help you practice your dance?",
           "a": "Yes, please.",
           "image": "encourage"
         },
@@ -2780,7 +2780,7 @@
           "image": "encourage",
           "options": [
             "Keep trying!",
-            "Stop practising!"
+            "Stop practicing!"
           ],
           "answer": "a",
           "explain": "Keep trying is a helpful thing to say when a friend finds something hard."
@@ -2797,7 +2797,7 @@
           "explain": "Say what the friend did well."
         }
       ],
-      "teacherNote": "Practise a short performance or reading in pairs. Each pupil gives one specific piece of positive feedback.",
+      "teacherNote": "Practice a short performance or reading in pairs. Each pupil gives one specific piece of positive feedback.",
       "group": "words",
       "notes": {
         "when": [
@@ -2889,7 +2889,7 @@
             "Try to be good."
           ],
           "answer": "a",
-          "explain": "It gives a clear action you can practise."
+          "explain": "It gives a clear action you can practice."
         }
       ],
       "teacherNote": "Give learners time to choose a small study goal, a date and one action. End by asking what they can do at school now.",
@@ -2931,7 +2931,7 @@
         ],
         "more": [
           "This week, I want to **learn ten new words**.",
-          "I practise for **fifteen minutes** before dinner.",
+          "I practice for **fifteen minutes** before dinner.",
           "I put my phone in another room **when I study**.",
           "My goal was too big, so I made it **smaller**.",
           "**How did it go?** — I finished two days early!",
@@ -3175,7 +3175,7 @@
         "I want to … by …",
         "I will … every day."
       ],
-      "sample": "I want to read a page by Friday. I will practise for five minutes every day.",
+      "sample": "I want to read a page by Friday. I will practice for five minutes every day.",
       "personal": true
     }
   ],
@@ -4153,7 +4153,7 @@
           "word": "practice",
           "phrase": "practice",
           "image": "practice",
-          "example": "Mia practises her speech before the show."
+          "example": "Mia practices her speech before the show."
         },
         {
           "id": "goal",
@@ -5388,7 +5388,7 @@
     {
       "id": "have-s9",
       "group": "have",
-      "text": "If you want to win, you **have to** practise."
+      "text": "If you want to win, you **have to** practice."
     },
     {
       "id": "have-s10",

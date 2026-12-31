@@ -228,3 +228,23 @@
   .cloze-box .token { min-height: 44px; padding: 0.25rem 0.6rem; font-size: 1rem; border-width: 2px; }
   .cloze-slot { white-space: normal; }
 }
+
+/* second round of practice (December 2026): ask about the words, find the mistake, order the talk, write from notes */
+.asked { color: var(--coral-700); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.2em; }
+.extra-note { margin: 0; font-weight: 700; color: var(--ink-soft); }
+.spot-title { margin: 0; font-family: var(--font-head); font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.8rem); color: var(--navy-900); }
+.spot-lines { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.4rem; padding: 0.8rem; background: var(--cream-100); border: 2px solid var(--paper-line); border-radius: var(--radius-m); }
+.spot-lines .btn-option { width: 100%; justify-content: flex-start; text-align: left; transform: none; }
+.token-builder.is-lines .token-line, .token-builder.is-lines .token-bank { flex-direction: column; align-items: stretch; }
+.token-builder.is-lines .token { text-align: left; transform: none; font-size: clamp(1.05rem, 0.95rem + 0.45vw, 1.25rem); line-height: 1.3; }
+.token-builder.is-lines .token.is-used { display: none; }
+.token-builder.is-lines .token-line { counter-reset: line; }
+.token-builder.is-lines .token.is-placed::before { counter-increment: line; content: counter(line) ". "; }
+.cloze-slot.is-write { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0.2rem 0.4rem; white-space: normal; line-height: 1.4; padding: 0.35rem 0; }
+.cloze-slot.is-write .cloze-num { font-size: 0.8em; margin: 0; }
+.cloze-slot.is-write .cloze-cue { margin: 0; font-size: 1em; font-weight: 800; color: var(--navy-900); }
+.cloze-slot.is-write .answer-input { grid-column: 1 / -1; width: 100%; max-width: 100%; min-height: 46px; }
+.ws-lines { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.3rem; }
+
+/* A quiet button under the panels sits on the dark page: it needs its own light ground. */
+.actions.end > .btn-ghost { background: var(--paper); }
