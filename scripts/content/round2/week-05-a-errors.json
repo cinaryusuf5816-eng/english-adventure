@@ -1,0 +1,310 @@
+{
+ "fixes": {
+  "w5-dont-text-004": {
+   "was": "A School in the Forest",
+   "cloze": {
+    "title": "A School in the Forest",
+    "image": "forest-school",
+    "text": "Elif’s school is in a forest. The pupils [don’t have to sit|sit] on chairs all day. They can sit on the grass or on a tree, too. Elif [doesn’t have to carry|carry] a heavy bag. She only has a notebook and a pencil.\n\nThey [don’t have to wear|wear] a uniform, but they need warm clothes and boots. The teacher [doesn’t have to ring|ring] a bell, because a bird sings at ten o’clock every day!\n\nHer friends in the city love the idea. “You [don’t have to ask|ask] for fresh air,” they say. “You’re so lucky!”",
+    "extra": [
+     "doesn’t have to sit",
+     "don’t have to rings"
+    ]
+   }
+  },
+  "w5-clothes-016": {
+   "was": "What do you put on before your sneakers?",
+   "prompt": "What do you wear inside your sneakers?",
+   "options": [
+    "Socks.",
+    "Pants.",
+    "A jacket."
+   ],
+   "hint": "They keep your feet warm."
+  },
+  "w5-dont-order-016": {
+   "was": "The bus driver doesn’t have to stop at the light",
+   "sentence": "The bus driver doesn’t have to stop at every bus stop."
+  },
+  "w5-change-011": {
+   "was": "Leo has to wear a uniform at home.",
+   "from": "Leo has to wear a uniform on Fridays.",
+   "sentence": "Leo doesn’t have to wear a uniform on Fridays."
+  },
+  "w5-school-life-003": {
+   "was": "Look. What can you see?",
+   "hint": "Look at the red part on top."
+  },
+  "w5-fill-021": {
+   "was": "Any color is fine. We ___ wear white socks.",
+   "hint": "Do they need white socks? Who is it about?"
+  },
+  "w5-fill-022": {
+   "was": "The boat comes to the students. They ___ take a bus.",
+   "hint": "Do they need a bus? Who is it about?"
+  },
+  "w5-fill-023": {
+   "was": "The teacher has extra pencils. We ___ bring our own.",
+   "hint": "Do we need our own pencils? Who is it about?"
+  },
+  "w5-mixed-fill-003": {
+   "was": "Breakfast is free at this hotel. You ___ pay for it.",
+   "hint": "Do you need money for breakfast here?"
+  },
+  "w5-mixed-fill-010": {
+   "was": "Sam ___ wear a coat. It’s thirty degrees!",
+   "hint": "Does he need a coat on a hot day? Look at the person, too."
+  },
+  "w5-dont-chart-002": {
+   "was": "A Job for Zoe",
+   "cloze": {
+    "title": "A Job for Zoe",
+    "card": "fill-dogs",
+    "list": [
+     "Zoe [has to walk|walk] two big dogs.",
+     "She [doesn’t have to work|work] on Tuesday.",
+     "She [doesn’t have to feed|feed] the dogs. The owner gives them food.",
+     "When they are dirty, she [doesn’t have to wash|wash] them.",
+     "New dog walkers [don’t have to worry|worry]. It’s OK if this is their first job."
+    ],
+    "extra": [
+     "has to feed",
+     "don’t have to work"
+    ]
+   }
+  },
+  "w5-school-places-014": {
+   "was": "Where can Leo get a plate of lunch?",
+   "prompt": "Where can Leo have lunch?"
+  },
+  "w5-dont-decide-003": {
+   "was": "You don’t have to tell Mia your name.",
+   "statement": "You don’t have to answer Mia’s invitation.",
+   "explain": "False. You have to tell her yes or no by Thursday."
+  },
+  "w5-dont-halves-003": {
+   "was": "Animals and Other Lucky People",
+   "cloze": {
+    "title": "Lucky Animals and People",
+    "list": [
+     "Babies have no teeth, so they [don’t have to brush them].",
+     "A snail carries its house, so it [doesn’t have to build one].",
+     "Birds have wings, so they [don’t have to buy plane tickets].",
+     "The king has a cook, so he [doesn’t have to make his own dinner].",
+     "Cats clean themselves, so they [don’t have to take a bath]."
+    ],
+    "extra": [
+     "don’t have to build one"
+    ]
+   }
+  },
+  "w5-have-who-001": {
+   "was": "What’s My Job?",
+   "cloze": {
+    "title": "What’s My Job?",
+    "list": [
+     "I have to get up at three, because people want fresh bread at seven. I’m a [baker].",
+     "I have to wear a helmet and go into burning buildings. I’m a [firefighter].",
+     "I have to check every light and button before the plane leaves. I’m a [pilot].",
+     "I have to give people their medicine, sometimes at two in the morning. I’m a [nurse].",
+     "I have to read thirty stories with a red pen in my hand. I’m a [teacher]."
+    ],
+    "extra": [
+     "farmer"
+    ]
+   }
+  },
+  "w5-have-dialogue-002": {
+   "was": "Where is Sam? / At home. He ___ clean his room.",
+   "options": [
+    "has to",
+    "have to",
+    "has"
+   ]
+  },
+  "w5-jumbled-001": {
+   "was": "Mia can lend a pencil to Sam",
+   "addAnswer": [
+    "Sam can lend a pencil to Mia."
+   ]
+  },
+  "w5-can-dialogue-008": {
+   "was": "Can Pepper open the door? / ___ Look! It jumps on the handle.",
+   "hint": "The question starts with Can. Which answer starts the same way?"
+  },
+  "w5-can-fill-005": {
+   "was": "“___ a question, Ms. Rosa?” “Of course, Leo.”",
+   "hint": "Who wants to ask? What does he need from Ms. Rosa?"
+  },
+  "w5-can-halves-003": {
+   "was": "If …",
+   "hint": "Think: is it OK here, or is it not OK?"
+  },
+  "w5-can-chart-002": {
+   "was": "Is It OK Here?",
+   "hint": "Find the rule in the card: ✓ can, ✗ can’t."
+  },
+  "w5-can-chart-004": {
+   "was": "A Week at the Sports Center",
+   "hint": "Find the day in the card: ✓ can, ✗ can’t."
+  },
+  "w5-have-story-005": {
+   "was": "Who asks about homework?",
+   "hint": "Read the sentence after the question about homework."
+  },
+  "w5-have-talk-005": {
+   "was": "The Bus Driver",
+   "cloze": {
+    "title": "The Bus Driver",
+    "image": "school-bus",
+    "talk": [
+     [
+      "Ana",
+      "Mr. Ford, [do you have to get|you / get] up early?"
+     ],
+     [
+      "Mr. Ford",
+      "Yes, [I do|✓]. I [have to start|start] the bus at six."
+     ],
+     [
+      "Ana",
+      "What [does a driver have to check|a driver / check] every morning?"
+     ],
+     [
+      "Mr. Ford",
+      "The lights, the doors and the wheels."
+     ],
+     [
+      "Ana",
+      "And the children?"
+     ],
+     [
+      "Mr. Ford",
+      "They [have to sit|sit] down and wear their seat belts!"
+     ]
+    ],
+    "extra": [
+     "do a driver have to check",
+     "has to sit"
+    ]
+   }
+  },
+  "w5-have-text-003": {
+   "was": "Hello from Camp",
+   "cloze": {
+    "title": "Hello from Camp",
+    "text": "Hi Grandma!\n\nCamp is great, but it isn’t a hotel! We [have to get|get] up at half past six. Everybody [has to make|make] the bed before breakfast. Our teacher, Ms. Lake, [has to count|count] us five times a day!\n\nToday, Sam and I [have to cook|cook] lunch for thirty people. Sam [has to cut|cut] the onions, so he is crying.\n\nI [have to go|go] now. The water is boiling!\n\nLove, Mia",
+    "extra": [
+     "has to get",
+     "have to makes"
+    ]
+   }
+  },
+  "w5-dont-change-001": {
+   "was": "Sam has to wear a tie.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-002": {
+   "was": "I have to get up early.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-003": {
+   "was": "Leo has to go to school today.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-004": {
+   "was": "I have to wear a uniform.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-005": {
+   "was": "Mia has to take an umbrella.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-006": {
+   "was": "I have to cook tonight.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-007": {
+   "was": "Ana has to walk home.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-008": {
+   "was": "We have to bring pencils.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-009": {
+   "was": "My brother has to share his room.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-010": {
+   "was": "We have to do homework today.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-011": {
+   "was": "My sister has to go to school.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-012": {
+   "was": "We have to hurry.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-013": {
+   "was": "Dad has to work today.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-dont-change-014": {
+   "was": "They have to take the bus.",
+   "cue": "Today the rule is different. Make it negative (−)."
+  },
+  "w5-school-places-008": {
+   "was": "Who helps at school in this picture?",
+   "prompt": "Look at the picture. Who is this?",
+   "hint": "What is on the shelves behind her?"
+  },
+  "w5-school-places-009": {
+   "was": "Who helps at school in this picture?",
+   "prompt": "Look at the picture. Who is this?",
+   "hint": "What does this person hold? What job is it for?"
+  },
+  "w5-school-places-012": {
+   "was": "Who helps at school in this picture?",
+   "prompt": "Look at the picture. Who is this?",
+   "hint": "Who stands in front of the class?"
+  },
+  "w5-school-actions-018": {
+   "was": "Ana answers questions on her own as a short test. What does she do?",
+   "prompt": "Ana is doing a short test on her own. What is she doing?",
+   "options": [
+    "Taking a quiz.",
+    "Waiting in line.",
+    "Checking out a book."
+   ]
+  },
+  "w5-mixed-fill-019": {
+   "was": "We all understand, so Ms. Rosa ___ say it again.",
+   "hint": "Is it necessary now? Ms. Rosa = she."
+  },
+  "w5-mcq-037": {
+   "was": "What kind of rule is this? “Leo must wear a uniform every school day.”",
+   "prompt": "What kind of rule is this? “Leo has to wear a uniform every school day.”"
+  },
+  "w5-mcq-039": {
+   "was": "What kind of rule is this? “Everyone must sit while the bus is moving.”",
+   "prompt": "What kind of rule is this? “Everybody has to sit down while the bus is moving.”"
+  },
+  "w5-mcq-040": {
+   "was": "What kind of rule is this? “Everyone must stay with the group at the zoo.”",
+   "prompt": "What kind of rule is this? “Everybody has to stay with the group at the zoo.”"
+  }
+ },
+ "cards": {
+  "dont-party": {
+   "title": "Mia’s party",
+   "text": "Come to my party on Saturday! You don’t have to bring a present. You don’t have to wear a costume, but you can. You have to tell me yes or no by Thursday."
+  },
+  "fill-club": {
+   "title": "Football club",
+   "text": "Monday: training for everybody. Wednesday: extra training, if you want. Friday: the match. You only need the team shirt on Friday. Parents are welcome at the match."
+  }
+ }
+}

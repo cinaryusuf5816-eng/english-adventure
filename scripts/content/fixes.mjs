@@ -10,7 +10,7 @@ const list = (v) => (Array.isArray(v) ? v : v === undefined ? [] : [v]);
 /** The text that identifies a question. */
 export const signature = (q) => ({
   mcq: () => q.prompt, fill: () => q.text, jumbled: () => q.answers[0], change: () => q.from, fix: () => q.words.join(' '),
-  decide: () => q.statement, dialogue: () => q.lines.map((l) => l.text).join(' / '), reading: () => q.prompt, cloze: () => q.title
+  decide: () => q.statement, dialogue: () => q.lines.map((l) => l.text).join(' / '), reading: () => q.prompt, cloze: () => q.title, spot: () => `${q.title} ${q.options.join(" ")}`, lineup: () => `${q.title} ${q.lines.map((l) => l.text).join(" ")}`
 })[q.type]();
 
 /** Right answer first → shuffled in a fixed way (by the number in the id). */

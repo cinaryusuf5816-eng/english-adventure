@@ -4,6 +4,7 @@ import { SUBJECTS, VERBS, IMAGES, WORDS, EXTRA_WORD_SETS } from './week5-data.mj
 import { META, SPEAKING, PICTURE_REVEAL, QUESTION_DOOR, YES_NO } from './week5-week.mjs';
 import { GROUPS, BANKS, QUESTIONS, ALL_CARDS as CARDS, ALL_PASSAGES as PASSAGES, EXAMPLE_GROUPS, EXAMPLES, LEARN } from './week5-topics.mjs';
 import { applyFixes } from './fixes.mjs';
+import { applyRound2, american } from './round2.mjs';
 
 const dir = new URL('../../site/data/weeks/week-05/', import.meta.url);
 const curriculumFile = new URL('../../site/data/curriculum.json', import.meta.url);
@@ -14,10 +15,10 @@ const base = {
   games: { pictureReveal: PICTURE_REVEAL, sentenceSwitch: { subjects: SUBJECTS, verbs: VERBS }, questionDoor: QUESTION_DOOR, yesNo: YES_NO, memory: { pairs: 6 } },
   extraWordSets: EXTRA_WORD_SETS, exampleGroups: EXAMPLE_GROUPS, examples: EXAMPLES
 };
-const { week, passages, cards, questions } = applyFixes(5, { week: base, questions: QUESTIONS, cards: CARDS, passages: PASSAGES });
-const banks = BANKS.map((b) => ({ ...b, expected: questions.filter((q) => (q.bank || q.type) === b.id).length }));
-write(new URL('week.json', dir), week);
-write(new URL(META.questionsFile, dir), { weekId: META.id, contentVersion: META.contentVersion, groups: GROUPS, banks, cards, passages, questions });
+const { week, passages: texts, ...fixed } = applyFixes(5, { week: base, questions: QUESTIONS, cards: CARDS, passages: PASSAGES });
+const { banks, questions, cards, passages } = applyRound2(5, { ...fixed, banks: BANKS }, texts);
+write(new URL('week.json', dir), american(week));
+write(new URL(META.questionsFile, dir), { weekId: META.id, contentVersion: META.contentVersion, groups: GROUPS, banks, cards, passages: american(passages), questions });
 
 const curriculum = JSON.parse(readFileSync(curriculumFile, 'utf8'));
 const entry = {

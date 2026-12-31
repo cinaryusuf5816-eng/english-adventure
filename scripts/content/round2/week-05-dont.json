@@ -1,0 +1,3811 @@
+{
+ "keep": [
+  "w5-dont-gap-011",
+  "w5-dont-gap-013",
+  "w5-dont-gap-018",
+  "w5-dont-gap-022",
+  "w5-dont-gap-024",
+  "w5-dont-sentence-010",
+  "w5-dont-sentence-012",
+  "w5-dont-sentence-014",
+  "w5-dont-sentence-017",
+  "w5-fill-021",
+  "w5-fill-022",
+  "w5-fill-023",
+  "w5-fill-024",
+  "w5-dont-fill-004",
+  "w5-dont-fill-009",
+  "w5-dont-text-002",
+  "w5-dont-text-003",
+  "w5-dont-text-004",
+  "w5-dont-text-005",
+  "w5-dont-text-006",
+  "w5-dont-talk-001",
+  "w5-dont-talk-002",
+  "w5-dont-talk-003",
+  "w5-dont-talk-004",
+  "w5-dont-talk-005",
+  "w5-dont-chart-001",
+  "w5-dont-chart-002",
+  "w5-dont-chart-003",
+  "w5-dont-chart-004",
+  "w5-dont-chart-005",
+  "w5-dont-halves-001",
+  "w5-dont-halves-002",
+  "w5-dont-halves-003",
+  "w5-dont-halves-004",
+  "w5-dont-who-001",
+  "w5-dont-who-002",
+  "w5-dont-who-003",
+  "w5-jumbled-027",
+  "w5-jumbled-028",
+  "w5-jumbled-030",
+  "w5-dont-order-016",
+  "w5-dont-order-020",
+  "w5-dont-order-021",
+  "w5-change-011",
+  "w5-change-013",
+  "w5-change-014",
+  "w5-change-015",
+  "w5-fix-015",
+  "w5-dont-situation-005",
+  "w5-dont-situation-007",
+  "w5-dont-same-002",
+  "w5-dont-same-003",
+  "w5-dont-same-004",
+  "w5-dont-same-005",
+  "w5-dont-same-006",
+  "w5-dont-same-008",
+  "w5-dont-same-010",
+  "w5-dont-dialogue-002",
+  "w5-dont-dialogue-004",
+  "w5-dont-dialogue-005",
+  "w5-dont-dialogue-006",
+  "w5-dont-dialogue-007",
+  "w5-dont-dialogue-008"
+ ],
+ "fixes": {
+  "w5-dont-gap-001": {
+   "was": "It is Sunday. I ___ get up early.",
+   "level": 1,
+   "prompt": "The pool has free towels for everybody, so I ___ bring one.",
+   "options": [
+    "don't have to",
+    "doesn't have to",
+    "have to"
+   ],
+   "hint": "Where do the towels come from?"
+  },
+  "w5-dont-gap-002": {
+   "was": "A tie is optional at Sam’s school. He ___ wear a tie.",
+   "level": 1,
+   "prompt": "The wind is strong today. Leo's kite goes up by itself, so he ___ run.",
+   "options": [
+    "doesn't have to",
+    "has to",
+    "don't have to"
+   ],
+   "hint": "What does the wind do for Leo?"
+  },
+  "w5-dont-gap-003": {
+   "was": "My school has no uniform. I ___ wear a uniform.",
+   "level": 2,
+   "prompt": "My snake eats only on Fridays. Today is Monday, so I ___ feed it.",
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "Compare the two days."
+  },
+  "w5-dont-gap-004": {
+   "was": "It is Saturday. Leo ___ go to school today.",
+   "level": 1,
+   "prompt": "The zoo is open until nine, and it is only two o'clock. We ___ leave now.",
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "How many hours are left?"
+  },
+  "w5-dont-gap-005": {
+   "was": "We are eating at a restaurant. I ___ cook tonight.",
+   "level": 2,
+   "prompt": "The spaceship flies by itself at night, so the astronaut ___ stay awake.",
+   "options": [
+    "doesn't have to",
+    "has to",
+    "don't have to"
+   ],
+   "hint": "Who is flying the ship? Then count the people."
+  },
+  "w5-dont-gap-006": {
+   "was": "It is sunny. Mia ___ take an umbrella.",
+   "level": 1,
+   "prompt": "Robo gets its energy from the sun. We ___ change its batteries.",
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "Sun or batteries: what does Robo use?"
+  },
+  "w5-dont-gap-007": {
+   "was": "The teacher has pencils for everyone. We ___ bring pencils.",
+   "level": 2,
+   "prompt": "The tennis club gives every new player a racket, but no shoes. New players ___ bring their own shoes.",
+   "options": [
+    "have to",
+    "don't have to",
+    "has to"
+   ],
+   "hint": "Rackets are there. What is missing?"
+  },
+  "w5-dont-gap-008": {
+   "was": "Dad is coming by car. Ana ___ walk home.",
+   "level": 2,
+   "prompt": "Small boats go under the bridge, but Mr. Kaya's boat is very tall. He ___ wait until the bridge opens.",
+   "options": [
+    "has to",
+    "doesn't have to",
+    "have to"
+   ],
+   "hint": "Is the bridge high enough for this boat?"
+  },
+  "w5-dont-gap-009": {
+   "was": "It is the first day of the holiday. We ___ do homework today.",
+   "level": 1,
+   "prompt": "The hotel pool is open all night, so the twins ___ swim before dinner.",
+   "options": [
+    "don't have to",
+    "doesn't have to",
+    "have to"
+   ],
+   "hint": "Is there time after dinner, too?"
+  },
+  "w5-dont-gap-010": {
+   "was": "There is a room for everyone in our house. My brother ___ share his room.",
+   "level": 2,
+   "prompt": "The cave is very dark, and there are no lamps. Every visitor ___ carry a flashlight.",
+   "options": [
+    "has to",
+    "doesn't have to",
+    "have to"
+   ],
+   "hint": "Is it OK without a light? Every visitor = one person after the other."
+  },
+  "w5-dont-gap-012": {
+   "was": "My sister is only two. She ___ go to school.",
+   "level": 1,
+   "prompt": "All the apples are already on the ground, so Grandma ___ climb the tree.",
+   "options": [
+    "doesn't have to",
+    "has to",
+    "don't have to"
+   ],
+   "hint": "Where are the apples now?"
+  },
+  "w5-dont-gap-014": {
+   "was": "It is a holiday. Dad ___ work today.",
+   "level": 1,
+   "prompt": "Dad is a pilot, but he is on holiday this week. He ___ fly a plane.",
+   "options": [
+    "doesn't have to",
+    "has to",
+    "don't have to"
+   ],
+   "hint": "Is this a work week for Dad?"
+  },
+  "w5-dont-gap-015": {
+   "was": "The museum is free. They ___ buy tickets.",
+   "level": 2,
+   "prompt": "The boat trip is free, but there are only ten seats. You ___ pay, but you have to come early.",
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "Look at “but”: one thing is necessary, the other one is not."
+  },
+  "w5-dont-gap-016": {
+   "was": "We are having pizza from the shop. Mom ___ cook dinner.",
+   "level": 1,
+   "prompt": "Our neighbor walks our dog on Mondays, so on Mondays my brother ___ do it.",
+   "options": [
+    "doesn't have to",
+    "don't have to",
+    "has to"
+   ],
+   "hint": "Who does the job on Mondays?"
+  },
+  "w5-dont-gap-017": {
+   "was": "Lunch is free at their school. They ___ pay for lunch.",
+   "level": 3,
+   "prompt": "The big water slide is for children over eight. The twins are ten, so they ___ wait until next year.",
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "Compare the two numbers. Are the twins old enough?"
+  },
+  "w5-dont-gap-019": {
+   "was": "You are full. That’s OK. You ___ finish the soup.",
+   "level": 2,
+   "prompt": "“___ Ana have to buy the music book?” “No, her teacher has a copy for her.”",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "Ana is one person, and “have” is the base form."
+  },
+  "w5-dont-gap-020": {
+   "was": "Cats clean themselves. Pepper ___ take a bath.",
+   "level": 1,
+   "prompt": "Ms. Rosa's plants are plastic. She ___ water them.",
+   "options": [
+    "doesn't have to",
+    "has to",
+    "don't have to"
+   ],
+   "hint": "Do plastic plants drink?"
+  },
+  "w5-dont-gap-021": {
+   "was": "You can write your answer if you want. You ___ speak in front of the class.",
+   "level": 3,
+   "prompt": "The team needs six players. Seven children are in the team, but one is ill, so Sam ___ play today.",
+   "options": [
+    "has to",
+    "doesn't have to",
+    "have to"
+   ],
+   "hint": "Seven minus one. Is there anybody who is free?"
+  },
+  "w5-dont-gap-023": {
+   "was": "I can do it alone, thank you. You ___ help me.",
+   "level": 1,
+   "prompt": "Grandpa's car is already in front of the school. I ___ wait for the bus.",
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "How do I get home today?"
+  },
+  "w5-dont-gap-025": {
+   "was": "It is warm today. The children ___ wear coats.",
+   "level": 2,
+   "prompt": "The children are only watching the race, so they ___ wear running shoes.",
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "Who needs running shoes: a runner or a visitor?"
+  },
+  "w5-dont-gap-026": {
+   "was": "Pencils are fine too. Mia ___ write with a pen.",
+   "level": 2,
+   "prompt": "At this café the waiter comes to every table. Mia ___ go to the counter.",
+   "options": [
+    "doesn't have to",
+    "has to",
+    "don't have to"
+   ],
+   "hint": "Who walks in this café: the waiter or the guests?"
+  },
+  "w5-mcq-017": {
+   "was": "Sam can choose whether to wear a tie. Choose the correct sentence.",
+   "level": 1,
+   "prompt": "The waiters at the beach café wear T-shirts. Which sentence is right?",
+   "options": [
+    "They don't have to wear ties.",
+    "They doesn't have to wear ties.",
+    "They have to wear ties."
+   ],
+   "hint": "What do they wear at work? Then check the verb after They."
+  },
+  "w5-mcq-018": {
+   "was": "Gloves are optional at the forest school. Choose the correct sentence.",
+   "level": 2,
+   "prompt": "The forest school has one rule about clothes: boots! Hats are optional. Which sentence is right?",
+   "options": [
+    "The pupils have to wear boots, but they don't have to wear hats.",
+    "The pupils don't have to wear boots, but they have to wear hats.",
+    "The pupils have to wear boots, but they doesn't have to wear hats."
+   ],
+   "hint": "Find the rule and find the thing you can choose."
+  },
+  "w5-mcq-019": {
+   "was": "Mia can read at home or at school. Reading at home is optional. Choose the correct sentence.",
+   "level": 3,
+   "prompt": "The homework is chapters one, two and three. Mia is reading chapter four now. Which sentence is right?",
+   "options": [
+    "She doesn't have to read chapter four.",
+    "She has to read chapter four.",
+    "She doesn't has to read chapter four."
+   ],
+   "hint": "Is number four on the homework list?"
+  },
+  "w5-dont-sentence-001": {
+   "was": "It is warm today. Which sentence is right?",
+   "level": 1,
+   "prompt": "The tickets are on Dad's phone. Which sentence is right?",
+   "options": [
+    "We don't have to print them.",
+    "We don't have to prints them.",
+    "We have to print them."
+   ],
+   "hint": "Do they need paper tickets, too?"
+  },
+  "w5-dont-sentence-002": {
+   "was": "Pencils are fine too. Which sentence is right?",
+   "level": 1,
+   "prompt": "Sam's new jacket has a hood and keeps the rain out. Which sentence is right?",
+   "options": [
+    "He doesn't have to carry an umbrella.",
+    "He don't have to carry an umbrella.",
+    "He has to carry an umbrella."
+   ],
+   "hint": "What does the jacket do in the rain?"
+  },
+  "w5-dont-sentence-003": {
+   "was": "They can choose any place. Which sentence is right?",
+   "level": 1,
+   "prompt": "The art room has aprons for everybody. Which sentence is right?",
+   "options": [
+    "We don't have to bring an old shirt.",
+    "We have to bring an old shirt.",
+    "We doesn't have to bring an old shirt."
+   ],
+   "hint": "What do the aprons do for your clothes?"
+  },
+  "w5-dont-sentence-004": {
+   "was": "Ana has a costume from last year. Which sentence is right?",
+   "level": 2,
+   "prompt": "Ana's pirate costume is ready. Only the hat is missing. Which sentence is right?",
+   "options": [
+    "Ana has to find a hat, but she doesn't have to make a costume.",
+    "Ana has to make a costume, but she doesn't have to find a hat.",
+    "Ana have to find a hat, but she doesn't have to make a costume."
+   ],
+   "hint": "What is ready, and what is missing?"
+  },
+  "w5-dont-sentence-005": {
+   "was": "Any time is fine for the party. Which sentence is right?",
+   "level": 1,
+   "prompt": "The party is from three to six. You can come at any time. Which sentence is right?",
+   "options": [
+    "You don't have to be there at three.",
+    "You have to be there at three.",
+    "You don't have be there at three."
+   ],
+   "hint": "Is half past four OK, too? Then count the little words."
+  },
+  "w5-dont-sentence-006": {
+   "was": "Sam can choose his vegetables. Which sentence is right?",
+   "level": 1,
+   "prompt": "On pizza night everybody chooses two toppings. Sam hates olives. Which sentence is right?",
+   "options": [
+    "Sam doesn't have to eat olives.",
+    "Sam has to eat olives.",
+    "Sam doesn't have to eats olives."
+   ],
+   "hint": "Who chooses the toppings on Sam's pizza?"
+  },
+  "w5-dont-sentence-007": {
+   "was": "Mia says, “Presents are optional.” Which sentence is right?",
+   "level": 2,
+   "prompt": "The hamster's wheel is clean, but its water bottle is empty. Which sentence is right?",
+   "options": [
+    "We have to fill the bottle, but we don't have to clean the wheel.",
+    "We have to clean the wheel, but we don't have to fill the bottle.",
+    "We has to fill the bottle, but we don't have to clean the wheel."
+   ],
+   "hint": "Which of the two things has a problem?"
+  },
+  "w5-dont-sentence-008": {
+   "was": "I gave Pepper some food. Which sentence is right?",
+   "level": 1,
+   "prompt": "My turtle is asleep for the whole winter. Which sentence is right?",
+   "options": [
+    "I don't have to give it any food now.",
+    "I have to give it food every morning.",
+    "I doesn't have to give it any food now."
+   ],
+   "hint": "Does a sleeping turtle eat?"
+  },
+  "w5-dont-sentence-009": {
+   "was": "Their test is next month. Which sentence is right?",
+   "level": 3,
+   "prompt": "Group A has the spelling test on Friday, and Group B has it on Monday. Mia and Sam are in Group B. Which sentence is right?",
+   "options": [
+    "They don't have to be ready on Friday.",
+    "They have to be ready on Friday.",
+    "They don't has to be ready on Friday."
+   ],
+   "hint": "Which day is the day of their group?"
+  },
+  "w5-dont-sentence-011": {
+   "was": "There is a book for everyone. Which sentence is right?",
+   "level": 1,
+   "prompt": "There are two computers for Mia and Sam. Which sentence is right?",
+   "options": [
+    "They don't have to share a computer.",
+    "They have to share a computer.",
+    "They don't have share a computer."
+   ],
+   "hint": "Two children, two computers …"
+  },
+  "w5-dont-sentence-013": {
+   "was": "Dad is washing the dishes. Which sentence is right?",
+   "level": 1,
+   "prompt": "The new oven stops by itself when the cake is ready. Which sentence is right?",
+   "options": [
+    "Dad doesn't have to watch the clock.",
+    "Dad doesn't has to watch the clock.",
+    "Dad has to watch the clock."
+   ],
+   "hint": "Does Dad stop the oven, or does it stop alone?"
+  },
+  "w5-dont-sentence-015": {
+   "was": "There is nobody here. Which sentence is right?",
+   "level": 2,
+   "prompt": "There is a long line for the lions, but there is nobody at the giraffes. Which sentence is right?",
+   "options": [
+    "We don't have to wait at the giraffes.",
+    "We don't have to wait at the lions.",
+    "We doesn't have to wait at the giraffes."
+   ],
+   "hint": "At which animals are there no people?"
+  },
+  "w5-dont-sentence-016": {
+   "was": "The light is green. Which sentence is right?",
+   "level": 1,
+   "prompt": "The music school gives every pupil a violin for one year. Which sentence is right?",
+   "options": [
+    "Leo doesn't have to buy a violin.",
+    "Leo has to buy a violin.",
+    "Leo don't have to buy a violin."
+   ],
+   "hint": "Where does Leo's violin come from?"
+  },
+  "w5-dont-sentence-018": {
+   "was": "Leo is early today. Which sentence is right?",
+   "level": 2,
+   "prompt": "In Ana's family, the birthday child never cleans up. Today is Ana's birthday. Which sentence is right?",
+   "options": [
+    "Ana doesn't have to clean up today.",
+    "Ana has to clean up today.",
+    "Ana doesn't have to cleans up today."
+   ],
+   "hint": "Who is the birthday child today?"
+  },
+  "w5-dont-sentence-019": {
+   "was": "You can choose five questions. Which sentence is right?",
+   "level": 2,
+   "prompt": "Question five is only for the older group. We are in the younger group. Which sentence is right?",
+   "options": [
+    "We don't have to answer question five.",
+    "We have to answer question five.",
+    "We don't has to answer question five."
+   ],
+   "hint": "Is question five for us?"
+  },
+  "w5-dont-sentence-020": {
+   "was": "Mia can dance or read a poem. Which sentence is right?",
+   "level": 3,
+   "prompt": "The play needs six actors on the stage and two people for the lights behind it. Mia's job is the lights. Which sentence is right?",
+   "options": [
+    "Mia doesn't have to be on the stage.",
+    "Mia has to be on the stage.",
+    "Mia doesn't have to is on the stage."
+   ],
+   "hint": "Where do the people for the lights work?"
+  },
+  "w5-dont-sentence-021": {
+   "was": "My room is clean. Which sentence is right?",
+   "level": 2,
+   "prompt": "My bike is in our garage at night, and Dad always locks the garage. Which sentence is right?",
+   "options": [
+    "I don't have to lock my bike at night.",
+    "I have to lock my bike at night.",
+    "I don't have lock my bike at night."
+   ],
+   "hint": "Is the bike safe? Then look for the little word before the verb."
+  },
+  "w5-dont-sentence-022": {
+   "was": "The ground is dry. Which sentence is right?",
+   "level": 1,
+   "prompt": "The tents at this camp have real beds inside. Which sentence is right?",
+   "options": [
+    "Campers don't have to sleep on the ground.",
+    "Campers doesn't have to sleep on the ground.",
+    "Campers have to sleep on the ground."
+   ],
+   "hint": "Where do the campers sleep?"
+  },
+  "w5-dont-sentence-023": {
+   "was": "We are walking, not riding bikes. Which sentence is right?",
+   "level": 2,
+   "prompt": "The game is for two to six players. There are only two of us. Which sentence is right?",
+   "options": [
+    "We don't have to find more players.",
+    "We have to find more players.",
+    "We doesn't have to find more players."
+   ],
+   "hint": "Is two enough for this game?"
+  },
+  "w5-dont-sentence-024": {
+   "was": "Sam’s school starts at ten. Which sentence is right?",
+   "level": 2,
+   "prompt": "Owls fly at night and sleep when it is light. Which sentence is right?",
+   "options": [
+    "An owl doesn't have to sleep at night.",
+    "An owl has to sleep at night.",
+    "An owl don't have to sleep at night."
+   ],
+   "hint": "When is an owl awake?"
+  },
+  "w5-fill-025": {
+   "was": "Mia can watch the show. She ___ give a speech.",
+   "level": 2,
+   "image": "",
+   "text": "There are no shops on the island, so every camper ___ bring food.",
+   "pool": [
+    "has to",
+    "doesn't have to",
+    "have to"
+   ],
+   "hint": "Is it possible to buy food there? Every camper = one person after the other."
+  },
+  "w5-fill-026": {
+   "was": "Ana may wear a tie if she wants. She ___ wear one.",
+   "level": 3,
+   "text": "In Dad's office people wear jeans on Fridays, but on all other days a tie is the rule. Today is Tuesday, so Dad ___ wear one.",
+   "pool": [
+    "has to",
+    "doesn't have to",
+    "have to"
+   ],
+   "hint": "Which day is today: a jeans day or a tie day?"
+  },
+  "w5-dont-fill-001": {
+   "was": "The museum is free on Sundays, so we ___ for tickets.",
+   "hint": "What does “free” mean for your money?"
+  },
+  "w5-dont-fill-002": {
+   "was": "Leo already knows the poem. He ___ it again.",
+   "hint": "Is the poem new for Leo?"
+  },
+  "w5-dont-fill-003": {
+   "was": "The dishwasher is working again, so you ___ the plates.",
+   "hint": "Who does this job now: you or the machine?"
+  },
+  "w5-dont-fill-005": {
+   "was": "It’s only a game! You ___ angry.",
+   "hint": "How important is a game? After “to” we use the base form."
+  },
+  "w5-dont-fill-006": {
+   "was": "My sister works at home on Fridays, so she ___ the train.",
+   "hint": "Where is she on Fridays?"
+  },
+  "w5-dont-fill-007": {
+   "was": "These doors open by themselves. People ___ them.",
+   "hint": "Do these doors need any help?"
+  },
+  "w5-dont-fill-008": {
+   "was": "There is an elevator in the building, so Grandpa ___ the stairs.",
+   "hint": "How does Grandpa go up?"
+  },
+  "w5-dont-fill-010": {
+   "was": "They sell food at the stadium, so we ___ sandwiches.",
+   "hint": "Is there anything to eat at the stadium?"
+  },
+  "w5-dont-fill-011": {
+   "was": "Fish can breathe under water, so they ___ up for air.",
+   "hint": "Why do people come up? Is that the same for fish?"
+  },
+  "w5-dont-fill-012": {
+   "was": "Homework is optional this week. Sam ___ it, but he wants to.",
+   "hint": "“Optional” means: you choose. Now check the person."
+  },
+  "w5-dont-fill-013": {
+   "was": "That phone call is for me. You ___ it.",
+   "hint": "Who is the call for?"
+  },
+  "w5-dont-fill-014": {
+   "was": "Ana’s hair is very short, so she ___ a hair dryer.",
+   "hint": "Is short hair wet for a long time?"
+  },
+  "w5-dont-fill-015": {
+   "was": "Ms. Rosa knows everybody’s name, so we ___ name cards.",
+   "hint": "When do people need name cards: when they know you or when you are new?"
+  },
+  "w5-dont-fill-016": {
+   "was": "A robot cleans our kitchen floor at night, so Mom ___ it.",
+   "hint": "Who is busy in this kitchen at night?"
+  },
+  "w5-dont-fill-017": {
+   "was": "This is a library book, so I ___ it. I only borrow it.",
+   "hint": "Whose book is it after two weeks?"
+  },
+  "w5-dont-fill-018": {
+   "was": "Dad ___ a big map, because his phone shows the way.",
+   "hint": "What shows Dad the way?"
+  },
+  "w5-dont-fill-019": {
+   "was": "Tom’s new friends speak English, so he ___ Turkish with them. But he is learning it!",
+   "hint": "Which language works for everybody here? “He” is one person."
+  },
+  "w5-dont-fill-020": {
+   "was": "We have three days for this project. We ___ it tonight.",
+   "hint": "Is tonight the last day for the project?"
+  },
+  "w5-dont-text-001": {
+   "was": "Leo’s Sunday",
+   "level": 1,
+   "cloze": {
+    "title": "Turbo the Snail",
+    "text": "Leo’s new pet is a snail. Its name is Turbo. Leo [doesn’t have to walk|walk] it, because it has no legs. Turbo is very quiet, so the neighbors [don’t have to worry|worry] about noise.\n\n“And you [don’t have to buy|buy] special food,” says the woman in the pet shop. “Turbo eats old lettuce.” So Mom [doesn’t have to pay|pay] a lot.\n\nBut there is one big job every evening. Leo and his sister [have to look|look] for Turbo. It is slow, but it is never at home!",
+    "extra": [
+     "has to look",
+     "doesn’t have to buy"
+    ]
+   },
+   "hint": "Read to the end first. Four things are not necessary, but one is a real job."
+  },
+  "w5-jumbled-025": {
+   "was": "Sam doesn't have to wear a school uniform",
+   "level": 1,
+   "sentence": "The snake doesn't have to eat every day.",
+   "hint": "The animal comes first. How often? This part comes last.",
+   "image": ""
+  },
+  "w5-jumbled-026": {
+   "was": "We don't have to read a book",
+   "level": 2,
+   "sentence": "Mia doesn't have to finish the book before Friday.",
+   "hint": "Who? What is not necessary? The day is the last word."
+  },
+  "w5-jumbled-029": {
+   "was": "Sam doesn’t have to give a speech",
+   "level": 2,
+   "sentence": "You don't have to be tall for this basketball team.",
+   "hint": "“Tall” needs the verb “be” before it.",
+   "addAnswer": [
+    "For this basketball team you don't have to be tall"
+   ],
+   "image": "gym"
+  },
+  "w5-dont-order-001": {
+   "was": "I don’t have to get up early",
+   "level": 2,
+   "sentence": "We don't have to lock the door when Grandpa is home.",
+   "hint": "First: what is not necessary. Then: when.",
+   "addAnswer": [
+    "When Grandpa is home we don't have to lock the door"
+   ]
+  },
+  "w5-dont-order-002": {
+   "was": "Mia doesn’t have to write with a pen",
+   "level": 2,
+   "sentence": "Does Mia have to pay for her little brother?",
+   "hint": "It is a question, so the helper word comes before Mia."
+  },
+  "w5-dont-order-003": {
+   "was": "I don’t have to wear a uniform",
+   "level": 2,
+   "sentence": "Astronauts don't have to sit on chairs in space.",
+   "hint": "Who? Not necessary? What? Where?"
+  },
+  "w5-dont-order-004": {
+   "was": "Ana doesn’t have to buy a costume",
+   "level": 2,
+   "sentence": "Do the dancers have to buy their own shoes?",
+   "hint": "It is a question about the dancers. “Own” stands before the thing."
+  },
+  "w5-dont-order-005": {
+   "was": "I don’t have to cook tonight",
+   "level": 2,
+   "sentence": "My cousin doesn't have to share a tent with anybody.",
+   "hint": "Who is it about? Then the negative, then what, then with whom."
+  },
+  "w5-dont-order-006": {
+   "was": "Sam doesn’t have to eat the carrots",
+   "level": 3,
+   "sentence": "Leo's parrot doesn't have to repeat every word it hears.",
+   "hint": "The last two words tell us which words the parrot means."
+  },
+  "w5-dont-order-007": {
+   "was": "We don’t have to bring pencils",
+   "level": 2,
+   "sentence": "Visitors don't have to take off their shoes here.",
+   "hint": "Who? What is not necessary? Where?",
+   "addAnswer": [
+    "Visitors don't have to take their shoes off here",
+    "Here visitors don't have to take off their shoes",
+    "Here visitors don't have to take their shoes off"
+   ]
+  },
+  "w5-dont-order-008": {
+   "was": "My brother doesn’t have to feed the cat",
+   "level": 2,
+   "sentence": "The guide doesn't have to speak loudly in this small cave.",
+   "hint": "How does the guide speak? This word comes after the verb."
+  },
+  "w5-dont-order-009": {
+   "was": "We don’t have to do homework today",
+   "level": 3,
+   "sentence": "Does the driver have to wait for us after the match?",
+   "hint": "A question about the driver. When? This part comes last.",
+   "addAnswer": [
+    "Does the driver have to wait after the match for us"
+   ]
+  },
+  "w5-dont-order-010": {
+   "was": "My sister doesn’t have to finish the book today",
+   "level": 1,
+   "sentence": "Twins don't have to wear the same clothes.",
+   "hint": "“Same” goes before the thing."
+  },
+  "w5-dont-order-011": {
+   "was": "We don’t have to hurry",
+   "level": 2,
+   "sentence": "Nobody has to sing alone at our music club.",
+   "hint": "One word here already means “not one person”.",
+   "addAnswer": [
+    "Nobody has to sing at our music club alone"
+   ]
+  },
+  "w5-dont-order-012": {
+   "was": "Dad doesn’t have to drive to work",
+   "level": 1,
+   "sentence": "Dad doesn't have to park the car on the street.",
+   "hint": "Who? What? The place comes last."
+  },
+  "w5-dont-order-013": {
+   "was": "They don’t have to take the bus",
+   "level": 2,
+   "sentence": "The farmer doesn't have to water his field in the rain.",
+   "hint": "“Water” is a verb here!"
+  },
+  "w5-dont-order-014": {
+   "was": "Mom doesn’t have to wait for us",
+   "level": 1,
+   "sentence": "Mom doesn't have to wake the baby for lunch.",
+   "hint": "Mom is the first word. What isn't necessary?"
+  },
+  "w5-dont-order-015": {
+   "was": "They don’t have to buy tickets",
+   "level": 1,
+   "sentence": "Small children don't have to buy a train ticket.",
+   "hint": "Two words together say who. Two words together say what."
+  },
+  "w5-dont-order-017": {
+   "was": "They don’t have to pay for lunch",
+   "level": 2,
+   "sentence": "The winners don't have to pay for their ice cream.",
+   "hint": "We pay for something: find the word that comes after “pay”."
+  },
+  "w5-dont-order-018": {
+   "was": "Leo doesn’t have to run to the bus",
+   "level": 2,
+   "sentence": "Leo doesn't have to hold the dog all the time.",
+   "hint": "Three words together say how long."
+  },
+  "w5-dont-order-019": {
+   "was": "You don’t have to finish the soup",
+   "level": 2,
+   "sentence": "You don't have to like every song on the list.",
+   "hint": "Where are the songs? Put this part at the end."
+  },
+  "w5-dont-order-022": {
+   "was": "Ana doesn’t have to wear her boots",
+   "level": 2,
+   "sentence": "The knight doesn't have to wear his helmet at dinner.",
+   "hint": "Who? What is not necessary? When?"
+  },
+  "w5-dont-order-023": {
+   "was": "You don’t have to help me",
+   "level": 1,
+   "sentence": "You don't have to help me with this puzzle.",
+   "hint": "We help somebody with something.",
+   "addAnswer": [
+    "With this puzzle you don't have to help me"
+   ]
+  },
+  "w5-dont-order-024": {
+   "was": "Sam doesn’t have to get up at six",
+   "level": 3,
+   "sentence": "Why doesn't Sam have to come to the hospital again?",
+   "hint": "The question word is first. The helper word comes before Sam.",
+   "addAnswer": [
+    "Why doesn't Sam have to come again to the hospital"
+   ]
+  },
+  "w5-change-012": {
+   "was": "They have to walk to school.",
+   "level": 2,
+   "from": "The friends have to wait for the second bus.",
+   "cue": "There is room for everybody in this one. Make it negative (−).",
+   "sentence": "The friends don't have to wait for the second bus.",
+   "hint": "The friends = they. Is the second bus necessary?"
+  },
+  "w5-dont-change-001": {
+   "was": "Sam has to wear a tie.",
+   "level": 1,
+   "from": "The guard has to open the gate.",
+   "cue": "The new gate opens by itself. Make it negative (−).",
+   "sentence": "The guard doesn't have to open the gate.",
+   "hint": "The guard is one person. What happens to “has” after the negative word?"
+  },
+  "w5-dont-change-002": {
+   "was": "I have to get up early.",
+   "level": 1,
+   "from": "I have to wait for my cousins.",
+   "cue": "They are already here. Make it negative (−).",
+   "sentence": "I don't have to wait for my cousins.",
+   "hint": "You need one more word after I."
+  },
+  "w5-dont-change-003": {
+   "was": "Leo has to go to school today.",
+   "level": 3,
+   "from": "The baker has to start at four.",
+   "cue": "The shop is closed on Sundays. Begin with “On Sundays” and make it negative.",
+   "sentence": "On Sundays the baker doesn't have to start at four.",
+   "hint": "First the day, then the person, then the negative."
+  },
+  "w5-dont-change-004": {
+   "was": "I have to wear a uniform.",
+   "level": 1,
+   "from": "We have to paint the whole wall.",
+   "cue": "The other class is painting one half. Make it negative (−).",
+   "sentence": "We don't have to paint the whole wall.",
+   "hint": "Put one little word between We and the verb."
+  },
+  "w5-dont-change-005": {
+   "was": "Mia has to take an umbrella.",
+   "level": 3,
+   "from": "Mia has to practice her song and her dance.",
+   "cue": "There is no dancing in the show this year. Say what is not necessary.",
+   "sentence": "Mia doesn't have to practice her dance.",
+   "hint": "Use only one of the two things."
+  },
+  "w5-dont-change-006": {
+   "was": "I have to cook tonight.",
+   "level": 1,
+   "from": "The pirates have to dig for the treasure.",
+   "cue": "The gold is already on the beach. Make it negative (−).",
+   "sentence": "The pirates don't have to dig for the treasure.",
+   "hint": "The pirates = they."
+  },
+  "w5-dont-change-007": {
+   "was": "Ana has to walk home.",
+   "level": 2,
+   "from": "Do you have to wear gloves at the ice rink?",
+   "cue": "Answer with a whole sentence. Begin with “No, I”.",
+   "sentence": "No, I don't have to wear gloves at the ice rink.",
+   "hint": "The question says “you”, the answer says “I”.",
+   "addAnswer": [
+    "No, I don't have to wear gloves."
+   ]
+  },
+  "w5-dont-change-008": {
+   "was": "We have to bring pencils.",
+   "level": 2,
+   "from": "It isn't necessary to bring sunglasses.",
+   "cue": "Say the same with “have to”. Begin with “You”.",
+   "sentence": "You don't have to bring sunglasses.",
+   "hint": "“Not necessary” is one little negative word and “have to”."
+  },
+  "w5-dont-change-009": {
+   "was": "My brother has to share his room.",
+   "level": 2,
+   "from": "It isn't necessary for my brother to help.",
+   "cue": "Say the same with “have to”. Begin with “My brother”.",
+   "sentence": "My brother doesn't have to help.",
+   "hint": "My brother = he."
+  },
+  "w5-dont-change-010": {
+   "was": "We have to do homework today.",
+   "level": 3,
+   "from": "There is no need for Grandpa to come with us.",
+   "cue": "Say the same with “have to”. Begin with “Grandpa”.",
+   "sentence": "Grandpa doesn't have to come with us.",
+   "hint": "“No need” = not necessary. Grandpa = he."
+  },
+  "w5-dont-change-011": {
+   "was": "My sister has to go to school.",
+   "level": 1,
+   "from": "My sister has to set the table.",
+   "cue": "It is my turn tonight. Make it negative (−).",
+   "sentence": "My sister doesn't have to set the table.",
+   "hint": "My sister = she. Be careful with “has”."
+  },
+  "w5-dont-change-012": {
+   "was": "We have to hurry.",
+   "level": 2,
+   "from": "Leo doesn't have to wear a cap.",
+   "cue": "Now it is very hot, and there are no trees on the beach. Make it a rule (+).",
+   "sentence": "Leo has to wear a cap.",
+   "hint": "A rule for one person. The negative word goes away."
+  },
+  "w5-dont-change-013": {
+   "was": "Dad has to work today.",
+   "level": 2,
+   "from": "The doctors have to work tonight.",
+   "cue": "Nurse Elif is free. Write about her: begin with “Nurse Elif”.",
+   "sentence": "Nurse Elif doesn't have to work tonight.",
+   "hint": "Two things change: many people → one person, necessary → not necessary."
+  },
+  "w5-dont-change-014": {
+   "was": "They have to take the bus.",
+   "level": 2,
+   "from": "The pilot has to wear a uniform.",
+   "cue": "The passengers are different. Write about them: begin with “The passengers”.",
+   "sentence": "The passengers don't have to wear a uniform.",
+   "hint": "One person → many people, a rule → no rule."
+  },
+  "w5-dont-change-015": {
+   "was": "I don’t have to get up early.",
+   "level": 1,
+   "from": "I don't have to sleep in a tent.",
+   "cue": "Now start with “My uncle”.",
+   "sentence": "My uncle doesn't have to sleep in a tent.",
+   "hint": "I → he. Which word changes?"
+  },
+  "w5-dont-change-016": {
+   "was": "I don’t have to wear a uniform.",
+   "level": 1,
+   "from": "The cats don't have to stay outside.",
+   "cue": "Now start with “The puppy”.",
+   "sentence": "The puppy doesn't have to stay outside.",
+   "hint": "Many cats → one puppy."
+  },
+  "w5-dont-change-017": {
+   "was": "I don’t have to cook tonight.",
+   "level": 2,
+   "from": "You don't have to explain your idea twice.",
+   "cue": "Now start with “Ana”. Change two more words.",
+   "sentence": "Ana doesn't have to explain her idea twice.",
+   "hint": "Whose idea is it now?"
+  },
+  "w5-dont-change-018": {
+   "was": "We don’t have to do homework today.",
+   "level": 2,
+   "from": "Sam doesn't have to carry his skis.",
+   "cue": "Now start with “We”. Change two more words.",
+   "sentence": "We don't have to carry our skis.",
+   "hint": "Whose skis are they now?"
+  },
+  "w5-dont-change-019": {
+   "was": "We don’t have to hurry.",
+   "level": 3,
+   "from": "The king doesn't have to clean his castle.",
+   "cue": "Now start with “The king and the queen”. Change two more words.",
+   "sentence": "The king and the queen don't have to clean their castle.",
+   "hint": "Now there are two people. Whose castle is it?"
+  },
+  "w5-dont-change-020": {
+   "was": "I don’t have to wash the dishes.",
+   "level": 2,
+   "from": "My friends don't have to call their parents.",
+   "cue": "Now start with “Leo”. Change two more words.",
+   "sentence": "Leo doesn't have to call his parents.",
+   "hint": "Leo is one boy. Whose parents are they?"
+  },
+  "w5-dont-change-021": {
+   "was": "We don’t have to wait in line.",
+   "level": 2,
+   "from": "Leo doesn't have to try the fish soup.",
+   "cue": "Make a question (?). Begin with “Does”.",
+   "sentence": "Does Leo have to try the fish soup?",
+   "hint": "The negative goes away, and the helper word goes to the front."
+  },
+  "w5-dont-change-022": {
+   "was": "I don’t have to clean the kitchen today.",
+   "level": 2,
+   "from": "The players don't have to shake hands.",
+   "cue": "Make a question (?).",
+   "sentence": "Do the players have to shake hands?",
+   "hint": "The players = they. The helper word is the first word."
+  },
+  "w5-fix-014": {
+   "was": "Sam doesn’t has to wear a tie.",
+   "level": 2,
+   "image": "",
+   "sentence": "The magician doesn't have to say a magic word.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "had"
+   ],
+   "hint": "The negative word is right. Look at the next word."
+  },
+  "w5-dont-fix-001": {
+   "was": "Leo don’t have to go to school today.",
+   "level": 1,
+   "sentence": "Leo doesn't have to wash the car today.",
+   "wrongWord": "don't",
+   "rightWord": "doesn't",
+   "pool": [
+    "doesn't",
+    "isn't",
+    "hasn't"
+   ],
+   "hint": "Say “he” for Leo. Which word sounds wrong now?"
+  },
+  "w5-dont-fix-002": {
+   "was": "I doesn’t have to wear a uniform.",
+   "level": 1,
+   "sentence": "I don't have to speak to the whole school.",
+   "wrongWord": "speaking",
+   "rightWord": "speak",
+   "pool": [
+    "speak",
+    "speaks",
+    "spoke"
+   ],
+   "hint": "Look at the verb after “to”."
+  },
+  "w5-dont-fix-003": {
+   "was": "Ana don’t have to walk home.",
+   "level": 2,
+   "sentence": "Do the twins have to wear name tags?",
+   "wrongWord": "Does",
+   "rightWord": "Do",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "hint": "How many people are twins?"
+  },
+  "w5-dont-fix-004": {
+   "was": "We don’t has to bring pencils.",
+   "level": 2,
+   "sentence": "Does your hamster have to sleep inside?",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "had"
+   ],
+   "hint": "“Does” already has the -s. What about the next verb?"
+  },
+  "w5-dont-fix-005": {
+   "was": "My sister doesn’t has to go to school.",
+   "level": 2,
+   "sentence": "Penguins don't have to wear warm coats.",
+   "wrongWord": "aren't",
+   "rightWord": "don't",
+   "pool": [
+    "don't",
+    "doesn't",
+    "isn't"
+   ],
+   "hint": "We need a helper word for the verb, not a form of “be”."
+  },
+  "w5-dont-fix-006": {
+   "was": "We don’t have to hurries.",
+   "level": 1,
+   "sentence": "My aunt doesn't have to feed the parrot.",
+   "wrongWord": "feeds",
+   "rightWord": "feed",
+   "pool": [
+    "feed",
+    "feeding",
+    "fed"
+   ],
+   "hint": "Which verb has an ending that it doesn't need?"
+  },
+  "w5-dont-fix-007": {
+   "was": "Mom don’t have to cook dinner.",
+   "level": 2,
+   "sentence": "Mom doesn't have to call a taxi.",
+   "wrongWord": "not",
+   "rightWord": "doesn't",
+   "pool": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "“Not” is too short here. Mom = she."
+  },
+  "w5-dont-fix-008": {
+   "was": "They doesn’t have to buy tickets.",
+   "level": 1,
+   "sentence": "They don't have to climb the tower.",
+   "wrongWord": "no",
+   "rightWord": "don't",
+   "pool": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "“No” doesn't stand before a verb."
+  },
+  "w5-dont-fix-009": {
+   "was": "Pepper don’t have to take a bath.",
+   "level": 1,
+   "sentence": "The horse doesn't have to run in the last race.",
+   "wrongWord": "don't",
+   "rightWord": "doesn't",
+   "pool": [
+    "doesn't",
+    "isn't",
+    "hasn't"
+   ],
+   "hint": "The horse = it."
+  },
+  "w5-dont-fix-010": {
+   "was": "You don’t has to finish the soup.",
+   "level": 2,
+   "sentence": "You don't have to be a fast runner.",
+   "wrongWord": "are",
+   "rightWord": "be",
+   "pool": [
+    "be",
+    "is",
+    "being"
+   ],
+   "hint": "“Are” is right after “you”, but what is right after “to”?"
+  },
+  "w5-dont-fix-011": {
+   "was": "Leo doesn’t has to carry his books.",
+   "level": 2,
+   "sentence": "Sam doesn't have to do the last exercise.",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "did",
+    "doing"
+   ],
+   "hint": "There are two helper-like words. One of them comes after “to”."
+  },
+  "w5-dont-fix-012": {
+   "was": "You don’t have to helps me.",
+   "level": 1,
+   "sentence": "You don't have to say sorry again.",
+   "wrongWord": "says",
+   "rightWord": "say",
+   "pool": [
+    "say",
+    "saying",
+    "said"
+   ],
+   "hint": "After “to” the verb is short."
+  },
+  "w5-dont-fix-013": {
+   "was": "Ana don’t have to buy a costume.",
+   "level": 2,
+   "sentence": "Ana has a bike, so she doesn't have to walk.",
+   "wrongWord": "don't",
+   "rightWord": "doesn't",
+   "pool": [
+    "doesn't",
+    "hasn't",
+    "isn't"
+   ],
+   "hint": "“Has” in the first part is right: Ana has a bike. Read on."
+  },
+  "w5-dont-fix-014": {
+   "was": "The children doesn’t have to sit in a circle.",
+   "level": 3,
+   "sentence": "The children in the front row don't have to stand up.",
+   "wrongWord": "doesn't",
+   "rightWord": "don't",
+   "pool": [
+    "don't",
+    "isn't",
+    "haven't"
+   ],
+   "hint": "Who is it about: the row or the children?"
+  },
+  "w5-dont-fix-015": {
+   "was": "My brother don’t have to feed the cat.",
+   "level": 3,
+   "sentence": "My brother's friends don't have to go home yet.",
+   "wrongWord": "doesn't",
+   "rightWord": "don't",
+   "pool": [
+    "don't",
+    "hasn't",
+    "isn't"
+   ],
+   "hint": "Who stays longer: one brother or his friends?"
+  },
+  "w5-dont-fix-016": {
+   "was": "My friends don’t has to bring presents.",
+   "level": 2,
+   "sentence": "The captain doesn't have to sleep on the ship.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "had"
+   ],
+   "hint": "The -s is already in the negative word."
+  },
+  "w5-dont-fix-017": {
+   "was": "Dad doesn’t has to drive to work.",
+   "level": 2,
+   "sentence": "This printer doesn't have to be near the computer.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "had"
+   ],
+   "hint": "Look at the word before “to”. The negative word is OK."
+  },
+  "w5-dont-fix-018": {
+   "was": "Mia and Sam don’t have to shares a book.",
+   "level": 2,
+   "sentence": "Mia and Sam don't have to choose the same book.",
+   "wrongWord": "chooses",
+   "rightWord": "choose",
+   "pool": [
+    "choose",
+    "choosing",
+    "chose"
+   ],
+   "hint": "Is the ending of the last verb right?"
+  },
+  "w5-dont-fix-019": {
+   "was": "The bus driver don’t have to stop at the green light.",
+   "level": 2,
+   "sentence": "The bus is free, so the driver doesn't have to sell tickets.",
+   "wrongWord": "don't",
+   "rightWord": "doesn't",
+   "pool": [
+    "doesn't",
+    "isn't",
+    "hasn't"
+   ],
+   "hint": "Find the person in the second half."
+  },
+  "w5-dont-fix-020": {
+   "was": "We doesn’t have to wait in line.",
+   "level": 3,
+   "sentence": "Nobody has to leave before the end.",
+   "wrongWord": "have",
+   "rightWord": "has",
+   "pool": [
+    "has",
+    "having",
+    "do"
+   ],
+   "hint": "“Nobody” goes with the same verb form as he and she."
+  },
+  "w5-dont-fix-021": {
+   "was": "Mia don’t have to sing in the show.",
+   "level": 3,
+   "sentence": "Why doesn't Mia have to help today?",
+   "wrongWord": "don't",
+   "rightWord": "doesn't",
+   "pool": [
+    "doesn't",
+    "isn't",
+    "hasn't"
+   ],
+   "hint": "It is a question about one girl."
+  },
+  "w5-dont-fix-022": {
+   "was": "You don’t has to answer every question.",
+   "level": 1,
+   "sentence": "My parents don't have to know about the surprise.",
+   "wrongWord": "knows",
+   "rightWord": "know",
+   "pool": [
+    "know",
+    "knowing",
+    "knew"
+   ],
+   "hint": "Check the verb after “to”."
+  },
+  "w5-dont-fix-023": {
+   "was": "Sam doesn’t has to get up at six.",
+   "level": 2,
+   "sentence": "No, you don't have to stop here.",
+   "wrongWord": "haven't",
+   "rightWord": "don't",
+   "pool": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "“Have” is in the sentence twice. The first one is wrong."
+  },
+  "w5-dont-fix-024": {
+   "was": "We don’t have to wears helmets.",
+   "level": 2,
+   "sentence": "A clown doesn't have to talk to be funny.",
+   "wrongWord": "talks",
+   "rightWord": "talk",
+   "pool": [
+    "talk",
+    "talking",
+    "talked"
+   ],
+   "hint": "One verb has a wrong ending."
+  },
+  "w5-dont-situation-001": {
+   "was": "The concert is free, and Mia is looking for her money.",
+   "level": 2,
+   "prompt": "The concert is free, and Mia is looking for her money.",
+   "options": [
+    "You don't have to pay, Mia.",
+    "You have to pay at the door, Mia.",
+    "You have to buy a ticket first, Mia."
+   ],
+   "hint": "free = 0 dollars"
+  },
+  "w5-dont-situation-002": {
+   "was": "The bus leaves in twenty minutes, and the bus stop is very near. Leo is running.",
+   "level": 1,
+   "prompt": "The bus leaves in twenty minutes, and the bus stop is very near. Leo is running.",
+   "options": [
+    "You don't have to run!",
+    "You have to run faster!",
+    "You have to wait until tomorrow!"
+   ],
+   "hint": "How much time does he have?"
+  },
+  "w5-dont-situation-003": {
+   "was": "Sam already has a pencil, a ruler and an eraser in his bag.",
+   "level": 2,
+   "prompt": "Sam already has a pencil, a ruler and an eraser in his bag.",
+   "options": [
+    "He doesn't have to borrow a pencil.",
+    "He has to buy a new ruler.",
+    "He has to ask Mia for an eraser."
+   ],
+   "hint": "already = he has them now"
+  },
+  "w5-dont-situation-004": {
+   "was": "The guide speaks Turkish and English. Dad doesn’t speak English.",
+   "level": 2,
+   "prompt": "The guide speaks Turkish and English. Dad doesn't speak English.",
+   "options": [
+    "Dad doesn't have to speak English on the tour.",
+    "Dad has to learn English before the tour.",
+    "Dad has to find another guide."
+   ],
+   "hint": "Which language do Dad and the guide both speak?"
+  },
+  "w5-dont-situation-006": {
+   "was": "Grandma has a dishwasher now.",
+   "level": 1,
+   "prompt": "Grandma has a dishwasher now.",
+   "options": [
+    "She doesn't have to wash the dishes by hand.",
+    "She has to wash every plate by hand.",
+    "She has to buy new plates every week."
+   ],
+   "hint": "What does the machine do?"
+  },
+  "w5-dont-situation-008": {
+   "was": "It’s warm and sunny. Ana’s little brother is putting on his gloves.",
+   "level": 2,
+   "prompt": "It is warm and sunny. Ana's little brother is putting on his gloves.",
+   "options": [
+    "He doesn't have to wear gloves today.",
+    "He has to wear his winter coat today.",
+    "He has to find a second pair of gloves."
+   ],
+   "hint": "When do we need gloves?"
+  },
+  "w5-dont-situation-009": {
+   "was": "The museum has big lockers, and they are free.",
+   "level": 2,
+   "prompt": "The museum has big lockers, and they are free.",
+   "options": [
+    "Visitors don't have to carry their bags.",
+    "Visitors have to pay for a locker.",
+    "Visitors have to leave their bags at home."
+   ],
+   "hint": "What do you put in a locker?"
+  },
+  "w5-dont-situation-010": {
+   "was": "Leo knows the song very well.",
+   "level": 2,
+   "prompt": "Leo knows the song very well.",
+   "options": [
+    "He doesn't have to look at the words.",
+    "He has to learn the words again.",
+    "He has to sing with the book in his hand."
+   ],
+   "hint": "Where are the words: on paper or in his head?"
+  },
+  "w5-dont-situation-011": {
+   "was": "Mia’s big sister is eighteen and has finished school.",
+   "level": 3,
+   "prompt": "Leo's team is winning 8–0, and there is one minute left.",
+   "options": [
+    "They don't have to worry about the result.",
+    "They have to score again to win.",
+    "They have to play the match again."
+   ],
+   "hint": "How many goals are possible in one minute?"
+  },
+  "w5-dont-situation-012": {
+   "was": "“Bring a friend if you want!” says the invitation.",
+   "level": 1,
+   "prompt": "“Bring a friend if you want!” says the invitation.",
+   "options": [
+    "You don't have to bring a friend.",
+    "You have to bring a friend.",
+    "Your friend has to come alone."
+   ],
+   "hint": "if you want = you choose"
+  },
+  "w5-dont-same-001": {
+   "was": "It isn’t necessary to bring lunch.",
+   "level": 1,
+   "prompt": "It isn't necessary to bring lunch.",
+   "options": [
+    "You don't have to bring lunch.",
+    "You have to bring lunch.",
+    "You don't have to eat lunch."
+   ],
+   "hint": "Two things are important: is it a rule, and is it about bringing or eating?"
+  },
+  "w5-dont-same-007": {
+   "was": "Children under six travel free.",
+   "level": 2,
+   "prompt": "You can keep the pen.",
+   "options": [
+    "You don't have to give it back.",
+    "You have to give it back.",
+    "You don't have to write with it."
+   ],
+   "hint": "Whose pen is it now?"
+  },
+  "w5-dont-same-009": {
+   "was": "The robot cleans the floor for us.",
+   "level": 2,
+   "prompt": "The plants in our garden get enough rain.",
+   "options": [
+    "We don't have to water them.",
+    "We have to water them every evening.",
+    "The plants don't need any water."
+   ],
+   "hint": "Who gives the plants their water?"
+  },
+  "w5-dont-decide-001": {
+   "was": "You don’t have to bring a present.",
+   "level": 1,
+   "statement": "You don't have to arrive at three.",
+   "answer": true,
+   "explain": "True. You can come late.",
+   "hint": "Is it OK to come later?"
+  },
+  "w5-dont-decide-002": {
+   "was": "You have to wear a costume.",
+   "level": 1,
+   "statement": "You have to wear a costume.",
+   "answer": false,
+   "explain": "False. Normal clothes are fine, too.",
+   "hint": "Is there a choice?"
+  },
+  "w5-dont-decide-003": {
+   "was": "You don’t have to tell Mia your name.",
+   "level": 1,
+   "statement": "You don't have to answer Mia's invitation.",
+   "answer": false,
+   "explain": "False. You have to call her by Thursday.",
+   "hint": "What do the guests do before the party?"
+  },
+  "w5-dont-decide-004": {
+   "was": "You can wear a costume if you want.",
+   "level": 2,
+   "statement": "Shy guests don't have to tell a joke.",
+   "answer": false,
+   "explain": "False. Everybody has to tell one.",
+   "hint": "Is the rule for some guests or for all guests?"
+  },
+  "w5-dont-decide-005": {
+   "was": "Leo doesn’t have to get up early.",
+   "level": 1,
+   "statement": "Leo doesn't have to use an alarm clock.",
+   "answer": true,
+   "explain": "True. The rooster wakes everybody.",
+   "hint": "Who wakes the family?"
+  },
+  "w5-dont-decide-006": {
+   "was": "Leo doesn’t have to feed the cat.",
+   "level": 1,
+   "statement": "Leo doesn't have to do anything at the farm.",
+   "answer": false,
+   "explain": "False. He has to collect the eggs.",
+   "hint": "Is there a job for Leo, too?"
+  },
+  "w5-dont-decide-007": {
+   "was": "His parents have to work this week.",
+   "level": 2,
+   "statement": "Leo has to look for the eggs after breakfast.",
+   "answer": false,
+   "explain": "False. He does it before breakfast. Then he is free.",
+   "hint": "Before or after? Read again."
+  },
+  "w5-dont-decide-008": {
+   "was": "Leo doesn’t have to wear a uniform.",
+   "level": 1,
+   "statement": "Leo doesn't have to cook.",
+   "answer": true,
+   "explain": "True. His aunt cooks.",
+   "hint": "Who makes the food?"
+  },
+  "w5-dont-decide-009": {
+   "was": "You don’t have to bring food.",
+   "level": 2,
+   "statement": "You don't have to know a lot about stars.",
+   "answer": true,
+   "explain": "True. Beginners are welcome.",
+   "hint": "What is a beginner?"
+  },
+  "w5-dont-decide-010": {
+   "was": "You don’t have to bring a hat.",
+   "level": 2,
+   "statement": "You don't have to bring a light.",
+   "answer": false,
+   "explain": "False. A flashlight is necessary.",
+   "hint": "Which thing on the list gives light?"
+  },
+  "w5-dont-decide-011": {
+   "was": "You have to bring a tent.",
+   "level": 1,
+   "statement": "You have to buy a telescope first.",
+   "answer": false,
+   "explain": "False. The camp has three telescopes.",
+   "hint": "How many telescopes are at the camp?"
+  },
+  "w5-dont-decide-012": {
+   "was": "You have to bring a water bottle.",
+   "level": 2,
+   "statement": "You have to arrive when it is still light.",
+   "answer": true,
+   "explain": "True. You have to be there before dark.",
+   "hint": "still light = not dark"
+  },
+  "w5-dont-decide-013": {
+   "was": "You don’t have to paint a person.",
+   "level": 1,
+   "statement": "The robot doesn't have to walk.",
+   "answer": true,
+   "explain": "True. It doesn't have to move.",
+   "hint": "To walk is one way to …"
+  },
+  "w5-dont-decide-014": {
+   "was": "You have to finish today.",
+   "level": 1,
+   "statement": "You have to find a partner.",
+   "answer": false,
+   "explain": "False. You can work alone.",
+   "hint": "How many people make one robot?"
+  },
+  "w5-dont-decide-015": {
+   "was": "You don’t have to use a brush.",
+   "level": 2,
+   "statement": "You don't have to bring any boxes.",
+   "answer": false,
+   "explain": "False. The school has no boxes, so you have to bring some.",
+   "hint": "Which things are at school, and which are not?"
+  },
+  "w5-dont-decide-016": {
+   "was": "Sam doesn’t have to buy paint.",
+   "level": 1,
+   "statement": "Sam doesn't have to buy glue.",
+   "answer": true,
+   "explain": "True. The school has glue.",
+   "hint": "What does the school have?"
+  },
+  "w5-dialogue-009": {
+   "was": "Do you have to wear a uniform at your school? / ___ Any clean clothes are fine.",
+   "options": [
+    "No, I don't.",
+    "Yes, I do.",
+    "No, I'm not."
+   ],
+   "hint": "What does Sam say about other clothes?"
+  },
+  "w5-dont-short-001": {
+   "was": "Ties are optional. Do you have to wear a tie?",
+   "level": 1,
+   "prompt": "There are three people and three spoons on the table. Does Sam have to get another spoon?",
+   "options": [
+    "No, he doesn't.",
+    "Yes, he does.",
+    "No, he isn't."
+   ],
+   "hint": "Count the people and the spoons."
+  },
+  "w5-dont-short-002": {
+   "was": "Sunday is a free day. Does Leo have to work on Sunday?",
+   "level": 1,
+   "prompt": "The dentist says, “Your teeth are perfect, Leo. See you next year!” Does Leo have to go back next week?",
+   "options": [
+    "No, he doesn't.",
+    "Yes, he does.",
+    "No, he isn't."
+   ],
+   "hint": "When is his next visit?"
+  },
+  "w5-dont-short-003": {
+   "was": "The teacher has extra notebooks. Do we have to bring a notebook?",
+   "level": 2,
+   "prompt": "The door of the plane closes at eleven. It is ten to eleven now. Do we have to hurry?",
+   "options": [
+    "Yes, we do.",
+    "No, we don't.",
+    "Yes, we are."
+   ],
+   "hint": "How many minutes are left?"
+  },
+  "w5-dont-short-004": {
+   "was": "It is a hot day. Does Ana have to wear a coat?",
+   "level": 1,
+   "prompt": "The captain says, “Life jackets on, everybody!” Does Ana have to wear one?",
+   "options": [
+    "Yes, she does.",
+    "No, she doesn't.",
+    "Yes, she is."
+   ],
+   "hint": "Does the captain say it to all the people on the boat?"
+  },
+  "w5-dont-short-005": {
+   "was": "The school bus is free. Do they have to pay for the bus?",
+   "level": 2,
+   "prompt": "The mountain train stops at every village. Do the passengers have to press a button?",
+   "options": [
+    "No, they don't.",
+    "Yes, they do.",
+    "No, they aren't."
+   ],
+   "hint": "Does the train stop by itself?"
+  },
+  "w5-dont-short-006": {
+   "was": "The library rule says “Show your card.” Does Sam have to show his card?",
+   "level": 1,
+   "prompt": "The library rule says “Show your card.” Does Sam have to show his card?",
+   "options": [
+    "Yes, he does.",
+    "No, he doesn't.",
+    "Yes, he is."
+   ],
+   "hint": "Is it a rule or a choice?"
+  },
+  "w5-dont-short-007": {
+   "was": "You can read in your head. Do I have to read aloud?",
+   "level": 1,
+   "prompt": "You can read in your head. Do I have to read aloud?",
+   "options": [
+    "No, you don't.",
+    "Yes, you do.",
+    "No, you aren't."
+   ],
+   "hint": "in your head = nobody hears you"
+  },
+  "w5-dont-short-008": {
+   "was": "Mia has her own room. Does Mia have to share her room?",
+   "level": 1,
+   "prompt": "There are two beds in the hotel room, one for Mia and one for Ana. Does Mia have to sleep on the sofa?",
+   "options": [
+    "No, she doesn't.",
+    "Yes, she does.",
+    "No, she isn't."
+   ],
+   "hint": "Is there a bed for Mia?"
+  },
+  "w5-dont-short-009": {
+   "was": "Grandma is cooking. Do you have to cook today?",
+   "level": 2,
+   "prompt": "The pizza is for four people, and Leo is not very hungry. He asks, “Do I have to eat it all?”",
+   "options": [
+    "No, you don't.",
+    "Yes, you do.",
+    "No, you haven't."
+   ],
+   "hint": "Leo says “Do I …?” How do we answer him?"
+  },
+  "w5-dont-short-010": {
+   "was": "Dad is on holiday. Does Dad have to get up early?",
+   "level": 2,
+   "prompt": "Dad's meeting is on his computer at home today. Does he have to go to the office?",
+   "options": [
+    "No, he doesn't.",
+    "Yes, he does.",
+    "No, he isn't."
+   ],
+   "hint": "Where is the meeting?"
+  },
+  "w5-dont-short-011": {
+   "was": "Pencils are fine. Do we have to write in pen?",
+   "level": 3,
+   "prompt": "The old map says, “Cross the bridge or swim.” Do the pirates have to swim?",
+   "options": [
+    "No, they don't.",
+    "Yes, they do.",
+    "No, they aren't."
+   ],
+   "hint": "One little word on the map gives them a choice."
+  },
+  "w5-dont-short-012": {
+   "was": "The bike club rule says “Helmets on!” Do they have to wear helmets?",
+   "level": 1,
+   "prompt": "The bike club rule says “Helmets on!” Do the riders have to wear helmets?",
+   "options": [
+    "Yes, they do.",
+    "No, they don't.",
+    "Yes, they are."
+   ],
+   "hint": "Can the riders choose?"
+  },
+  "w5-dont-short-013": {
+   "was": "Cats don’t need hats. Does Pepper have to wear a hat?",
+   "level": 2,
+   "prompt": "Pepper has its own little door in the kitchen door. Does Pepper have to wait for Mom to go out?",
+   "options": [
+    "No, it doesn't.",
+    "Yes, it does.",
+    "No, it isn't."
+   ],
+   "hint": "What is the little door for?"
+  },
+  "w5-dont-short-014": {
+   "was": "There are seats for everyone. Do the children have to stand up?",
+   "level": 1,
+   "prompt": "There are seats for everyone. Do the children have to stand?",
+   "options": [
+    "No, they don't.",
+    "Yes, they do.",
+    "No, they aren't."
+   ],
+   "hint": "Is there a chair for every child?"
+  },
+  "w5-dont-short-015": {
+   "was": "The teacher needs a form from everyone. Does Mia have to bring a form?",
+   "level": 1,
+   "prompt": "The teacher needs a form from everyone. Does Mia have to bring one, too?",
+   "options": [
+    "Yes, she does.",
+    "No, she doesn't.",
+    "Yes, she is."
+   ],
+   "hint": "everyone = all the pupils"
+  },
+  "w5-dont-short-016": {
+   "was": "Leo’s sister is two. Does she have to go to school?",
+   "level": 2,
+   "prompt": "The baby panda drinks only milk. Does it have to eat bamboo now?",
+   "options": [
+    "No, it doesn't.",
+    "Yes, it does.",
+    "No, it isn't."
+   ],
+   "hint": "What is its food at the moment?"
+  },
+  "w5-dont-dialogue-001": {
+   "was": "Do I have to wear a tie? / ___ A T-shirt is fine.",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "Do I have to dance at the wedding?"
+    ],
+    [
+     "Mom",
+     "___ You can sit with Grandpa and eat cake."
+    ]
+   ],
+   "options": [
+    "No, you don't.",
+    "Yes, you do.",
+    "No, I don't."
+   ],
+   "hint": "Mom talks to Leo. Is dancing necessary?"
+  },
+  "w5-dont-dialogue-003": {
+   "was": "I don’t have any money for the museum. / It’s free! You ___ pay.",
+   "level": 2,
+   "lines": [
+    [
+     "Sam",
+     "My phone battery is dead, and my ticket is on my phone!"
+    ],
+    [
+     "Ms. Rosa",
+     "Don't worry. All the names are on my list, so you ___ show it."
+    ]
+   ],
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "What does Ms. Rosa have?"
+  },
+  "w5-dont-dialogue-009": {
+   "was": "My friends ___ wear a uniform. / Really? What do they wear?",
+   "level": 2,
+   "lines": [
+    [
+     "Ana",
+     "My cousins live on a boat."
+    ],
+    [
+     "Leo",
+     "Really? Then they ___ cut the grass every week!"
+    ]
+   ],
+   "options": [
+    "don't have to",
+    "have to",
+    "doesn't have to"
+   ],
+   "hint": "Is there a garden on a boat?"
+  },
+  "w5-dont-dialogue-010": {
+   "was": "Does Pepper have to take a bath? / ___ Cats clean themselves.",
+   "level": 1,
+   "lines": [
+    [
+     "Mia",
+     "Does Pepper have to come to the beach with us?"
+    ],
+    [
+     "Sam",
+     "___ Cats don't like water."
+    ]
+   ],
+   "options": [
+    "No, it doesn't.",
+    "No, it don't.",
+    "Yes, it does."
+   ],
+   "hint": "The cat = it"
+  }
+ },
+ "add": [
+  {
+   "bank": "dont-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "dont-party",
+   "statement": "Ana doesn't have to stay until seven.",
+   "answer": true,
+   "explain": "She can go home early.",
+   "hint": "What does Mia say about the end of the party?"
+  },
+  {
+   "bank": "dont-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "dont-holiday",
+   "statement": "Leo's uncle has to drive the tractor and make lunch.",
+   "answer": false,
+   "explain": "His aunt cooks.",
+   "hint": "Two jobs, two people?"
+  },
+  {
+   "bank": "dont-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "dont-camp",
+   "statement": "Nobody has to cook in the morning.",
+   "answer": false,
+   "explain": "The cook has to make breakfast. Only the campers are free.",
+   "hint": "“Nobody” means “not one person”. What about the camp's own people?"
+  },
+  {
+   "bank": "dont-decide",
+   "type": "decide",
+   "level": 3,
+   "card": "dont-art",
+   "statement": "A robot that lies on the floor is OK for this contest.",
+   "answer": false,
+   "explain": "The robot has to stand.",
+   "hint": "There is one thing that the robot has to do."
+  },
+  {
+   "bank": "dont-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "Let's go to the pool, Sam!"
+    ],
+    [
+     "Sam",
+     "Wait. I have to clean the rabbit's house first."
+    ],
+    [
+     "Mia",
+     "But your sister is cleaning it now!"
+    ],
+    [
+     "Sam",
+     "Great! Then I ___. Let's go!"
+    ]
+   ],
+   "options": [
+    "don't have to do it",
+    "have to do it",
+    "doesn't have to do it"
+   ],
+   "hint": "Who is doing the job at the moment?"
+  },
+  {
+   "bank": "dont-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Vet",
+     "Your dog's leg is fine now."
+    ],
+    [
+     "Ana",
+     "Does he have to take his pills again tonight?"
+    ],
+    [
+     "Vet",
+     "___ You can throw them away."
+    ]
+   ],
+   "options": [
+    "No, he doesn't.",
+    "Yes, he does.",
+    "No, he hasn't."
+   ],
+   "hint": "What happens to the pills?"
+  },
+  {
+   "bank": "dont-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Leo",
+     "How much is the castle for two children?"
+    ],
+    [
+     "Woman",
+     "Five dollars each, but children with a student card go in free."
+    ],
+    [
+     "Leo",
+     "My sister has her card, but I don't have one."
+    ],
+    [
+     "Woman",
+     "Then ___."
+    ]
+   ],
+   "options": [
+    "she doesn't have to pay, but you do",
+    "you don't have to pay, but she does",
+    "you and your sister don't have to pay"
+   ],
+   "hint": "Who has a card, and who doesn't?"
+  },
+  {
+   "bank": "dont-text",
+   "type": "cloze",
+   "level": 2,
+   "title": "Diary of a Lazy Superhero",
+   "text": "Monday: My sister is a superhero, too. She sees through walls, so she [doesn’t have to open|open] her presents.\n\nTuesday: There is a cat in a tree. The neighbors [don’t have to call|call] me, because I hear everything.\n\nWednesday: My cape is dirty again. Even superheroes [have to wash|wash] their own clothes. That is terrible!\n\nThursday: Dad wants hot tea. He [doesn’t have to use|use] the kettle, because my eyes are very hot!\n\nFriday: The city is quiet, so I [don’t have to save|save] anybody. I love Fridays!",
+   "extra": [
+    "doesn’t have to call",
+    "has to wash"
+   ],
+   "hint": "Look for the reason after “so” and “because”. One of the five things is really necessary."
+  },
+  {
+   "bank": "dont-text",
+   "type": "cloze",
+   "level": 3,
+   "title": "A Night with the Dinosaurs",
+   "text": "Tonight twenty children are sleeping in the Dinosaur Museum. The museum has soft beds, so they [don’t have to bring|bring] sleeping bags. But the floor is new, so everybody [has to leave|leave] their shoes at the door.\n\n“[Do we have to turn|we / turn] off the lights?” asks Sam. “No,” says the guide. “They go off by themselves at ten.”\n\nLeo hears a strange noise. “You [don’t have to worry|worry],” laughs the guide. “It’s only the guard. He [has to walk|walk] through all the rooms every hour.” Pepper is lucky. It is at home, so it [doesn’t have to listen|listen] to Leo’s dinosaur stories all night!",
+   "extra": [
+    "have to leave",
+    "doesn’t have to worry"
+   ],
+   "hint": "Some things are rules here, and some are not necessary. Look at the reason, then at the person."
+  },
+  {
+   "bank": "dont-halves",
+   "type": "cloze",
+   "level": 2,
+   "title": "Why not?",
+   "list": [
+    "We don’t have to whisper, because [the baby is awake now].",
+    "Sam doesn’t have to swim to the island, because [there is a bridge].",
+    "You don’t have to knock, because [the door is open].",
+    "Ana doesn’t have to guess the answer, because [it is on the back of the card].",
+    "The fishermen don’t have to go out today, because [their boxes are full of fish]."
+   ],
+   "extra": [
+    "the bridge is closed"
+   ],
+   "hint": "Ask “Why not?” after the first half. The second half gives the reason."
+  },
+  {
+   "bank": "dont-halves",
+   "type": "cloze",
+   "level": 3,
+   "title": "Where are they?",
+   "list": [
+    "They have to be quiet, but they don’t have to buy the books. They are in a [library].",
+    "They have to push a cart, but they don’t have to talk to anybody. The food is on the shelves. They are in a [supermarket].",
+    "She has to stay in her seat, but she doesn’t have to drive. She looks at fields and stations. She is on a [train].",
+    "He has to wear a swimsuit, but he doesn’t have to pay for the sand and the sun. He is at the [beach].",
+    "We have to turn off our phones, but we don’t have to read. The people on the big screen do the talking. We are at the [movies]."
+   ],
+   "extra": [
+    "restaurant",
+    "zoo"
+   ],
+   "hint": "Use both parts: what is necessary there, and what is not?"
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 1,
+   "from": "No, Dad doesn't have to drive tonight.",
+   "sentence": "Does Dad have to drive tonight?",
+   "hint": "A yes / no question has no question word. Dad = he.",
+   "extra": [
+    "has",
+    "Do"
+   ],
+   "cue": "Here is the answer. Write the question."
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 1,
+   "from": "No, the campers don't have to sing every night.",
+   "sentence": "Do the campers have to sing every night?",
+   "hint": "A yes / no question starts with the helper word. The campers = they.",
+   "extra": [
+    "Does",
+    "Are"
+   ],
+   "cue": "Here is the answer. Write the question."
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 1,
+   "from": "Mia has to feed **the neighbor's parrot**.",
+   "sentence": "What does Mia have to feed?",
+   "hint": "An animal: Who or What? After the helper word the verb is short.",
+   "extra": [
+    "do",
+    "has"
+   ]
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 2,
+   "from": "Ana has to be at the station **at six**.",
+   "sentence": "When does Ana have to be at the station?",
+   "hint": "The marked words are a time.",
+   "extra": [
+    "has",
+    "Where"
+   ],
+   "also": [
+    "What time does Ana have to be at the station?"
+   ]
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 2,
+   "from": "The cooks have to wear hats **because their hair is long**.",
+   "sentence": "Why do the cooks have to wear hats?",
+   "hint": "The marked words give a reason.",
+   "extra": [
+    "does",
+    "What"
+   ]
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 2,
+   "from": "The divers have to stay **near the boat**.",
+   "sentence": "Where do the divers have to stay?",
+   "hint": "The marked words are a place.",
+   "extra": [
+    "does",
+    "When"
+   ]
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 2,
+   "from": "Leo doesn't have to bring **a helmet**.",
+   "sentence": "What doesn't Leo have to bring?",
+   "hint": "The negative word stays in the question. It goes before Leo.",
+   "extra": [
+    "don't",
+    "has"
+   ]
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 3,
+   "from": "**The baby** doesn't have to be quiet.",
+   "sentence": "Who doesn't have to be quiet?",
+   "hint": "Ask about the person. The other words stay in their places.",
+   "extra": [
+    "does",
+    "What"
+   ]
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 3,
+   "from": "Sam doesn't have to wait **because his ticket is online**.",
+   "sentence": "Why doesn't Sam have to wait?",
+   "hint": "Ask for the reason. The negative word goes before Sam.",
+   "extra": [
+    "don't",
+    "When"
+   ]
+  },
+  {
+   "bank": "dont-ask",
+   "type": "change",
+   "task": "question",
+   "level": 3,
+   "from": "I have to clean the fish tank **twice a month**.",
+   "sentence": "How often do you have to clean the fish tank?",
+   "hint": "The answer says “I”, so the question says “you”. Ask about the number of times.",
+   "extra": [
+    "does",
+    "long"
+   ],
+   "also": [
+    "How many times a month do you have to clean the fish tank?"
+   ]
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The museum is free for children under twelve. Mia is eleven, and her brother is fifteen.",
+   "options": [
+    "Mia doesn't have to pay, but her brother has to.",
+    "Mia has to pay, but her brother doesn't have to.",
+    "Mia and her brother don't have to pay."
+   ],
+   "hint": "Compare the ages one by one."
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The ice rink costs five dollars, or eight dollars with skates. Leo has his own skates. What is true?",
+   "options": [
+    "Leo doesn't have to pay eight dollars.",
+    "Leo doesn't have to pay any money.",
+    "Leo has to pay for new skates."
+   ],
+   "hint": "There are two prices. Which one is for Leo?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The bus leaves at nine. The bus stop is ten minutes from here, and it is only 8:20 now.",
+   "options": [
+    "We don't have to leave the house yet.",
+    "We have to leave the house right now.",
+    "We have to wait for the next bus."
+   ],
+   "hint": "Nine o'clock minus ten minutes. What time is that?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Sam has three jobs: the dog, the dishes and the garden. His sister is out with the dog, and the rain is watering the garden.",
+   "options": [
+    "Sam only has to wash the dishes.",
+    "Sam only has to walk the dog.",
+    "Sam doesn't have to do anything."
+   ],
+   "hint": "Cross out the jobs that somebody or something else is doing."
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "The homework is exercise four or exercise five. Ana is doing exercise five.",
+   "options": [
+    "She doesn't have to do exercise four.",
+    "She has to do exercise four, too.",
+    "She doesn't have to do any homework."
+   ],
+   "hint": "“or” is the important word."
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "There are only five chairs in the tent. Four women and two children want to sit, each on their own chair.",
+   "options": [
+    "One person has to stand.",
+    "Two people have to stand.",
+    "Nobody has to stand."
+   ],
+   "hint": "First add the people. Then look at the chairs."
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "The guard at the museum works from ten at night to six in the morning. It is half past six in the morning now.",
+   "options": [
+    "He doesn't have to stay at work.",
+    "He has to work for four more hours.",
+    "He has to start work now."
+   ],
+   "hint": "Is his work time over?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "The letters in the newspaper are very small, but our TV is very big. When doesn't Grandpa have to wear his glasses?",
+   "options": [
+    "When he watches TV.",
+    "When he reads the news on paper.",
+    "When he writes a birthday card."
+   ],
+   "hint": "When does he see big things?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Five children play in a team. Our team has seven children, but two of them are ill today.",
+   "options": [
+    "The other five all have to play.",
+    "One child doesn't have to play.",
+    "We have to find two more children."
+   ],
+   "hint": "How many healthy children are there?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Dogs need a ticket on this train, but small dogs in a bag travel free. Rex is very small, and he is in Mia's bag.",
+   "options": [
+    "Mia doesn't have to buy a ticket for Rex.",
+    "Mia has to buy a ticket for Rex.",
+    "Rex has to get out of the bag."
+   ],
+   "hint": "There are two things to check: how big is he, and where is he?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "“You don't have to whisper today,” says the librarian. “It's Music Day!” What does the librarian mean?",
+   "options": [
+    "It is OK to speak normally.",
+    "It is necessary to sing.",
+    "It is a rule to be silent."
+   ],
+   "hint": "“Not necessary” means that you choose."
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "A note at Ana's front door says: “Shoes off, please! Socks are OK.”",
+   "options": [
+    "Visitors have to take off their shoes, but not their socks.",
+    "Visitors have to take off their shoes and their socks.",
+    "Visitors don't have to take off their shoes or their socks."
+   ],
+   "hint": "Which thing stays on your feet?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "You need 50 points for the swimming badge. Ana has 96 points, and Sam has 48.",
+   "options": [
+    "Sam has to try again, but Ana doesn't have to.",
+    "Ana has to try again, but Sam doesn't have to.",
+    "Sam and Ana have to try again."
+   ],
+   "hint": "Who has 50 points or more?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "All three children need fifteen minutes to get to their piano lessons. Leo's lesson is at 3:00, Mia's is at 3:10 and Sam's is at 4:00. It is five to three. Who doesn't have to hurry?",
+   "options": [
+    "Sam.",
+    "Leo.",
+    "Mia."
+   ],
+   "hint": "Add fifteen minutes to the time now. Who is still early?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The king says, “Everybody in my castle has to laugh at my jokes. Only the cats don't have to.” What is true?",
+   "options": [
+    "The queen has to laugh.",
+    "The cats have to laugh.",
+    "The queen doesn't have to laugh."
+   ],
+   "hint": "Is the queen “everybody”, too?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Mr. Kaya's taxi is electric. Which sentence is true?",
+   "options": [
+    "He doesn't have to buy gas for it.",
+    "He doesn't have to charge it.",
+    "He has to stop for gas every day."
+   ],
+   "hint": "What does an electric car need?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Mom says, “Do the shopping or cut the grass. I don't need both.” Leo is on his way to the supermarket.",
+   "options": [
+    "He doesn't have to cut the grass today.",
+    "He has to cut the grass after the shopping.",
+    "He doesn't have to buy anything today."
+   ],
+   "hint": "Which of the two jobs is he doing?"
+  },
+  {
+   "bank": "dont-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "At Camp Moon the tents are ready. At Camp River every family brings a tent. Sam's family has no tent. Which camp is better for them, and why?",
+   "options": [
+    "Camp Moon, because they don't have to bring a tent.",
+    "Camp River, because they don't have to bring a tent.",
+    "Camp Moon, because they have to bring a tent."
+   ],
+   "hint": "Check the name of the camp and the reason."
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "Pajama Day at School",
+   "lines": [
+    "Pajama Day is this Friday!",
+    "You don't have to wear your school uniform.",
+    "Teachers doesn't have to wear a suit.",
+    "You have to bring your favorite teddy bear."
+   ],
+   "wrong": 3,
+   "explain": "Teachers = they. The right line is: Teachers don't have to wear a suit.",
+   "hint": "Check who does it in every line: one person or more?"
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "Our New Robot Cook",
+   "lines": [
+    "It doesn't have to rest.",
+    "It don't have to go to the market.",
+    "It doesn't have to read a cookbook.",
+    "You only have to press one button."
+   ],
+   "wrong": 2,
+   "explain": "The robot = it. The right line is: It doesn't have to go to the market.",
+   "hint": "Look at the lines that begin with the same word."
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "A Note for the Babysitter",
+   "lines": [
+    "Lily has to brush her teeth before bed.",
+    "She doesn't has to sleep before eight.",
+    "She doesn't have to eat the carrots.",
+    "You don't have to wash the dishes.",
+    "Call us if you need help."
+   ],
+   "wrong": 2,
+   "explain": "After “doesn't” we use “have”. The right line is: She doesn't have to sleep before eight.",
+   "hint": "Read the two verbs in the negative lines."
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Rocket Camp",
+   "lines": [
+    "You don't have to be good at math.",
+    "Children don't have to bring a helmet.",
+    "Every young astronaut has to drink a lot of water.",
+    "Parents don't have pay for lunch.",
+    "The camp starts on July 3."
+   ],
+   "wrong": 4,
+   "explain": "The word “to” is missing. The right line is: Parents don't have to pay for lunch.",
+   "hint": "In one line a very small word is missing."
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Free Treasure Hunt",
+   "lines": [
+    "Everything is free on Saturday!",
+    "You don't have to buy a map. We have one for every team.",
+    "You have to pay ten dollars at the start.",
+    "You don't have to pay for the snacks.",
+    "Meet us at the old tree at four."
+   ],
+   "wrong": 3,
+   "explain": "Everything is free, so nobody has to pay at the start.",
+   "hint": "What does the first line say about money?",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "My Diary: A Day in Bed",
+   "lines": [
+    "I have a cold, so I am in bed today.",
+    "I don't have to go to my swimming lesson.",
+    "Mom brings me soup and stories.",
+    "My brother have to play in his own room.",
+    "Pepper doesn't have to stay out. It is sleeping on my feet."
+   ],
+   "wrong": 4,
+   "explain": "My brother = he. The right line is: My brother has to play in his own room.",
+   "hint": "The mistake is not in a negative line."
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "How to Look After a Cactus",
+   "lines": [
+    "A cactus is an easy plant.",
+    "You don't have to water it every day.",
+    "It has to stand in a sunny place.",
+    "It has to drink three liters of water every morning.",
+    "It doesn't have to have a big pot."
+   ],
+   "wrong": 4,
+   "explain": "A cactus needs very little water, so you don't have to water it every day.",
+   "hint": "Three lines are about water and sun. Two of them don't agree.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Questions for the Tour Guide",
+   "lines": [
+    "Do the dog have to stay outside?",
+    "Do we have to wear boots?",
+    "Does my sister have to buy a ticket?",
+    "What do we have to bring?",
+    "When do we have to be back?"
+   ],
+   "wrong": 1,
+   "explain": "The dog = it. The right line is: Does the dog have to stay outside?",
+   "hint": "Check the first word and the person together."
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "A Note from the Bird School",
+   "lines": [
+    "Young birds don't have to fly on the first day.",
+    "A shy bird doesn't have to sing alone.",
+    "Parents don't have to wait under the tree.",
+    "Everybody has to eat a good breakfast.",
+    "The teacher doesn't have to shouting."
+   ],
+   "wrong": 5,
+   "explain": "After “have to” we use the base verb. The right line is: The teacher doesn't have to shout.",
+   "hint": "Look at the last verb in every line."
+  },
+  {
+   "bank": "dont-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "The Night Train",
+   "lines": [
+    "The train leaves at ten in the evening and arrives at seven in the morning.",
+    "Every passenger has a bed, so you don't have to sleep on a seat.",
+    "Breakfast comes to your bed, so you don't have to get up for it.",
+    "The trip takes only one hour, so you don't have to bring pajamas.",
+    "We wake you up, so you don't have to set an alarm."
+   ],
+   "wrong": 4,
+   "explain": "From ten in the evening to seven in the morning is nine hours.",
+   "hint": "Work out how long the trip is.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "dont-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "The Heavy Box",
+   "lines": [
+    [
+     "Mia",
+     "Sam, what are you carrying?"
+    ],
+    [
+     "Sam",
+     "A box of books for the school library."
+    ],
+    [
+     "Mia",
+     "It looks heavy. Do you have to carry it alone?"
+    ],
+    [
+     "Sam",
+     "No, I don't. Leo is coming to help me."
+    ],
+    [
+     "Mia",
+     "Good! Then I don't have to put down my ice cream!"
+    ]
+   ],
+   "hint": "Mia sees something and asks. Every answer uses words from the question."
+  },
+  {
+   "bank": "dont-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "The Parrot at the Vet",
+   "lines": [
+    [
+     "Ana",
+     "Good morning. This is Kiki, my parrot."
+    ],
+    [
+     "Vet",
+     "Hello, Kiki! What is the problem?"
+    ],
+    [
+     "Ana",
+     "She says “Ouch!” all day long."
+    ],
+    [
+     "Vet",
+     "Hmm, Kiki is fine. Does anybody at home say “Ouch”, too?"
+    ],
+    [
+     "Ana",
+     "Oh yes! My brother has a bad tooth!"
+    ],
+    [
+     "Vet",
+     "Then Kiki doesn't have to stay here, but your brother has to see a dentist."
+    ]
+   ],
+   "hint": "First hello, then the problem. Who says “Ouch” first in this talk?"
+  },
+  {
+   "bank": "dont-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "The Long Line",
+   "lines": [
+    [
+     "Leo",
+     "Excuse me, is this the line for the roller coaster?"
+    ],
+    [
+     "Woman",
+     "Yes, it is. You have to wait two hours."
+    ],
+    [
+     "Leo",
+     "Two hours! Do children have to wait that long, too?"
+    ],
+    [
+     "Woman",
+     "No, they don't. There is a fast line for children."
+    ],
+    [
+     "Leo",
+     "Really? Where is it?"
+    ],
+    [
+     "Woman",
+     "Behind the ice cream shop. Have fun!"
+    ]
+   ],
+   "hint": "Look for words that come back: “two hours”, “it”."
+  },
+  {
+   "bank": "dont-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "The Tree in the Play",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Who wants to be the tree in our play?"
+    ],
+    [
+     "Sam",
+     "Me! Does the tree have to speak?"
+    ],
+    [
+     "Ms. Rosa",
+     "No, it doesn't. It only has to stand and move its arms."
+    ],
+    [
+     "Sam",
+     "Perfect! And do I have to paint my face green?"
+    ],
+    [
+     "Ms. Rosa",
+     "You don't have to, but green looks great on you!"
+    ]
+   ],
+   "hint": "The teacher begins. Then match every answer to its question."
+  },
+  {
+   "bank": "dont-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "Lost in the Market",
+   "lines": [
+    [
+     "Dad",
+     "Hello, Mia. Where are you?"
+    ],
+    [
+     "Mia",
+     "I'm in front of the fish shop. Do I have to walk back to the car?"
+    ],
+    [
+     "Dad",
+     "No, you don't. Stay there. I'm coming."
+    ],
+    [
+     "Mia",
+     "OK, but hurry! It smells terrible here!"
+    ],
+    [
+     "Dad",
+     "I can see you now. Why are you holding your nose?"
+    ]
+   ],
+   "hint": "It is a phone call. At the end, Dad is near Mia."
+  },
+  {
+   "bank": "dont-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "A Present for Grandpa",
+   "lines": [
+    [
+     "Ana",
+     "It's Grandpa's birthday on Sunday. What does he need?"
+    ],
+    [
+     "Leo",
+     "How about a hat?"
+    ],
+    [
+     "Ana",
+     "He has twelve hats. He doesn't have to get another one!"
+    ],
+    [
+     "Leo",
+     "That's true. Then let's make a cake."
+    ],
+    [
+     "Ana",
+     "Good idea! But who makes good cakes in our family?"
+    ],
+    [
+     "Leo",
+     "Only Grandpa! So he has to bake his own birthday cake!"
+    ]
+   ],
+   "hint": "One idea is not good, and the next one is better. Which question does “Only Grandpa” answer?"
+  },
+  {
+   "bank": "dont-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "The Boy Next Door",
+   "lines": [
+    [
+     "Tom",
+     "Hi! I'm Tom. I live next door."
+    ],
+    [
+     "Mia",
+     "Hi, Tom! I'm Mia. Which school do you go to?"
+    ],
+    [
+     "Tom",
+     "I don't go to a school. My mom teaches me at home."
+    ],
+    [
+     "Mia",
+     "Wow! So you don't have to take the bus every morning?"
+    ],
+    [
+     "Tom",
+     "No, I don't. I only have to walk to the kitchen!"
+    ]
+   ],
+   "hint": "They say their names first. Then Mia asks two questions."
+  },
+  {
+   "bank": "dont-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "A Call to Space",
+   "lines": [
+    [
+     "Mom",
+     "Hello, Captain Ada! What are you doing up there?"
+    ],
+    [
+     "Ada",
+     "I'm having dinner on the ceiling."
+    ],
+    [
+     "Mom",
+     "On the ceiling? Don't you have to sit at a table?"
+    ],
+    [
+     "Ada",
+     "No, I don't. Everything flies here, and my soup does, too!"
+    ],
+    [
+     "Mom",
+     "Your soup flies? So do you have to catch it?"
+    ],
+    [
+     "Ada",
+     "Yes, I do. With my mouth!"
+    ]
+   ],
+   "hint": "Mom often repeats Ada's last words, because she is surprised."
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 1,
+   "title": "Jobs at Home (✓ necessary, ✗ not necessary)",
+   "rows": [
+    [
+     "Mia / water the roses ✗",
+     "Mia doesn't have to water the roses."
+    ],
+    [
+     "Sam and Leo / wash the bikes ✓",
+     "Sam and Leo have to wash the bikes."
+    ],
+    [
+     "Dad / clean the windows ✗",
+     "Dad doesn't have to clean the windows."
+    ],
+    [
+     "we / cook on Friday ✗",
+     "We don't have to cook on Friday.",
+     "On Friday we don't have to cook."
+    ]
+   ],
+   "hint": "✓ or ✗? Then look at the person."
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 1,
+   "title": "Packing for the Moon (✓ necessary, ✗ not necessary)",
+   "rows": [
+    [
+     "you / take an umbrella ✗",
+     "You don't have to take an umbrella."
+    ],
+    [
+     "every astronaut / wear a special suit ✓",
+     "Every astronaut has to wear a special suit."
+    ],
+    [
+     "the pilot / bring a map ✗",
+     "The pilot doesn't have to bring a map."
+    ],
+    [
+     "we / take our own air ✓",
+     "We have to take our own air."
+    ]
+   ],
+   "hint": "“Every astronaut” is one person after the other."
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 2,
+   "title": "Ask the Coach",
+   "rows": [
+    [
+     "you / wear a cap ?",
+     "Do you have to wear a cap?"
+    ],
+    [
+     "the twins / swim together ?",
+     "Do the twins have to swim together?"
+    ],
+    [
+     "Ana / train on Sunday ?",
+     "Does Ana have to train on Sunday?"
+    ],
+    [
+     "your dog / wait outside ?",
+     "Does your dog have to wait outside?"
+    ]
+   ],
+   "hint": "The helper word comes first. The mark at the end is ?"
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 2,
+   "title": "Questions with a Question Word",
+   "rows": [
+    [
+     "what / we / bring ?",
+     "What do we have to bring?"
+    ],
+    [
+     "when / Leo / be there ?",
+     "When does Leo have to be there?"
+    ],
+    [
+     "where / the players / wait ?",
+     "Where do the players have to wait?"
+    ],
+    [
+     "who / open the door ?",
+     "Who has to open the door?"
+    ]
+   ],
+   "hint": "Question word, helper word, person. In the last one, “who” is the person."
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 2,
+   "title": "A Lucky Day (short answers, too)",
+   "rows": [
+    [
+     "Sam / get up early ? – no",
+     "Does Sam have to get up early? No, he doesn't."
+    ],
+    [
+     "the children / walk ? – no",
+     "Do the children have to walk? No, they don't."
+    ],
+    [
+     "Mom / drive ? – yes",
+     "Does Mom have to drive? Yes, she does."
+    ]
+   ],
+   "hint": "Write the question and the short answer. The short answer uses he, she or they."
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 3,
+   "title": "The King's Day (✓ necessary, ✗ not necessary)",
+   "rows": [
+    [
+     "king / cook ✗ / smile ✓",
+     "The king doesn't have to cook, but he has to smile.",
+     "The king doesn't have to cook but he has to smile.",
+     "The king has to smile, but he doesn't have to cook.",
+     "The king has to smile but he doesn't have to cook."
+    ],
+    [
+     "guards / talk ✗ / stand still ✓",
+     "The guards don't have to talk, but they have to stand still.",
+     "The guards don't have to talk but they have to stand still.",
+     "The guards have to stand still, but they don't have to talk.",
+     "The guards have to stand still but they don't have to talk."
+    ],
+    [
+     "queen / walk ✗ / wave ✓",
+     "The queen doesn't have to walk, but she has to wave.",
+     "The queen doesn't have to walk but she has to wave.",
+     "The queen has to wave, but she doesn't have to walk.",
+     "The queen has to wave but she doesn't have to walk."
+    ]
+   ],
+   "hint": "Join the two parts with “but”. Begin with The."
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 3,
+   "title": "What Is the Reason?",
+   "rows": [
+    [
+     "Leo ✗ hurry ← the bus is late",
+     "Leo doesn't have to hurry because the bus is late.",
+     "The bus is late, so Leo doesn't have to hurry.",
+     "Because the bus is late, Leo doesn't have to hurry.",
+     "Leo doesn't have to hurry, because the bus is late."
+    ],
+    [
+     "we ✗ cook ← there is soup",
+     "We don't have to cook because there is soup.",
+     "There is soup, so we don't have to cook.",
+     "Because there is soup, we don't have to cook.",
+     "We don't have to cook, because there is soup."
+    ],
+    [
+     "Ana ✗ walk ← she has a bike",
+     "Ana doesn't have to walk because she has a bike.",
+     "Ana has a bike, so she doesn't have to walk.",
+     "Because she has a bike, Ana doesn't have to walk.",
+     "Ana doesn't have to walk, because she has a bike."
+    ]
+   ],
+   "hint": "✗ = not necessary. The arrow shows the reason: use “because”."
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 3,
+   "title": "Ski School: Beginners Wear a Red Cap",
+   "rows": [
+    [
+     "Ana (first lesson) / wear a red cap",
+     "Ana has to wear a red cap."
+    ],
+    [
+     "her uncle (30 years on skis) / wear a red cap",
+     "Her uncle doesn't have to wear a red cap."
+    ],
+    [
+     "Sam and Leo (first lesson) / wear a red cap",
+     "Sam and Leo have to wear a red cap.",
+     "Sam and Leo have to wear red caps."
+    ],
+    [
+     "the ski teachers / wear a red cap",
+     "The ski teachers don't have to wear a red cap.",
+     "The ski teachers don't have to wear red caps."
+    ]
+   ],
+   "hint": "The title is the rule. Who is new on skis?"
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 2,
+   "title": "Say It Another Way",
+   "rows": [
+    [
+     "not necessary: you / call me",
+     "You don't have to call me."
+    ],
+    [
+     "not necessary: Dad / wait outside",
+     "Dad doesn't have to wait outside."
+    ],
+    [
+     "necessary: every child / hold a hand",
+     "Every child has to hold a hand."
+    ],
+    [
+     "not necessary: the dogs / stay at home",
+     "The dogs don't have to stay at home."
+    ]
+   ],
+   "hint": "Use “have to” in all four sentences, but not always in the same form."
+  },
+  {
+   "bank": "dont-write",
+   "type": "write",
+   "level": 2,
+   "title": "Lucky Animals (✓ necessary, ✗ not necessary)",
+   "rows": [
+    [
+     "a snake / buy shoes ✗",
+     "A snake doesn't have to buy shoes."
+    ],
+    [
+     "birds / learn to sing ✗",
+     "Birds don't have to learn to sing."
+    ],
+    [
+     "a whale / come up for air ✓",
+     "A whale has to come up for air."
+    ],
+    [
+     "my cat / do homework ✗",
+     "My cat doesn't have to do homework."
+    ]
+   ],
+   "hint": "One animal or many? One of the four things is really necessary."
+  }
+ ],
+ "cards": {
+  "dont-party": {
+   "title": "Mia’s party",
+   "text": "Come to my party on Saturday, from three to seven! You can come late, and you can go home early. A costume is nice, but your normal clothes are fine, too. No presents, please. I only want your jokes: everybody has to tell one! Call me by Thursday and say yes or no."
+  },
+  "dont-holiday": {
+   "title": "Leo at the farm",
+   "text": "This week Leo is at his aunt’s farm. The rooster wakes everybody at five, so nobody needs an alarm clock. His aunt cooks, and his uncle drives the tractor. Leo has only one job: he collects the eggs before breakfast. After breakfast he is free."
+  },
+  "dont-camp": {
+   "title": "Star Camp: ✓ necessary, ✗ not necessary",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "a blanket and a flashlight"
+    },
+    {
+     "mark": "yes",
+     "text": "Be there before dark."
+    },
+    {
+     "mark": "no",
+     "text": "a telescope: we have three"
+    },
+    {
+     "mark": "no",
+     "text": "breakfast: our cook makes it"
+    },
+    {
+     "mark": "no",
+     "text": "experience: beginners are welcome"
+    }
+   ]
+  },
+  "dont-art": {
+   "title": "The robot contest",
+   "text": "Build a robot from old boxes! It doesn’t have to move or talk, but it has to stand. Work alone or with a friend. The school has glue and paint, but no boxes, so bring some from home. The contest is in May, so there is no hurry."
+  }
+ },
+ "passages": {
+  "dont-sunday": {
+   "title": "One Special Sunday",
+   "text": "It is Sunday, and Sam’s parents have a plan: a day without jobs! Nobody has to make a bed, and nobody has to answer the phone. Breakfast is at noon.\n\n“Do I have to use a fork?” asks Sam. “No, you don’t,” says Dad, and he eats his egg with his fingers, too.\n\nIn the evening, the kitchen is a mess, and there are no clean cups. “Do we have to clean up now?” asks Sam. Mom smiles. “No, we don’t. But tomorrow is Monday!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What is different on this Sunday?",
+     "options": [
+      "The family does no jobs.",
+      "The family has no breakfast.",
+      "Sam’s parents have to work."
+     ],
+     "hint": "Read about the plan."
+    },
+    {
+     "level": 1,
+     "prompt": "When does the family eat breakfast?",
+     "options": [
+      "At twelve o’clock.",
+      "In the evening.",
+      "At nine o’clock."
+     ],
+     "hint": "What does “noon” mean?"
+    },
+    {
+     "level": 2,
+     "prompt": "How does Dad eat his egg?",
+     "options": [
+      "With his hands.",
+      "With a clean fork.",
+      "With a big spoon."
+     ],
+     "hint": "Dad does the same as Sam. Look for the little word “too”."
+    },
+    {
+     "level": 2,
+     "prompt": "Why are there no clean cups in the evening?",
+     "options": [
+      "Because nobody washes up on this day.",
+      "Because the family has no cups.",
+      "Because Mom is washing all the cups."
+     ],
+     "hint": "Think about the plan for the day."
+    },
+    {
+     "level": 2,
+     "prompt": "Which sentence is NOT true?",
+     "options": [
+      "Sam has to make his bed today.",
+      "It is OK not to answer the phone.",
+      "The kitchen is dirty in the evening."
+     ],
+     "hint": "Two sentences are in the text. One is wrong."
+    },
+    {
+     "level": 3,
+     "prompt": "“But tomorrow is Monday!” What does Mom mean?",
+     "options": [
+      "They have to clean up tomorrow.",
+      "They don’t have to clean up tomorrow.",
+      "Sam has to go to bed now."
+     ],
+     "hint": "Is the plan for Sunday only, or for Monday, too?"
+    }
+   ]
+  },
+  "dont-library": {
+   "title": "The Night Library",
+   "text": "Our town has a new library, and it is open all night! You don’t have to pay, and children don’t have to show a card. In the reading room you have to be quiet, but in the game room you don’t.\n\nAre you tired? There are six beds between the shelves.\n\nThere is one more rule: every visitor has to choose a good book for the next visitor and put a note in it. Mia’s note says, “You don’t have to read pages 1 to 39. The dragon comes on page 40!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where is it OK to talk?",
+     "options": [
+      "In the game room.",
+      "In the reading room.",
+      "In every room."
+     ],
+     "hint": "Find the word “quiet” and read to the end of the sentence."
+    },
+    {
+     "level": 1,
+     "prompt": "Who doesn’t have to show a card?",
+     "options": [
+      "Children.",
+      "Adults.",
+      "New visitors."
+     ],
+     "hint": "Who can come in without a card?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why are there beds in this library?",
+     "options": [
+      "Because some visitors come late and are tired.",
+      "Because Mia and her family live there.",
+      "Because the game room is closed at night."
+     ],
+     "hint": "When is the library open?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does every visitor have to do?",
+     "options": [
+      "Help the next visitor with a book.",
+      "Read forty pages before morning.",
+      "Bring a book from home."
+     ],
+     "hint": "Find the last rule."
+    },
+    {
+     "level": 3,
+     "prompt": "What does Mia think about her book?",
+     "options": [
+      "The beginning is boring.",
+      "The first page is the best.",
+      "It has too many dragons."
+     ],
+     "hint": "What does she say about pages 1 to 39?"
+    },
+    {
+     "level": 2,
+     "prompt": "“… and it is open all night!” What does “it” mean here?",
+     "options": [
+      "The library.",
+      "The town.",
+      "The reading room."
+     ],
+     "hint": "Look at the words just before “and it is open”."
+    }
+   ],
+   "image": "library"
+  },
+  "dont-story-snow": {
+   "title": "Snow Day",
+   "text": "Mia opens her eyes at seven. It is very quiet. She looks out of the window, and everything is white! Mom comes in with her phone. “The school is closed,” she says. “You don’t have to get up.”\n\nMia is so happy that she jumps out of bed. “You don’t have to wear your uniform,” says Mom, “but you have to wear something warm.”\n\nThe roads are closed, too, so Dad doesn’t have to drive to work. He makes pancakes. “Do I have to eat an apple first?” asks Mia. “No, you don’t,” says Dad. “Today we have pancakes first!”\n\nIn the afternoon, Mia builds a snowman with Leo. At six, she sits down with her math book. “You don’t have to study today,” says Mom. “I know,” says Mia. “But I want to. Then I don’t have to do it tomorrow!”\n\nThe next morning, Mom comes in with her phone again. The school is still closed. “Oh no!” laughs Mia. “Now I have nothing to do!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Why is the school closed?",
+     "options": [
+      "Because there is a lot of snow.",
+      "Because it is Sunday.",
+      "Because the teachers are ill."
+     ],
+     "hint": "What color is the world outside?"
+    },
+    {
+     "level": 2,
+     "prompt": "Mom says, “You don’t have to get up.” What does Mia do?",
+     "options": [
+      "She gets up at once.",
+      "She sleeps until noon.",
+      "She calls the school."
+     ],
+     "hint": "How does Mia feel, and what does she do with her legs?"
+    },
+    {
+     "level": 1,
+     "prompt": "What does Mia have to put on?",
+     "options": [
+      "Warm clothes.",
+      "Her uniform.",
+      "Her pajamas."
+     ],
+     "hint": "Look for “but” in Mom’s sentence."
+    },
+    {
+     "level": 1,
+     "prompt": "Why does Dad stay at home?",
+     "options": [
+      "The roads are closed.",
+      "He is ill.",
+      "It is his birthday."
+     ],
+     "hint": "What does Dad usually do in the morning?"
+    },
+    {
+     "level": 3,
+     "prompt": "What does Mia usually eat before pancakes?",
+     "options": [
+      "An apple.",
+      "An egg.",
+      "Nothing."
+     ],
+     "hint": "Look at Mia’s question to Dad, and at the word “today”."
+    },
+    {
+     "level": 1,
+     "prompt": "Who is with Mia in the afternoon?",
+     "options": [
+      "Leo.",
+      "Dad.",
+      "Mom."
+     ],
+     "hint": "What do two children build?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Mia study in the evening?",
+     "options": [
+      "She wants to be free the next day.",
+      "Mom says she has to.",
+      "She has a test in the morning."
+     ],
+     "hint": "Read what she says after “I know”."
+    },
+    {
+     "level": 2,
+     "prompt": "“But I want to,” says Mia. What does she want to do?",
+     "options": [
+      "Study.",
+      "Build a snowman.",
+      "Go to school."
+     ],
+     "hint": "Read Mom’s sentence just before it."
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Mia say “Now I have nothing to do”?",
+     "options": [
+      "Her math work is done, and there is no school.",
+      "She has to go back to school, and she is late.",
+      "There is no more snow for a snowman."
+     ],
+     "hint": "Think about her math book on the first evening."
+    }
+   ],
+   "long": true,
+   "image": "read"
+  },
+  "dont-story-club": {
+   "title": "The Free Club",
+   "text": "There is a new club at Leo’s school. The poster says: “The Free Club! Every Thursday, under the big tree.” Leo wants to know more, so he asks Ms. Green.\n\n“Do we have to pay?” “No, you don’t. It’s free.” “Do we have to come every week?” “No. You don’t have to come when you are busy.” “So, what do we have to do?” Ms. Green smiles. “You have to choose. That’s the only rule.”\n\nOn Thursday, eleven children sit under the tree. Ana paints, and two boys build a small boat. Sam doesn’t do anything. He looks at the clouds. “Sam doesn’t have to make anything,” says Ms. Green. “Looking is OK, too.”\n\nThen Sam jumps up. “I know!” he shouts. “A cloud book!” Now he has to find a very big notebook.",
+   "questions": [
+    {
+     "level": 2,
+     "prompt": "What does the poster tell Leo?",
+     "options": [
+      "The day and the place.",
+      "The price and the rules.",
+      "The names of the children."
+     ],
+     "hint": "Read only the words on the poster."
+    },
+    {
+     "level": 1,
+     "prompt": "How much money does Leo have to bring?",
+     "options": [
+      "No money.",
+      "One dollar every week.",
+      "Money for a small boat."
+     ],
+     "hint": "Read the first question to Ms. Green."
+    },
+    {
+     "level": 1,
+     "prompt": "When is it OK to stay away from the club?",
+     "options": [
+      "When you are busy.",
+      "When it is Thursday.",
+      "When you have no money."
+     ],
+     "hint": "Read the second question to Ms. Green."
+    },
+    {
+     "level": 2,
+     "prompt": "What is the only rule?",
+     "options": [
+      "Every child has to choose what to do.",
+      "Every child has to paint a picture.",
+      "Every child has to come with a friend."
+     ],
+     "hint": "Ms. Green smiles and says it."
+    },
+    {
+     "level": 1,
+     "prompt": "What is Ana doing on Thursday?",
+     "options": [
+      "Painting.",
+      "Building a boat.",
+      "Looking at the sky."
+     ],
+     "hint": "Three different things are happening under the tree."
+    },
+    {
+     "level": 2,
+     "prompt": "What does Ms. Green think about Sam?",
+     "options": [
+      "It is fine that he is only looking.",
+      "He is lazy and has to go home.",
+      "He has to paint like Ana."
+     ],
+     "hint": "Read what she says about Sam."
+    },
+    {
+     "level": 2,
+     "prompt": "Where does Sam’s idea come from?",
+     "options": [
+      "From the sky.",
+      "From the poster.",
+      "From Ana’s picture."
+     ],
+     "hint": "What is he looking at?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Sam need a notebook?",
+     "options": [
+      "For his book about clouds.",
+      "For his homework.",
+      "For the names of the children."
+     ],
+     "hint": "What does Sam shout?"
+    },
+    {
+     "level": 3,
+     "prompt": "What does this story tell us?",
+     "options": [
+      "A quiet minute is good for ideas.",
+      "Clubs are only for busy children.",
+      "Good ideas are always expensive."
+     ],
+     "hint": "Think about Sam: what does he do first, and what happens then?"
+    }
+   ],
+   "long": true,
+   "image": "forest-school"
+  },
+  "dont-story-hotel": {
+   "title": "The Sleepy Whale Hotel",
+   "text": "Welcome to the Sleepy Whale, the only hotel under the sea!\n\nYou don’t have to swim to us. A small yellow submarine brings you to the door. You don’t have to hold your breath, because all our rooms are full of fresh air.\n\nFish look in through the windows all day, but you don’t have to feed them. They have their own cook! You only have to bring one thing: a warm sweater. The sea is cold at night. Children under six don’t have to pay.\n\nPlease don’t ask for fish at dinner. Our neighbors don’t like it!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "How do the guests get to the hotel?",
+     "options": [
+      "In a submarine.",
+      "On a big ship.",
+      "They have to swim."
+     ],
+     "hint": "What brings them to the door?"
+    },
+    {
+     "level": 1,
+     "prompt": "What do the guests have to pack?",
+     "options": [
+      "Something warm.",
+      "Food for the fish.",
+      "A yellow swimsuit."
+     ],
+     "hint": "There is only one thing on the list."
+    },
+    {
+     "level": 1,
+     "prompt": "Why is it easy to breathe in the hotel?",
+     "options": [
+      "There is air in the rooms.",
+      "The windows are open.",
+      "The hotel is on a beach."
+     ],
+     "hint": "Read the sentence with “because”."
+    },
+    {
+     "level": 2,
+     "prompt": "Who gives the fish their food?",
+     "options": [
+      "A special cook.",
+      "The guests.",
+      "The children."
+     ],
+     "hint": "The guests don’t have to do it."
+    },
+    {
+     "level": 3,
+     "prompt": "Ela is five, and her mom is thirty. What is true?",
+     "options": [
+      "Only Ela’s mom has to pay.",
+      "Only Ela has to pay.",
+      "Ela and her mom don’t have to pay."
+     ],
+     "hint": "Which age is free? Check two people."
+    },
+    {
+     "level": 3,
+     "prompt": "Who are “our neighbors” in the last line?",
+     "options": [
+      "The fish.",
+      "The guests.",
+      "The cooks."
+     ],
+     "hint": "Who is not happy when there is fish for dinner?"
+    }
+   ],
+   "bank": "dont-story"
+  },
+  "dont-story-robots": {
+   "title": "A Letter from the Robot House",
+   "text": "Dear Grandma,\n\nI’m staying with Uncle Ed this week. His house is full of robots, so we don’t have to do any jobs!\n\nI don’t have to make my bed, because Robot One does it. But it makes the bed ten times a day, and sometimes I’m still in it!\n\nRobot Two cooks. We don’t have to cut our food, because everything is soup. Even the cake!\n\nUncle Ed doesn’t have to look for his glasses. Robot Three brings him all forty pairs.\n\nIt’s fun here, but I miss your normal house.\n\nLove, Ana",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Who is Ana writing to?",
+     "options": [
+      "Her grandmother.",
+      "Her uncle.",
+      "A robot."
+     ],
+     "hint": "Look at the first line of the letter."
+    },
+    {
+     "level": 2,
+     "prompt": "Why doesn’t Ana have to use a knife at dinner?",
+     "options": [
+      "There is only soup.",
+      "Robot Two cuts the meat.",
+      "Uncle Ed cuts her food."
+     ],
+     "hint": "What does Robot Two make every day?"
+    },
+    {
+     "level": 2,
+     "prompt": "“Sometimes I’m still in it!” What does “it” mean?",
+     "options": [
+      "Ana’s bed.",
+      "The soup.",
+      "The house."
+     ],
+     "hint": "Read the first half of the same sentence."
+    },
+    {
+     "level": 3,
+     "prompt": "What is the problem with Robot One?",
+     "options": [
+      "It doesn’t know when to stop.",
+      "It doesn’t make the beds.",
+      "It sleeps in Ana’s bed."
+     ],
+     "hint": "How often does it do its job?"
+    },
+    {
+     "level": 2,
+     "prompt": "Which sentence is NOT true?",
+     "options": [
+      "Uncle Ed has only one pair of glasses.",
+      "The cake in this house is soup.",
+      "Robot One makes Ana’s bed."
+     ],
+     "hint": "Check the numbers in the letter."
+    },
+    {
+     "level": 3,
+     "prompt": "How does Ana feel at the end of the letter?",
+     "options": [
+      "She is having fun, but she wants a normal day again.",
+      "She is angry with Uncle Ed and his robots.",
+      "She wants to live with the robots all year."
+     ],
+     "hint": "Read the last sentence before “Love”."
+    }
+   ],
+   "bank": "dont-story"
+  },
+  "dont-story-invitation": {
+   "title": "An Invitation from Pepper",
+   "text": "Dear friends,\n\nIt’s my birthday on Saturday, and I’m having a party on the sofa! You don’t have to bring a present, but you have to bring a box. An empty one is perfect.\n\nYou don’t have to come at two o’clock, because I always sleep then. Come at four!\n\nDogs don’t have to stay at home, but they have to stay on the floor. You don’t have to dance. And Mia, you don’t have to wash me before the party. I do that with my tongue.\n\nLove, Pepper the cat\n\nP.S. You don’t have to bring fish. But it’s a very good idea!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "When does the party start?",
+     "options": [
+      "At four o’clock.",
+      "At two o’clock.",
+      "At twelve o’clock."
+     ],
+     "hint": "There are two times in the text. When is Pepper awake?"
+    },
+    {
+     "level": 1,
+     "prompt": "What do the guests have to bring?",
+     "options": [
+      "A box with nothing in it.",
+      "A box with a present in it.",
+      "A box of fish."
+     ],
+     "hint": "What does “empty” mean?"
+    },
+    {
+     "level": 2,
+     "prompt": "Rex is a dog. Which sentence is right for him?",
+     "options": [
+      "He is welcome, but not on the sofa.",
+      "He has to stay at home on Saturday.",
+      "He doesn’t have to stay on the floor."
+     ],
+     "hint": "Where is the party, and where is the place for dogs?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why doesn’t Mia have to wash Pepper?",
+     "options": [
+      "Pepper cleans itself.",
+      "Pepper is ill on Saturday.",
+      "Pepper is sleeping at four."
+     ],
+     "hint": "What does Pepper do with its tongue?"
+    },
+    {
+     "level": 3,
+     "prompt": "What does Pepper really want to say in the P.S.?",
+     "options": [
+      "“Please bring some fish!”",
+      "“Please don’t bring any fish!”",
+      "“You have to eat fish at the party.”"
+     ],
+     "hint": "Is Pepper happy when a guest brings fish?"
+    }
+   ],
+   "bank": "dont-story"
+  },
+  "dont-story-chat": {
+   "title": "Team Chat: The Rainy Match",
+   "text": "Leo: Is the match today? It’s raining!\n\nCoach: Hi, team! The field is under water, so there is no match outside.\n\nSam: Great! So we don’t have to come?\n\nCoach: You have to come, but you don’t have to bring your boots. We’re playing table football in the gym.\n\nAna: Oh no! I’m terrible at that!\n\nCoach: You don’t have to win, Ana. You only have to laugh.\n\nLeo: My little brother is with me today. He’s only four.\n\nCoach: Perfect, bring him, too! We need a referee, and he doesn’t have to be tall.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Why is there no match on the field?",
+     "options": [
+      "Because of the water.",
+      "Because the coach is ill.",
+      "Because Leo has to stay at home."
+     ],
+     "hint": "What does the coach say about the field?"
+    },
+    {
+     "level": 1,
+     "prompt": "What is not necessary today?",
+     "options": [
+      "Football boots.",
+      "A referee.",
+      "The players."
+     ],
+     "hint": "Look for “you don’t have to bring”."
+    },
+    {
+     "level": 2,
+     "prompt": "Sam thinks he is free today. Is he right?",
+     "options": [
+      "No, the players have to come to the gym.",
+      "Yes, nobody has to come today.",
+      "No, the players have to come to the field."
+     ],
+     "hint": "Read the answer to Sam. Is there a new place?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Ana write “Oh no!”?",
+     "options": [
+      "She isn’t good at this game.",
+      "She has no football boots.",
+      "She doesn’t like the rain."
+     ],
+     "hint": "Read her second sentence."
+    },
+    {
+     "level": 2,
+     "prompt": "What is the job of Leo’s brother today?",
+     "options": [
+      "He is the referee.",
+      "He is a player in Ana’s team.",
+      "He has to look after Leo."
+     ],
+     "hint": "Why does the coach say “Perfect”?"
+    },
+    {
+     "level": 3,
+     "prompt": "What is most important for the coach today?",
+     "options": [
+      "Everybody has fun.",
+      "The team wins.",
+      "Everybody is tall."
+     ],
+     "hint": "What does Ana “only have to” do?"
+    }
+   ],
+   "bank": "dont-story"
+  },
+  "dont-story-lighthouse": {
+   "title": "The Last Lamp",
+   "text": "Mr. Hasan lives in a lighthouse on a small island. Every evening he climbs 120 stairs and turns on the big lamp for the ships.\n\nOne Monday, a woman comes with a computer. “Good news!” she says. “The lamp works by itself now. You don’t have to climb the stairs anymore, and you don’t have to stay awake at night.” Mr. Hasan says thank you, but he isn’t smiling.\n\nOn Tuesday evening, he sits in his kitchen. He doesn’t have to do anything. The clock is very loud. At eight, he puts on his boots and climbs the stairs again.\n\nThe lamp is shining. Down on the water, two children are standing on a fishing boat. They wave at the lighthouse every evening, and Mr. Hasan always waves back. The computer doesn’t know that.\n\nThe next day, the woman calls. “You don’t have to go up there!” she says. “I know,” says Mr. Hasan. “The ships don’t need me now, but the children do. And nobody has to pay me for that.”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What does Mr. Hasan do every evening at the beginning of the story?",
+     "options": [
+      "He turns on the lamp for the ships.",
+      "He goes fishing with two children.",
+      "He works on a computer."
+     ],
+     "hint": "Read the first part."
+    },
+    {
+     "level": 1,
+     "prompt": "What does the woman bring to the island?",
+     "options": [
+      "A computer.",
+      "A new lamp.",
+      "A loud clock."
+     ],
+     "hint": "What is she carrying on Monday?"
+    },
+    {
+     "level": 2,
+     "prompt": "What is different after Monday?",
+     "options": [
+      "The lamp works without Mr. Hasan.",
+      "The lamp doesn’t work anymore.",
+      "The ships don’t need the lamp anymore."
+     ],
+     "hint": "What does “by itself” mean?"
+    },
+    {
+     "level": 2,
+     "prompt": "How does Mr. Hasan feel about the news?",
+     "options": [
+      "He is a little sad.",
+      "He is very happy.",
+      "He is afraid of the woman."
+     ],
+     "hint": "Look at his face, not at his words."
+    },
+    {
+     "level": 3,
+     "prompt": "“The clock is very loud.” What does this tell us about the kitchen?",
+     "options": [
+      "It is very quiet there.",
+      "There are many people there.",
+      "It is very dark there."
+     ],
+     "hint": "When do you hear a clock very well?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Mr. Hasan climb the stairs on Tuesday?",
+     "options": [
+      "He wants to wave to the children.",
+      "The lamp isn’t working.",
+      "The woman wants to meet him there."
+     ],
+     "hint": "Who is waiting for him down on the water?"
+    },
+    {
+     "level": 2,
+     "prompt": "“The computer doesn’t know that.” What doesn’t it know?",
+     "options": [
+      "That the children wave every evening.",
+      "That the lamp is shining.",
+      "That the ships are coming."
+     ],
+     "hint": "Read the sentence just before it."
+    },
+    {
+     "level": 1,
+     "prompt": "Who says, “You don’t have to go up there”?",
+     "options": [
+      "The woman.",
+      "Mr. Hasan.",
+      "One of the children."
+     ],
+     "hint": "Who is on the phone?"
+    },
+    {
+     "level": 3,
+     "prompt": "Which sentence is true at the end?",
+     "options": [
+      "Going up the stairs is his own choice.",
+      "He has to go up the stairs for the ships.",
+      "The children have to pay him."
+     ],
+     "hint": "Is it necessary, or does he want to do it?"
+    }
+   ],
+   "long": true,
+   "bank": "dont-story"
+  }
+ }
+}

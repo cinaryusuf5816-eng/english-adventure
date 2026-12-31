@@ -1,0 +1,5282 @@
+{
+ "keep": [
+  "w5-can-fill-005",
+  "w5-can-fill-009",
+  "w5-can-fill-015",
+  "w5-can-fill-017",
+  "w5-can-text-002",
+  "w5-can-text-003",
+  "w5-can-text-004",
+  "w5-can-text-005",
+  "w5-can-text-006",
+  "w5-can-talk-001",
+  "w5-can-talk-002",
+  "w5-can-talk-003",
+  "w5-can-talk-004",
+  "w5-can-talk-005",
+  "w5-can-chart-001",
+  "w5-can-chart-002",
+  "w5-can-chart-003",
+  "w5-can-chart-004",
+  "w5-can-chart-005",
+  "w5-can-halves-001",
+  "w5-can-halves-002",
+  "w5-can-halves-003",
+  "w5-can-halves-004",
+  "w5-can-who-001",
+  "w5-can-who-002",
+  "w5-can-who-003",
+  "w5-can-situation-008",
+  "w5-can-situation-009",
+  "w5-can-situation-011",
+  "w5-can-situation-015",
+  "w5-dialogue-007",
+  "w5-dialogue-013",
+  "w5-dialogue-014",
+  "w5-can-dialogue-002",
+  "w5-can-dialogue-003",
+  "w5-can-dialogue-004",
+  "w5-can-dialogue-005",
+  "w5-can-dialogue-007",
+  "w5-can-dialogue-008",
+  "w5-can-dialogue-009",
+  "w5-can-dialogue-010"
+ ],
+ "fixes": {
+  "w5-can-gap-001": {
+   "was": "Leo wins every race. He ___ very fast.",
+   "prompt": "My right arm is broken, so I ___ this week.",
+   "options": [
+    "can’t write",
+    "can’t walk",
+    "can write"
+   ],
+   "hint": "Which part of the body do you need for it?",
+   "level": 1,
+   "explain": "My right arm is broken, so I can’t write this week."
+  },
+  "w5-can-gap-002": {
+   "was": "Mia is on the swimming team. She ___ well.",
+   "prompt": "Leo wins every race on the track, but he ___ at all. He is afraid of water.",
+   "options": [
+    "can’t swim",
+    "can swim",
+    "can’t run"
+   ],
+   "hint": "“But” tells you: here comes the opposite. Read about the water, too.",
+   "level": 2,
+   "explain": "Leo wins every race on the track, but he can’t swim at all. He is afraid of water."
+  },
+  "w5-can-gap-003": {
+   "was": "A bird has strong wings. It ___.",
+   "prompt": "An ostrich is a bird, but it ___. It is much too heavy.",
+   "options": [
+    "can’t fly",
+    "can fly",
+    "can’t flies"
+   ],
+   "hint": "Is a very heavy body a help or a problem in the air?",
+   "level": 1,
+   "explain": "An ostrich is a bird, but it can’t fly. It is much too heavy."
+  },
+  "w5-can-gap-004": {
+   "was": "I know all the numbers in English. I ___ to one hundred.",
+   "prompt": "This robot has a camera, but it has no microphone. It ___ us, but it can see us.",
+   "options": [
+    "can’t hear",
+    "can’t see",
+    "can hear"
+   ],
+   "hint": "What does a microphone do?",
+   "level": 2,
+   "explain": "This robot has a camera, but it has no microphone. It can’t hear us, but it can see us."
+  },
+  "w5-can-gap-005": {
+   "was": "The teacher says yes to tablets today. We ___ our tablets.",
+   "prompt": "Ms. Rosa says yes to tablets today, so we ___ them in class.",
+   "options": [
+    "can use",
+    "can’t use",
+    "can using"
+   ],
+   "hint": "Does she say yes or no?",
+   "level": 1,
+   "explain": "Ms. Rosa says yes to tablets today, so we can use them in class."
+  },
+  "w5-can-gap-006": {
+   "was": "Sam doesn’t need help on two wheels. He ___ a bike.",
+   "prompt": "Ana’s little brother still has two extra wheels on his bike. He ___ without them yet.",
+   "options": [
+    "can’t ride",
+    "can ride",
+    "can’t rides"
+   ],
+   "hint": "Is he ready to take them off? Look at the word “yet”.",
+   "level": 1,
+   "explain": "Ana’s little brother still has two extra wheels on his bike. He can’t ride without them yet."
+  },
+  "w5-can-gap-007": {
+   "was": "Ana knows ten piano songs. She ___ the piano.",
+   "prompt": "Mia plays the violin every day, but she ___ this song. It is much too fast for her.",
+   "options": [
+    "can’t play",
+    "can play",
+    "can’t plays"
+   ],
+   "hint": "Is the song easy or difficult for her?",
+   "level": 1,
+   "explain": "Mia plays the violin every day, but she can’t play this song. It is much too fast for her."
+  },
+  "w5-can-gap-008": {
+   "was": "They use English at school and Turkish at home. They ___ two languages.",
+   "prompt": "The twins learn German at school, so they ___ with the children in Berlin.",
+   "options": [
+    "can talk",
+    "can’t talk",
+    "can talks"
+   ],
+   "hint": "Which language do people speak in Berlin?",
+   "level": 1,
+   "explain": "The twins learn German at school, so they can talk with the children in Berlin."
+  },
+  "w5-can-gap-009": {
+   "was": "Pepper the cat has sharp claws. It ___ trees.",
+   "prompt": "Look! Pepper is on the roof again. It ___ up, but it can’t climb down.",
+   "options": [
+    "can climb",
+    "can’t climb",
+    "can climbs"
+   ],
+   "hint": "Where is the cat now?",
+   "level": 2,
+   "explain": "Look! Pepper is on the roof again. It can climb up, but it can’t climb down."
+  },
+  "w5-can-gap-010": {
+   "was": "Everyone loves Dad’s food. He ___ very well.",
+   "prompt": "Dad burns every soup. He ___ very well, but his salads are great!",
+   "options": [
+    "can’t cook",
+    "can cook",
+    "can’t cooks"
+   ],
+   "hint": "Is burnt soup a good sign?",
+   "level": 1,
+   "explain": "Dad burns every soup. He can’t cook very well, but his salads are great!"
+  },
+  "w5-can-gap-011": {
+   "was": "This chair is free. You ___ here.",
+   "prompt": "There is a name on this seat: “Mr. Kaya”. Sorry, you ___ here.",
+   "options": [
+    "can’t sit",
+    "can sit",
+    "can’t sits"
+   ],
+   "hint": "Whose seat is it?",
+   "level": 2,
+   "explain": "There is a name on this seat: “Mr. Kaya”. Sorry, you can’t sit here."
+  },
+  "w5-can-gap-012": {
+   "was": "It is hot, and the teacher says OK. You ___ the window.",
+   "prompt": "The window is very high, and I am short. I ___ it, but Leo is tall. He can help.",
+   "options": [
+    "can’t open",
+    "can open",
+    "can’t opens"
+   ],
+   "hint": "Why does the speaker need Leo?",
+   "level": 2,
+   "explain": "The window is very high, and I am short. I can’t open it, but Leo is tall. He can help."
+  },
+  "w5-can-gap-013": {
+   "was": "A fish has no legs. It ___ on land.",
+   "prompt": "Crabs are funny animals. They ___ forward very well, but they are very fast sideways.",
+   "options": [
+    "can’t run",
+    "can run",
+    "can’t runs"
+   ],
+   "hint": "Forward or sideways: which one is easy for a crab?",
+   "level": 3,
+   "explain": "Crabs are funny animals. They can’t run forward very well, but they are very fast sideways."
+  },
+  "w5-can-gap-014": {
+   "was": "A penguin has very small wings. It ___.",
+   "prompt": "A camel ___ for days without water, so it is perfect for a trip in the desert.",
+   "options": [
+    "can walk",
+    "can’t walk",
+    "can walks"
+   ],
+   "hint": "Why do people take camels to the desert?",
+   "level": 1,
+   "explain": "A camel can walk for days without water, so it is perfect for a trip in the desert."
+  },
+  "w5-can-gap-015": {
+   "was": "The sign says “Walk!” We ___ in the hall.",
+   "prompt": "The museum sign says “No flash”. We ___ photos, but our flash is off.",
+   "options": [
+    "can take",
+    "can’t take",
+    "can takes"
+   ],
+   "hint": "What exactly is not OK: the photo or the flash?",
+   "level": 3,
+   "explain": "The museum sign says “No flash”. We can take photos, but our flash is off."
+  },
+  "w5-can-gap-016": {
+   "was": "Leo is still learning in the small pool. He ___ yet.",
+   "prompt": "Leo is in the beginners’ group at the ski school. He ___ down the big hill yet.",
+   "options": [
+    "can’t ski",
+    "can ski",
+    "can’t skis"
+   ],
+   "hint": "Is a beginner ready for the big hill?",
+   "level": 2,
+   "explain": "Leo is in the beginners’ group at the ski school. He can’t ski down the big hill yet."
+  },
+  "w5-can-gap-017": {
+   "was": "The baby is three months old. She ___ yet.",
+   "prompt": "The baby has no teeth. She ___ this apple, but she can drink her milk.",
+   "options": [
+    "can’t eat",
+    "can eat",
+    "can’t eats"
+   ],
+   "hint": "What do you need for a hard apple?",
+   "level": 1,
+   "explain": "The baby has no teeth. She can’t eat this apple, but she can drink her milk."
+  },
+  "w5-can-gap-018": {
+   "was": "The sign says “No food.” You ___ in the library.",
+   "prompt": "The sign at the farm says “Our ducks are hungry!” You ___ them some corn.",
+   "options": [
+    "can give",
+    "can’t give",
+    "can gives"
+   ],
+   "hint": "What does the farmer want from the visitors?",
+   "level": 1,
+   "explain": "The sign at the farm says “Our ducks are hungry!” You can give them some corn."
+  },
+  "w5-can-gap-019": {
+   "was": "I am too short. I ___ the top shelf.",
+   "prompt": "My sister is only one meter tall. The sign says “1.20 m and up”, so she ___ on the roller coaster.",
+   "options": [
+    "can’t go",
+    "can go",
+    "can’t goes"
+   ],
+   "hint": "Compare the two numbers.",
+   "level": 2,
+   "explain": "My sister is only one meter tall. The sign says “1.20 m and up”, so she can’t go on the roller coaster."
+  },
+  "w5-can-gap-020": {
+   "was": "It is raining hard, and Mom says no. Sam ___ outside.",
+   "prompt": "The last bus leaves at nine, and it is ten o’clock now. We ___ home by bus tonight.",
+   "options": [
+    "can’t get",
+    "can get",
+    "can’t gets"
+   ],
+   "hint": "Is there another bus tonight?",
+   "level": 3,
+   "explain": "The last bus leaves at nine, and it is ten o’clock now. We can’t get home by bus tonight."
+  },
+  "w5-can-gap-021": {
+   "was": "The class is very noisy. Ana ___ the teacher.",
+   "prompt": "The classroom is very quiet, so Ana ___ the clock: tick, tock, tick, tock.",
+   "options": [
+    "can hear",
+    "can’t hear",
+    "can hears"
+   ],
+   "hint": "How does Ana know about the “tick, tock”?",
+   "level": 1,
+   "explain": "The classroom is very quiet, so Ana can hear the clock: tick, tock, tick, tock."
+  },
+  "w5-can-gap-022": {
+   "was": "The school rule says “No phones.” They ___ their phones.",
+   "prompt": "Grandpa’s shop is closed on Sundays, but people ___ there from Monday to Saturday.",
+   "options": [
+    "can shop",
+    "can’t shop",
+    "can shops"
+   ],
+   "hint": "Is the shop open or closed on a Monday?",
+   "level": 2,
+   "explain": "Grandpa’s shop is closed on Sundays, but people can shop there from Monday to Saturday."
+  },
+  "w5-can-gap-023": {
+   "was": "The door is locked. Mia ___ the door.",
+   "prompt": "I know the secret code, so we ___ the treasure box now!",
+   "options": [
+    "can open",
+    "can’t open",
+    "can opens"
+   ],
+   "hint": "What is a code good for?",
+   "level": 1,
+   "explain": "I know the secret code, so we can open the treasure box now!"
+  },
+  "w5-can-gap-024": {
+   "was": "The keys are not in Dad’s bag or on the table. He ___ his keys.",
+   "prompt": "The keys are not in Dad’s bag, on the table or in the car. He ___ them anywhere.",
+   "options": [
+    "can’t find",
+    "can find",
+    "can’t finds"
+   ],
+   "hint": "Are the keys there or not?",
+   "level": 2,
+   "explain": "The keys are not in Dad’s bag, on the table or in the car. He can’t find them anywhere."
+  },
+  "w5-mcq-001": {
+   "was": "Leo practises running and is very fast. Choose the correct sentence.",
+   "prompt": "Nobody in the class is faster than Leo. Which sentence is right?",
+   "options": [
+    "Leo can run very fast.",
+    "Leo can runs very fast.",
+    "Leo can’t run very fast."
+   ],
+   "hint": "First think: is he fast or slow? Then look at the verb.",
+   "level": 1,
+   "explain": "Leo can run very fast."
+  },
+  "w5-mcq-002": {
+   "was": "Leo has never learned to swim. Choose the correct sentence.",
+   "prompt": "Mia is cheering next to the pool. She is still learning to swim, so she isn’t in the race. Which sentence is right?",
+   "options": [
+    "Mia can’t swim very well yet.",
+    "Mia can’t swims very well yet.",
+    "Mia can’t cheer for her friends."
+   ],
+   "hint": "Why isn’t she in the water?",
+   "level": 1,
+   "explain": "Mia can’t swim very well yet."
+  },
+  "w5-mcq-003": {
+   "was": "Mia knows all the words in this story. Choose the correct sentence.",
+   "prompt": "Mia has a dictionary in her bag, so a new word in her book is no problem. Which sentence is right?",
+   "options": [
+    "She can find the word in it.",
+    "She can finds the word in it.",
+    "She can’t learn any new words."
+   ],
+   "hint": "What do we use a dictionary for?",
+   "level": 1,
+   "explain": "She can find the word in it."
+  },
+  "w5-mcq-004": {
+   "was": "Ana has practised this dance. She knows every step. Choose the correct sentence.",
+   "prompt": "Ana is nervous before the show, but Leo is smiling at her. What does he say?",
+   "options": [
+    "“You can do it!”",
+    "“You can to do it!”",
+    "“You can’t do it!”"
+   ],
+   "hint": "A good friend helps you to be brave.",
+   "level": 1,
+   "explain": "“You can do it!”"
+  },
+  "w5-mcq-005": {
+   "was": "Ask if Mia is able to give a speech. Choose the correct sentence.",
+   "prompt": "Grandpa is in the last row, and Mia’s voice is very quiet. What does he say?",
+   "options": [
+    "“I can’t hear you, Mia!”",
+    "“I don’t can hear you, Mia!”",
+    "“I can’t see you, Mia!”"
+   ],
+   "hint": "Is the problem in his ears or in his eyes?",
+   "level": 2,
+   "explain": "“I can’t hear you, Mia!”"
+  },
+  "w5-mcq-006": {
+   "was": "Ask your friends if they can sing. Choose the correct sentence.",
+   "prompt": "Your friends are singing your favorite song. What do you ask?",
+   "options": [
+    "Can I sing with you?",
+    "Do I can sing with you?",
+    "Can I sings with you?"
+   ],
+   "hint": "One helping word is enough for a question.",
+   "level": 2,
+   "explain": "Can I sing with you?"
+  },
+  "w5-mcq-007": {
+   "was": "Ask if Leo is able to read this story. Choose the correct sentence.",
+   "prompt": "There are twelve books for twenty-four children. What does Ms. Rosa say?",
+   "options": [
+    "“Two children can share a book.”",
+    "“Two children can shares a book.”",
+    "“Every child can take two books.”"
+   ],
+   "hint": "Do the math: 24 children, 12 books.",
+   "level": 3,
+   "explain": "“Two children can share a book.”"
+  },
+  "w5-mcq-008": {
+   "was": "Mia knows how to make her own study plan. Choose the correct sentence.",
+   "prompt": "Mia looks at her calendar. Her Saturday is free. What does she tell Ana?",
+   "options": [
+    "“You can visit me on Saturday.”",
+    "“You can visits me on Saturday.”",
+    "“You can’t visit me on Saturday.”"
+   ],
+   "hint": "Is she busy on that day?",
+   "level": 1,
+   "explain": "“You can visit me on Saturday.”"
+  },
+  "w5-mcq-009": {
+   "was": "The bus rule says “No pushing in line.” Choose the correct sentence.",
+   "prompt": "The friends are at the bus door. The driver says, “One person at a time, please!” Which sentence is right?",
+   "options": [
+    "They can’t all get on together.",
+    "They can’t all gets on together.",
+    "They can all get on together."
+   ],
+   "hint": "How many people go through the door at the same time?",
+   "level": 2,
+   "explain": "They can’t all get on together."
+  },
+  "w5-mcq-010": {
+   "was": "The sign says “Walk in the hall.” Choose the correct sentence.",
+   "prompt": "Sam is late for class, but the rule says “Walk in the hall!” Which sentence is right?",
+   "options": [
+    "He can’t run to class.",
+    "He can’t running to class.",
+    "He can’t walk to class."
+   ],
+   "hint": "The rule tells you what is OK. So what isn’t?",
+   "level": 2,
+   "explain": "He can’t run to class."
+  },
+  "w5-mcq-011": {
+   "was": "Ms. Rosa gives the class permission to talk in pairs. Choose the correct sentence.",
+   "prompt": "Ms. Rosa says, “Today you choose your partners.” Which sentence is right?",
+   "options": [
+    "The children can work with a friend.",
+    "The children can works with a friend.",
+    "The children can’t choose a partner."
+   ],
+   "hint": "Who chooses today?",
+   "level": 1,
+   "explain": "The children can work with a friend."
+  },
+  "w5-mcq-012": {
+   "was": "The teacher says everyone must stay together. Choose the correct sentence.",
+   "prompt": "The sign at the zoo says “Giraffes eat only leaves!” Which sentence is right?",
+   "options": [
+    "You can’t give them your sandwich.",
+    "You can’t gives them your sandwich.",
+    "You can give them your sandwich."
+   ],
+   "hint": "Is bread a leaf?",
+   "level": 1,
+   "explain": "You can’t give them your sandwich."
+  },
+  "w5-can-sentence-001": {
+   "was": "It is sunny, and Mom says yes. Which sentence is right?",
+   "prompt": "The grass is dry again, and Mom says yes. Which sentence is right?",
+   "options": [
+    "We can have a picnic in the garden.",
+    "We can has a picnic in the garden.",
+    "We can’t sit on the grass today."
+   ],
+   "hint": "Dry grass and a “yes”: good news or bad news?",
+   "level": 1,
+   "explain": "We can have a picnic in the garden."
+  },
+  "w5-can-sentence-002": {
+   "was": "It is break time. Which sentence is right?",
+   "prompt": "An octopus has no bones, so its body is very soft. Which sentence is right?",
+   "options": [
+    "It can go through a small hole.",
+    "It can goes through a small hole.",
+    "It can’t hide in small places."
+   ],
+   "hint": "Is a soft body good for small places?",
+   "level": 1,
+   "explain": "It can go through a small hole."
+  },
+  "w5-can-sentence-003": {
+   "was": "Mom is a bus driver. Which sentence is right?",
+   "prompt": "Mom is a pilot. Which sentence is right?",
+   "options": [
+    "She can fly a plane.",
+    "She cans fly a plane.",
+    "She can’t work at an airport."
+   ],
+   "hint": "What does a pilot do? And which word never changes?",
+   "level": 1,
+   "explain": "She can fly a plane."
+  },
+  "w5-can-sentence-004": {
+   "was": "My sister knows all the letters in her name. Which sentence is right?",
+   "prompt": "My sister knows only the letters A, B and C. Which sentence is right?",
+   "options": [
+    "She can’t read a book yet.",
+    "She can’t reads a book yet.",
+    "She can read a newspaper."
+   ],
+   "hint": "Are three letters enough?",
+   "level": 1,
+   "explain": "She can’t read a book yet."
+  },
+  "w5-can-sentence-005": {
+   "was": "A fish lives in the sea. Which sentence is right?",
+   "prompt": "Frogs live on land and in water. Which sentence is right?",
+   "options": [
+    "They can swim and jump.",
+    "They can swims and jumps.",
+    "They can’t live near a lake."
+   ],
+   "hint": "One helping word, two verbs. Do the verbs change?",
+   "level": 1,
+   "explain": "They can swim and jump."
+  },
+  "w5-can-sentence-006": {
+   "was": "My brother is very strong. Which sentence is right?",
+   "prompt": "Selin is the strongest girl in our judo club. Which sentence is right?",
+   "options": [
+    "She can lift her big brother.",
+    "She can to lift her big brother.",
+    "She can’t carry her school bag."
+   ],
+   "hint": "Strong or weak? Then look for a word that doesn’t belong.",
+   "level": 2,
+   "explain": "She can lift her big brother."
+  },
+  "w5-can-sentence-007": {
+   "was": "Mia and Sam know all the words. Which sentence is right?",
+   "prompt": "A choir needs ten singers. There are only seven of us. Which sentence is right?",
+   "options": [
+    "We can’t start without three more singers.",
+    "We can’t starts without three more singers.",
+    "We can start now without more singers."
+   ],
+   "hint": "10 − 7 = ?",
+   "level": 3,
+   "explain": "We can’t start without three more singers."
+  },
+  "w5-can-sentence-008": {
+   "was": "I have my new glasses. Which sentence is right?",
+   "prompt": "The board is far away, but I have my new glasses today. Which sentence is right?",
+   "options": [
+    "I can read every word on it.",
+    "I can reading every word on it.",
+    "I can’t see the board today."
+   ],
+   "hint": "Glasses help you to do something.",
+   "level": 1,
+   "explain": "I can read every word on it."
+  },
+  "w5-can-sentence-009": {
+   "was": "The library rule says “Two books each.” Which sentence is right?",
+   "prompt": "The library rule says “Two books each”. Leo already has two books at home. Which sentence is right?",
+   "options": [
+    "He can’t take another book today.",
+    "He can’t takes another book today.",
+    "He can take two more books today."
+   ],
+   "hint": "How many books does he have now?",
+   "level": 3,
+   "explain": "He can’t take another book today."
+  },
+  "w5-can-sentence-010": {
+   "was": "The box is small, and Leo is good at sports. Which sentence is right?",
+   "prompt": "Table tennis is for two or four players. There are three of us. Which sentence is right?",
+   "options": [
+    "One of us can’t play now.",
+    "One of us can’t plays now.",
+    "All three of us can play now."
+   ],
+   "hint": "Three is one too many for a game with two.",
+   "level": 3,
+   "explain": "One of us can’t play now."
+  },
+  "w5-can-sentence-011": {
+   "was": "Ana’s pictures look real. Which sentence is right?",
+   "prompt": "Ana draws horses, and people think they are photos. Which sentence is right?",
+   "options": [
+    "She can draw very well.",
+    "She can draws very well.",
+    "She can’t draw animals."
+   ],
+   "hint": "Are her pictures good?",
+   "level": 1,
+   "explain": "She can draw very well."
+  },
+  "w5-can-sentence-012": {
+   "was": "There is birthday cake for everyone. Which sentence is right?",
+   "prompt": "There are six people and six pieces of cake. Which sentence is right?",
+   "options": [
+    "Everyone can have one piece.",
+    "Everyone can has one piece.",
+    "Everyone can have two pieces."
+   ],
+   "hint": "Do the math first. Then look at the verb after the helping word.",
+   "level": 2,
+   "explain": "Everyone can have one piece."
+  },
+  "w5-can-sentence-013": {
+   "was": "The light is red. Which sentence is right?",
+   "prompt": "The old bridge is broken. Which sentence is right?",
+   "options": [
+    "Cars can’t cross the river here.",
+    "Cars can’t to cross the river here.",
+    "Cars can cross the river here."
+   ],
+   "hint": "Is it safe to drive there?",
+   "level": 1,
+   "explain": "Cars can’t cross the river here."
+  },
+  "w5-can-sentence-014": {
+   "was": "My brother is only ten. Which sentence is right?",
+   "prompt": "The film is for people over twelve. My brother is ten. Which sentence is right?",
+   "options": [
+    "He can’t watch it at the cinema.",
+    "He can’t watches it at the cinema.",
+    "He can watch it at the cinema."
+   ],
+   "hint": "Compare the two ages.",
+   "level": 2,
+   "explain": "He can’t watch it at the cinema."
+  },
+  "w5-can-sentence-015": {
+   "was": "The sign says “Deep water! Danger!” Which sentence is right?",
+   "prompt": "The sign at the lake says “Swimming only from June to August”. It is April now. Which sentence is right?",
+   "options": [
+    "We can’t swim here now.",
+    "We don’t can swim here now.",
+    "We can swim here today."
+   ],
+   "hint": "Is April between June and August?",
+   "level": 3,
+   "explain": "We can’t swim here now."
+  },
+  "w5-can-sentence-016": {
+   "was": "The word is too long and difficult for me. Which sentence is right?",
+   "prompt": "This old letter is in Greek. Nobody in our family knows Greek. Which sentence is right?",
+   "options": [
+    "We can’t read it.",
+    "We can’t to read it.",
+    "We can read it together."
+   ],
+   "hint": "Do they understand the language?",
+   "level": 1,
+   "explain": "We can’t read it."
+  },
+  "w5-can-sentence-017": {
+   "was": "The museum sign says “Hands off!” Which sentence is right?",
+   "prompt": "The museum sign says “These dinosaur bones are plastic. Please touch!” Which sentence is right?",
+   "options": [
+    "You can put your hand on them.",
+    "You can puts your hand on them.",
+    "You can’t touch the bones."
+   ],
+   "hint": "Most museum signs say no. What does this one say?",
+   "level": 3,
+   "explain": "You can put your hand on them."
+  },
+  "w5-can-sentence-018": {
+   "was": "My sister always falls off her bike. Which sentence is right?",
+   "prompt": "My scooter has only one wheel today. Which sentence is right?",
+   "options": [
+    "I can’t ride it to school.",
+    "I can’t rides it to school.",
+    "I can ride it to school."
+   ],
+   "hint": "How many wheels does a scooter need?",
+   "level": 1,
+   "explain": "I can’t ride it to school."
+  },
+  "w5-can-sentence-019": {
+   "was": "Pepper is a cat. It has paws, not hands. Which sentence is right?",
+   "prompt": "Pepper is a clever cat, but it has paws, not hands. Which sentence is right?",
+   "options": [
+    "It can’t open a jar.",
+    "It can’t opens a jar.",
+    "It can open a jar easily."
+   ],
+   "hint": "Try it with closed hands!",
+   "level": 2,
+   "explain": "It can’t open a jar."
+  },
+  "w5-can-sentence-020": {
+   "was": "The box is much too heavy for Leo. Which sentence is right?",
+   "prompt": "The new sofa is much bigger than our front door. Which sentence is right?",
+   "options": [
+    "We can’t get it into the room.",
+    "We can’t gets it into the room.",
+    "We can push it in easily."
+   ],
+   "hint": "Compare the door and the sofa.",
+   "level": 2,
+   "explain": "We can’t get it into the room."
+  },
+  "w5-can-sentence-021": {
+   "was": "The gym is closed today. Which sentence is right?",
+   "prompt": "The computer room is full until ten o’clock. Which sentence is right?",
+   "options": [
+    "We can’t use a computer before ten.",
+    "We can’t uses a computer before ten.",
+    "We can use a computer at nine."
+   ],
+   "hint": "Is there a free computer at nine?",
+   "level": 3,
+   "explain": "We can’t use a computer before ten."
+  },
+  "w5-can-sentence-022": {
+   "was": "The paint is wet. Which sentence is right?",
+   "prompt": "The bench is wet and green. The painter is still there. Which sentence is right?",
+   "options": [
+    "You can’t sit on it yet.",
+    "You can’t sitting on it yet.",
+    "You can sit on it now."
+   ],
+   "hint": "What color are your pants after that?",
+   "level": 1,
+   "explain": "You can’t sit on it yet."
+  },
+  "w5-can-sentence-023": {
+   "was": "The dogs are very loud tonight. Which sentence is right?",
+   "prompt": "The neighbors are having a very loud party tonight. Which sentence is right?",
+   "options": [
+    "Ana can’t sleep.",
+    "Ana don’t can sleep.",
+    "Ana can’t hear anything."
+   ],
+   "hint": "What is the problem with loud music at night?",
+   "level": 1,
+   "explain": "Ana can’t sleep."
+  },
+  "w5-can-sentence-024": {
+   "was": "The soup is too hot. Which sentence is right?",
+   "prompt": "The pizza is straight from the oven. Which sentence is right?",
+   "options": [
+    "You can’t eat it yet.",
+    "You don’t can eat it yet.",
+    "You can hold it in your hand."
+   ],
+   "hint": "Is it hot or cold?",
+   "level": 1,
+   "explain": "You can’t eat it yet."
+  },
+  "w5-can-sentence-025": {
+   "was": "Ask a friend about the pool. Which question is right?",
+   "prompt": "A boy in the park has a chess board. You want to play with him. Which question is right?",
+   "options": [
+    "Can I play with you?",
+    "Do I can play with you?",
+    "Can I plays with you?"
+   ],
+   "hint": "You ask about yourself. How many helping words do you need?",
+   "level": 1,
+   "explain": "Can I play with you?"
+  },
+  "w5-can-sentence-026": {
+   "was": "Ask a friend about horses. Which question is right?",
+   "prompt": "Your band needs a drummer. Ask Sam. Which question is right?",
+   "options": [
+    "Can you play the drums?",
+    "Can you plays the drums?",
+    "Can I play the drums?"
+   ],
+   "hint": "Do you want to know about Sam or about yourself?",
+   "level": 2,
+   "explain": "Can you play the drums?"
+  },
+  "w5-can-sentence-027": {
+   "was": "You are hot. Ask your teacher. Which question is right?",
+   "prompt": "You are at a friend’s house, and you need the bathroom. Which question is right?",
+   "options": [
+    "Can I use the bathroom, please?",
+    "Can I uses the bathroom, please?",
+    "Can you use the bathroom, please?"
+   ],
+   "hint": "Who needs the bathroom?",
+   "level": 1,
+   "explain": "Can I use the bathroom, please?"
+  },
+  "w5-can-sentence-028": {
+   "was": "It is raining. Ask Mom for you and your friend. Which question is right?",
+   "prompt": "You and your friend want to be next to each other on the plane. Ask the crew. Which question is right?",
+   "options": [
+    "Can we sit together, please?",
+    "Can we sits together, please?",
+    "Can you sit together, please?"
+   ],
+   "hint": "You and your friend = ?",
+   "level": 2,
+   "explain": "Can we sit together, please?"
+  },
+  "w5-can-sentence-029": {
+   "was": "Your bag is heavy. Ask a friend. Which question is right?",
+   "prompt": "Your suitcase is too full, and it doesn’t close. Ask your dad. Which question is right?",
+   "options": [
+    "Can you help me with it?",
+    "Can you to help me with it?",
+    "Can I help you with it?"
+   ],
+   "hint": "Who needs help, and who gives it?",
+   "level": 2,
+   "explain": "Can you help me with it?"
+  },
+  "w5-can-sentence-030": {
+   "was": "You forgot your pencil. Ask a friend. Which question is right?",
+   "prompt": "Your pen is empty. The girl next to you has two pens. Which question is right?",
+   "options": [
+    "Can I use your blue pen?",
+    "Can I to use your blue pen?",
+    "Can you use my blue pen?"
+   ],
+   "hint": "Whose pen works?",
+   "level": 2,
+   "explain": "Can I use your blue pen?"
+  },
+  "w5-can-sentence-031": {
+   "was": "Ask about Leo and music. Which question is right?",
+   "prompt": "There is a guitar in Leo’s room. You want to know about his talent. Ask his mom. Which question is right?",
+   "options": [
+    "Can Leo play the guitar?",
+    "Does Leo can play the guitar?",
+    "Can Leo plays the guitar?"
+   ],
+   "hint": "Two helping words in one question are one too many.",
+   "level": 1,
+   "explain": "Can Leo play the guitar?"
+  },
+  "w5-can-sentence-032": {
+   "was": "Ask about Ana and languages. Which question is right?",
+   "prompt": "A tourist from Paris is lost. You think of your friend Ana. Ask Mia. Which question is right?",
+   "options": [
+    "Can Ana speak French?",
+    "Can Ana speaks French?",
+    "Do Ana can speak French?"
+   ],
+   "hint": "The name stands between the helping word and the verb.",
+   "level": 2,
+   "explain": "Can Ana speak French?"
+  },
+  "w5-can-sentence-033": {
+   "was": "Ask about a penguin. Which question is right?",
+   "prompt": "You are writing a project about sharks. Ask the guide at the aquarium. Which question is right?",
+   "options": [
+    "Can sharks sleep?",
+    "Can sharks sleeps?",
+    "Do sharks can sleep?"
+   ],
+   "hint": "The order is: helping word, animal, verb.",
+   "level": 1,
+   "explain": "Can sharks sleep?"
+  },
+  "w5-can-sentence-034": {
+   "was": "Ask about your friends and Saturday. Which question is right?",
+   "prompt": "Your party is on Saturday, and you want the twins to be there. Ask their mother. Which question is right?",
+   "options": [
+    "Can they come on Saturday?",
+    "Can they comes on Saturday?",
+    "Can you come to their party?"
+   ],
+   "hint": "Whose party is it? Who are the guests?",
+   "level": 2,
+   "explain": "Can they come on Saturday?"
+  },
+  "w5-fill-001": {
+   "was": "Leo is fast. He ___ a lap without stopping.",
+   "text": "Leo is very tired after ten laps. He ___ another one today.",
+   "pool": [
+    "can’t run",
+    "can run",
+    "can’t runs"
+   ],
+   "cue": "run",
+   "hint": "Does a very tired person want an extra lap?",
+   "level": 1,
+   "explain": "Leo is very tired after ten laps. He can’t run another one today."
+  },
+  "w5-fill-002": {
+   "was": "Mia knows the words. She ___ this story.",
+   "text": "This story is in easy English. Mia ___ it without a dictionary.",
+   "pool": [
+    "can read",
+    "can’t read",
+    "can reads"
+   ],
+   "cue": "read",
+   "hint": "Easy or difficult? Then check the verb.",
+   "level": 1,
+   "explain": "This story is in easy English. Mia can read it without a dictionary."
+  },
+  "w5-fill-003": {
+   "was": "The teacher says it is OK. We ___ a book.",
+   "text": "Leo’s glasses are at home, so he ___ the small words. Mia is reading them to him.",
+   "pool": [
+    "can’t see",
+    "can see",
+    "can’t sees"
+   ],
+   "cue": "see",
+   "hint": "Why does Mia read for him?",
+   "level": 2,
+   "explain": "Leo’s glasses are at home, so he can’t see the small words. Mia is reading them to him."
+  },
+  "w5-fill-004": {
+   "was": "Mia has her card. The librarian says she ___ out a book.",
+   "text": "Our tent is very small. Four people ___ in it, but two can.",
+   "pool": [
+    "can’t sleep",
+    "can sleep",
+    "can’t sleeps"
+   ],
+   "cue": "sleep",
+   "hint": "Is there enough room for four?",
+   "level": 1,
+   "explain": "Our tent is very small. Four people can’t sleep in it, but two can.",
+   "image": ""
+  },
+  "w5-fill-005": {
+   "was": "Ana knows every step. She ___ on stage.",
+   "text": "Ana knows every step now. She ___ without the video.",
+   "pool": [
+    "can dance",
+    "can’t dance",
+    "can dances"
+   ],
+   "cue": "dance",
+   "hint": "Does she still need the video?",
+   "level": 1,
+   "explain": "Ana knows every step now. She can dance without the video."
+  },
+  "w5-fill-006": {
+   "was": "It is lunchtime. We ___ in the cafeteria now.",
+   "text": "Fish makes Leo ill, so he ___ it. The worker is giving him rice.",
+   "pool": [
+    "can’t eat",
+    "can eat",
+    "can’t eats"
+   ],
+   "cue": "eat",
+   "hint": "Is fish good for him?",
+   "level": 2,
+   "explain": "Fish makes Leo ill, so he can’t eat it. The worker is giving him rice."
+  },
+  "w5-fill-007": {
+   "was": "The rule says walk. We ___ in the hall.",
+   "text": "The lockers are very narrow, so Sam ___ his big guitar in one.",
+   "pool": [
+    "can’t put",
+    "can put",
+    "can’t puts"
+   ],
+   "cue": "put",
+   "hint": "narrow = not wide",
+   "level": 1,
+   "explain": "The lockers are very narrow, so Sam can’t put his big guitar in one."
+  },
+  "w5-fill-008": {
+   "was": "The driver says, “No pushing!” You ___ in line.",
+   "text": "There are six free seats on the bus, so all four friends ___ down.",
+   "pool": [
+    "can sit",
+    "can’t sit",
+    "can sits"
+   ],
+   "cue": "sit",
+   "hint": "Compare the seats and the friends.",
+   "level": 2,
+   "explain": "There are six free seats on the bus, so all four friends can sit down."
+  },
+  "w5-fill-009": {
+   "was": "Leo has never learned to swim. He ___ yet.",
+   "text": "This race is for ages ten and up, so my little brother ___ in it. He is seven.",
+   "pool": [
+    "can’t swim",
+    "can swim",
+    "can’t swims"
+   ],
+   "cue": "swim",
+   "hint": "Is seven enough?",
+   "level": 2,
+   "explain": "This race is for ages ten and up, so my little brother can’t swim in it. He is seven."
+  },
+  "w5-fill-010": {
+   "was": "We work alone in a quiz. We ___ answers.",
+   "text": "It’s a quiz, so Ana ___ her friends for help. She works alone.",
+   "pool": [
+    "can’t ask",
+    "can ask",
+    "can’t asks"
+   ],
+   "cue": "ask",
+   "hint": "Is it teamwork?",
+   "level": 1,
+   "explain": "It’s a quiz, so Ana can’t ask her friends for help. She works alone."
+  },
+  "w5-fill-011": {
+   "was": "The library rule says “One book each.” Mia ___ two books.",
+   "text": "A red sticker means “Read it only here”. Mia ___ this book, because its sticker is green.",
+   "pool": [
+    "can borrow",
+    "can’t borrow",
+    "can borrows"
+   ],
+   "cue": "borrow",
+   "hint": "Her sticker isn’t red. What does that mean for her?",
+   "level": 3,
+   "explain": "A red sticker means “Read it only here”. Mia can borrow this book, because its sticker is green."
+  },
+  "w5-fill-012": {
+   "was": "The zoo sign says “Stay with your group.” We ___ it.",
+   "text": "A giraffe has a very long neck, so it ___ the leaves at the top of a tree.",
+   "pool": [
+    "can reach",
+    "can’t reach",
+    "can reaches"
+   ],
+   "cue": "reach",
+   "hint": "What is a long neck good for?",
+   "level": 2,
+   "explain": "A giraffe has a very long neck, so it can reach the leaves at the top of a tree."
+  },
+  "w5-fill-031": {
+   "was": "___ you lend me a pencil? Yes, I can.",
+   "text": "“___ I use your yellow pencil?” “Sure, here you are.”",
+   "pool": [
+    "Can",
+    "Do",
+    "Am"
+   ],
+   "cue": "",
+   "hint": "The speaker wants to know if it is OK.",
+   "level": 1,
+   "explain": "“Can I use your yellow pencil?” “Sure, here you are.”"
+  },
+  "w5-fill-032": {
+   "was": "___ I check out this book? Yes, you can.",
+   "text": "“___ your brother use your library card?” “No, he can’t. It has my name on it.”",
+   "pool": [
+    "Can",
+    "Does",
+    "Is"
+   ],
+   "cue": "",
+   "hint": "Look at the short answer.",
+   "level": 1,
+   "explain": "“Can your brother use your library card?” “No, he can’t. It has my name on it.”",
+   "image": ""
+  },
+  "w5-can-fill-001": {
+   "was": "Speak up, please! I ___ you.",
+   "hint": "Why does the other person need to speak up?",
+   "level": 1
+  },
+  "w5-can-fill-002": {
+   "was": "Good news! The pool is open again. We ___ this afternoon.",
+   "hint": "Is it good news or bad news for swimmers?",
+   "level": 1
+  },
+  "w5-can-fill-003": {
+   "was": "Mia’s bike has a flat tire. She ___ it to school today.",
+   "hint": "flat tire = no air in the wheel",
+   "level": 2
+  },
+  "w5-can-fill-004": {
+   "was": "This box isn’t heavy. The children ___ it together.",
+   "text": "Grandma’s bag is heavy, but it has wheels. She ___ it to the station.",
+   "pool": [
+    "can pull",
+    "can’t pull",
+    "can pulls"
+   ],
+   "cue": "pull",
+   "hint": "How do the wheels help her?",
+   "level": 1,
+   "explain": "Grandma’s bag is heavy, but it has wheels. She can pull it to the station."
+  },
+  "w5-can-fill-006": {
+   "was": "A snake has no legs, but it ___ very fast.",
+   "hint": "“But” brings a surprise: no legs, and still …",
+   "level": 2
+  },
+  "w5-can-fill-007": {
+   "was": "Mom is in a meeting, so she ___ the phone.",
+   "hint": "Is she free at the moment?",
+   "level": 2
+  },
+  "w5-can-fill-008": {
+   "was": "It’s raining, but I have two umbrellas. You ___ this one.",
+   "hint": "One umbrella for me, one for …?",
+   "level": 1
+  },
+  "w5-can-fill-010": {
+   "was": "I love this song, but I ___ the words.",
+   "hint": "Does the singer know the text or only the music?",
+   "level": 1
+  },
+  "w5-can-fill-011": {
+   "was": "We need four players, but there are only three of us. We ___ a team.",
+   "hint": "4 players − 3 players = ?",
+   "level": 3
+  },
+  "w5-can-fill-012": {
+   "was": "“Can your dad cook?” “No, but he ___ great sandwiches!”",
+   "hint": "“No, but …” After “but” something good comes.",
+   "level": 3
+  },
+  "w5-can-fill-013": {
+   "was": "Leo speaks Turkish and English, so he ___ with his cousins in London.",
+   "hint": "Which language do people speak in London?",
+   "level": 2
+  },
+  "w5-can-fill-014": {
+   "was": "The shop closes at six, and it is half past six. We ___ any milk.",
+   "hint": "Is the shop still open?",
+   "level": 3
+  },
+  "w5-can-fill-016": {
+   "was": "It is midnight, and there are no lights. An owl ___ a small mouse, but we can’t.",
+   "text": "Our cleaning robot finds its way with a camera, so it ___ in the dark.",
+   "pool": [
+    "can’t clean",
+    "can clean",
+    "can’t cleans"
+   ],
+   "cue": "clean",
+   "hint": "What does a camera need?",
+   "level": 3,
+   "explain": "Our cleaning robot finds its way with a camera, so it can’t clean in the dark."
+  },
+  "w5-can-fill-018": {
+   "was": "There is one big cookie, and there are two of us. No problem! We ___ it.",
+   "hint": "Is it a problem or not? Read the short sentence in the middle.",
+   "level": 2
+  },
+  "w5-can-fill-019": {
+   "was": "My phone has no battery, so I ___ you tonight.",
+   "hint": "What does a phone need?",
+   "level": 2
+  },
+  "w5-can-fill-020": {
+   "was": "The ice on the lake is very thin, so we ___ on it.",
+   "hint": "Thin ice breaks. Is it safe?",
+   "level": 2
+  },
+  "w5-can-text-001": {
+   "was": "The Class Parrot",
+   "level": 1,
+   "hint": "Read about every machine first. Is it a help or a problem?",
+   "cloze": {
+    "title": "Uncle Tom’s Inventions",
+    "text": "My uncle Tom is an inventor, and his house is full of strange machines. His alarm clock has arms and legs. It [can jump|jump] on your bed, so you [can’t sleep|sleep] late in his house!\n\nHis umbrella has a lamp inside. You [can read|read] a book under it at night. His shoes have small engines, and he [can get|get] to work without a car.\n\nBut one machine is a problem: the talking fridge. “It’s nine o’clock,” it says. “You [can’t eat|eat] now!” Then the door is locked, and poor Uncle Tom [can’t open|open] it.",
+    "extra": [
+     "can jumps",
+     "can’t read"
+    ]
+   }
+  },
+  "w5-jumbled-001": {
+   "was": "Mia can lend a pencil to Sam",
+   "sentence": "Mia can give him one of her pencils.",
+   "hint": "Who gives? To whom? What?",
+   "level": 1
+  },
+  "w5-jumbled-002": {
+   "was": "Sam can stand up",
+   "sentence": "Can you stand up and come to the board?",
+   "hint": "Two actions with “and”: first up, then to the board.",
+   "level": 1
+  },
+  "w5-jumbled-003": {
+   "was": "Ana can raise her hand",
+   "sentence": "If you know the answer, you can raise your hand.",
+   "hint": "The part with the comma comes first.",
+   "level": 3
+  },
+  "w5-jumbled-004": {
+   "was": "They can share a picture book",
+   "sentence": "They can look at the pictures in one book.",
+   "hint": "look at …, in …",
+   "level": 2
+  },
+  "w5-jumbled-005": {
+   "was": "Mia can read a book",
+   "sentence": "Mia can’t stop because the story is so exciting.",
+   "hint": "The reason comes after “because”.",
+   "level": 2
+  },
+  "w5-jumbled-006": {
+   "was": "Leo can run on the track",
+   "sentence": "Leo can run a kilometer in four minutes.",
+   "hint": "How far? Then: in how many minutes?",
+   "level": 1
+  },
+  "w5-jumbled-007": {
+   "was": "Leo can't swim in the pool",
+   "sentence": "My little cousins can’t sleep without their toys.",
+   "hint": "Which cousins? What is the problem? Without what?",
+   "level": 2,
+   "image": ""
+  },
+  "w5-jumbled-008": {
+   "was": "Sam can’t sit here",
+   "sentence": "Sam can’t sit down because his chair is wet.",
+   "hint": "First the problem, then the reason.",
+   "level": 2
+  },
+  "w5-jumbled-009": {
+   "was": "Ana can’t talk to her friends",
+   "sentence": "Ana can’t talk because she is doing a quiz.",
+   "hint": "What is not OK now, and why?",
+   "level": 2
+  },
+  "w5-jumbled-010": {
+   "was": "They can’t run in the cafeteria",
+   "sentence": "Can I have some more rice with my chicken?",
+   "hint": "Leo is still hungry. He asks politely for himself.",
+   "level": 2,
+   "addAnswer": [
+    "Can I have my chicken with some more rice?",
+    "Can I have some more chicken with my rice?"
+   ]
+  },
+  "w5-jumbled-011": {
+   "was": "Mia can’t write in the book",
+   "sentence": "You can take this book home until Friday.",
+   "hint": "What? Where? Until when?",
+   "level": 2,
+   "addAnswer": [
+    "You can take home this book until Friday.",
+    "Until Friday you can take this book home."
+   ]
+  },
+  "w5-jumbled-012": {
+   "was": "Leo can't give a speech",
+   "sentence": "Can the people in the last row hear Mia?",
+   "hint": "Who hears whom? The people are long: five words!",
+   "level": 3,
+   "addAnswer": [
+    "Can Mia hear the people in the last row?"
+   ]
+  },
+  "w5-jumbled-013": {
+   "was": "Can I check out a book",
+   "sentence": "How many books can I take home today?",
+   "hint": "The question word and the thing come first.",
+   "level": 2
+  },
+  "w5-jumbled-014": {
+   "was": "Can we sit down",
+   "sentence": "Can we sit next to the window, please?",
+   "hint": "The polite word comes last.",
+   "level": 2,
+   "image": ""
+  },
+  "w5-jumbled-015": {
+   "was": "Can you carry a book for me",
+   "sentence": "Can you hold these books for a minute?",
+   "hint": "Hold what? For how long?",
+   "level": 1
+  },
+  "w5-jumbled-016": {
+   "was": "Can Ana dance on the stage",
+   "sentence": "Can Ana teach us this dance before the show?",
+   "hint": "teach + person + thing",
+   "level": 2,
+   "addAnswer": [
+    "Can Ana teach us the dance before this show?"
+   ]
+  },
+  "w5-jumbled-017": {
+   "was": "Can Mia give a speech",
+   "sentence": "Who can speak in front of two hundred people?",
+   "hint": "“in front of” stays together.",
+   "level": 2
+  },
+  "w5-jumbled-018": {
+   "was": "Can you swim in the pool",
+   "sentence": "How long can you stay under the water?",
+   "hint": "It is a question about time, not about meters.",
+   "level": 2
+  },
+  "w5-can-order-001": {
+   "was": "We can play in the garden",
+   "sentence": "We can play outside because the rain is over.",
+   "hint": "Good news first, then the reason.",
+   "level": 1
+  },
+  "w5-can-order-002": {
+   "was": "The children can eat their snacks now",
+   "sentence": "Everyone can have two pieces of pizza tonight.",
+   "hint": "How many pieces? Of what? When?",
+   "level": 1,
+   "addAnswer": [
+    "Tonight everyone can have two pieces of pizza."
+   ]
+  },
+  "w5-can-order-003": {
+   "was": "Mom can drive a bus",
+   "sentence": "Mom can repair a car, but not a computer.",
+   "hint": "The comma shows the end of the first part.",
+   "level": 3
+  },
+  "w5-can-order-004": {
+   "was": "My sister can write her name",
+   "sentence": "My sister can count to twenty in Spanish.",
+   "hint": "Count to …, in …",
+   "level": 1,
+   "addAnswer": [
+    "My sister can count in Spanish to twenty."
+   ]
+  },
+  "w5-can-order-005": {
+   "was": "A fish can breathe under water",
+   "sentence": "This fish can hide between the stones.",
+   "hint": "Which fish? Hide where?",
+   "level": 1
+  },
+  "w5-can-order-006": {
+   "was": "My brother can carry the heavy box",
+   "sentence": "My brother can’t tie his shoes yet.",
+   "hint": "The little word “yet” likes the end.",
+   "level": 2,
+   "addAnswer": [
+    "My brother can’t yet tie his shoes."
+   ]
+  },
+  "w5-can-order-007": {
+   "was": "Mia and Sam can sing the new song",
+   "sentence": "Only eleven players can be on the field.",
+   "hint": "The number comes before the players.",
+   "level": 2
+  },
+  "w5-can-order-008": {
+   "was": "I can see the board",
+   "sentence": "I can see five boats from my balcony.",
+   "hint": "What do you see? From where?",
+   "level": 1,
+   "addAnswer": [
+    "From my balcony I can see five boats."
+   ]
+  },
+  "w5-can-order-009": {
+   "was": "A fish can’t walk on land",
+   "sentence": "Can an elephant jump over a small wall?",
+   "hint": "“an” or “a”: listen to the next word.",
+   "level": 2
+  },
+  "w5-can-order-010": {
+   "was": "A penguin can’t fly",
+   "sentence": "A penguin can’t fly like other birds.",
+   "hint": "The end compares it with the others.",
+   "level": 1
+  },
+  "w5-can-order-011": {
+   "was": "We can’t run in the hall",
+   "sentence": "We can’t talk to the driver during the trip.",
+   "hint": "Talk to whom? When?",
+   "level": 2,
+   "addAnswer": [
+    "During the trip we can’t talk to the driver.",
+    "We can’t talk during the trip to the driver."
+   ]
+  },
+  "w5-can-order-012": {
+   "was": "Leo can’t swim yet",
+   "sentence": "Leo can’t come because his bike has a flat tire.",
+   "hint": "The problem with the bike is the reason.",
+   "level": 2
+  },
+  "w5-can-order-013": {
+   "was": "The baby can’t talk yet",
+   "sentence": "The baby can hold her bottle with two hands.",
+   "hint": "Hold what? With what?",
+   "level": 1,
+   "addAnswer": [
+    "With two hands the baby can hold her bottle."
+   ]
+  },
+  "w5-can-order-014": {
+   "was": "You can’t eat in the library",
+   "sentence": "You can’t use your phone in the exam room.",
+   "hint": "What is not OK, and where?",
+   "level": 2,
+   "addAnswer": [
+    "You can’t use the phone in your exam room."
+   ]
+  },
+  "w5-can-order-015": {
+   "was": "I can’t reach the top shelf",
+   "sentence": "I can’t reach the apples, so I need a ladder.",
+   "hint": "Problem, comma, then the plan with “so”.",
+   "level": 2
+  },
+  "w5-can-order-016": {
+   "was": "Sam can’t play outside",
+   "sentence": "Sam can’t play this week because his leg hurts.",
+   "hint": "Who? What? When? Why?",
+   "level": 2,
+   "addAnswer": [
+    "This week Sam can’t play because his leg hurts.",
+    "Sam can’t play because his leg hurts this week."
+   ]
+  },
+  "w5-can-order-017": {
+   "was": "Can a penguin fly",
+   "sentence": "Can a robot feel happy or sad?",
+   "hint": "It is a yes / no question about a machine.",
+   "level": 1,
+   "addAnswer": [
+    "Can a robot feel sad or happy?"
+   ]
+  },
+  "w5-can-order-018": {
+   "was": "Can they come to the party",
+   "sentence": "When can they visit the new museum?",
+   "hint": "The question word is first. What comes second?",
+   "level": 1
+  },
+  "w5-can-order-019": {
+   "was": "Can we use our books",
+   "sentence": "What can we make with these old boxes?",
+   "hint": "These boxes aren’t trash! The question word is first.",
+   "level": 2
+  },
+  "w5-can-order-020": {
+   "was": "Can Sam cook pasta",
+   "sentence": "Which dishes can your dad cook?",
+   "hint": "“Which” and its thing stay together.",
+   "level": 1
+  },
+  "w5-can-order-021": {
+   "was": "Can Mia skate",
+   "sentence": "Can Mia skate backwards?",
+   "hint": "How does she skate? This word is last.",
+   "level": 1
+  },
+  "w5-can-order-022": {
+   "was": "Can I have some water",
+   "sentence": "Can I have a glass of water, please?",
+   "hint": "a glass of …",
+   "level": 2
+  },
+  "w5-can-order-023": {
+   "was": "Can we sit together",
+   "sentence": "Where can we buy tickets for the show?",
+   "hint": "A place question. Tickets for what?",
+   "level": 2
+  },
+  "w5-can-order-024": {
+   "was": "Can you see the moon",
+   "sentence": "How many stars can you see tonight?",
+   "hint": "A number question. When? comes last.",
+   "level": 2
+  },
+  "w5-can-order-025": {
+   "was": "Can Pepper swim",
+   "sentence": "Can Pepper open the door of the fridge?",
+   "hint": "Which door is it?",
+   "level": 2
+  },
+  "w5-can-order-026": {
+   "was": "Can you say that again",
+   "sentence": "Can you spell your last name for me?",
+   "hint": "You need help with a name.",
+   "level": 2
+  },
+  "w5-can-order-027": {
+   "was": "Can I go home now",
+   "sentence": "Can I go now, or is there more homework?",
+   "hint": "Two questions with “or” between them.",
+   "level": 3
+  },
+  "w5-can-order-028": {
+   "was": "Can they hear us",
+   "sentence": "Can they hear us through this thick door?",
+   "hint": "Who hears whom? Through what?",
+   "level": 2
+  },
+  "w5-change-001": {
+   "was": "Leo can swim in the pool.",
+   "from": "The children can swim in the sea today.",
+   "cue": "The waves are very high. Make it negative.",
+   "sentence": "The children can’t swim in the sea today.",
+   "hint": "Only one word changes.",
+   "level": 1,
+   "image": ""
+  },
+  "w5-change-002": {
+   "was": "Sam can stand up.",
+   "from": "You can stand up in this little boat.",
+   "cue": "It is dangerous. Make it negative.",
+   "sentence": "You can’t stand up in this little boat.",
+   "hint": "The verb and the place stay the same.",
+   "level": 1,
+   "image": ""
+  },
+  "w5-change-003": {
+   "was": "They can run in the hall.",
+   "from": "Visitors can use the lockers in the hall.",
+   "cue": "The lockers are only for pupils. Make it negative.",
+   "sentence": "Visitors can’t use the lockers in the hall.",
+   "hint": "The person is “visitors”. Do we need don’t or doesn’t here?",
+   "level": 1
+  },
+  "w5-change-004": {
+   "was": "Mia can check out a book.",
+   "from": "Mia can borrow this book today.",
+   "cue": "Her card is at home. Make it negative.",
+   "sentence": "Mia can’t borrow this book today.",
+   "hint": "Do we need don’t or doesn’t with this helping word?",
+   "level": 1,
+   "image": ""
+  },
+  "w5-change-005": {
+   "was": "Ana can dance on the stage.",
+   "from": "Ana can do this dance alone.",
+   "cue": "She still needs Leo. Make it negative.",
+   "sentence": "Ana can’t do this dance alone.",
+   "hint": "The verb “do” stays. Only the helping word changes.",
+   "level": 2
+  },
+  "w5-change-006": {
+   "was": "Mia can lend a pencil to Sam.",
+   "from": "I can lend you a yellow pencil.",
+   "cue": "You need a pencil. Ask your friend: Can you …?",
+   "sentence": "Can you lend me a yellow pencil?",
+   "hint": "In your question, the pencil goes to you. So “you” at the end changes, too.",
+   "level": 3
+  },
+  "w5-change-007": {
+   "was": "You can read a book.",
+   "from": "Mia can read five books a week.",
+   "cue": "You don’t believe it. Make a question.",
+   "sentence": "Can Mia read five books a week?",
+   "hint": "Which word comes before the name in a question?",
+   "level": 2
+  },
+  "w5-change-008": {
+   "was": "Ana can raise her hand.",
+   "from": "We can ask questions after the film.",
+   "cue": "You want to know. Ask Ms. Rosa.",
+   "sentence": "Can we ask questions after the film?",
+   "hint": "The first two words change places.",
+   "level": 1
+  },
+  "w5-change-009": {
+   "was": "We can sit down.",
+   "from": "We can sit on the blue chairs.",
+   "cue": "You aren’t sure. Make a question.",
+   "sentence": "Can we sit on the blue chairs?",
+   "hint": "No do or does here!",
+   "level": 1
+  },
+  "w5-change-010": {
+   "was": "Leo can run on the track.",
+   "from": "Leo can run ten laps without a break.",
+   "cue": "That’s a lot! Make a question.",
+   "sentence": "Can Leo run ten laps without a break?",
+   "hint": "The end of the sentence stays the same.",
+   "level": 1
+  },
+  "w5-can-change-001": {
+   "was": "Leo can run very fast.",
+   "from": "Cats can taste sugar.",
+   "cue": "It’s a surprise, but this isn’t true. Make it negative.",
+   "sentence": "Cats can’t taste sugar.",
+   "hint": "A true fact about cats needs one small change.",
+   "level": 1
+  },
+  "w5-can-change-002": {
+   "was": "Mia can swim well.",
+   "from": "Our robot can work in the rain.",
+   "cue": "Water is bad for it. Make it negative.",
+   "sentence": "Our robot can’t work in the rain.",
+   "hint": "Think of the short form with n’t.",
+   "level": 1
+  },
+  "w5-can-change-003": {
+   "was": "I can count to one hundred.",
+   "from": "I can remember my new password.",
+   "cue": "Oh no! Make it negative.",
+   "sentence": "I can’t remember my new password.",
+   "hint": "Only the helping word is different.",
+   "level": 1
+  },
+  "w5-can-change-004": {
+   "was": "We can use our tablets.",
+   "from": "We can use a calculator in the math test.",
+   "cue": "Ms. Rosa says no. Make it negative.",
+   "sentence": "We can’t use a calculator in the math test.",
+   "hint": "Say what is not OK.",
+   "level": 2
+  },
+  "w5-can-change-005": {
+   "was": "Sam can ride a bike.",
+   "from": "Sam can finish this puzzle alone.",
+   "cue": "It has 2,000 pieces! Make it negative.",
+   "sentence": "Sam can’t finish this puzzle alone.",
+   "hint": "Sam = he. Does the verb get an -s here?",
+   "level": 2
+  },
+  "w5-can-change-006": {
+   "was": "Ana can play the piano.",
+   "from": "Ana can hear her alarm clock.",
+   "cue": "She is late again. Make it negative.",
+   "sentence": "Ana can’t hear her alarm clock.",
+   "hint": "Why is she late? The clock is ringing, but …",
+   "level": 3
+  },
+  "w5-can-change-007": {
+   "was": "They can speak two languages.",
+   "from": "My cousins can understand this song.",
+   "cue": "The song is in Turkish, and they speak only English. Make it negative.",
+   "sentence": "My cousins can’t understand this song.",
+   "hint": "My cousins = they. The helping word is the same for everybody.",
+   "level": 2
+  },
+  "w5-can-change-008": {
+   "was": "Dad can cook very well.",
+   "from": "Dad can park his car here.",
+   "cue": "The sign says “No parking”. Make it negative.",
+   "sentence": "Dad can’t park his car here.",
+   "hint": "The sign tells you the answer.",
+   "level": 1
+  },
+  "w5-can-change-009": {
+   "was": "You can sit here.",
+   "from": "You can drink the water from this river.",
+   "cue": "It is dirty. Make it negative.",
+   "sentence": "You can’t drink the water from this river.",
+   "hint": "Dirty water makes you ill. Change one word.",
+   "level": 2
+  },
+  "w5-can-change-010": {
+   "was": "You can open the window.",
+   "from": "You can bring your dog to the museum.",
+   "cue": "The museum is only for people. Make it negative.",
+   "sentence": "You can’t bring your dog to the museum.",
+   "hint": "Keep “your dog” in the same place.",
+   "level": 2
+  },
+  "w5-can-change-011": {
+   "was": "We can play in the garden.",
+   "from": "We can climb to the top of the castle.",
+   "cue": "The stairs are closed. Make it negative.",
+   "sentence": "We can’t climb to the top of the castle.",
+   "hint": "The place at the end doesn’t change.",
+   "level": 2
+  },
+  "w5-can-change-012": {
+   "was": "The children can eat their snacks now.",
+   "from": "The children can stay up late tonight.",
+   "cue": "There is school tomorrow. Make it negative.",
+   "sentence": "The children can’t stay up late tonight.",
+   "hint": "stay up = not go to bed",
+   "level": 2
+  },
+  "w5-can-change-013": {
+   "was": "Leo can run very fast.",
+   "from": "A kangaroo can walk backwards.",
+   "cue": "You aren’t sure. Ask the zoo guide.",
+   "sentence": "Can a kangaroo walk backwards?",
+   "hint": "In the middle of a sentence, “a” is a small letter.",
+   "level": 3
+  },
+  "w5-can-change-014": {
+   "was": "Mia can swim well.",
+   "from": "Mia can say hello in eight languages.",
+   "cue": "Wow! Is it true? Make a question.",
+   "sentence": "Can Mia say hello in eight languages?",
+   "hint": "Name second, verb third.",
+   "level": 2
+  },
+  "w5-can-change-015": {
+   "was": "Sam can ride a bike.",
+   "from": "Sam can stand on his head for a minute.",
+   "cue": "You want to see it! Make a question.",
+   "sentence": "Can Sam stand on his head for a minute?",
+   "hint": "“his head” stays: it is Sam’s head.",
+   "level": 2
+  },
+  "w5-can-change-016": {
+   "was": "Ana can play the piano.",
+   "from": "Ana can play a song on water glasses.",
+   "cue": "That sounds strange. Make a question.",
+   "sentence": "Can Ana play a song on water glasses?",
+   "hint": "Start with the helping word, not with Does.",
+   "level": 2
+  },
+  "w5-can-change-017": {
+   "was": "They can speak two languages.",
+   "from": "They can come to the camp by train.",
+   "cue": "You are planning the trip. Make a question.",
+   "sentence": "Can they come to the camp by train?",
+   "hint": "Who comes after the helping word?",
+   "level": 2
+  },
+  "w5-can-change-018": {
+   "was": "Dad can cook very well.",
+   "from": "Dad can make a cake without eggs.",
+   "cue": "The eggs are finished! Make a question.",
+   "sentence": "Can Dad make a cake without eggs?",
+   "hint": "Everything after the verb stays the same.",
+   "level": 2
+  },
+  "w5-can-change-019": {
+   "was": "The children can eat their snacks now.",
+   "from": "The fans can meet the players after the match.",
+   "cue": "Ask the man at the door.",
+   "sentence": "Can the fans meet the players after the match?",
+   "hint": "“The fans” are two words. They stay together.",
+   "level": 2
+  },
+  "w5-can-change-020": {
+   "was": "Mom can drive a bus.",
+   "from": "Mom can fix the washing machine.",
+   "cue": "The kitchen floor is wet! Make a question.",
+   "sentence": "Can Mom fix the washing machine?",
+   "hint": "Two words change places.",
+   "level": 2
+  },
+  "w5-can-change-021": {
+   "was": "My sister can write her name.",
+   "from": "My sister can paint with both hands.",
+   "cue": "Ask your friend about it: Can your …?",
+   "sentence": "Can your sister paint with both hands?",
+   "hint": "My friend says “my”. What do I say to my friend?",
+   "level": 3
+  },
+  "w5-can-change-022": {
+   "was": "My brother can carry the heavy box.",
+   "from": "I can carry four plates at the same time.",
+   "cue": "A waiter says this. Ask him: Can you …?",
+   "sentence": "Can you carry four plates at the same time?",
+   "hint": "He says “I”. What do you say to him?",
+   "level": 2
+  },
+  "w5-can-change-023": {
+   "was": "Mia and Sam can sing the new song.",
+   "from": "These little robots can play soccer.",
+   "cue": "Ask the inventor. Make a question.",
+   "sentence": "Can these little robots play soccer?",
+   "hint": "Who plays? These three words stay together.",
+   "level": 2
+  },
+  "w5-can-change-024": {
+   "was": "Leo can jump over the box.",
+   "from": "We can take our shoes off here.",
+   "cue": "The floor is very clean. Ask first!",
+   "sentence": "Can we take our shoes off here?",
+   "hint": "You ask for yourself and your friends.",
+   "level": 2,
+   "addAnswer": [
+    "Can we take off our shoes here?"
+   ]
+  },
+  "w5-fix-001": {
+   "was": "Leo can runs fast.",
+   "sentence": "Leo can run fast, but he can’t jump high.",
+   "wrongWord": "jumps",
+   "rightWord": "jump",
+   "pool": [
+    "jump",
+    "jumping",
+    "to jump"
+   ],
+   "hint": "There are two verbs. Check both.",
+   "level": 2
+  },
+  "w5-fix-002": {
+   "was": "Mia cans read a long story.",
+   "sentence": "Mia can read a whole book in one day.",
+   "wrongWord": "cans",
+   "rightWord": "can",
+   "pool": [
+    "can",
+    "is",
+    "does"
+   ],
+   "hint": "One word never gets an -s, even after he or she.",
+   "level": 1
+  },
+  "w5-fix-003": {
+   "was": "We can sharing a book.",
+   "sentence": "We can look at this book together.",
+   "wrongWord": "looking",
+   "rightWord": "look",
+   "pool": [
+    "look",
+    "looks",
+    "to look"
+   ],
+   "hint": "Is it happening now, or is it just possible?",
+   "level": 2
+  },
+  "w5-fix-004": {
+   "was": "The children cans wait here.",
+   "sentence": "The driver is here, so we can get on the bus.",
+   "wrongWord": "getting",
+   "rightWord": "get",
+   "pool": [
+    "get",
+    "gets",
+    "to get"
+   ],
+   "hint": "Look at the word after the helping verb.",
+   "level": 1
+  },
+  "w5-fix-005": {
+   "was": "You can’t running in the hall.",
+   "sentence": "How many lockers can you see in the hall?",
+   "wrongWord": "much",
+   "rightWord": "many",
+   "pool": [
+    "many",
+    "more",
+    "any"
+   ],
+   "hint": "Can you count lockers: one, two, three?",
+   "level": 2
+  },
+  "w5-fix-006": {
+   "was": "Sam can’t sits here.",
+   "sentence": "Sam can’t stay in his chair for ten minutes.",
+   "wrongWord": "stays",
+   "rightWord": "stay",
+   "pool": [
+    "stay",
+    "staying",
+    "to stay"
+   ],
+   "hint": "The helping word is there, so the verb is short.",
+   "level": 2
+  },
+  "w5-fix-007": {
+   "was": "Can Leo swims fast?",
+   "sentence": "Can your brother swim under water?",
+   "wrongWord": "swims",
+   "rightWord": "swim",
+   "pool": [
+    "swim",
+    "swimming",
+    "to swim"
+   ],
+   "hint": "One person, but this question doesn’t start with Does.",
+   "level": 2
+  },
+  "w5-fix-008": {
+   "was": "Can Mia gives a speech?",
+   "sentence": "Mia can speak very well in front of people.",
+   "wrongWord": "good",
+   "rightWord": "well",
+   "pool": [
+    "well",
+    "nice",
+    "better"
+   ],
+   "hint": "a good speaker, but: to speak very …",
+   "level": 3
+  },
+  "w5-fix-009": {
+   "was": "Can I checks out this book?",
+   "sentence": "Can I take this book home? Yes, you can.",
+   "wrongWord": "do",
+   "rightWord": "can",
+   "pool": [
+    "can",
+    "are",
+    "does"
+   ],
+   "hint": "The short answer uses the same helping word as the question.",
+   "level": 2
+  },
+  "w5-fix-010": {
+   "was": "Can you lends me a pencil?",
+   "sentence": "You can hold my hamster, but you can’t feed it.",
+   "wrongWord": "feeding",
+   "rightWord": "feed",
+   "pool": [
+    "feed",
+    "feeds",
+    "to feed"
+   ],
+   "hint": "The second half has a mistake.",
+   "level": 2,
+   "image": ""
+  },
+  "w5-can-fix-001": {
+   "was": "Sam can draws funny animals.",
+   "sentence": "Sam can draw a funny face with one line.",
+   "wrongWord": "drawing",
+   "rightWord": "draw",
+   "pool": [
+    "draw",
+    "draws",
+    "to draw"
+   ],
+   "hint": "Which form comes after the helping word?",
+   "level": 1
+  },
+  "w5-can-fix-002": {
+   "was": "I cans count to one hundred.",
+   "sentence": "I can count to one hundred in Japanese.",
+   "wrongWord": "to count",
+   "rightWord": "count",
+   "pool": [
+    "count",
+    "counts",
+    "counting"
+   ],
+   "hint": "There is a little word too many before a verb.",
+   "level": 2
+  },
+  "w5-can-fix-003": {
+   "was": "Ana can plays the piano.",
+   "sentence": "Ana can’t play the drums now because the baby is sleeping.",
+   "wrongWord": "can",
+   "rightWord": "can’t",
+   "pool": [
+    "can’t",
+    "isn’t",
+    "don’t"
+   ],
+   "hint": "The grammar is fine, but does the sentence make sense?",
+   "level": 3
+  },
+  "w5-can-fix-004": {
+   "was": "Dad cans cook very well.",
+   "sentence": "Nobody can open this old box.",
+   "wrongWord": "cans",
+   "rightWord": "can",
+   "pool": [
+    "can",
+    "is",
+    "has"
+   ],
+   "hint": "This helping word has only one form.",
+   "level": 1
+  },
+  "w5-can-fix-005": {
+   "was": "We can plays in the garden.",
+   "sentence": "Where can we buy fresh bread?",
+   "wrongWord": "buying",
+   "rightWord": "buy",
+   "pool": [
+    "buy",
+    "buys",
+    "to buy"
+   ],
+   "hint": "Look at the last part of the question.",
+   "level": 2
+  },
+  "w5-can-fix-006": {
+   "was": "My sister cans write her name.",
+   "sentence": "My little sister can’t write, but she can draw.",
+   "wrongWord": "don’t",
+   "rightWord": "can’t",
+   "pool": [
+    "can’t",
+    "isn’t",
+    "aren’t"
+   ],
+   "hint": "Look at the second half: which helping word do we need in the first?",
+   "level": 3
+  },
+  "w5-can-fix-007": {
+   "was": "Mia and Sam can sings the new song.",
+   "sentence": "Mia and Sam can sing in the car for hours.",
+   "wrongWord": "are",
+   "rightWord": "can",
+   "pool": [
+    "can",
+    "is",
+    "does"
+   ],
+   "hint": "Look at the verb: there is no -ing.",
+   "level": 2
+  },
+  "w5-can-fix-008": {
+   "was": "Leo cans jump over the box.",
+   "sentence": "The window is too small, so Leo can’t climb through it.",
+   "wrongWord": "can",
+   "rightWord": "can’t",
+   "pool": [
+    "can’t",
+    "isn’t",
+    "don’t"
+   ],
+   "hint": "Read both halves. Does it make sense?",
+   "level": 3
+  },
+  "w5-can-fix-009": {
+   "was": "A fish can’t walks on land.",
+   "sentence": "Fish can’t close their eyes.",
+   "wrongWord": "closes",
+   "rightWord": "close",
+   "pool": [
+    "close",
+    "closing",
+    "to close"
+   ],
+   "hint": "Fish have no eyelids. But the mistake is in a verb!",
+   "level": 1
+  },
+  "w5-can-fix-010": {
+   "was": "Leo can’t swims yet.",
+   "sentence": "This elevator can carry only six people.",
+   "wrongWord": "carries",
+   "rightWord": "carry",
+   "pool": [
+    "carry",
+    "carrying",
+    "to carry"
+   ],
+   "hint": "Take away the wrong ending. Is it -y or -ie?",
+   "level": 1
+  },
+  "w5-can-fix-011": {
+   "was": "I can’t reaches the top shelf.",
+   "sentence": "How high can a kangaroo jump?",
+   "wrongWord": "jumps",
+   "rightWord": "jump",
+   "pool": [
+    "jump",
+    "jumping",
+    "to jump"
+   ],
+   "hint": "Look at the end of the question.",
+   "level": 2
+  },
+  "w5-can-fix-012": {
+   "was": "They can’t uses their phones.",
+   "sentence": "Can you hear that noise? No, I can’t.",
+   "wrongWord": "don’t",
+   "rightWord": "can’t",
+   "pool": [
+    "can’t",
+    "isn’t",
+    "doesn’t"
+   ],
+   "hint": "Compare the first word of the question with the answer.",
+   "level": 3
+  },
+  "w5-can-fix-013": {
+   "was": "We can’t crosses the road now.",
+   "sentence": "We can cross the street now because the light is green.",
+   "wrongWord": "can’t",
+   "rightWord": "can",
+   "pool": [
+    "can",
+    "are",
+    "is"
+   ],
+   "hint": "What does a green light mean?",
+   "level": 2
+  },
+  "w5-can-fix-014": {
+   "was": "I can’t reads this word.",
+   "sentence": "Which languages can your teacher speak?",
+   "wrongWord": "speaks",
+   "rightWord": "speak",
+   "pool": [
+    "speak",
+    "speaking",
+    "to speak"
+   ],
+   "hint": "The helping word is before “your teacher”. What about the verb?",
+   "level": 2
+  },
+  "w5-can-fix-015": {
+   "was": "Pepper can’t opens the tin.",
+   "sentence": "Pepper can sleep on top of the TV.",
+   "wrongWord": "sleeping",
+   "rightWord": "sleep",
+   "pool": [
+    "sleep",
+    "sleeps",
+    "to sleep"
+   ],
+   "hint": "Our cat likes high and warm places. Check the verb.",
+   "level": 1
+  },
+  "w5-can-fix-016": {
+   "was": "Mia and Sam can’t sits on this bench.",
+   "sentence": "Robots can’t laugh, but they can tell jokes.",
+   "wrongWord": "telling",
+   "rightWord": "tell",
+   "pool": [
+    "tell",
+    "tells",
+    "to tell"
+   ],
+   "hint": "The first half is right.",
+   "level": 2
+  },
+  "w5-can-fix-017": {
+   "was": "Can you swims?",
+   "sentence": "Can you come to my party on Saturday?",
+   "wrongWord": "coming",
+   "rightWord": "come",
+   "pool": [
+    "come",
+    "comes",
+    "to come"
+   ],
+   "hint": "The question starts with Can, not with Are.",
+   "level": 1
+  },
+  "w5-can-fix-018": {
+   "was": "Can you rides a horse?",
+   "sentence": "Who can ride a horse at your camp?",
+   "wrongWord": "rides",
+   "rightWord": "ride",
+   "pool": [
+    "ride",
+    "riding",
+    "to ride"
+   ],
+   "hint": "“Who” is one person here, but there is a helping word, too.",
+   "level": 2
+  },
+  "w5-can-fix-019": {
+   "was": "Can I opens the window?",
+   "sentence": "Can I open my presents now?",
+   "wrongWord": "Am",
+   "rightWord": "Can",
+   "pool": [
+    "Can",
+    "Is",
+    "Does"
+   ],
+   "hint": "It’s my birthday! I want to know if it is OK.",
+   "level": 2
+  },
+  "w5-can-fix-020": {
+   "was": "Can we plays outside?",
+   "sentence": "What can we do at the museum on Monday?",
+   "wrongWord": "doing",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "does",
+    "to do"
+   ],
+   "hint": "The mistake is in the middle.",
+   "level": 2
+  },
+  "w5-can-fix-021": {
+   "was": "Can you helps me?",
+   "sentence": "Can you help me with this suitcase?",
+   "wrongWord": "I",
+   "rightWord": "me",
+   "pool": [
+    "me",
+    "my",
+    "mine"
+   ],
+   "hint": "The helping word and the verb are fine. Who needs help?",
+   "level": 2
+  },
+  "w5-can-fix-022": {
+   "was": "Can you carries my bag?",
+   "sentence": "Can somebody turn off the music, please?",
+   "wrongWord": "turns",
+   "rightWord": "turn",
+   "pool": [
+    "turn",
+    "turning",
+    "to turn"
+   ],
+   "hint": "“Somebody” is one person, but look at the first word.",
+   "level": 2
+  },
+  "w5-can-fix-023": {
+   "was": "Can Leo plays the guitar?",
+   "sentence": "It is raining hard, so the team can’t train outside.",
+   "wrongWord": "trains",
+   "rightWord": "train",
+   "pool": [
+    "train",
+    "training",
+    "to train"
+   ],
+   "hint": "“It is raining” is right. Look later.",
+   "level": 2
+  },
+  "w5-can-fix-024": {
+   "was": "Can Ana speaks French?",
+   "sentence": "Can Ana speak French? Yes, she can.",
+   "wrongWord": "does",
+   "rightWord": "can",
+   "pool": [
+    "can",
+    "is",
+    "do"
+   ],
+   "hint": "The answer repeats a word from the question.",
+   "level": 1
+  },
+  "w5-mcq-025": {
+   "was": "What is the use of can? “Sam can swim two lengths without help.”",
+   "prompt": "The swimming teacher asks every new child, “Can you swim?” What does the teacher want to know?",
+   "options": [
+    "If they know how to swim.",
+    "If they want to swim today.",
+    "If they like cold water."
+   ],
+   "hint": "Does the question ask about a skill, a plan or a feeling?",
+   "level": 1,
+   "explain": "If they know how to swim."
+  },
+  "w5-mcq-026": {
+   "was": "What is the use of can? “Mia can read difficult books.”",
+   "prompt": "“You can read in bed until nine,” says Mom. What does she mean?",
+   "options": [
+    "It is OK until nine o’clock.",
+    "Mia reads very well.",
+    "Mia is late for bed."
+   ],
+   "hint": "Is Mom talking about a skill or about a rule?",
+   "level": 1,
+   "explain": "It is OK until nine o’clock."
+  },
+  "w5-mcq-027": {
+   "was": "What is the use of can? “Leo can run very fast.”",
+   "prompt": "“We can win this race!” says Leo. What does he think?",
+   "options": [
+    "It is possible for them.",
+    "It is against the rules.",
+    "It is too difficult for them."
+   ],
+   "hint": "Does he sound happy or worried?",
+   "level": 1,
+   "explain": "It is possible for them."
+  },
+  "w5-mcq-028": {
+   "was": "What is the use of can? “Mia can speak very well in front of the whole class.”",
+   "prompt": "“Can everybody hear me?” asks Mia on the stage. Why does she ask?",
+   "options": [
+    "Maybe her voice is too quiet.",
+    "Maybe the music is beautiful.",
+    "She is looking for her friends."
+   ],
+   "hint": "Think of the people in the last row.",
+   "level": 2,
+   "explain": "Maybe her voice is too quiet."
+  },
+  "w5-mcq-029": {
+   "was": "What is the use of can? “Can I take this book home, please?”",
+   "prompt": "The librarian says on May 1, “You can keep this book for two weeks.” When is the last day?",
+   "options": [
+    "May 15",
+    "May 2",
+    "June 1"
+   ],
+   "hint": "One week has seven days.",
+   "level": 3,
+   "explain": "The last day is May 15."
+  },
+  "w5-mcq-030": {
+   "was": "What is the use of can? “Can we sit here, please?”",
+   "prompt": "“Can I sit here?” asks Leo on the bus. “Sorry, that’s my grandma’s seat.” What does the answer mean?",
+   "options": [
+    "No, he can’t.",
+    "Yes, he can.",
+    "He can sit there with her."
+   ],
+   "hint": "Why does the person say “sorry”?",
+   "level": 2,
+   "explain": "No, he can’t.",
+   "image": ""
+  },
+  "w5-mcq-031": {
+   "was": "What is the use of can? “Can I ask a question now?”",
+   "prompt": "Ana asks, “Can I go to the nurse?” What does she want from Ms. Rosa?",
+   "options": [
+    "A yes or a no.",
+    "A glass of water.",
+    "A new pencil."
+   ],
+   "hint": "Ana can walk there alone. But is it OK now?",
+   "level": 2,
+   "explain": "A yes or a no."
+  },
+  "w5-mcq-032": {
+   "was": "What is the use of can? “Can I eat my lunch outside today?”",
+   "prompt": "“Can I have the soup without onions, please?” asks Leo. What do we learn about Leo?",
+   "options": [
+    "He doesn’t want onions.",
+    "He can’t find the soup.",
+    "He wants only onions."
+   ],
+   "hint": "without = not with",
+   "level": 2,
+   "explain": "He doesn’t want onions."
+  },
+  "w5-mcq-033": {
+   "was": "What is the use of can? “Can you lend me a ruler, please?”",
+   "prompt": "Sam’s pencil is broken. Which sentence does NOT help him?",
+   "options": [
+    "“I can draw very well.”",
+    "“You can use my pencil.”",
+    "“I can give you a pen.”"
+   ],
+   "hint": "Two friends give him something. One friend talks about something else.",
+   "level": 2,
+   "explain": "“I can draw very well.”"
+  },
+  "w5-mcq-034": {
+   "was": "What is the use of can? “Can you help me clean my desk?”",
+   "prompt": "There is juice on Ana’s desk. Leo says, “I can bring a cloth.” What is he doing?",
+   "options": [
+    "He is offering help.",
+    "He is asking for help.",
+    "He is telling her a rule."
+   ],
+   "hint": "Who needs help here, Leo or Ana?",
+   "level": 1,
+   "explain": "He is offering help."
+  },
+  "w5-mcq-035": {
+   "was": "What is the use of can? “Can you carry this book for me, please?”",
+   "prompt": "“Can you take the other end of this table?” says Mia to Leo. What does she want?",
+   "options": [
+    "They carry the table together.",
+    "Leo carries the table alone.",
+    "Leo sits down at the table."
+   ],
+   "hint": "She is at one end, he is at …",
+   "level": 2,
+   "explain": "They carry the table together.",
+   "image": ""
+  },
+  "w5-mcq-036": {
+   "was": "What is the use of can? “Can you please show me where the gym is?”",
+   "prompt": "A visitor asks Sam, “Can you show me the gym?” What is the best answer?",
+   "options": [
+    "“Sure. Come with me!”",
+    "“Yes, I can play basketball.”",
+    "“Yes, the gym is very big.”"
+   ],
+   "hint": "The visitor wants to go there.",
+   "level": 1,
+   "explain": "“Sure. Come with me!”"
+  },
+  "w5-can-situation-001": {
+   "was": "You are at the library. You want to take a book home. What do you say?",
+   "prompt": "You are at the library with a heavy bag. You want to leave it at the desk. What do you say?",
+   "options": [
+    "Can I leave my bag here, please?",
+    "Can you leave your bag here, please?",
+    "Can I take your bag, please?"
+   ],
+   "hint": "Whose bag is it, and who leaves it?",
+   "level": 2,
+   "explain": "Can I leave my bag here, please?"
+  },
+  "w5-can-situation-002": {
+   "was": "Your hands are full, and the door is closed. Leo is next to it.",
+   "prompt": "Your hands are wet, and your phone is ringing. Leo is next to you. What do you say?",
+   "options": [
+    "Can you answer my phone, please?",
+    "Can I answer your phone, please?",
+    "Can you call me later, please?"
+   ],
+   "hint": "It is your phone, but Leo’s hands are dry.",
+   "level": 2,
+   "explain": "Can you answer my phone, please?"
+  },
+  "w5-can-situation-003": {
+   "was": "It is dark, and Sam doesn’t have a light. What is true?",
+   "prompt": "The lights are off in the whole street, and Sam has no lamp. What is true?",
+   "options": [
+    "He can tell a story, but he can’t do a puzzle.",
+    "He can do a puzzle, but he can’t tell a story.",
+    "He can’t talk or listen to his sister."
+   ],
+   "hint": "For which one do you need light?",
+   "level": 3,
+   "explain": "He can tell a story, but he can’t do a puzzle."
+  },
+  "w5-can-situation-004": {
+   "was": "Mia is three meters from the board, but she forgot her glasses.",
+   "prompt": "Mia is at the back of the class, and her glasses are at home. What is difficult for her?",
+   "options": [
+    "She can’t read the board.",
+    "She can’t hear Ms. Rosa.",
+    "She can’t hold her pencil."
+   ],
+   "hint": "What do glasses help you to do?",
+   "level": 1,
+   "explain": "She can’t read the board."
+  },
+  "w5-can-situation-005": {
+   "was": "Leo speaks Turkish and English. A visitor speaks only Turkish.",
+   "prompt": "Ana speaks English and Spanish. Mehmet speaks Turkish and English. Carlos speaks only Spanish. What is true?",
+   "options": [
+    "Ana can talk to both boys.",
+    "Mehmet can talk to Carlos.",
+    "Carlos can talk to both of them."
+   ],
+   "hint": "Find the languages that two people share.",
+   "level": 3,
+   "explain": "Ana can talk to both boys."
+  },
+  "w5-can-situation-006": {
+   "was": "The teacher speaks very fast. You don’t understand. What do you say?",
+   "prompt": "The guide speaks very fast. You don’t understand. What do you say?",
+   "options": [
+    "Can you speak more slowly, please?",
+    "Can I speak more slowly, please?",
+    "Can you speak a little faster, please?"
+   ],
+   "hint": "Who speaks too fast?",
+   "level": 2,
+   "explain": "Can you speak more slowly, please?"
+  },
+  "w5-can-situation-007": {
+   "was": "Ana broke her arm, so she is wearing a cast.",
+   "prompt": "Ana has no voice today because her throat is sore. What is true?",
+   "options": [
+    "She can dance, but she can’t sing.",
+    "She can sing, but she can’t dance.",
+    "She can’t walk to the bus."
+   ],
+   "hint": "What do you need your throat for?",
+   "level": 3,
+   "explain": "She can dance, but she can’t sing."
+  },
+  "w5-can-situation-010": {
+   "was": "The lift has a sign: “4 people.” There are four people in it, and Dad arrives.",
+   "prompt": "The elevator is for four people. Four people are already in it, and Dad arrives. What is true?",
+   "options": [
+    "He can’t get in now.",
+    "He can get in with a friend.",
+    "All five of them can go up together."
+   ],
+   "hint": "4 + 1 = 5",
+   "level": 1,
+   "explain": "He can’t get in now."
+  },
+  "w5-can-situation-013": {
+   "was": "A penguin and a parrot are talking. Who says, “I can’t fly, but I can swim very well”?",
+   "prompt": "Three animals are talking. Who says, “I can swim and jump, but I can’t fly”?",
+   "options": [
+    "The frog.",
+    "The duck.",
+    "The butterfly."
+   ],
+   "hint": "Two of these animals have wings.",
+   "level": 1,
+   "explain": "The frog."
+  },
+  "w5-can-situation-014": {
+   "was": "You want to know about Mia’s talent. What do you ask?",
+   "prompt": "You are looking for a cook for the summer camp. Which question helps you the most?",
+   "options": [
+    "What can you make for fifty children?",
+    "What can you buy for fifty dollars?",
+    "Where can you eat at the camp?"
+   ],
+   "hint": "You want to know about the person’s skill.",
+   "level": 2,
+   "explain": "What can you make for fifty children?"
+  },
+  "w5-can-situation-016": {
+   "was": "The shop is open from nine to five. It is half past five.",
+   "prompt": "The film ends at nine. Leo’s last bus home is at eight. What is true?",
+   "options": [
+    "He can’t watch the whole film.",
+    "He can’t see the start of the film.",
+    "He can take the bus after the film."
+   ],
+   "hint": "Which one is first: the end of the film or the bus?",
+   "level": 3,
+   "explain": "He can’t watch the whole film."
+  },
+  "w5-can-situation-012": {
+   "was": "Leo can swim 10 meters. The pool is 25 meters long.",
+   "hint": "Compare the two numbers: 10 and 25.",
+   "level": 3
+  },
+  "w5-can-same-001": {
+   "was": "Sam knows how to skate.",
+   "prompt": "“Sam knows how to skate.” What means the same?",
+   "options": [
+    "Sam can skate.",
+    "Sam wants to skate.",
+    "Sam is skating now."
+   ],
+   "hint": "Is it a skill, a wish or something happening now?",
+   "level": 1,
+   "explain": "Sam can skate."
+  },
+  "w5-can-same-002": {
+   "was": "Leo is able to lift this box.",
+   "prompt": "“This robot is able to lift a car.” What means the same?",
+   "options": [
+    "This robot can lift a car.",
+    "This robot can drive a car.",
+    "This robot looks like a car."
+   ],
+   "hint": "Is the robot strong or fast?",
+   "level": 1,
+   "explain": "This robot can lift a car."
+  },
+  "w5-can-same-003": {
+   "was": "Is it OK if I sit here?",
+   "prompt": "“Is it OK if I bring my dog?” What means the same?",
+   "options": [
+    "Can I bring my dog?",
+    "Can you bring my dog?",
+    "Can I bring your dog?"
+   ],
+   "hint": "Who brings the dog? Whose dog is it?",
+   "level": 2,
+   "explain": "Can I bring my dog?"
+  },
+  "w5-can-same-004": {
+   "was": "Please turn off the music.",
+   "prompt": "“Please turn off the music.” What means the same?",
+   "options": [
+    "Can you turn off the music, please?",
+    "Can I turn off the music, please?",
+    "Can you turn on the music, please?"
+   ],
+   "hint": "Who does it? And is it on or off at the end?",
+   "level": 3,
+   "explain": "Can you turn off the music, please?"
+  },
+  "w5-can-same-005": {
+   "was": "Food is not allowed in the gym.",
+   "prompt": "“No food in the gym.” What means the same?",
+   "options": [
+    "You can’t eat in the gym.",
+    "You can eat only in the gym.",
+    "You can’t buy food today."
+   ],
+   "hint": "What is not OK, and where?",
+   "level": 1,
+   "explain": "You can’t eat in the gym."
+  },
+  "w5-can-same-006": {
+   "was": "It’s impossible to see the stage from here.",
+   "prompt": "“It is impossible to see the stage from this seat.” What means the same?",
+   "options": [
+    "You can’t see the stage from here.",
+    "You can see half of the stage from here.",
+    "You can’t sit on this seat."
+   ],
+   "hint": "impossible = not possible",
+   "level": 2,
+   "explain": "You can’t see the stage from here."
+  },
+  "w5-can-same-007": {
+   "was": "Ana is very good at drawing.",
+   "prompt": "“Ana is very good at drawing.” What means the same?",
+   "options": [
+    "Ana can draw very well.",
+    "Ana can draw very fast.",
+    "Ana draws every evening."
+   ],
+   "hint": "Does the sentence talk about how fast, how often or how good?",
+   "level": 2,
+   "explain": "Ana can draw very well."
+  },
+  "w5-can-same-008": {
+   "was": "Photos are OK, but no videos, please.",
+   "prompt": "“Photos are OK, but no videos, please.” What means the same?",
+   "options": [
+    "You can take photos, but you can’t make videos.",
+    "You can make videos, but you can’t take photos.",
+    "You can’t take photos or make videos."
+   ],
+   "hint": "One thing is fine. One thing isn’t.",
+   "level": 3,
+   "explain": "You can take photos, but you can’t make videos."
+  },
+  "w5-can-same-009": {
+   "was": "Mia speaks Spanish, and she speaks French, too.",
+   "prompt": "“Only Leo knows the code for the door.” What is true?",
+   "options": [
+    "Nobody else can open the door.",
+    "Everybody can open the door.",
+    "Leo can’t open the door."
+   ],
+   "hint": "only Leo = Leo and no other person",
+   "level": 3,
+   "explain": "Nobody else can open the door."
+  },
+  "w5-can-same-010": {
+   "was": "The baby is too young to walk.",
+   "prompt": "“The baby is too young to walk.” What means the same?",
+   "options": [
+    "The baby can’t walk yet.",
+    "The baby can walk slowly.",
+    "The baby doesn’t like walking."
+   ],
+   "hint": "too young = maybe next year, but not now",
+   "level": 2,
+   "explain": "The baby can’t walk yet."
+  },
+  "w5-can-decide-001": {
+   "was": "Mia can sing.",
+   "statement": "Mia and Leo can sing a song together.",
+   "answer": false,
+   "explain": "False. Mia can sing, but Leo can’t.",
+   "hint": "Check two lines: one for Mia, one for Leo.",
+   "level": 2
+  },
+  "w5-can-decide-002": {
+   "was": "Mia can juggle.",
+   "statement": "Leo can teach Mia something new.",
+   "answer": true,
+   "explain": "True. Leo can juggle and do magic. Mia can’t juggle.",
+   "hint": "A teacher can do it. The pupil can’t do it yet.",
+   "level": 3
+  },
+  "w5-can-decide-003": {
+   "was": "Leo can’t sing.",
+   "statement": "The club needs a singer for a Turkish song. Mia is the right person.",
+   "answer": true,
+   "explain": "True. Mia can sing in Turkish.",
+   "hint": "Who sings? In which languages?",
+   "level": 1
+  },
+  "w5-can-decide-004": {
+   "was": "Leo can’t do magic.",
+   "statement": "Nobody in the club can do magic.",
+   "answer": false,
+   "explain": "False. Leo can do magic.",
+   "hint": "nobody = zero people",
+   "level": 1
+  },
+  "w5-can-decide-005": {
+   "was": "You can use the slide.",
+   "statement": "Sam is ten. He can go in without an adult.",
+   "answer": true,
+   "explain": "True. Only children under 8 need an adult.",
+   "hint": "Compare the ages: 8 and 10.",
+   "level": 2
+  },
+  "w5-can-decide-006": {
+   "was": "You can run at the pool.",
+   "statement": "You can skate here at seven in the evening.",
+   "answer": false,
+   "explain": "False. The park closes at six.",
+   "hint": "Look at the opening times.",
+   "level": 1
+  },
+  "w5-can-decide-007": {
+   "was": "You can’t eat in the water.",
+   "statement": "Leo’s helmet is at home, so he can’t skate here now.",
+   "answer": true,
+   "explain": "True. You can’t skate without a helmet.",
+   "hint": "Read the first line with ✗.",
+   "level": 1
+  },
+  "w5-can-decide-008": {
+   "was": "You can’t swim with a friend.",
+   "statement": "Dogs can come in, but only with an adult.",
+   "answer": false,
+   "explain": "False. Dogs can’t come in. The rule about adults is for children.",
+   "hint": "Two lines are mixed up here. Read them slowly.",
+   "level": 3
+  },
+  "w5-can-decide-009": {
+   "was": "A dolphin can jump high.",
+   "statement": "A dolphin comes up because it needs air.",
+   "answer": true,
+   "explain": "True. It can’t breathe under water.",
+   "hint": "Why does an animal come out of the water?",
+   "level": 2
+  },
+  "w5-can-decide-010": {
+   "was": "A dolphin can walk.",
+   "statement": "A kangaroo is better at jumping than at walking backwards.",
+   "answer": true,
+   "explain": "True. It can jump very far, but it can’t walk backwards easily.",
+   "hint": "Which one is easy for it?",
+   "level": 1
+  },
+  "w5-can-decide-011": {
+   "was": "A parrot can’t fly.",
+   "statement": "An ant can carry only things smaller and lighter than itself.",
+   "answer": false,
+   "explain": "False. It can carry things much heavier than itself.",
+   "hint": "heavy or light?",
+   "level": 1
+  },
+  "w5-can-decide-012": {
+   "was": "Some parrots can say words.",
+   "statement": "A dolphin can sleep on the bottom of the sea all night.",
+   "answer": false,
+   "explain": "False. It can’t breathe under water, so it comes up for air.",
+   "hint": "Think: what does a dolphin need?",
+   "level": 3
+  },
+  "w5-can-decide-013": {
+   "was": "Robo can carry books.",
+   "statement": "Robo can read a story in more than one language.",
+   "answer": true,
+   "explain": "True. It can read in three languages.",
+   "hint": "Find the number of languages.",
+   "level": 1
+  },
+  "w5-can-decide-014": {
+   "was": "Robo can climb stairs.",
+   "statement": "Robo can explain why a joke is funny.",
+   "answer": false,
+   "explain": "False. It can’t understand jokes.",
+   "hint": "Can you explain something if you don’t understand it?",
+   "level": 1
+  },
+  "w5-can-decide-015": {
+   "was": "Robo can’t answer questions.",
+   "statement": "Robo can work all day and all night without a break.",
+   "answer": false,
+   "explain": "False. After eight hours, it needs electricity.",
+   "hint": "How many hours does a day have?",
+   "level": 3
+  },
+  "w5-can-decide-016": {
+   "was": "Robo can’t work in the rain.",
+   "statement": "You want a book about whales fast. Robo is a big help.",
+   "answer": true,
+   "explain": "True. It can find any book in ten seconds.",
+   "hint": "How fast is Robo?",
+   "level": 1
+  },
+  "w5-dialogue-001": {
+   "was": "___ me a pencil, please? / Of course!",
+   "lines": [
+    [
+     "Sam",
+     "___ me a pencil for the test, please?"
+    ],
+    [
+     "Mia",
+     "Of course! But I need it back."
+    ]
+   ],
+   "options": [
+    "Can you lend",
+    "Can I lend",
+    "Do you lend"
+   ],
+   "hint": "Who gives the pencil, and who gets it?",
+   "level": 1
+  },
+  "w5-dialogue-002": {
+   "was": "___ take this book home, please? / Yes, you can. Show me your card.",
+   "lines": [
+    [
+     "Mia",
+     "___ take three books today?"
+    ],
+    [
+     "Librarian",
+     "Sorry, only two. Which ones do you want?"
+    ]
+   ],
+   "options": [
+    "Can I",
+    "Can you",
+    "I can"
+   ],
+   "hint": "Who wants the books? And is it a question?",
+   "level": 1
+  },
+  "w5-dialogue-005": {
+   "was": "___ have some rice, please? / Sure. Here you are.",
+   "lines": [
+    [
+     "Leo",
+     "Can I have pizza, please?"
+    ],
+    [
+     "Worker",
+     "___ We only have rice and chicken today."
+    ]
+   ],
+   "options": [
+    "Sorry, you can’t.",
+    "Yes, you can.",
+    "Sorry, you don’t."
+   ],
+   "hint": "Is there any pizza?",
+   "level": 1
+  },
+  "w5-can-short-001": {
+   "was": "Can you swim? ✓",
+   "prompt": "“Can you cut my hair?” “___ It’s my job!”",
+   "options": [
+    "Yes, I can.",
+    "No, I can’t.",
+    "Yes, I am."
+   ],
+   "hint": "What does this person do every day?",
+   "level": 1,
+   "explain": "“Can you cut my hair?” “Yes, I can. It’s my job!”"
+  },
+  "w5-can-short-002": {
+   "was": "Can you ride a horse? ✗",
+   "prompt": "“Can you ride a horse?” “___ I’m afraid of big animals.”",
+   "options": [
+    "No, I can’t.",
+    "Yes, I can.",
+    "No, I’m not."
+   ],
+   "hint": "Does this person go near horses?",
+   "level": 1,
+   "explain": "“Can you ride a horse?” “No, I can’t. I’m afraid of big animals.”"
+  },
+  "w5-can-short-003": {
+   "was": "Can I open the window? ✓",
+   "prompt": "“Can I use your laptop?” “___ My mom is working on it.”",
+   "options": [
+    "Sorry, you can’t.",
+    "Sure, you can.",
+    "Sorry, I can’t."
+   ],
+   "hint": "Who wants the laptop: you or I?",
+   "level": 2,
+   "explain": "“Can I use your laptop?” “Sorry, you can’t. My mom is working on it.”"
+  },
+  "w5-can-short-004": {
+   "was": "Can we play outside? ✗",
+   "prompt": "“Mom, can we play outside?” “___ But put on your boots!”",
+   "options": [
+    "Yes, you can.",
+    "No, you can’t.",
+    "Yes, you do."
+   ],
+   "hint": "Why does Mom talk about boots?",
+   "level": 1,
+   "explain": "“Mom, can we play outside?” “Yes, you can. But put on your boots!”"
+  },
+  "w5-can-short-005": {
+   "was": "Can you help me? ✓",
+   "prompt": "“Can you help me?” “___ I’m very busy, but Sam is free.”",
+   "options": [
+    "Sorry, I can’t.",
+    "Sorry, you can’t.",
+    "Of course I can."
+   ],
+   "hint": "Is this person busy or free?",
+   "level": 2,
+   "explain": "“Can you help me?” “Sorry, I can’t. I’m very busy, but Sam is free.”"
+  },
+  "w5-can-short-006": {
+   "was": "Can you lend me a pencil? ✓",
+   "prompt": "“Can you and Ana come at four?” “___ Our lesson ends at five.”",
+   "options": [
+    "No, we can’t.",
+    "No, they can’t.",
+    "Yes, we can."
+   ],
+   "hint": "you and Ana → the answer has …",
+   "level": 3,
+   "explain": "“Can you and Ana come at four?” “No, we can’t. Our lesson ends at five.”"
+  },
+  "w5-can-short-007": {
+   "was": "Can Leo play the guitar? ✗",
+   "prompt": "“Can Leo play the guitar?” “___ His first lesson is tomorrow.”",
+   "options": [
+    "No, he can’t.",
+    "Yes, he can.",
+    "No, he isn’t."
+   ],
+   "hint": "First lesson = he is a beginner.",
+   "level": 1,
+   "explain": "“Can Leo play the guitar?” “No, he can’t. His first lesson is tomorrow.”"
+  },
+  "w5-can-short-008": {
+   "was": "Can Ana speak French? ✓",
+   "prompt": "“Can your aunt speak Italian?” “___ She lives in Rome.”",
+   "options": [
+    "Yes, she can.",
+    "No, she can’t.",
+    "Yes, she is."
+   ],
+   "hint": "Which language do people speak in Rome?",
+   "level": 1,
+   "explain": "“Can your aunt speak Italian?” “Yes, she can. She lives in Rome.”"
+  },
+  "w5-can-short-009": {
+   "was": "Can a penguin fly? ✗",
+   "prompt": "“Can a turtle leave its shell?” “___ It is part of its body.”",
+   "options": [
+    "No, it can’t.",
+    "Yes, it can.",
+    "No, it isn’t."
+   ],
+   "hint": "Can you leave your skin at home?",
+   "level": 3,
+   "explain": "“Can a turtle leave its shell?” “No, it can’t. It is part of its body.”"
+  },
+  "w5-can-short-010": {
+   "was": "Can they come to the party? ✓",
+   "prompt": "“Can your cousins come to the party?” “___ They are on the train now!”",
+   "options": [
+    "Yes, they can.",
+    "No, they can’t.",
+    "Yes, they do."
+   ],
+   "hint": "Where are they going?",
+   "level": 1,
+   "explain": "“Can your cousins come to the party?” “Yes, they can. They are on the train now!”"
+  },
+  "w5-can-short-011": {
+   "was": "Can we use our books? ✗",
+   "prompt": "“Ms. Rosa, can we use our phones in the test?” “___ Put them in this box, please.”",
+   "options": [
+    "No, you can’t.",
+    "No, we can’t.",
+    "Yes, you can."
+   ],
+   "hint": "The teacher is talking to the class.",
+   "level": 2,
+   "explain": "“Ms. Rosa, can we use our phones in the test?” “No, you can’t. Put them in this box, please.”"
+  },
+  "w5-can-short-012": {
+   "was": "Can Sam cook pasta? ✓",
+   "prompt": "“Can Sam cook pasta?” “___ Everybody loves his spaghetti!”",
+   "options": [
+    "Yes, he can.",
+    "No, he can’t.",
+    "Yes, he is."
+   ],
+   "hint": "What do people think of his food?",
+   "level": 1,
+   "explain": "“Can Sam cook pasta?” “Yes, he can. Everybody loves his spaghetti!”"
+  },
+  "w5-can-short-013": {
+   "was": "Can Mia skate? ✗",
+   "prompt": "“Can this drone carry a pizza?” “___ It is as small as my hand.”",
+   "options": [
+    "No, it can’t.",
+    "Yes, it can.",
+    "No, it doesn’t."
+   ],
+   "hint": "Which one is bigger: the drone or the pizza?",
+   "level": 2,
+   "explain": "“Can this drone carry a pizza?” “No, it can’t. It is as small as my hand.”"
+  },
+  "w5-can-short-014": {
+   "was": "Can I have some water? ✓",
+   "prompt": "“Can I have the last piece of cake?” “___ I’m full.”",
+   "options": [
+    "Yes, you can.",
+    "Yes, I can.",
+    "No, you can’t."
+   ],
+   "hint": "Does the speaker want the cake?",
+   "level": 1,
+   "explain": "“Can I have the last piece of cake?” “Yes, you can. I’m full.”"
+  },
+  "w5-can-short-015": {
+   "was": "Can we sit together? ✓",
+   "prompt": "“Can Mia and I work together?” “___ But please talk quietly.”",
+   "options": [
+    "Yes, you can.",
+    "Yes, I can.",
+    "No, you can’t."
+   ],
+   "hint": "The teacher says “but”. Is the first part a yes or a no?",
+   "level": 2,
+   "explain": "“Can Mia and I work together?” “Yes, you can. But please talk quietly.”"
+  },
+  "w5-can-short-016": {
+   "was": "Can you see the moon? ✗",
+   "prompt": "“Can you see the moon?” “___ There are too many clouds.”",
+   "options": [
+    "No, I can’t.",
+    "No, it isn’t.",
+    "Yes, I can."
+   ],
+   "hint": "Clouds are in front of it.",
+   "level": 1,
+   "explain": "“Can you see the moon?” “No, I can’t. There are too many clouds.”"
+  },
+  "w5-can-short-017": {
+   "was": "Can Pepper swim? ✗",
+   "prompt": "“Can Pepper catch that bird?” “___ The bird is too fast.”",
+   "options": [
+    "No, it can’t.",
+    "No, it isn’t.",
+    "Yes, it can."
+   ],
+   "hint": "Who is faster?",
+   "level": 1,
+   "explain": "“Can Pepper catch that bird?” “No, it can’t. The bird is too fast.”"
+  },
+  "w5-can-short-018": {
+   "was": "Can you say that again? ✓",
+   "prompt": "“Can you read this word for me?” “___ It says DANGER.”",
+   "options": [
+    "Yes, I can.",
+    "Yes, you can.",
+    "No, I can’t."
+   ],
+   "hint": "The speaker knows the word.",
+   "level": 1,
+   "explain": "“Can you read this word for me?” “Yes, I can. It says DANGER.”"
+  },
+  "w5-can-short-019": {
+   "was": "Can I go home now? ✓",
+   "prompt": "“Can I go home now, Ms. Rosa?” “___ Your mom is at the door.”",
+   "options": [
+    "Yes, you can.",
+    "Yes, I can.",
+    "No, you can’t."
+   ],
+   "hint": "Why is Mom there?",
+   "level": 1,
+   "explain": "“Can I go home now, Ms. Rosa?” “Yes, you can. Your mom is at the door.”"
+  },
+  "w5-can-short-020": {
+   "was": "Can they hear us? ✗",
+   "prompt": "“Can the neighbors hear us?” “___ They are on vacation.”",
+   "options": [
+    "No, they can’t.",
+    "No, they aren’t.",
+    "Yes, they can."
+   ],
+   "hint": "Are the neighbors at home?",
+   "level": 1,
+   "explain": "“Can the neighbors hear us?” “No, they can’t. They are on vacation.”"
+  },
+  "w5-can-dialogue-001": {
+   "was": "Can you play chess? / ___ I play with my dad.",
+   "hint": "Who does Ana play chess with? So is it a yes or a no?",
+   "level": 1
+  },
+  "w5-can-dialogue-006": {
+   "was": "This box is very heavy. / I ___ carry it. I’m strong.",
+   "lines": [
+    [
+     "Leo",
+     "My lamp doesn’t work, and I want to read."
+    ],
+    [
+     "Grandpa",
+     "No problem. I ___ it. I have the right tools."
+    ]
+   ],
+   "options": [
+    "can fix",
+    "can’t fix",
+    "can fixes"
+   ],
+   "hint": "Does Grandpa need a repair shop?",
+   "level": 1
+  }
+ },
+ "add": [
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 2,
+   "hint": "“Ten” is a number, and you can count words.",
+   "from": "The parrot can say **ten words**.",
+   "sentence": "How many words can the parrot say?",
+   "extra": [
+    "does",
+    "much"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 1,
+   "hint": "Is it a person, a time or a place?",
+   "from": "We can see bats **in the old tower**.",
+   "sentence": "Where can we see bats?",
+   "extra": [
+    "do",
+    "Who"
+   ],
+   "also": [
+    "Where can you see bats?"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The underlined word is a person. Nothing else changes.",
+   "from": "**Grandpa** can repair the radio.",
+   "sentence": "Who can repair the radio?",
+   "extra": [
+    "Does",
+    "repairs"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The underlined words are things, not people.",
+   "from": "Leo can cook **pasta and eggs**.",
+   "sentence": "What can Leo cook?",
+   "extra": [
+    "does",
+    "cooks"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 3,
+   "hint": "Is an hour a distance or a time?",
+   "from": "A whale can stay under water **for an hour**.",
+   "sentence": "How long can a whale stay under water?",
+   "extra": [
+    "does",
+    "many"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The underlined words tell you the time.",
+   "from": "Visitors can feed the goats **at ten o’clock**.",
+   "sentence": "When can visitors feed the goats?",
+   "extra": [
+    "Where",
+    "do"
+   ],
+   "also": [
+    "What time can visitors feed the goats?"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 2,
+   "hint": "French and Turkish are …",
+   "from": "Ana can speak **French and Turkish**.",
+   "sentence": "Which languages can Ana speak?",
+   "extra": [
+    "does",
+    "speaks"
+   ],
+   "also": [
+    "What languages can Ana speak?"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 2,
+   "hint": "The underlined words are the reason.",
+   "from": "We can’t swim here **because of the jellyfish**.",
+   "sentence": "Why can’t we swim here?",
+   "extra": [
+    "don’t",
+    "How"
+   ],
+   "also": [
+    "Why can’t you swim here?"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 2,
+   "hint": "You want to know the number.",
+   "from": "**Twelve children** can sleep in this tent.",
+   "sentence": "How many children can sleep in this tent?",
+   "extra": [
+    "much",
+    "do"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 3,
+   "hint": "It isn’t about the time. It is about the distance.",
+   "from": "Mia can run **ten kilometers**.",
+   "sentence": "How far can Mia run?",
+   "extra": [
+    "long",
+    "does"
+   ],
+   "also": [
+    "How many kilometers can Mia run?"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 3,
+   "hint": "By boat, by plane, on foot: what do we ask about?",
+   "from": "You can get to the island **by boat**.",
+   "sentence": "How can I get to the island?",
+   "extra": [
+    "Where",
+    "do"
+   ],
+   "also": [
+    "How can you get to the island?",
+    "How can we get to the island?"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 2,
+   "hint": "The underlined words are two instruments.",
+   "from": "The twins can play **the violin and the piano**.",
+   "sentence": "What can the twins play?",
+   "extra": [
+    "do",
+    "plays"
+   ],
+   "also": [
+    "Which instruments can the twins play?",
+    "What instruments can the twins play?"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Sunday is a day. Which question word asks about time?",
+   "from": "Sam can meet us **on Sunday**.",
+   "sentence": "When can Sam meet us?",
+   "extra": [
+    "does",
+    "meets"
+   ],
+   "also": [
+    "When can Sam meet you?"
+   ]
+  },
+  {
+   "bank": "can-ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The sentence is negative, so the question is negative, too.",
+   "from": "Pepper can’t open **the new fridge**.",
+   "sentence": "What can’t Pepper open?",
+   "extra": [
+    "doesn’t",
+    "opens"
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "4 + 3 = ? Compare it with his money.",
+   "prompt": "Leo has six dollars. The museum ticket is four dollars, and a sandwich is three dollars. What is true?",
+   "options": [
+    "He can buy a ticket or a sandwich, but not both.",
+    "He can buy a ticket and a sandwich together.",
+    "He can’t buy a ticket for the museum today."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "How many kilos are still free?",
+   "prompt": "An elevator can carry 300 kilos. There are already 280 kilos in it. Who can still get in?",
+   "options": [
+    "A dog of 15 kilos.",
+    "A boy of 40 kilos.",
+    "Nobody, not even a cat."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Check every child: more or less than 1.30?",
+   "prompt": "Only children over 1.30 m can go on this ride. Sam is 1.35 m, Ana is 1.28 m, and Leo is 1.40 m. Who can go?",
+   "options": [
+    "Sam and Leo.",
+    "Ana and Leo.",
+    "All three friends."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Write the five days and cross out the bad ones.",
+   "prompt": "The friends want to meet from Monday to Friday. Ana can’t come on Monday or Tuesday. Sam can’t come on Wednesday. Leo can’t come on Friday. When can they all meet?",
+   "options": [
+    "On Thursday.",
+    "On Wednesday.",
+    "On Tuesday."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "What moves without legs and without wings?",
+   "prompt": "“My pet can’t walk, run or fly, but it can see me through the glass.” Which pet is it?",
+   "options": [
+    "A goldfish.",
+    "A hamster.",
+    "A canary."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Two tents can hold eight people. Is that enough?",
+   "prompt": "One tent can hold four people. There are nine of us. How many tents do we need?",
+   "options": [
+    "Three.",
+    "Two.",
+    "Nine."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Who has the last word here?",
+   "prompt": "“I can’t say yes, and I can’t say no. Ask your mother!” What does Dad mean?",
+   "options": [
+    "Mom decides.",
+    "He says yes.",
+    "Mom isn’t at home."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Two questions ask for a yes from the other person. One asks about their eyes.",
+   "prompt": "Which question does NOT ask “Is it OK?”",
+   "options": [
+    "Can you see the stage from there?",
+    "Can I use your scissors?",
+    "Can we leave early today?"
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "nobody = no person at all",
+   "prompt": "Which two sentences can’t both be true?",
+   "options": [
+    "“Nobody can open it.” – “Leo can open it.”",
+    "“Mia can ski.” – “Sam can’t ski.”",
+    "“I can cook.” – “I’m not cooking now.”"
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "microphone → voice, camera → picture",
+   "prompt": "Sam’s microphone is broken, but his camera works. What can Leo do in the video call?",
+   "options": [
+    "He can see Sam, but he can’t hear him.",
+    "He can hear Sam, but he can’t see him.",
+    "He can’t see or hear Sam at all."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Ten minutes are left. How many do we need?",
+   "prompt": "The library closes at five. It is ten to five now, and the bus takes twenty minutes. What is true?",
+   "options": [
+    "We can’t get there on time.",
+    "We can stay there for ten minutes.",
+    "We can get there before five."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Five children × two cookies = ?",
+   "prompt": "“Everyone can have two cookies,” says Mom. There are five children and nine cookies. What is the problem?",
+   "options": [
+    "One child can take only one.",
+    "Two children can’t take any.",
+    "One cookie is left on the plate."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "First find the room with the rule.",
+   "prompt": "You can take photos in the blue room, but not in the red room. The dinosaurs are in the blue room, and the mummy is in the red room. Which photo can’t Leo take?",
+   "options": [
+    "A photo of the mummy.",
+    "A photo of a dinosaur.",
+    "A photo of the blue walls."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "The first “can” is about her skill. And the “can’t”?",
+   "prompt": "“Can you drive, Aunt Nora?” “I can, but I can’t today. My car is at the garage.” What is true?",
+   "options": [
+    "She knows how to drive, but she has no car today.",
+    "She has a car today, but she doesn’t know how to drive.",
+    "She is learning to drive at the garage this week."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "What color is grass?",
+   "prompt": "A robot can find a red ball on the grass, but it can’t find a green one. Why not?",
+   "options": [
+    "Green on green is difficult to see.",
+    "The green ball is much too heavy.",
+    "The robot can’t move on the grass."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "There and back: do the math!",
+   "prompt": "Elif can swim 50 meters without a rest. The little island is 30 meters away, and there is no beach for a break. Can she swim there and back?",
+   "options": [
+    "No, it is too far for her.",
+    "Yes, because 30 is less than 50.",
+    "No, she can’t swim at all."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "What does a cat want, and how can it get out?",
+   "prompt": "Mia can’t find her cat. The kitchen window is open, and there is a bird in the garden. Where is Pepper, probably?",
+   "options": [
+    "In the garden.",
+    "In the fridge.",
+    "In Mia’s bed."
+   ]
+  },
+  {
+   "bank": "can-hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "“Under six”: is six under six?",
+   "prompt": "The sign says “Children under six can go in for free”. The twins are five, and their brother is six. How many tickets do the three children need?",
+   "options": [
+    "One.",
+    "Two.",
+    "Three."
+   ]
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Look at the verb after every can or can’t.",
+   "title": "Camp Kitchen Rules",
+   "lines": [
+    "You can use the small knives.",
+    "You can’t touch the hot oven.",
+    "Only the cook can uses the big machine.",
+    "You can’t wear sandals here.",
+    "Everyone can wash the dishes!"
+   ],
+   "wrong": 3,
+   "explain": "After can, the verb has no -s: Only the cook can use the big machine."
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "One line has a little word too many.",
+   "title": "My Robot, Zip",
+   "lines": [
+    "This is my robot, Zip.",
+    "It can to make breakfast.",
+    "It can’t go upstairs.",
+    "It has six arms, so it can hug three people."
+   ],
+   "wrong": 2,
+   "explain": "There is no “to” after can: It can make breakfast."
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Look at the word after the question word.",
+   "title": "Questions for the Zoo Guide",
+   "lines": [
+    "Can a lion climb a tree?",
+    "How fast can a giraffe run?",
+    "What can we give the monkeys?",
+    "Why you can’t feed the bears?",
+    "Where can we see the snakes?"
+   ],
+   "wrong": 4,
+   "explain": "In a question, can’t comes before the person: Why can’t you feed the bears?"
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "It is snowing: that is right. Where is an -ing wrong?",
+   "title": "Ana’s Snow Diary",
+   "lines": [
+    "It is snowing a lot today.",
+    "The buses can’t drive up the hill.",
+    "We can’t go to school!",
+    "Leo and I can making a snowman.",
+    "Pepper doesn’t like the cold snow."
+   ],
+   "wrong": 4,
+   "explain": "After can we use the base verb: Leo and I can make a snowman."
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "What do people need for a trip to another country?",
+   "title": "At the Airport",
+   "lines": [
+    "You can take a book on the plane.",
+    "You can buy a sandwich before the flight.",
+    "You can’t bring your passport to the airport.",
+    "You can’t take a big knife on the plane.",
+    "You can sleep during the flight."
+   ],
+   "wrong": 3,
+   "explain": "You need your passport at the airport, so you can bring it.",
+   "prompt": "The grammar is fine, but one line does not make sense. Which one?"
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 3,
+   "hint": "Read the title again. Which line is not a reason?",
+   "title": "Why Mia Can’t Come to the Party",
+   "lines": [
+    "Her grandparents are visiting her.",
+    "Her bike has a flat tire, and there is no bus.",
+    "She has a cold.",
+    "She can be there at four o’clock."
+   ],
+   "wrong": 4,
+   "explain": "The other lines are reasons to stay at home. This line says that she can come.",
+   "prompt": "One line does not fit the title. Which one?"
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 3,
+   "hint": "Check the last word in every line.",
+   "title": "Talent List",
+   "lines": [
+    "Mia can play three instruments.",
+    "Leo can sing very good.",
+    "Ana can dance on her toes.",
+    "The twins can juggle five balls.",
+    "Sam can’t sing, but he can whistle."
+   ],
+   "wrong": 2,
+   "explain": "We say sing well, not sing good: Leo can sing very well."
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Compare the first word of the question with the short answer.",
+   "title": "Interview with an Astronaut",
+   "lines": [
+    "“Can you see the Earth?” “Yes, I can.”",
+    "“Can you take a shower?” “No, I can’t.”",
+    "“Can your food fly away?” “Yes, it can!”",
+    "“Can your family call you?” “Yes, they do.”",
+    "“Can you sleep up there?” “Yes, but only in a bag.”"
+   ],
+   "wrong": 4,
+   "explain": "A question with can needs an answer with can: “Yes, they can.”"
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Think of the body of every animal.",
+   "title": "Animal Facts",
+   "lines": [
+    "Bats can fly at night.",
+    "Frogs can live in water and on land.",
+    "Snakes can run on four legs.",
+    "Owls can turn their heads very far.",
+    "Fish can’t close their eyes."
+   ],
+   "wrong": 3,
+   "explain": "Snakes have no legs, so they can’t run.",
+   "prompt": "The grammar is fine, but one line does not make sense. Which one?"
+  },
+  {
+   "bank": "can-spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Which line has two helping words?",
+   "title": "Note in the Escape Room",
+   "lines": [
+    "The key is behind the clock.",
+    "Can you see a number on the wall?",
+    "We don’t can open the red door.",
+    "I can’t reach the lamp.",
+    "Leo is tall, so he can help you."
+   ],
+   "wrong": 3,
+   "explain": "We don’t need “do” with can: We can’t open the red door."
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "Every question has its answer in the next line.",
+   "title": "At the Ticket Desk",
+   "lines": [
+    [
+     "Sam",
+     "Hello! Can I buy a ticket for the night tour?"
+    ],
+    [
+     "Clerk",
+     "Maybe. How old are you?"
+    ],
+    [
+     "Sam",
+     "I’m nine."
+    ],
+    [
+     "Clerk",
+     "Sorry, nine is too young. You can’t go without an adult."
+    ],
+    [
+     "Sam",
+     "My grandpa is outside. Can he come with me?"
+    ],
+    [
+     "Clerk",
+     "Of course he can! Two tickets, then."
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "First the problem, then the plan, then the surprise.",
+   "title": "Cat on the Roof",
+   "lines": [
+    [
+     "Mia",
+     "Help, Dad! Pepper is on the roof and can’t get down!"
+    ],
+    [
+     "Dad",
+     "Don’t worry. Where is our ladder?"
+    ],
+    [
+     "Mia",
+     "It’s in the garage, but I can’t carry it alone."
+    ],
+    [
+     "Dad",
+     "OK, I can take the other end."
+    ],
+    [
+     "Mia",
+     "Wait! Look! Pepper is behind you."
+    ],
+    [
+     "Dad",
+     "Oh! So it can get down without us!"
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "How does a phone call start and end?",
+   "title": "Wrong Number",
+   "lines": [
+    [
+     "Ana",
+     "Hello! Can I speak to Leo, please?"
+    ],
+    [
+     "Woman",
+     "Leo? There is no Leo here."
+    ],
+    [
+     "Ana",
+     "Oh! Is this 555 0142?"
+    ],
+    [
+     "Woman",
+     "No, it’s 555 0143."
+    ],
+    [
+     "Ana",
+     "I’m so sorry!"
+    ],
+    [
+     "Woman",
+     "No problem. Goodbye!"
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "Find the words that come back in the next line: eggs, Mrs. Bell, she …",
+   "title": "Pancakes without Eggs",
+   "lines": [
+    [
+     "Leo",
+     "Can you make pancakes, Grandpa?"
+    ],
+    [
+     "Grandpa",
+     "Yes, I can, but I need eggs, milk and flour."
+    ],
+    [
+     "Leo",
+     "There is milk and flour, but I can’t find any eggs."
+    ],
+    [
+     "Grandpa",
+     "Can you ask Mrs. Bell next door for two?"
+    ],
+    [
+     "Leo",
+     "No, I can’t. She isn’t at home."
+    ],
+    [
+     "Grandpa",
+     "Then let’s try my recipe without eggs!"
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "Two languages first, then the pictures.",
+   "title": "The New Girl",
+   "lines": [
+    [
+     "Mia",
+     "Hi! Can you speak English?"
+    ],
+    [
+     "Yuki",
+     "Only a little. Can you speak Japanese?"
+    ],
+    [
+     "Mia",
+     "No, I can’t. But we can draw pictures!"
+    ],
+    [
+     "Yuki",
+     "Great idea! Look at my picture. It has long ears."
+    ],
+    [
+     "Mia",
+     "It’s a rabbit! What is “rabbit” in Japanese?"
+    ],
+    [
+     "Yuki",
+     "It’s “usagi”."
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "One idea doesn’t work. Who is the next idea?",
+   "title": "Who Can Be the Goalkeeper?",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "We need a goalkeeper. Who can catch well?"
+    ],
+    [
+     "Leo",
+     "Ana can! She never drops a ball."
+    ],
+    [
+     "Ana",
+     "Sorry, I can’t play today. My finger hurts."
+    ],
+    [
+     "Ms. Rosa",
+     "OK, Ana, you can watch the time. Leo, what about you?"
+    ],
+    [
+     "Leo",
+     "Me? I can try, but I’m not very tall!"
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "Arms first, then ears. What does “them” mean?",
+   "title": "At the Robot Doctor",
+   "lines": [
+    [
+     "Sam",
+     "My robot doesn’t answer me. Can you help?"
+    ],
+    [
+     "Doctor",
+     "Maybe. Can it move its arms?"
+    ],
+    [
+     "Sam",
+     "Yes, it can. It waves all the time."
+    ],
+    [
+     "Doctor",
+     "Then the battery is fine. Can I look at its ears?"
+    ],
+    [
+     "Sam",
+     "Sure. They are under this hat."
+    ],
+    [
+     "Doctor",
+     "Aha! There is chewing gum in them!"
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "Use the code yourself: what is 25, 5, 19?",
+   "title": "The Secret Code",
+   "lines": [
+    [
+     "Leo",
+     "I can’t read your message, Ana. There are only numbers!"
+    ],
+    [
+     "Ana",
+     "It’s a code. 1 is A, 2 is B, 3 is C …"
+    ],
+    [
+     "Leo",
+     "So 3, 1, 20 is CAT!"
+    ],
+    [
+     "Ana",
+     "Right! Can you write a word to me in the same code?"
+    ],
+    [
+     "Leo",
+     "Easy! 25, 5, 19."
+    ],
+    [
+     "Ana",
+     "That’s YES! You can do it!"
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "Name, number, call: what comes first?",
+   "title": "Can We Keep It?",
+   "lines": [
+    [
+     "Sam",
+     "Mom, there is a little dog in the garden! Can we keep it?"
+    ],
+    [
+     "Mom",
+     "No, we can’t. It has a family. Is there a name on its collar?"
+    ],
+    [
+     "Sam",
+     "Yes. It says “Biscuit”, and there is a phone number, too."
+    ],
+    [
+     "Mom",
+     "Good. Can you read the number to me?"
+    ],
+    [
+     "Sam",
+     "Yes. It’s 555 0170."
+    ],
+    [
+     "Mom",
+     "Thanks. I’m calling the family now."
+    ]
+   ]
+  },
+  {
+   "bank": "can-lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "Who asks? Who is the talk about? What does he get?",
+   "title": "On the Boat",
+   "lines": [
+    [
+     "Guide",
+     "Welcome to the boat trip! Can everybody swim?"
+    ],
+    [
+     "Mia",
+     "Almost everybody. Leo can’t swim very well."
+    ],
+    [
+     "Guide",
+     "No problem. He can wear this orange jacket."
+    ],
+    [
+     "Leo",
+     "Oh no! Do I look like an orange fish in it?"
+    ],
+    [
+     "Guide",
+     "Yes, but you are a very safe fish!"
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 1,
+   "hint": "✓ = it is possible, ✗ = it isn’t. Begin with a capital letter.",
+   "title": "Animals: Yes or No?",
+   "rows": [
+    [
+     "a duck / swim and fly ✓",
+     "A duck can swim and fly.",
+     "A duck can fly and swim."
+    ],
+    [
+     "a snail / run ✗",
+     "A snail can’t run."
+    ],
+    [
+     "monkeys / climb trees ✓",
+     "Monkeys can climb trees."
+    ],
+    [
+     "snakes / walk ✗",
+     "Snakes can’t walk."
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 1,
+   "hint": "Rita is one robot, but the verb gets no ending.",
+   "title": "Robot Rita",
+   "rows": [
+    [
+     "Rita / juggle ✓",
+     "Rita can juggle."
+    ],
+    [
+     "Rita / open a door ✗",
+     "Rita can’t open a door."
+    ],
+    [
+     "Rita / speak six languages ✓",
+     "Rita can speak six languages."
+    ],
+    [
+     "Rita / feel happy ✗",
+     "Rita can’t feel happy."
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 1,
+   "hint": "Is it OK or not? Look at the sign after every note.",
+   "title": "Museum Rules",
+   "rows": [
+    [
+     "you / take photos ✓",
+     "You can take photos."
+    ],
+    [
+     "you / touch the statues ✗",
+     "You can’t touch the statues."
+    ],
+    [
+     "you / eat in the café ✓",
+     "You can eat in the café."
+    ],
+    [
+     "you / bring a dog ✗",
+     "You can’t bring a dog."
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 2,
+   "hint": "The question word is first. If there is none, start with the helping word.",
+   "title": "Questions for a New Friend",
+   "rows": [
+    [
+     "you / skate ?",
+     "Can you skate?"
+    ],
+    [
+     "your parents / speak English ?",
+     "Can your parents speak English?"
+    ],
+    [
+     "what / you / cook ?",
+     "What can you cook?"
+    ],
+    [
+     "when / we / meet ?",
+     "When can we meet?"
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 2,
+   "hint": "Every sentence ends with a question mark.",
+   "title": "Ask Politely",
+   "rows": [
+    [
+     "I / sit here ?",
+     "Can I sit here?",
+     "Can I sit here, please?"
+    ],
+    [
+     "you / open this jar ?",
+     "Can you open this jar?",
+     "Can you open this jar, please?"
+    ],
+    [
+     "we / have the menu ?",
+     "Can we have the menu?",
+     "Can we have the menu, please?"
+    ],
+    [
+     "you / say that again ?",
+     "Can you say that again?",
+     "Can you say that again, please?"
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 1,
+   "hint": "Change only one thing: put the right helping word after the person.",
+   "title": "Notes about the Show",
+   "rows": [
+    [
+     "Leo / walk on his hands ✓",
+     "Leo can walk on his hands."
+    ],
+    [
+     "Ana / whistle ✗",
+     "Ana can’t whistle."
+    ],
+    [
+     "the twins / dance ✓",
+     "The twins can dance."
+    ],
+    [
+     "Sam / remember his words ✗",
+     "Sam can’t remember his words."
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 3,
+   "hint": "Use “come” and “because”: name + come + because + he / she / they …",
+   "title": "Who Is Coming on Saturday?",
+   "rows": [
+    [
+     "Mia ✓ (free)",
+     "Mia can come because she is free.",
+     "Mia can come because she’s free."
+    ],
+    [
+     "Ana ✗ (ill)",
+     "Ana can’t come because she is ill.",
+     "Ana can’t come because she’s ill."
+    ],
+    [
+     "Leo ✗ (at camp)",
+     "Leo can’t come because he is at camp.",
+     "Leo can’t come because he’s at camp."
+    ],
+    [
+     "the twins ✗ (busy)",
+     "The twins can’t come because they are busy.",
+     "The twins can’t come because they’re busy."
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 3,
+   "hint": "Join the two halves with “, but” and use he, she or they.",
+   "title": "One Yes, One No",
+   "rows": [
+    [
+     "Sam / ski ✓ skate ✗",
+     "Sam can ski, but he can’t skate."
+    ],
+    [
+     "Ana / read music ✓ sing ✗",
+     "Ana can read music, but she can’t sing."
+    ],
+    [
+     "penguins / swim ✓ fly ✗",
+     "Penguins can swim, but they can’t fly."
+    ],
+    [
+     "my uncle / drive ✓ park ✗",
+     "My uncle can drive, but he can’t park."
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 3,
+   "hint": "The helping word stands before “you” in every question.",
+   "title": "Interview with a Diver",
+   "rows": [
+    [
+     "how long / you / stay under water ?",
+     "How long can you stay under water?"
+    ],
+    [
+     "what / you / see at night ?",
+     "What can you see at night?"
+    ],
+    [
+     "you / talk to your friends there ?",
+     "Can you talk to your friends there?"
+    ],
+    [
+     "how many fish / you / name ?",
+     "How many fish can you name?"
+    ]
+   ]
+  },
+  {
+   "bank": "can-write",
+   "type": "write",
+   "level": 2,
+   "hint": "The notes give you the right order of the words.",
+   "title": "Letter from the Lake Camp",
+   "rows": [
+    [
+     "we / swim before breakfast ✓",
+     "We can swim before breakfast."
+    ],
+    [
+     "we / use our phones ✗",
+     "We can’t use our phones."
+    ],
+    [
+     "our parents / visit us on Sunday ✓",
+     "Our parents can visit us on Sunday."
+    ],
+    [
+     "the little children / stay up late ✗",
+     "The little children can’t stay up late."
+    ]
+   ]
+  },
+  {
+   "bank": "can-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "When is Leo free?",
+   "lines": [
+    [
+     "Ana",
+     "Can you come to the cinema at six?"
+    ],
+    [
+     "Leo",
+     "Sorry, my training ends at seven."
+    ],
+    [
+     "Ana",
+     "___ There is another film then."
+    ],
+    [
+     "Leo",
+     "Yes, that’s perfect!"
+    ]
+   ],
+   "options": [
+    "Can you come at eight?",
+    "Can you come at half past six?",
+    "Can you come at five?"
+   ]
+  },
+  {
+   "bank": "can-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "hint": "There are two ways to pay. One isn’t possible today.",
+   "lines": [
+    [
+     "Sam",
+     "Can I pay by card here?"
+    ],
+    [
+     "Clerk",
+     "Sorry, our card machine is broken."
+    ],
+    [
+     "Sam",
+     "___"
+    ],
+    [
+     "Clerk",
+     "Yes, of course. That’s five dollars."
+    ]
+   ],
+   "options": [
+    "Then can I pay in cash?",
+    "Then can you pay for me?",
+    "Then can I use my card?"
+   ]
+  },
+  {
+   "bank": "can-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "hint": "Tea and toast are things, not people or places.",
+   "lines": [
+    [
+     "Mia",
+     "___"
+    ],
+    [
+     "Grandpa",
+     "Only tea and toast! Grandma is the cook in this house."
+    ]
+   ],
+   "options": [
+    "What can you cook, Grandpa?",
+    "Where can you cook, Grandpa?",
+    "Who can cook here, Grandpa?"
+   ]
+  },
+  {
+   "bank": "can-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "hint": "Ana wants to help and asks a question in English.",
+   "lines": [
+    [
+     "Tourist",
+     "Excuse me. Can you speak English?"
+    ],
+    [
+     "Ana",
+     "___ How can I help you?"
+    ],
+    [
+     "Tourist",
+     "I can’t find the castle."
+    ]
+   ],
+   "options": [
+    "Yes, a little.",
+    "No, not a word.",
+    "Yes, you can."
+   ]
+  },
+  {
+   "bank": "can-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "hint": "What kind of answer does “How many” need?",
+   "lines": [
+    [
+     "Leo",
+     "How many balls can you juggle?"
+    ],
+    [
+     "Clown",
+     "___"
+    ],
+    [
+     "Leo",
+     "Wow! I can juggle only two!"
+    ]
+   ],
+   "options": [
+    "Seven.",
+    "Every evening.",
+    "Yes, I can."
+   ]
+  },
+  {
+   "bank": "can-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "hint": "Dad says thanks. Why?",
+   "lines": [
+    [
+     "Dad",
+     "Who can take Pepper to the vet tomorrow?"
+    ],
+    [
+     "Sam",
+     "___ I’m free after school."
+    ],
+    [
+     "Dad",
+     "Thanks, Sam! You’re a big help."
+    ]
+   ],
+   "options": [
+    "I can.",
+    "I can’t.",
+    "I do."
+   ]
+  },
+  {
+   "bank": "can-halves",
+   "type": "cloze",
+   "level": 3,
+   "hint": "Imagine the place of every sign. What is OK there, and what isn’t?",
+   "title": "What Does the Sign Mean?",
+   "list": [
+    "“Quiet, please!” means: [you can’t talk loudly].",
+    "“Exit only” means: [you can’t go in here].",
+    "“Free Wi-Fi” means: [you can use the internet].",
+    "“Out of order” means: [you can’t use this machine].",
+    "“Open 24 hours” means: [you can come at midnight]."
+   ],
+   "extra": [
+    "you can’t open the internet"
+   ]
+  },
+  {
+   "bank": "can-halves",
+   "type": "cloze",
+   "level": 2,
+   "hint": "What is every thing good for?",
+   "title": "Useful Things",
+   "list": [
+    "With a microscope, [you can see very small things].",
+    "With a parachute, [you can jump from a plane].",
+    "With a calculator, [you can do math very fast].",
+    "With a life jacket, [you can stay on top of the water].",
+    "Without the password, [you can’t open this file]."
+   ],
+   "extra": [
+    "you can’t swim without a teacher"
+   ]
+  },
+  {
+   "bank": "can-text",
+   "type": "cloze",
+   "level": 3,
+   "hint": "Life in space is different: people and things fly around. Think about every gap.",
+   "title": "An Email from Space",
+   "text": "Hi Leo!\n\nGreetings from the space station! Life is strange here. We [can’t walk|walk], so we fly from room to room. I [can sleep|sleep] on the wall or on the ceiling! We [can’t take|take] a shower, because the water flies away.\n\nWe work a lot, but the window is my favorite place. From there, I [can see|see] your city at night. And I’m not lonely, because I [can talk|talk] to my family on a screen every Sunday.\n\nOnly one thing is sad: I [can’t smell|smell] fresh bread up here. [Can you send|you / send] me some?\n\nLove, Aunt Nora",
+   "extra": [
+    "can walks",
+    "can’t see"
+   ]
+  },
+  {
+   "bank": "can-text",
+   "type": "cloze",
+   "level": 2,
+   "hint": "Look at the speaker: who asks, and who answers? “it” is the dog or the castle.",
+   "title": "Lost in the City",
+   "talk": [
+    [
+     "Tourist",
+     "Excuse me! [Can you help|you / help] us? We [can’t find|find] the castle."
+    ],
+    [
+     "Sam",
+     "Sure! You [can see|see] it from this corner. Look, it’s on the hill."
+    ],
+    [
+     "Tourist",
+     "Oh, that’s far! [Can we go|we / go] there by bus?"
+    ],
+    [
+     "Sam",
+     "No, [you can’t|✗]. The streets are too narrow. But you [can take|take] the little red train."
+    ],
+    [
+     "Tourist",
+     "And our dog? Can it come, too?"
+    ],
+    [
+     "Sam",
+     "Yes, [it can|✓]. Dogs travel for free!"
+    ]
+   ],
+   "extra": [
+    "we can’t",
+    "can takes"
+   ]
+  },
+  {
+   "bank": "can-decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Who speaks German? Is he there on that day?",
+   "card": "can-guides",
+   "statement": "A family from Germany can come on Saturday and have a guide in German.",
+   "answer": false,
+   "explain": "Only Hans speaks German, and he isn’t there on Saturdays."
+  },
+  {
+   "bank": "can-decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Find the Turkish guide. Then look at the lines with ✗.",
+   "card": "can-guides",
+   "statement": "On Mondays, no guide can speak Turkish with the visitors.",
+   "answer": true,
+   "explain": "Only Elif speaks Turkish, and she isn’t there on Mondays."
+  },
+  {
+   "bank": "can-decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "Which languages do they share?",
+   "card": "can-guides",
+   "statement": "Elif and Luis can talk to each other in Spanish.",
+   "answer": false,
+   "explain": "Luis can speak Spanish, but Elif can’t."
+  },
+  {
+   "bank": "can-decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "Count the guides with English.",
+   "card": "can-guides",
+   "statement": "On a Wednesday, two guides can help a visitor from England.",
+   "answer": true,
+   "explain": "Elif and Hans can speak English, and both are there on Wednesdays."
+  }
+ ],
+ "cards": {
+  "can-club": {
+   "title": "The talent club",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "Mia: sing in English and Turkish"
+    },
+    {
+     "mark": "no",
+     "text": "Mia: juggle"
+    },
+    {
+     "mark": "yes",
+     "text": "Leo: juggle, do magic"
+    },
+    {
+     "mark": "no",
+     "text": "Leo: sing"
+    }
+   ]
+  },
+  "can-pool": {
+   "title": "The skate park",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "open from 9 to 6"
+    },
+    {
+     "mark": "yes",
+     "text": "children under 8: only with an adult"
+    },
+    {
+     "mark": "no",
+     "text": "skating without a helmet"
+    },
+    {
+     "mark": "no",
+     "text": "dogs"
+    }
+   ]
+  },
+  "can-animals": {
+   "title": "Amazing animals",
+   "text": "A dolphin can jump six meters out of the water, but it can’t breathe under water. An ant can carry things much heavier than itself. A kangaroo can jump very far, but it can’t walk backwards easily."
+  },
+  "can-robot": {
+   "title": "Robo, the library robot",
+   "text": "Robo can find any book in ten seconds, and it can read to children in three languages. But it can’t understand jokes. After eight hours of work, Robo can’t move. It needs electricity!"
+  },
+  "can-guides": {
+   "title": "Museum guides",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "Elif: Turkish and English"
+    },
+    {
+     "mark": "yes",
+     "text": "Hans: German and English"
+    },
+    {
+     "mark": "yes",
+     "text": "Luis: Spanish"
+    },
+    {
+     "mark": "no",
+     "text": "Elif: not on Mondays"
+    },
+    {
+     "mark": "no",
+     "text": "Hans: not on Saturdays"
+    }
+   ]
+  }
+ },
+ "passages": {
+  "can-circus": {
+   "title": "The School Show",
+   "text": "It is five o’clock, and the school show starts at six. There are three problems! Mia can play the drums, but she can’t find her drumsticks. Ana can dance, but the music machine is broken. And Leo can walk on his hands, but today his arm hurts.\n\n“What can we do?” asks Ms. Rosa.\n\nSam can’t sing, dance or play music, but he can repair things. He opens the machine, and suddenly there is music! Then he looks at Mia. “I have an idea,” he says. “You can use two wooden spoons!”",
+   "questions": [
+    {
+     "prompt": "How much time is there before the show?",
+     "options": [
+      "One hour.",
+      "Five hours.",
+      "Six hours."
+     ],
+     "hint": "It is five now. When does the show start?",
+     "level": 1
+    },
+    {
+     "prompt": "Why can’t Leo do his act today?",
+     "options": [
+      "His arm hurts.",
+      "The music is broken.",
+      "He can’t find his things."
+     ],
+     "hint": "Everyone has a different problem. Which one is Leo’s?",
+     "level": 1
+    },
+    {
+     "prompt": "What is Sam good at?",
+     "options": [
+      "Repairing things.",
+      "Dancing.",
+      "Playing music."
+     ],
+     "hint": "Read the sentence with “but” about Sam.",
+     "level": 1
+    },
+    {
+     "prompt": "Who does Sam help first?",
+     "options": [
+      "Ana.",
+      "Mia.",
+      "Leo."
+     ],
+     "hint": "What does he do first, and who needs it?",
+     "level": 2
+    },
+    {
+     "prompt": "What does Mia need the wooden spoons for?",
+     "options": [
+      "For playing the drums.",
+      "For cooking dinner.",
+      "For opening the machine."
+     ],
+     "hint": "What is she looking for?",
+     "level": 2
+    },
+    {
+     "prompt": "Whose problem is still there at the end?",
+     "options": [
+      "Leo’s.",
+      "Mia’s.",
+      "Ana’s."
+     ],
+     "hint": "Sam finds an answer for two friends. Who is the third?",
+     "level": 3
+    }
+   ]
+  },
+  "can-parrot": {
+   "title": "Kiki and the Cookie Box",
+   "text": "Kiki is my grandpa’s green parrot. She can say thirty words, but she can’t say my name. She calls me “Cookie”!\n\nKiki can open every door in the house, so Grandpa keeps the cookies in a box with a lock. Only he has the key.\n\nToday the box is empty. “Who is the thief?” asks Grandpa. Nobody answers. Then Kiki speaks, and she sounds just like Grandpa: “Mmm! One more cookie, and then I’m going to bed!”\n\nGrandpa’s face is suddenly very red.",
+   "questions": [
+    {
+     "prompt": "What can’t Kiki say?",
+     "options": [
+      "The writer’s name.",
+      "The word “cookie”.",
+      "Thirty words."
+     ],
+     "hint": "Read the first part.",
+     "level": 1
+    },
+    {
+     "prompt": "Why is there a lock on the cookie box?",
+     "options": [
+      "Kiki can open doors.",
+      "The cookies are very old.",
+      "Grandpa doesn’t like cookies."
+     ],
+     "hint": "Look at the word “so” in the second part.",
+     "level": 1
+    },
+    {
+     "prompt": "Who can open the box?",
+     "options": [
+      "Only Grandpa.",
+      "Only Kiki.",
+      "Everybody in the house."
+     ],
+     "hint": "Who has the key?",
+     "level": 1
+    },
+    {
+     "prompt": "How does Kiki know the sentence “One more cookie”?",
+     "options": [
+      "She hears it from Grandpa.",
+      "She hears it from the writer.",
+      "She reads it on the box."
+     ],
+     "hint": "Whose voice does she use?",
+     "level": 2
+    },
+    {
+     "prompt": "Who really eats the cookies?",
+     "options": [
+      "Grandpa.",
+      "Kiki.",
+      "The writer."
+     ],
+     "hint": "Put the clues together: the key and the voice.",
+     "level": 3
+    },
+    {
+     "prompt": "Why is Grandpa’s face red?",
+     "options": [
+      "Everybody knows his secret now.",
+      "He is angry with the writer.",
+      "He is too hot in his bed."
+     ],
+     "hint": "How do you feel when people find out?",
+     "level": 3
+    }
+   ]
+  },
+  "can-story-key": {
+   "title": "The Locked Gym",
+   "text": "It is raining, and the basketball team is standing outside the gym. The door is locked! “Can you open it?” Mia asks Leo. Leo pulls hard, but he can’t.\n\nSam looks up. There is a small open window above the door. “I can climb,” he says, “but I can’t go through that window. I’m too big.” Everybody looks at Ana. Ana is small, and she can climb like a cat.\n\n“Wait!” says Mia. “It’s dangerous. Can we think for a minute first?” Then she hears a sound. Somebody is singing behind them. It is Mr. Reed, the janitor!\n\n“Can you help us, please?” shout the children. Mr. Reed laughs and pushes the door. It opens! “You can’t pull this door,” he says. “You can only push it.”",
+   "image": "gym",
+   "long": true,
+   "questions": [
+    {
+     "prompt": "Who tries to open the door first?",
+     "options": [
+      "Leo.",
+      "Sam.",
+      "Mr. Reed."
+     ],
+     "hint": "Who pulls hard?",
+     "level": 1
+    },
+    {
+     "prompt": "Which sentence is true about Sam?",
+     "options": [
+      "He can climb, but he is too big for the window.",
+      "He is small, but he can’t climb very well.",
+      "He can go through the window, but he is afraid."
+     ],
+     "hint": "Read Sam’s words again.",
+     "level": 1
+    },
+    {
+     "prompt": "Why does everybody look at Ana?",
+     "options": [
+      "She is the right size for the window.",
+      "She is the best basketball player.",
+      "She has a key in her bag."
+     ],
+     "hint": "What do they need for Sam’s idea?",
+     "level": 2
+    },
+    {
+     "prompt": "“It’s dangerous,” says Mia. What is “it”?",
+     "options": [
+      "Climbing through the window.",
+      "Standing in the rain.",
+      "Pulling the door."
+     ],
+     "hint": "What are the children thinking about at that moment?",
+     "level": 2
+    },
+    {
+     "prompt": "How do the children find Mr. Reed?",
+     "options": [
+      "They hear him.",
+      "They see him in the window.",
+      "They call him on the phone."
+     ],
+     "hint": "Which sense do they use: eyes or ears?",
+     "level": 1
+    },
+    {
+     "prompt": "Why can’t Leo open the door?",
+     "options": [
+      "He is pulling, not pushing.",
+      "He isn’t strong enough.",
+      "He has the wrong key."
+     ],
+     "hint": "What does Mr. Reed do differently?",
+     "level": 2
+    },
+    {
+     "prompt": "Is the door really locked?",
+     "options": [
+      "No, the children only think so.",
+      "Yes, and Mr. Reed has the key.",
+      "Yes, but the window is open."
+     ],
+     "hint": "Does Mr. Reed use a key?",
+     "level": 3
+    },
+    {
+     "prompt": "Why does Mr. Reed laugh?",
+     "options": [
+      "The answer to the problem is so easy.",
+      "The children are singing with him.",
+      "Ana looks like a cat."
+     ],
+     "hint": "Think of the last two sentences.",
+     "level": 3
+    },
+    {
+     "prompt": "What can we learn from the story?",
+     "options": [
+      "Try the easy ideas before the dangerous ones.",
+      "A strong person can open every door.",
+      "Windows are better than doors."
+     ],
+     "hint": "Which idea is dangerous? Which one works?",
+     "level": 3
+    }
+   ]
+  },
+  "can-story-talent": {
+   "title": "I Can’t Do Anything!",
+   "text": "The talent show is on Friday, and Leo is worried. “Mia can sing,” he says. “Ana can dance, and Sam can do magic. But I can’t do anything!”\n\n“That’s not true,” says Ana. “You can run fast.” “I can’t run on a stage!” says Leo.\n\nOn Thursday, the friends practice. Mia is nervous and forgets the words of her song. Leo makes a funny face and tells a joke about a singing fish. Mia laughs so much that she isn’t nervous anymore. Then Sam drops his cards, and Leo tells another joke.\n\n“Leo,” says Ms. Rosa from the back of the room, “can you do that on Friday? We need someone to talk between the acts.”\n\nOn Friday, two hundred people laugh. Leo can do something very well.",
+   "image": "auditorium",
+   "long": true,
+   "questions": [
+    {
+     "prompt": "Why is Leo worried?",
+     "options": [
+      "He thinks he has no talent.",
+      "He can’t find his friends.",
+      "He is afraid of Ms. Rosa."
+     ],
+     "hint": "Read the title again.",
+     "level": 1
+    },
+    {
+     "prompt": "Who can do magic?",
+     "options": [
+      "Sam.",
+      "Ana.",
+      "Mia."
+     ],
+     "hint": "Read Leo’s first words.",
+     "level": 1
+    },
+    {
+     "prompt": "Why doesn’t Leo like Ana’s idea?",
+     "options": [
+      "A stage is no place for a race.",
+      "He can’t run very fast.",
+      "He is tired of running."
+     ],
+     "hint": "How big is a stage?",
+     "level": 2
+    },
+    {
+     "prompt": "What happens first on Thursday?",
+     "options": [
+      "Mia forgets her words.",
+      "Sam drops his cards.",
+      "Ms. Rosa asks Leo a question."
+     ],
+     "hint": "Look for “then”. What comes before it?",
+     "level": 2
+    },
+    {
+     "prompt": "How does Leo help Mia?",
+     "options": [
+      "He makes her laugh.",
+      "He sings with her.",
+      "He writes the words on a card."
+     ],
+     "hint": "What happens after his joke?",
+     "level": 1
+    },
+    {
+     "prompt": "“Can you do that on Friday?” What is “that”?",
+     "options": [
+      "Telling jokes.",
+      "Dropping cards.",
+      "Running fast."
+     ],
+     "hint": "What is Leo doing just before Ms. Rosa speaks?",
+     "level": 2
+    },
+    {
+     "prompt": "When does Leo talk in the show?",
+     "options": [
+      "After one act and before the next one.",
+      "Only at the start of the show.",
+      "After the last act."
+     ],
+     "hint": "between A and B",
+     "level": 2
+    },
+    {
+     "prompt": "How do we know that Leo is good on Friday?",
+     "options": [
+      "Two hundred people laugh.",
+      "Ms. Rosa gives him a prize.",
+      "Mia isn’t nervous."
+     ],
+     "hint": "Look at the last part.",
+     "level": 2
+    },
+    {
+     "prompt": "What does Leo learn about himself?",
+     "options": [
+      "Making people laugh is a talent, too.",
+      "A talent is always sport or music.",
+      "He can sing better than Mia."
+     ],
+     "hint": "The story starts with “I can’t”. How does it end?",
+     "level": 3
+    }
+   ]
+  },
+  "can-ad-helpy": {
+   "title": "Buy a Helpy 3000!",
+   "text": "Are you tired of housework? Meet Helpy 3000! This robot can cook ten dishes, make your bed and walk your dog. It can talk, but it can’t sing. (Sorry!)\n\nHelpy can work for six hours. Then it needs electricity for one hour.\n\nPlease read this first! Helpy can’t swim, so don’t put it in the bath. And it can’t see the difference between a cat and a pillow, so keep your cat away from the washing machine!\n\nOnly 999 dollars. You can try it at home for one week. You don’t like it? Send it back!",
+   "bank": "can-story",
+   "questions": [
+    {
+     "prompt": "What can Helpy do?",
+     "options": [
+      "Make your bed.",
+      "Sing a song.",
+      "Swim in the bath."
+     ],
+     "hint": "Two of these are problems for Helpy.",
+     "level": 1
+    },
+    {
+     "prompt": "What kind of text is this?",
+     "options": [
+      "An advertisement.",
+      "A school rule.",
+      "A letter to a friend."
+     ],
+     "hint": "Somebody wants your 999 dollars!",
+     "level": 1
+    },
+    {
+     "prompt": "Helpy starts work at nine in the morning. When does it need electricity?",
+     "options": [
+      "At three o’clock.",
+      "At six o’clock.",
+      "At ten o’clock."
+     ],
+     "hint": "Count six hours from nine.",
+     "level": 2
+    },
+    {
+     "prompt": "Why is Helpy a problem for cats?",
+     "options": [
+      "It thinks a cat is a pillow.",
+      "It doesn’t like animals.",
+      "It can walk only dogs."
+     ],
+     "hint": "Which two things look the same to Helpy?",
+     "level": 2
+    },
+    {
+     "prompt": "What does “keep your cat away from” mean here?",
+     "options": [
+      "Don’t let the cat go near it.",
+      "Put the cat into it.",
+      "Give the cat to a friend."
+     ],
+     "hint": "Is the washing machine a good place for a cat?",
+     "level": 2
+    },
+    {
+     "prompt": "You have a Helpy, and after three days you don’t like it. What can you do?",
+     "options": [
+      "Send it back, because it’s not too late.",
+      "Nothing, because the week is over.",
+      "Pay 999 dollars for a new one."
+     ],
+     "hint": "Compare three days and one week.",
+     "level": 3
+    }
+   ]
+  },
+  "can-fact-axolotl": {
+   "title": "Animal Fact File: The Axolotl",
+   "text": "Home: a lake in Mexico\n\nSize: about 25 centimeters\n\nFood: worms and small fish\n\nIt can: live under water all its life, and grow a new leg or even a new tail!\n\nIt can’t: close its eyes, or see very well. It finds its food with its nose.\n\nProblem: The water in the lake is dirty, and there are only a few axolotls there today.\n\nDid you know? Its mouth looks like a big smile, so people always think it is happy. But an axolotl can’t really smile!",
+   "bank": "can-story",
+   "questions": [
+    {
+     "prompt": "How does an axolotl find its food?",
+     "options": [
+      "With its nose.",
+      "With its eyes.",
+      "With its tail."
+     ],
+     "hint": "One part of its body doesn’t work very well.",
+     "level": 1
+    },
+    {
+     "prompt": "An axolotl loses a leg. What happens then?",
+     "options": [
+      "It gets a new one.",
+      "It can’t swim or eat.",
+      "It leaves the water."
+     ],
+     "hint": "Read the line “It can”.",
+     "level": 1
+    },
+    {
+     "prompt": "Why do people think it is happy?",
+     "options": [
+      "Because of the form of its mouth.",
+      "Because it can close its eyes.",
+      "Because it lives in a nice lake."
+     ],
+     "hint": "Read the last part.",
+     "level": 1
+    },
+    {
+     "prompt": "Which sentence is true?",
+     "options": [
+      "It sleeps with open eyes.",
+      "It is longer than one meter.",
+      "It walks on land at night."
+     ],
+     "hint": "What can’t it do with its eyes?",
+     "level": 3
+    },
+    {
+     "prompt": "How can people help the axolotls in the lake?",
+     "options": [
+      "They can clean the water.",
+      "They can give them new legs.",
+      "They can make them smile."
+     ],
+     "hint": "What is the problem there?",
+     "level": 2
+    },
+    {
+     "prompt": "Where can you find a text like this?",
+     "options": [
+      "In a book about animals.",
+      "On a restaurant menu.",
+      "In a letter from a friend."
+     ],
+     "hint": "It has short facts and no story.",
+     "level": 1
+    }
+   ]
+  },
+  "can-chat-band": {
+   "title": "Band Chat",
+   "text": "Mia: Band practice at my house on Saturday! Who can come?\n\nAna: I can come at two, but I can’t stay after five.\n\nLeo: I have judo until three. I can be there at half past three.\n\nSam: Four o’clock is OK for me. But I can’t bring my drums. They’re too big for the bus!\n\nMia: No problem. You can play on our pots!\n\nSam: 😂 Cool! What about your neighbors?\n\nMia: Their baby sleeps until three. We can’t be loud before that.",
+   "bank": "can-story",
+   "questions": [
+    {
+     "prompt": "Where do the friends meet on Saturday?",
+     "options": [
+      "At Mia’s house.",
+      "At the judo club.",
+      "At Sam’s house."
+     ],
+     "hint": "Read the first message.",
+     "level": 1
+    },
+    {
+     "prompt": "Who can come first?",
+     "options": [
+      "Ana.",
+      "Leo.",
+      "Sam."
+     ],
+     "hint": "Compare the times.",
+     "level": 1
+    },
+    {
+     "prompt": "Why can’t Sam bring his drums?",
+     "options": [
+      "He is coming by bus.",
+      "The baby is sleeping.",
+      "They are broken."
+     ],
+     "hint": "How does he travel?",
+     "level": 2
+    },
+    {
+     "prompt": "“We can’t be loud before that.” What is “that”?",
+     "options": [
+      "Three o’clock.",
+      "Saturday.",
+      "Five o’clock."
+     ],
+     "hint": "When does the baby wake up?",
+     "level": 2
+    },
+    {
+     "prompt": "What does Sam think of Mia’s idea with the pots?",
+     "options": [
+      "He thinks it is funny and good.",
+      "He thinks it is too loud.",
+      "He doesn’t understand it."
+     ],
+     "hint": "Look at his answer and the little face.",
+     "level": 2
+    },
+    {
+     "prompt": "When can all four friends play together?",
+     "options": [
+      "From four to five.",
+      "From two to three.",
+      "From half past three to six."
+     ],
+     "hint": "Who comes last? Who leaves first?",
+     "level": 3
+    }
+   ]
+  },
+  "can-poster-museum": {
+   "title": "A Night at the Museum",
+   "text": "Sleep next to a dinosaur! On Friday, March 6, children from 8 to 12 can spend the night in our museum.\n\nYou can: look for bones in the sand, draw a mummy by flashlight, and watch a film about space.\n\nYou can’t: touch the old pots, eat near the paintings, or use your phone after ten o’clock.\n\nPlease bring a sleeping bag and warm socks.\n\nParents can’t stay, but they can call our night guide, Mr. Stone, until midnight.\n\nThere are only thirty places!\n\nP.S. Can you keep a secret? The dinosaur snores!",
+   "bank": "can-story",
+   "questions": [
+    {
+     "prompt": "Who is too young for this night?",
+     "options": [
+      "Sam’s brother. He is six.",
+      "Ana’s cousin. She is eight.",
+      "Leo’s friend. He is twelve."
+     ],
+     "hint": "Read the ages in the first part.",
+     "level": 1
+    },
+    {
+     "prompt": "What can the children do there?",
+     "options": [
+      "Look for bones.",
+      "Touch the old pots.",
+      "Eat near the paintings."
+     ],
+     "hint": "There are two lists. Use the right one.",
+     "level": 1
+    },
+    {
+     "prompt": "What can’t the children use at eleven o’clock?",
+     "options": [
+      "Their phones.",
+      "Their sleeping bags.",
+      "Their socks."
+     ],
+     "hint": "Which rule has a time in it?",
+     "level": 1
+    },
+    {
+     "prompt": "It is eleven at night. Mom wants to know if Mia is OK. What can she do?",
+     "options": [
+      "Call Mr. Stone.",
+      "Call Mia.",
+      "Sleep at the museum, too."
+     ],
+     "hint": "Read about phones and about parents.",
+     "level": 3
+    },
+    {
+     "prompt": "Why is it a good idea to answer this poster soon?",
+     "options": [
+      "Only thirty children can come.",
+      "The museum closes in March.",
+      "The film is very short."
+     ],
+     "hint": "Look for a number near the end.",
+     "level": 2
+    },
+    {
+     "prompt": "“The dinosaur snores!” What is this sentence?",
+     "options": [
+      "A joke.",
+      "A rule.",
+      "A fact about dinosaurs."
+     ],
+     "hint": "Is the dinosaur alive?",
+     "level": 2
+    }
+   ]
+  },
+  "can-story-camp": {
+   "title": "The Mystery at Camp Pine",
+   "text": "It is morning at Camp Pine, and the big honey cake isn’t in the kitchen! Mia takes out her notebook. “We can find the thief,” she says.\n\nThe cake’s place is on the top shelf. “I can’t reach it,” says Sam. Bella, the cook, is tall, but her back hurts, so she can’t lift a heavy cake. The door is locked at night. Only the little window is open. “A big person can’t get in there,” says Ana.\n\n“So our thief is small, but can climb and carry a cake,” says Leo. “Who can do all that?”\n\nThen Mia sees something on the floor: honey, and small marks like little hands. The friends follow the marks to a tree behind the kitchen. Two raccoons are sitting in it. They have black “masks” on their faces, like real thieves, and their paws are full of cake!\n\nBella laughs. “I can’t be angry with them,” she says. “But tonight I’m making another cake, and this time they can’t have it!”",
+   "bank": "can-story",
+   "long": true,
+   "questions": [
+    {
+     "prompt": "What is the problem at the camp?",
+     "options": [
+      "A cake isn’t in its place.",
+      "The kitchen door is broken.",
+      "The cook is angry with Sam."
+     ],
+     "hint": "Read the first sentence.",
+     "level": 1
+    },
+    {
+     "prompt": "Where is the cake’s place?",
+     "options": [
+      "On the top shelf.",
+      "Next to the window.",
+      "Behind the kitchen."
+     ],
+     "hint": "Why can’t Sam take it?",
+     "level": 1
+    },
+    {
+     "prompt": "Why isn’t Bella the thief?",
+     "options": [
+      "The cake is too heavy for her.",
+      "The shelf is too high for her.",
+      "She doesn’t like honey."
+     ],
+     "hint": "Read about her back.",
+     "level": 2
+    },
+    {
+     "prompt": "How do the thieves get into the kitchen?",
+     "options": [
+      "Through the window.",
+      "Through the door.",
+      "With Bella’s key."
+     ],
+     "hint": "What is open at night?",
+     "level": 2
+    },
+    {
+     "prompt": "“A big person can’t get in there.” What does Ana mean by “there”?",
+     "options": [
+      "The window.",
+      "The top shelf.",
+      "The tree."
+     ],
+     "hint": "Read the sentence before her words.",
+     "level": 2
+    },
+    {
+     "prompt": "What helps the friends to find the thieves in the end?",
+     "options": [
+      "The marks on the floor.",
+      "The notes in Mia’s book.",
+      "A noise in the tree."
+     ],
+     "hint": "What do they follow?",
+     "level": 1
+    },
+    {
+     "prompt": "What is true about the raccoons?",
+     "options": [
+      "They are small, and they can climb.",
+      "They are big, and they can open locks.",
+      "They are tall, and they can’t carry much."
+     ],
+     "hint": "Look at Leo’s words again.",
+     "level": 2
+    },
+    {
+     "prompt": "How does Bella feel at the end?",
+     "options": [
+      "She thinks it is funny.",
+      "She is very angry.",
+      "She is afraid of the animals."
+     ],
+     "hint": "What does she do when she sees them?",
+     "level": 2
+    },
+    {
+     "prompt": "Bella is making another cake tonight. What is the best idea?",
+     "options": [
+      "Close the little window.",
+      "Lock the kitchen door.",
+      "Put the cake on the top shelf."
+     ],
+     "hint": "Which of these things doesn’t stop a raccoon?",
+     "level": 3
+    }
+   ]
+  }
+ }
+}

@@ -8,6 +8,7 @@ import { BANKS, QUESTIONS, CARDS, PASSAGES } from './week2-questions.mjs';
 import * as FILL from './week2-fill.mjs';
 import { addFill } from './more-fill.mjs';
 import { applyFixes } from './fixes.mjs';
+import { applyRound2, american } from './round2.mjs';
 
 const REPO = fileURLToPath(new URL('../..', import.meta.url)).replace(/[\/]$/, '');
 const dir = `${REPO}/site/data/weeks/week-02`;
@@ -29,10 +30,10 @@ const base = {
   extraWordSets: EXTRA_WORD_SETS,
   examples: EXAMPLES
 };
-const { week, passages, cards: fixedCards, questions: fixed } = applyFixes(2, { week: base, questions: QUESTIONS, cards: CARDS, passages: PASSAGES });
-const { groups, banks, questions, cards } = addFill('w2', { banks: BANKS, questions: fixed, cards: fixedCards }, FILL);
-writeFileSync(`${dir}/week.json`, JSON.stringify(week, null, 2) + '\n');
-writeFileSync(`${dir}/questions.json`, JSON.stringify({ weekId: 'week-02', contentVersion: '1.0.0', groups, banks, cards, passages, questions }, null, 2) + '\n');
+const { week, passages: texts, cards: fixedCards, questions: fixed } = applyFixes(2, { week: base, questions: QUESTIONS, cards: CARDS, passages: PASSAGES });
+const { groups, banks, questions, cards, passages } = applyRound2(2, addFill('w2', { banks: BANKS, questions: fixed, cards: fixedCards }, FILL), texts);
+writeFileSync(`${dir}/week.json`, JSON.stringify(american(week), null, 2) + '\n');
+writeFileSync(`${dir}/questions.json`, JSON.stringify({ weekId: 'week-02', contentVersion: '1.0.0', groups, banks, cards, passages: american(passages), questions }, null, 2) + '\n');
 
 const cur = JSON.parse(readFileSync(`${REPO}/site/data/curriculum.json`, 'utf8'));
 const i = cur.weeks.findIndex((w) => w.id === 'week-02');

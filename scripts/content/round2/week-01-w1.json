@@ -1,0 +1,5181 @@
+{
+ "keep": [
+  "w1-mc-003",
+  "w1-mc-012",
+  "w1-mc-045",
+  "w1-mc-046",
+  "w1-jb-011",
+  "w1-clues-001",
+  "w1-clues-002",
+  "w1-clues-003",
+  "w1-clues-004",
+  "w1-clues-006",
+  "w1-clues-007",
+  "w1-clues-008",
+  "w1-clues-009",
+  "w1-clues-010",
+  "w1-clues-011",
+  "w1-clues-012",
+  "w1-clues-013",
+  "w1-clues-014",
+  "w1-clues-015",
+  "w1-clues-016",
+  "w1-clues-017",
+  "w1-clues-018",
+  "w1-clues-019",
+  "w1-clues-020",
+  "w1-text-001",
+  "w1-text-002",
+  "w1-text-003",
+  "w1-text-004",
+  "w1-text-005",
+  "w1-text-006",
+  "w1-talk-001",
+  "w1-talk-002",
+  "w1-talk-003",
+  "w1-talk-004",
+  "w1-talk-005",
+  "w1-chart-001",
+  "w1-chart-002",
+  "w1-chart-003",
+  "w1-chart-004",
+  "w1-halves-001",
+  "w1-halves-002",
+  "w1-halves-003",
+  "w1-halves-004",
+  "w1-who-001",
+  "w1-who-002",
+  "w1-who-003",
+  "w1-ld-007",
+  "w1-ld-008",
+  "w1-bk-001",
+  "w1-bk-002",
+  "w1-bk-003",
+  "w1-bk-004",
+  "w1-bk-005",
+  "w1-bk-006",
+  "w1-bk-007",
+  "w1-bk-008",
+  "w1-bk-010",
+  "w1-bk-018",
+  "w1-bk-022",
+  "w1-bk-024"
+ ],
+ "fixes": {
+  "w1-mc-001": {
+   "was": "Sam ___ football.",
+   "prompt": "Sam ___ football in the park every Saturday.",
+   "options": [
+    "plays",
+    "play",
+    "playing"
+   ],
+   "hint": "Is Sam one person or two? Then look at the endings.",
+   "level": 1,
+   "image": "play-football",
+   "target": "affirmative",
+   "explain": "Sam plays football in the park every Saturday."
+  },
+  "w1-mc-002": {
+   "was": "I ___ water every day.",
+   "prompt": "After P.E. we are all thirsty, so we ___ a lot of water.",
+   "options": [
+    "drink",
+    "drinks",
+    "drinking"
+   ],
+   "hint": "“We” is more than one person. Does the verb get an ending?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "After P.E. we are all thirsty, so we drink a lot of water."
+  },
+  "w1-mc-004": {
+   "was": "They ___ to school.",
+   "prompt": "My cousins live on a small island. They ___ to school by boat.",
+   "options": [
+    "go",
+    "goes",
+    "going"
+   ],
+   "hint": "How many cousins are there: one or more?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "My cousins live on a small island. They go to school by boat."
+  },
+  "w1-mc-005": {
+   "was": "He ___ TV.",
+   "prompt": "Our dog ___ the washing machine for hours. It's his favorite show!",
+   "options": [
+    "watches",
+    "watch",
+    "watchs"
+   ],
+   "hint": "One dog, and the verb ends in -ch.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Our dog watches the washing machine for hours. It's his favorite show!"
+  },
+  "w1-mc-006": {
+   "was": "She ___ breakfast.",
+   "prompt": "An octopus ___ eight arms and three hearts.",
+   "options": [
+    "has",
+    "have",
+    "haves"
+   ],
+   "hint": "An octopus = it. This verb changes in a special way.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "An octopus has eight arms and three hearts."
+  },
+  "w1-mc-007": {
+   "was": "We ___ English.",
+   "prompt": "The twins ___ Japanese because their grandma lives in Tokyo.",
+   "options": [
+    "study",
+    "studies",
+    "studying"
+   ],
+   "hint": "Twins are two people.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "The twins study Japanese because their grandma lives in Tokyo."
+  },
+  "w1-mc-008": {
+   "was": "Mia ___ English.",
+   "prompt": "Kenji lives in Japan. He ___ English on the train every morning.",
+   "options": [
+    "studies",
+    "studys",
+    "study"
+   ],
+   "hint": "Look at the letter before the y.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Kenji lives in Japan. He studies English on the train every morning."
+  },
+  "w1-mc-009": {
+   "was": "Pepper the cat ___ water.",
+   "prompt": "Pepper ___ from the blue bowl after every meal.",
+   "options": [
+    "drinks",
+    "drink",
+    "drinking"
+   ],
+   "hint": "Pepper is one cat: it.",
+   "level": 1,
+   "image": "pepper-drinks-water",
+   "target": "affirmative",
+   "explain": "Pepper drinks from the blue bowl after every meal."
+  },
+  "w1-mc-010": {
+   "was": "You ___ apples.",
+   "prompt": "You ___ very fast, Leo! Your plate is empty again.",
+   "options": [
+    "eat",
+    "eats",
+    "eating"
+   ],
+   "hint": "Leo is one boy, but we speak TO him: you.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "You eat very fast, Leo! Your plate is empty again."
+  },
+  "w1-mc-011": {
+   "was": "Sam ___ his homework.",
+   "prompt": "Every evening, Mom cooks and Grandpa ___ the dishes.",
+   "options": [
+    "does",
+    "do",
+    "dos"
+   ],
+   "hint": "Grandpa = he. This short verb needs two more letters.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Every evening, Mom cooks and Grandpa does the dishes."
+  },
+  "w1-mc-013": {
+   "was": "Look. ___ play football.",
+   "prompt": "___ hunt at night and sleep during the day.",
+   "options": [
+    "Owls",
+    "An owl",
+    "Our cat"
+   ],
+   "hint": "Look at the two verbs. They have no -s, so who is it: one or many?",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Owls hunt at night and sleep during the day."
+  },
+  "w1-mc-014": {
+   "was": "Sam ___ up at seven.",
+   "prompt": "Sam ___ up early on school days.",
+   "options": [
+    "gets",
+    "get",
+    "getting"
+   ],
+   "hint": "Think of “he”.",
+   "level": 1,
+   "image": "get-up",
+   "target": "affirmative",
+   "explain": "Sam gets up early on school days."
+  },
+  "w1-mc-015": {
+   "was": "Mia and Sam ___ to school.",
+   "prompt": "Mia and Sam ___ to school together, because they live on the same street.",
+   "options": [
+    "walk",
+    "walks",
+    "walking"
+   ],
+   "hint": "Do not look only at Sam. Who is with him?",
+   "level": 2,
+   "image": "go-to-school",
+   "target": "affirmative",
+   "explain": "Mia and Sam walk to school together, because they live on the same street."
+  },
+  "w1-mc-016": {
+   "was": "Sam ___ cats.",
+   "prompt": "This little robot ___ the floor and then goes back to its box.",
+   "options": [
+    "cleans",
+    "clean",
+    "cleaning"
+   ],
+   "hint": "Look at the second verb, “goes”. The first one works in the same way.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "This little robot cleans the floor and then goes back to its box."
+  },
+  "w1-mc-017": {
+   "was": "I brush ___ teeth.",
+   "prompt": "My parents ___ a small hotel near the sea, and I help them in summer.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "hint": "Find the word “them”. It tells you how many people.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "My parents have a small hotel near the sea, and I help them in summer."
+  },
+  "w1-mc-018": {
+   "was": "Mia brushes ___ teeth.",
+   "prompt": "Everybody in my family ___ ice cream, even in winter.",
+   "options": [
+    "loves",
+    "love",
+    "loving"
+   ],
+   "hint": "“Everybody” means many people, but the verb works as with “he” or “she”.",
+   "level": 3,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Everybody in my family loves ice cream, even in winter."
+  },
+  "w1-mc-019": {
+   "was": "I ___ watch TV in the morning.",
+   "prompt": "I ___ like scary films. I close my eyes!",
+   "options": [
+    "don't",
+    "doesn't",
+    "am not"
+   ],
+   "hint": "There is a verb after the gap: like. Which helper goes with “I”?",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "I don't like scary films. I close my eyes!"
+  },
+  "w1-mc-020": {
+   "was": "Sam ___ go to school on Sunday.",
+   "prompt": "Grandpa ___ need an alarm clock. His rooster wakes him up.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Grandpa = he. The next verb has no -s.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "Grandpa doesn't need an alarm clock. His rooster wakes him up."
+  },
+  "w1-mc-021": {
+   "was": "They ___ go to school on Sunday.",
+   "prompt": "Most fish ___ close their eyes when they sleep.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "“Fish” has no -s here, but look at “they”.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "Most fish don't close their eyes when they sleep."
+  },
+  "w1-mc-022": {
+   "was": "She doesn't ___ TV.",
+   "prompt": "Our teacher doesn't ___ a car. She comes by bike.",
+   "options": [
+    "drive",
+    "drives",
+    "driving"
+   ],
+   "hint": "The helper word has the -es already. What about the next verb?",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "Our teacher doesn't drive a car. She comes by bike."
+  },
+  "w1-mc-023": {
+   "was": "Mia doesn't ___ breakfast at school.",
+   "prompt": "Dad doesn't ___ sugar in his tea.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "hint": "After the helper word, we use the verb from the dictionary.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "Dad doesn't have sugar in his tea."
+  },
+  "w1-mc-024": {
+   "was": "We ___ play football at home.",
+   "prompt": "Shh! We ___ talk in the library.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "Say it with “I”. “We” takes the same helper.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "Shh! We don't talk in the library."
+  },
+  "w1-mc-025": {
+   "was": "Mia doesn't ___ English on Sunday.",
+   "prompt": "Leo knows this word, but he doesn't ___ it right. He writes “freind”.",
+   "options": [
+    "spell",
+    "spells",
+    "spelling"
+   ],
+   "hint": "One -s is enough, and it is in the helper word.",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "explain": "Leo knows this word, but he doesn't spell it right. He writes “freind”."
+  },
+  "w1-mc-026": {
+   "was": "You ___ eat apples.",
+   "prompt": "You ___ need a ticket. The museum is free on Sundays.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "Free = no money. Which helper goes with “you”?",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "You don't need a ticket. The museum is free on Sundays."
+  },
+  "w1-mc-027": {
+   "was": "Pepper ___ watch TV.",
+   "prompt": "Pepper ___ like the new toy mouse. It only plays with the red ball.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Pepper = it, and there is a verb after the gap.",
+   "level": 2,
+   "image": "pepper-plays",
+   "target": "negative",
+   "explain": "Pepper doesn't like the new toy mouse. It only plays with the red ball."
+  },
+  "w1-mc-028": {
+   "was": "He doesn't ___ his homework at school.",
+   "prompt": "My brother does the shopping, but he doesn't ___ the cooking.",
+   "options": [
+    "do",
+    "does",
+    "doing"
+   ],
+   "hint": "Two helpers? No! The gap needs the main verb in its short form.",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "explain": "My brother does the shopping, but he doesn't do the cooking."
+  },
+  "w1-mc-029": {
+   "was": "I don't ___ up at six.",
+   "prompt": "On Saturdays I don't ___ up early. I stay in bed until ten.",
+   "options": [
+    "get",
+    "gets",
+    "getting"
+   ],
+   "hint": "The helper word is there already. Keep the verb simple.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "On Saturdays I don't get up early. I stay in bed until ten."
+  },
+  "w1-mc-030": {
+   "was": "Mia and Sam ___ watch TV in the morning.",
+   "prompt": "Efe and Eda ___ like loud music, so they leave the party early.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "Count the people before the gap.",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "explain": "Efe and Eda don't like loud music, so they leave the party early."
+  },
+  "w1-mc-031": {
+   "was": "She ___ play football on Monday.",
+   "prompt": "The school café ___ sell candy. It only has fruit and sandwiches.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Which word in the second sentence means “the café”?",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "The school café doesn't sell candy. It only has fruit and sandwiches."
+  },
+  "w1-mc-032": {
+   "was": "Which sentence is correct?",
+   "prompt": "Which sentence about camels is correct?",
+   "options": [
+    "A camel doesn't drink every day.",
+    "A camel doesn't drinks every day.",
+    "A camel don't drink every day."
+   ],
+   "hint": "Check two things: the helper word for one camel, and the verb after it.",
+   "level": 3,
+   "image": "",
+   "target": "negative",
+   "explain": "A camel doesn't drink every day."
+  },
+  "w1-mc-033": {
+   "was": "Which sentence is correct?",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "My neighbors don't have a TV.",
+    "My neighbors doesn't have a TV.",
+    "My neighbors don't has a TV."
+   ],
+   "hint": "More than one neighbor! Check the helper word first and then the verb.",
+   "level": 3,
+   "image": "",
+   "target": "negative",
+   "explain": "My neighbors don't have a TV."
+  },
+  "w1-mc-034": {
+   "was": "Mia ___ brush her teeth at school.",
+   "prompt": "This old phone ___ take photos. It only makes calls.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "One phone. The verb “take” comes after the gap.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "This old phone doesn't take photos. It only makes calls."
+  },
+  "w1-mc-035": {
+   "was": "I ___ have breakfast at school.",
+   "prompt": "“Do you want some milk?” “No, thanks. I ___ drink milk.”",
+   "options": [
+    "don't",
+    "doesn't",
+    "am not"
+   ],
+   "hint": "The person speaks about himself or herself.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "“Do you want some milk?” “No, thanks. I don't drink milk.”"
+  },
+  "w1-mc-036": {
+   "was": "Sam doesn't ___ to school at six.",
+   "prompt": "The new boy doesn't ___ Turkish, so Sam helps him.",
+   "options": [
+    "speak",
+    "speaks",
+    "speaking"
+   ],
+   "hint": "Which form of the verb do you find in a dictionary?",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "explain": "The new boy doesn't speak Turkish, so Sam helps him."
+  },
+  "w1-mc-037": {
+   "was": "___ you play football?",
+   "prompt": "___ you want the window seat on the plane?",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "The verb “want” needs a helper. Which one goes with “you”?",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Do you want the window seat on the plane?"
+  },
+  "w1-mc-038": {
+   "was": "___ she read every day?",
+   "prompt": "___ your sister collect stickers, too?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "Your sister = she.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Does your sister collect stickers, too?"
+  },
+  "w1-mc-039": {
+   "was": "Does Sam ___ TV?",
+   "prompt": "Does your dog ___ your voice on the phone?",
+   "options": [
+    "know",
+    "knows",
+    "knowing"
+   ],
+   "hint": "The question word at the start has the ending already.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Does your dog know your voice on the phone?"
+  },
+  "w1-mc-040": {
+   "was": "___ they go to school?",
+   "prompt": "___ they sell stamps in this shop?",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "“They” is the same group as “we” and “you”.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Do they sell stamps in this shop?"
+  },
+  "w1-mc-041": {
+   "was": "Does Mia ___ breakfast?",
+   "prompt": "Does the hotel ___ a swimming pool?",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "hint": "Who has the ending: the helper word or the main verb? Only one of them!",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Does the hotel have a swimming pool?"
+  },
+  "w1-mc-042": {
+   "was": "___ Pepper drink water?",
+   "prompt": "___ this train stop at the airport?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "hint": "One train = it. And look at “stop”: it is a verb.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "Does this train stop at the airport?"
+  },
+  "w1-mc-043": {
+   "was": "Does Sam like cats? Look. Yes, he ___.",
+   "prompt": "“Does your grandma use a computer?” “Yes, she ___. She writes emails to me!”",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "The short answer takes the first word of the question.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "“Does your grandma use a computer?” “Yes, she does. She writes emails to me!”"
+  },
+  "w1-mc-044": {
+   "was": "Do they play football? Look. Yes, they ___.",
+   "prompt": "“Do elephants eat fish?” “No, they ___. They eat plants.”",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "hint": "“No” + the helper word of the question.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "“Do elephants eat fish?” “No, they don't. They eat plants.”"
+  },
+  "w1-mc-047": {
+   "was": "Which question is correct?",
+   "prompt": "Which question is correct?",
+   "options": [
+    "Does a snail have teeth?",
+    "Does a snail has teeth?",
+    "Do a snail have teeth?"
+   ],
+   "hint": "One snail. Check the first word, then the verb. (By the way: the answer is yes!)",
+   "level": 3,
+   "image": "",
+   "target": "question",
+   "explain": "Does a snail have teeth?"
+  },
+  "w1-mc-048": {
+   "was": "Which question is correct?",
+   "prompt": "Which question is correct?",
+   "options": [
+    "Do your friends live near you?",
+    "Does your friends live near you?",
+    "Are your friends live near you?"
+   ],
+   "hint": "Look at the -s in “friends”. How many?",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "Do your friends live near you?"
+  },
+  "w1-mc-049": {
+   "was": "Does Sam do his homework? Look.",
+   "prompt": "The sign says: MONDAY – CLOSED. “Does the museum open on Mondays?”",
+   "options": [
+    "No, it doesn't.",
+    "No, it isn't.",
+    "Yes, it does."
+   ],
+   "hint": "Read the sign first. Then use the helper word of the question.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "No, it doesn't."
+  },
+  "w1-mc-050": {
+   "was": "Ms. Rosa asks Mia: “Do you and Sam go to school?” Mia says:",
+   "prompt": "Ms. Rosa asks Mia: “Do you and Sam walk home together?” Mia says:",
+   "options": [
+    "Yes, we do.",
+    "Yes, they do.",
+    "Yes, you do."
+   ],
+   "hint": "Mia is one of the two people. Which word does she use for “Sam and I”?",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "Yes, we do."
+  },
+  "w1-mc-051": {
+   "was": "Does Mia brush her teeth every morning? Yes, ___ does.",
+   "prompt": "“___ eats the cookies at night?” “Our dog!”",
+   "options": [
+    "Who",
+    "Where",
+    "When"
+   ],
+   "hint": "Look at the answer. Is it a place, a time, or somebody?",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "“Who eats the cookies at night?” “Our dog!”"
+  },
+  "w1-mc-052": {
+   "was": "___ Mia and Sam study English?",
+   "prompt": "___ Ana and her brother share a room?",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "Read past “Ana”: there is an “and”.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "Do Ana and her brother share a room?"
+  },
+  "w1-mc-053": {
+   "was": "What ___ Sam drink?",
+   "prompt": "What ___ a baby kangaroo drink?",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "A baby kangaroo = it. The main verb comes at the end.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "What does a baby kangaroo drink?"
+  },
+  "w1-mc-054": {
+   "was": "Where ___ they play football?",
+   "prompt": "Where ___ bees sleep at night?",
+   "options": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Bees: one or many? “Sleep” is the main verb.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "Where do bees sleep at night?"
+  },
+  "w1-mc-055": {
+   "was": "Sam likes cats. Which is the question?",
+   "prompt": "The answer is: “Yes, he does. Every Sunday!” What is the question?",
+   "options": [
+    "Does your uncle go fishing?",
+    "Do your uncle go fishing?",
+    "Does your uncle goes fishing?"
+   ],
+   "hint": "Two of these questions have a mistake. Check the first word and the verb.",
+   "level": 3,
+   "image": "",
+   "target": "mixed",
+   "explain": "Does your uncle go fishing?"
+  },
+  "w1-mc-056": {
+   "was": "She plays football. Which is the negative?",
+   "prompt": "“Ana has a bike.” Which is the negative?",
+   "options": [
+    "Ana doesn't have a bike.",
+    "Ana doesn't has a bike.",
+    "Ana don't have a bike."
+   ],
+   "hint": "“Has” already says “she”. What happens to it after a helper word?",
+   "level": 3,
+   "image": "",
+   "target": "mixed",
+   "explain": "Ana doesn't have a bike."
+  },
+  "w1-mc-057": {
+   "was": "They go to school. Which is the negative?",
+   "prompt": "“They sell maps.” Which is the negative?",
+   "options": [
+    "They don't sell maps.",
+    "They doesn't sell maps.",
+    "They not sell maps."
+   ],
+   "hint": "You need “not” AND a helper word for “they”.",
+   "level": 2,
+   "image": "",
+   "target": "mixed",
+   "explain": "They don't sell maps."
+  },
+  "w1-mc-058": {
+   "was": "What time does Sam get up?",
+   "prompt": "The film starts at 6:00 and finishes at 8:00. What time does it finish?",
+   "options": [
+    "It finishes at eight.",
+    "It finish at eight.",
+    "It finishes at six."
+   ],
+   "hint": "One option has the wrong time. One option has the wrong verb.",
+   "level": 3,
+   "image": "",
+   "target": "mixed",
+   "explain": "It finishes at eight."
+  },
+  "w1-mc-059": {
+   "was": "Where does Sam play football? Look.",
+   "prompt": "“Where does your aunt work?”",
+   "options": [
+    "In a hospital.",
+    "At eight o'clock.",
+    "With her friends."
+   ],
+   "hint": "“Where” asks about a place, not about a time or people.",
+   "level": 2,
+   "image": "",
+   "target": "mixed",
+   "explain": "In a hospital."
+  },
+  "w1-mc-060": {
+   "was": "Sam plays football, but he ___ watch TV in the morning.",
+   "prompt": "My uncle is a fisherman, but he ___ fish. He hates the taste!",
+   "options": [
+    "doesn't eat",
+    "don't eat",
+    "eats"
+   ],
+   "hint": "“But” shows a surprise. Read the last sentence, too.",
+   "level": 3,
+   "image": "",
+   "target": "mixed",
+   "explain": "My uncle is a fisherman, but he doesn't eat fish. He hates the taste!"
+  },
+  "w1-jb-001": {
+   "was": "I play football in the park",
+   "sentence": "My uncle drives a taxi in New York.",
+   "hint": "Who? What does he drive? Where?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-jb-002": {
+   "was": "Mia reads a book",
+   "sentence": "Our neighbor feeds the street cats every evening.",
+   "hint": "Who does it? What is the action? The time can come last.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-jb-003": {
+   "was": "She has toast for breakfast",
+   "sentence": "My brother has three pancakes for breakfast.",
+   "hint": "Who? How many? For which meal?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "addAnswer": [
+    "For breakfast my brother has three pancakes"
+   ]
+  },
+  "w1-jb-004": {
+   "was": "We go to school",
+   "sentence": "We go to the mountains in winter.",
+   "hint": "Who? Where to? In which season?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-jb-005": {
+   "was": "He watches TV on the sofa",
+   "sentence": "Dad watches the news on the sofa.",
+   "hint": "“The” comes two times: before the program and before the place.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-jb-006": {
+   "was": "We eat red apples",
+   "sentence": "An elephant drinks 150 liters of water a day.",
+   "hint": "Start with the animal. The number comes before “liters”.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-jb-007": {
+   "was": "Mia studies English at home",
+   "sentence": "Ana studies the stars with her grandpa.",
+   "hint": "What does Ana look at? Who is with her?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "addAnswer": [
+    "With her grandpa Ana studies the stars"
+   ]
+  },
+  "w1-jb-008": {
+   "was": "I brush my teeth",
+   "sentence": "I wash my hands before dinner.",
+   "hint": "First the person, then the action. When?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-jb-009": {
+   "was": "Sam gets up at seven",
+   "sentence": "The farmer gets up at five o'clock.",
+   "hint": "Two small words belong to the verb and the time: up, at.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-jb-010": {
+   "was": "I read a book every day",
+   "sentence": "My parents play cards with us every Friday.",
+   "hint": "Who plays? What? Who with? When?",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "addAnswer": [
+    "My parents play cards every Friday with us"
+   ]
+  },
+  "w1-jb-012": {
+   "was": "He does his homework",
+   "sentence": "She does her homework on the bus.",
+   "hint": "she → her. Where does she do it?",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "addAnswer": [
+    "She does the homework on her bus"
+   ]
+  },
+  "w1-jb-013": {
+   "was": "I don't watch TV",
+   "sentence": "I don't like onions on my pizza.",
+   "hint": "Person + helper word + verb. The place comes last.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-014": {
+   "was": "She doesn't play football",
+   "sentence": "Sharks don't have any bones.",
+   "hint": "The helper word stands before the verb.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-015": {
+   "was": "We don't eat apples",
+   "sentence": "We don't wear shoes in the house.",
+   "hint": "Who? The helper word? The verb? What? Where?",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-016": {
+   "was": "Pepper doesn't go to school",
+   "sentence": "Pepper doesn't sleep in its basket.",
+   "hint": "Start with the cat. “Its” comes before a thing.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-017": {
+   "was": "They don't watch TV in the morning",
+   "sentence": "My brother doesn't eat breakfast on school days.",
+   "hint": "The helper word goes after two words. The time is three words long.",
+   "level": 3,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-018": {
+   "was": "He doesn't have breakfast at school",
+   "sentence": "The library doesn't open before nine.",
+   "hint": "It is about a building. The time comes at the end.",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-019": {
+   "was": "Mia doesn't get up at six",
+   "sentence": "Grandma doesn't read the news on her phone.",
+   "hint": "What does she not do? On what?",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-020": {
+   "was": "You don't study English on Sunday",
+   "sentence": "You don't need money for this game.",
+   "hint": "The game is free! Start with the person.",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "addAnswer": [
+    "For this game you don't need money"
+   ]
+  },
+  "w1-jb-021": {
+   "was": "I don't brush my teeth at school",
+   "sentence": "I don't use my phone at the table.",
+   "hint": "I → my. Where?",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "addAnswer": [
+    "I don't use the phone at my table",
+    "At my table I don't use the phone"
+   ]
+  },
+  "w1-jb-022": {
+   "was": "Sam doesn't do his homework at school",
+   "sentence": "My sister doesn't do her homework in her room.",
+   "hint": "You need two verbs: a helper word and the homework verb. “Her” comes twice.",
+   "level": 3,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-023": {
+   "was": "It doesn't read books",
+   "sentence": "It doesn't snow in my city.",
+   "hint": "For the weather, we start with a very short word.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-024": {
+   "was": "We don't go to school on Sunday",
+   "sentence": "They don't play outside on rainy days.",
+   "hint": "They stay at home when the weather is bad. Which word comes after “They”?",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-jb-025": {
+   "was": "Do you play football",
+   "sentence": "Do you have a pencil for me?",
+   "hint": "A question for a friend: helper word, person, verb.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-026": {
+   "was": "Does she read books",
+   "sentence": "Does she know your phone number?",
+   "hint": "The helper word comes before “she”.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-027": {
+   "was": "Do they go to school",
+   "sentence": "Do they speak English at home?",
+   "hint": "Helper word, people, verb, language, place.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-028": {
+   "was": "Does Sam watch TV",
+   "sentence": "Does Mr. Kaya teach music?",
+   "hint": "It is a question, so the name is not first.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-029": {
+   "was": "Does Mia have breakfast",
+   "sentence": "Does your sister have a pet snake?",
+   "hint": "Which helper goes in front of “your sister”? Which word describes the snake?",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-030": {
+   "was": "Do you do your homework",
+   "sentence": "Do you do sports in the morning?",
+   "hint": "The same word comes two times: once as a helper, once as the real verb.",
+   "level": 3,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-031": {
+   "was": "Does Pepper drink water",
+   "sentence": "Does the bus stop here?",
+   "hint": "“Stop” is the verb in this question. “Here” comes last.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-032": {
+   "was": "Do you like cats",
+   "sentence": "Do you like spicy food?",
+   "hint": "The describing word comes before the thing.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-033": {
+   "was": "What do you eat",
+   "sentence": "What do frogs eat for breakfast?",
+   "hint": "First the question word, then the helper word.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-034": {
+   "was": "Where do they play football",
+   "sentence": "Where do your grandparents live?",
+   "hint": "Question word + helper + people + verb.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-035": {
+   "was": "What time does Sam get up",
+   "sentence": "What time does your swimming lesson start?",
+   "hint": "The question begins with two words. The lesson is three words long.",
+   "level": 3,
+   "image": "",
+   "target": "question"
+  },
+  "w1-jb-036": {
+   "was": "What does Mia study",
+   "sentence": "What does Leo want for his birthday?",
+   "hint": "Question word, helper word, name, verb. Leo → his.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-fb-001": {
+   "was": "Sam ___ football.",
+   "text": "My aunt ___ shoes in a big shop.",
+   "pool": [
+    "sells",
+    "sell",
+    "selling"
+   ],
+   "cue": "sell",
+   "hint": "My aunt = she.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "My aunt sells shoes in a big shop."
+  },
+  "w1-fb-002": {
+   "was": "I ___ water every day.",
+   "text": "On hot days, I ___ cold water with lemon.",
+   "pool": [
+    "drink",
+    "drinks",
+    "drinking"
+   ],
+   "cue": "drink",
+   "hint": "Who speaks? One person can have a verb without -s, too.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "On hot days, I drink cold water with lemon."
+  },
+  "w1-fb-003": {
+   "was": "Mia ___ breakfast at seven thirty.",
+   "text": "My little sister ___ a loose tooth, so she only eats soup.",
+   "pool": [
+    "has",
+    "have",
+    "haves"
+   ],
+   "cue": "have",
+   "hint": "This verb is special with “she”.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "My little sister has a loose tooth, so she only eats soup."
+  },
+  "w1-fb-004": {
+   "was": "He ___ TV in the evening.",
+   "text": "Dad ___ our car every weekend.",
+   "pool": [
+    "washes",
+    "washs",
+    "wash"
+   ],
+   "cue": "wash",
+   "hint": "Dad = he, and the verb ends in -sh.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Dad washes our car every weekend."
+  },
+  "w1-fb-005": {
+   "was": "They ___ to school.",
+   "text": "My friends ___ to the beach in July.",
+   "pool": [
+    "go",
+    "goes",
+    "going"
+   ],
+   "cue": "go",
+   "hint": "Friends = they.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "My friends go to the beach in July."
+  },
+  "w1-fb-006": {
+   "was": "She ___ her teeth.",
+   "text": "Ana ___ her horse every morning, so its hair shines.",
+   "pool": [
+    "brushes",
+    "brushs",
+    "brush"
+   ],
+   "cue": "brush",
+   "hint": "Say it out loud: can you hear one more sound at the end?",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Ana brushes her horse every morning, so its hair shines."
+  },
+  "w1-fb-007": {
+   "was": "Mia ___ English.",
+   "text": "The ant is small, but it ___ very big leaves.",
+   "pool": [
+    "carries",
+    "carrys",
+    "carry"
+   ],
+   "cue": "carry",
+   "hint": "Is there a, e, i, o or u before the y? No! So …",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "The ant is small, but it carries very big leaves."
+  },
+  "w1-fb-008": {
+   "was": "We ___ apples.",
+   "text": "We ___ our grandparents every summer.",
+   "pool": [
+    "visit",
+    "visits",
+    "visiting"
+   ],
+   "cue": "visit",
+   "hint": "The -s in “grandparents” is not important here. Look at the first word.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "We visit our grandparents every summer."
+  },
+  "w1-fb-009": {
+   "was": "Sam ___ his homework.",
+   "text": "Mom ___ yoga in the living room, and Pepper sits on her mat.",
+   "pool": [
+    "does",
+    "do",
+    "doing"
+   ],
+   "cue": "do",
+   "hint": "Look at Pepper's verb: “sits”. Mom is one person, too.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Mom does yoga in the living room, and Pepper sits on her mat."
+  },
+  "w1-fb-010": {
+   "was": "Pepper ___ water.",
+   "text": "The school bell ___ at half past eight.",
+   "pool": [
+    "rings",
+    "ring",
+    "ringing"
+   ],
+   "cue": "ring",
+   "hint": "The bell = it.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "The school bell rings at half past eight."
+  },
+  "w1-fb-011": {
+   "was": "I ___ watch TV in the morning.",
+   "text": "I ___ know the answer. Please help me!",
+   "pool": [
+    "don't",
+    "doesn't",
+    "am not"
+   ],
+   "cue": "",
+   "hint": "Does this person have the answer? “Know” is the main verb.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "I don't know the answer. Please help me!"
+  },
+  "w1-fb-012": {
+   "was": "Sam ___ go to school on Sunday.",
+   "text": "Leo ___ swim in the sea, because he hates salt water.",
+   "pool": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "cue": "",
+   "hint": "He hates it, so the sentence is negative.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "Leo doesn't swim in the sea, because he hates salt water."
+  },
+  "w1-fb-013": {
+   "was": "We ___ play football at home.",
+   "text": "We ___ live in a house. Our home is a boat!",
+   "pool": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "cue": "",
+   "hint": "A boat is not a house. Which helper goes with “we”?",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "We don't live in a house. Our home is a boat!"
+  },
+  "w1-fb-014": {
+   "was": "She doesn't ___ TV.",
+   "text": "My watch doesn't ___. It is always five o'clock!",
+   "pool": [
+    "work",
+    "works",
+    "working"
+   ],
+   "cue": "work",
+   "hint": "The helper word has the ending. The verb is free!",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "My watch doesn't work. It is always five o'clock!"
+  },
+  "w1-fb-015": {
+   "was": "She doesn't ___ breakfast at school.",
+   "text": "Our car doesn't ___ a radio, so we sing.",
+   "pool": [
+    "have",
+    "has",
+    "having"
+   ],
+   "cue": "have",
+   "hint": "Which form comes after a helper word?",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "explain": "Our car doesn't have a radio, so we sing."
+  },
+  "w1-fb-016": {
+   "was": "They ___ eat apples.",
+   "text": "Polar bears ___ live near the South Pole. They live in the north.",
+   "pool": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "cue": "",
+   "hint": "South or north? And how many bears?",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "Polar bears don't live near the South Pole. They live in the north."
+  },
+  "w1-fb-017": {
+   "was": "Mia doesn't ___ up at six.",
+   "text": "Ana doesn't ___ the bus, because she has a bike.",
+   "pool": [
+    "take",
+    "takes",
+    "taking"
+   ],
+   "cue": "take",
+   "hint": "There is one -s sound in the sentence already.",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "explain": "Ana doesn't take the bus, because she has a bike."
+  },
+  "w1-fb-018": {
+   "was": "Pepper ___ read books.",
+   "text": "My computer ___ like me! It closes my game every time.",
+   "pool": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "cue": "",
+   "hint": "The computer = it. Is it a good friend?",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "My computer doesn't like me! It closes my game every time."
+  },
+  "w1-fb-019": {
+   "was": "You ___ study English on Sunday.",
+   "text": "You ___ look well, Sam. Go home and sleep.",
+   "pool": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "cue": "",
+   "hint": "Why does Sam go home? The next word, “look”, is a verb.",
+   "level": 1,
+   "image": "",
+   "target": "negative",
+   "explain": "You don't look well, Sam. Go home and sleep."
+  },
+  "w1-fb-020": {
+   "was": "Sam doesn't ___ his homework at school.",
+   "text": "Mr. Kaya doesn't ___ his shopping online. He loves the market.",
+   "pool": [
+    "do",
+    "does",
+    "doing"
+   ],
+   "cue": "do",
+   "hint": "It is the shopping verb, not the helper word.",
+   "level": 2,
+   "image": "",
+   "target": "negative",
+   "explain": "Mr. Kaya doesn't do his shopping online. He loves the market."
+  },
+  "w1-fb-021": {
+   "was": "___ you play football?",
+   "text": "___ you remember my name?",
+   "pool": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "cue": "",
+   "hint": "“Remember” is a verb. It needs a helper for “you”.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Do you remember my name?"
+  },
+  "w1-fb-022": {
+   "was": "___ she read every day?",
+   "text": "___ it rain a lot in London?",
+   "pool": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "cue": "",
+   "hint": "“Rain” is a verb here. We speak about the weather: it.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Does it rain a lot in London?"
+  },
+  "w1-fb-023": {
+   "was": "Does Sam ___ TV?",
+   "text": "Does your tooth still ___, Sam?",
+   "pool": [
+    "hurt",
+    "hurts",
+    "hurting"
+   ],
+   "cue": "hurt",
+   "hint": "Look at the first word of the question. It does the hard work.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Does your tooth still hurt, Sam?"
+  },
+  "w1-fb-024": {
+   "was": "Do they go to school? Yes, they ___.",
+   "text": "“Do your friends like this game?” “Yes, they ___.”",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "cue": "",
+   "hint": "The answer uses a word from the question.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "“Do your friends like this game?” “Yes, they do.”"
+  },
+  "w1-fb-025": {
+   "was": "Does Mia have breakfast? Yes, she ___.",
+   "text": "“Does this pen write in green?” “Yes, it ___.”",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "Take the first word of the question.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "“Does this pen write in green?” “Yes, it does.”"
+  },
+  "w1-fb-026": {
+   "was": "Does Pepper go to school? No, it ___.",
+   "text": "“Does the baby sleep all night?” “No, she ___. We are all tired!”",
+   "pool": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "cue": "",
+   "hint": "“No” needs the negative form of the first word.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "“Does the baby sleep all night?” “No, she doesn't. We are all tired!”"
+  },
+  "w1-fb-027": {
+   "was": "___ Mia study English?",
+   "text": "___ Mr. Kaya live next to the bakery?",
+   "pool": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "cue": "",
+   "hint": "Mr. Kaya = he.",
+   "level": 1,
+   "image": "",
+   "target": "question",
+   "explain": "Does Mr. Kaya live next to the bakery?"
+  },
+  "w1-fb-028": {
+   "was": "Ms. Rosa: Do you like cats, Sam? Sam: Yes, I ___.",
+   "text": "Ms. Rosa: Do you and Ana need more time? Mia: Yes, we ___.",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "cue": "",
+   "hint": "you and Ana → we. Look at Ms. Rosa's first word.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "Ms. Rosa: Do you and Ana need more time? Mia: Yes, we do."
+  },
+  "w1-fb-029": {
+   "was": "What time ___ Sam get up?",
+   "text": "How much ___ this T-shirt cost?",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "One T-shirt, and “cost” is the main verb.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "How much does this T-shirt cost?"
+  },
+  "w1-fb-030": {
+   "was": "Where ___ they play football?",
+   "text": "Why ___ birds sing in the morning?",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "cue": "",
+   "hint": "Birds = they. “Sing” is the main verb.",
+   "level": 2,
+   "image": "",
+   "target": "question",
+   "explain": "Why do birds sing in the morning?"
+  },
+  "w1-clues-005": {
+   "was": "Our school bus ___ at eight, so we have to be there on time.",
+   "text": "Our school bus ___ at eight, so I eat breakfast at half past seven.",
+   "pool": [
+    "leaves",
+    "leave",
+    "leavs"
+   ],
+   "cue": "leave",
+   "hint": "our school bus = it",
+   "level": 1,
+   "image": "",
+   "target": "affirmative",
+   "explain": "Our school bus leaves at eight, so I eat breakfast at half past seven."
+  },
+  "w1-cs-001": {
+   "was": "He plays football.",
+   "from": "Leo eats mushrooms.",
+   "cue": "Make it negative (−).",
+   "sentence": "Leo doesn't eat mushrooms.",
+   "hint": "Two changes: a helper word comes in, and an ending goes away.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-002": {
+   "was": "I watch TV.",
+   "from": "I understand this question.",
+   "cue": "Make it negative (−).",
+   "sentence": "I don't understand this question.",
+   "hint": "The verb has no ending, so it does not change. What comes before it?",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-003": {
+   "was": "Mia has breakfast.",
+   "from": "My phone has a good camera.",
+   "cue": "Make it negative (−).",
+   "sentence": "My phone doesn't have a good camera.",
+   "hint": "“Has” is the “it” form. Go back to the dictionary form.",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-004": {
+   "was": "They go to school.",
+   "from": "My neighbors make a lot of noise.",
+   "cue": "Make it negative (−).",
+   "sentence": "My neighbors don't make a lot of noise.",
+   "hint": "Neighbors = they.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-005": {
+   "was": "Mia studies English on Sunday.",
+   "from": "Ms. Rosa carries a big bag.",
+   "cue": "Make it negative (−).",
+   "sentence": "Ms. Rosa doesn't carry a big bag.",
+   "hint": "carries: where is the y? It comes back!",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-006": {
+   "was": "We eat apples.",
+   "from": "We need a taxi.",
+   "cue": "Make it negative (−).",
+   "sentence": "We don't need a taxi.",
+   "hint": "Put one word after “We”. Leave the rest.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-007": {
+   "was": "She brushes her teeth.",
+   "from": "The shop closes at lunchtime.",
+   "cue": "Make it negative (−).",
+   "sentence": "The shop doesn't close at lunchtime.",
+   "hint": "The shop = it. One ending is enough.",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-008": {
+   "was": "Pepper drinks water.",
+   "from": "Our dog sleeps on my bed.",
+   "cue": "Make it negative (−).",
+   "sentence": "Our dog doesn't sleep on my bed.",
+   "hint": "One dog. Move the ending from the verb to the helper word.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-009": {
+   "was": "He does his homework.",
+   "from": "My cousin does karate after school.",
+   "cue": "Make it negative (−).",
+   "sentence": "My cousin doesn't do karate after school.",
+   "hint": "Careful: here “does” is the main verb. You still need a helper word.",
+   "level": 3,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-cs-010": {
+   "was": "You play football.",
+   "from": "You live near the sea.",
+   "cue": "Make a question (?).",
+   "sentence": "Do you live near the sea?",
+   "hint": "The words stay in the same order. Only one word is new.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-cs-011": {
+   "was": "She reads a book.",
+   "from": "This bus goes to the zoo.",
+   "cue": "Make a question (?).",
+   "sentence": "Does this bus go to the zoo?",
+   "hint": "This bus = it. The -es moves to the front.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-cs-012": {
+   "was": "Sam watches TV.",
+   "from": "Your dog catches the ball.",
+   "cue": "Make a question (?).",
+   "sentence": "Does your dog catch the ball?",
+   "hint": "Take away two letters from the verb.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-cs-013": {
+   "was": "They go to school.",
+   "from": "They know the way home.",
+   "cue": "Make a question (?).",
+   "sentence": "Do they know the way home?",
+   "hint": "No -s in the sentence, no -s in the question.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-cs-014": {
+   "was": "Mia has breakfast.",
+   "from": "The school has a science club.",
+   "cue": "Make a question (?).",
+   "sentence": "Does the school have a science club?",
+   "hint": "“Has” changes back after a helper word.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-cs-015": {
+   "was": "He likes cats.",
+   "from": "Ana likes spiders.",
+   "cue": "Make a question (?).",
+   "sentence": "Does Ana like spiders?",
+   "hint": "Ana = she. What happens to the -s?",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-cs-016": {
+   "was": "Mia studies English.",
+   "from": "Your uncle flies helicopters.",
+   "cue": "Make a question (?).",
+   "sentence": "Does your uncle fly helicopters?",
+   "hint": "flies: be careful with the spelling when the ending goes away.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-cs-017": {
+   "was": "You eat apples every day.",
+   "from": "Your parents drink coffee.",
+   "cue": "Make a question (?).",
+   "sentence": "Do your parents drink coffee?",
+   "hint": "Two parents. Which helper word goes to the front?",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-fx-001": {
+   "was": "She play football.",
+   "sentence": "My sister wants a puppy for her birthday.",
+   "wrongWord": "want",
+   "rightWord": "wants",
+   "pool": [
+    "wants",
+    "wanting",
+    "to want"
+   ],
+   "hint": "Who has the birthday? Check the verb for one girl.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-fx-002": {
+   "was": "He watchs TV.",
+   "sentence": "The cook mixes the eggs and the milk.",
+   "wrongWord": "mixs",
+   "rightWord": "mixes",
+   "pool": [
+    "mixes",
+    "mix",
+    "mixing"
+   ],
+   "hint": "It is a spelling mistake. What do we add after -x?",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-fx-003": {
+   "was": "Mia studys English.",
+   "sentence": "Sam tries a new fruit every week.",
+   "wrongWord": "trys",
+   "rightWord": "tries",
+   "pool": [
+    "tries",
+    "try",
+    "trying"
+   ],
+   "hint": "It is a spelling mistake. What happens to a y after r?",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-fx-004": {
+   "was": "I plays football.",
+   "sentence": "I walk my dog before school.",
+   "wrongWord": "walks",
+   "rightWord": "walk",
+   "pool": [
+    "walk",
+    "walking",
+    "to walk"
+   ],
+   "hint": "The first word is “I”. Is there an ending that does not belong?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-fx-005": {
+   "was": "Mia have breakfast.",
+   "sentence": "The old house has a red door.",
+   "wrongWord": "have",
+   "rightWord": "has",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ],
+   "hint": "How many houses? Check the verb.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-fx-006": {
+   "was": "They goes to school.",
+   "sentence": "The buses leave every ten minutes.",
+   "wrongWord": "leaves",
+   "rightWord": "leave",
+   "pool": [
+    "leave",
+    "leaving",
+    "to leave"
+   ],
+   "hint": "“Buses” is plural. Which word still thinks there is only one?",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w1-fx-007": {
+   "was": "He don't eat apples.",
+   "sentence": "My little brother doesn't talk yet.",
+   "wrongWord": "don't",
+   "rightWord": "doesn't",
+   "pool": [
+    "doesn't",
+    "isn't",
+    "not"
+   ],
+   "hint": "One brother: is the helper word right?",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-fx-008": {
+   "was": "She doesn't plays football.",
+   "sentence": "Ana doesn't wear rings at school.",
+   "wrongWord": "wears",
+   "rightWord": "wear",
+   "pool": [
+    "wear",
+    "wearing",
+    "to wear"
+   ],
+   "hint": "The sentence has the ending twice. Where is it wrong?",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-fx-009": {
+   "was": "I doesn't watch TV.",
+   "sentence": "I don't believe this story.",
+   "wrongWord": "doesn't",
+   "rightWord": "don't",
+   "pool": [
+    "don't",
+    "am not",
+    "not"
+   ],
+   "hint": "Check the helper word after “I”.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-fx-010": {
+   "was": "Mia doesn't has breakfast at school.",
+   "sentence": "This room doesn't have a window.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ],
+   "hint": "The helper word is right. What about the word after it?",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-fx-011": {
+   "was": "They doesn't go to school on Sunday.",
+   "sentence": "Those shoes don't look comfortable.",
+   "wrongWord": "doesn't",
+   "rightWord": "don't",
+   "pool": [
+    "don't",
+    "aren't",
+    "not"
+   ],
+   "hint": "Shoes: one or two? Look at the helper word.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-fx-012": {
+   "was": "Mia doesn't studies English on Sunday.",
+   "sentence": "My cat doesn't catch mice.",
+   "wrongWord": "catches",
+   "rightWord": "catch",
+   "pool": [
+    "catch",
+    "catching",
+    "to catch"
+   ],
+   "hint": "A lazy cat! There are two verbs. One of them is too long.",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w1-fx-013": {
+   "was": "Do she read every day?",
+   "sentence": "Does your cousin live in Germany?",
+   "wrongWord": "Do",
+   "rightWord": "Does",
+   "pool": [
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "hint": "One cousin. Look at the beginning.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-fx-014": {
+   "was": "Does he plays football?",
+   "sentence": "Does this bag belong to you?",
+   "wrongWord": "belongs",
+   "rightWord": "belong",
+   "pool": [
+    "belong",
+    "belonging",
+    "to belong"
+   ],
+   "hint": "The question begins well. Read on.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-fx-015": {
+   "was": "Does they go to school?",
+   "sentence": "Do your grandparents use the internet?",
+   "wrongWord": "Does",
+   "rightWord": "Do",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "hint": "Grandma AND Grandpa. Look at the beginning.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-fx-016": {
+   "was": "Does Mia has breakfast?",
+   "sentence": "Does a fish have ears?",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ],
+   "hint": "The helper word is right for one fish. And the main verb?",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w1-fx-017": {
+   "was": "Do Sam watch TV?",
+   "sentence": "Does the lake freeze in winter?",
+   "wrongWord": "Do",
+   "rightWord": "Does",
+   "pool": [
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "hint": "The lake = it. Which word is wrong for “it”?",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w1-fx-018": {
+   "was": "Does Pepper drinks water?",
+   "sentence": "When does your train arrive?",
+   "wrongWord": "arrives",
+   "rightWord": "arrive",
+   "pool": [
+    "arrive",
+    "arriving",
+    "to arrive"
+   ],
+   "hint": "Question word, helper word, train, verb: check them one by one.",
+   "level": 3,
+   "image": "",
+   "target": "question"
+  },
+  "w1-ld-001": {
+   "was": "Mia doesn't watch TV. She reads every evening.",
+   "statement": "Mia reads after the chess game.",
+   "answer": true,
+   "explain": "True. First chess, then her book.",
+   "hint": "What does Mia do first? What does she do then?",
+   "level": 1
+  },
+  "w1-ld-002": {
+   "was": "Mia watches TV every evening.",
+   "statement": "Mia plays chess with her mom in the evening.",
+   "answer": false,
+   "explain": "False. She plays with her dad.",
+   "hint": "Who sits on the other side of the chess board?",
+   "level": 1
+  },
+  "w1-ld-003": {
+   "was": "Sam likes cats.",
+   "statement": "Sam doesn't eat fish.",
+   "answer": true,
+   "explain": "True. There is an ✗ next to “eats fish”.",
+   "hint": "✓ = he does it. ✗ = he doesn't do it.",
+   "level": 1
+  },
+  "w1-ld-004": {
+   "was": "Sam gets up at eight.",
+   "statement": "Sam gets up at half past seven.",
+   "answer": false,
+   "explain": "False. He gets up at seven.",
+   "hint": "Half past seven = 7:30. Now check the clock.",
+   "level": 2
+  },
+  "w1-ld-005": {
+   "was": "Sam doesn't watch TV in the morning.",
+   "statement": "Sam is in bed at ten o'clock in the evening.",
+   "answer": true,
+   "explain": "True. He goes to bed at half past nine, so at ten he is in bed.",
+   "hint": "Find his bedtime. Is ten o'clock before it or after it?",
+   "level": 2
+  },
+  "w1-ld-006": {
+   "was": "Sam plays football on Monday.",
+   "statement": "Sam plays football three days a week.",
+   "answer": true,
+   "explain": "True. He plays on Monday, Wednesday and Saturday.",
+   "hint": "Count the football days.",
+   "level": 2
+  },
+  "w1-ld-009": {
+   "was": "Mia studies English.",
+   "statement": "Mia studies English, but she doesn't eat meat.",
+   "answer": true,
+   "explain": "True. ✓ studies English, ✗ eats meat.",
+   "hint": "The sentence has two facts. Both must be right.",
+   "level": 2
+  },
+  "w1-ld-010": {
+   "was": "Mia has breakfast at seven thirty.",
+   "statement": "Mia has breakfast before eight o'clock.",
+   "answer": true,
+   "explain": "True. She has breakfast at 7:30.",
+   "hint": "What time is on the clock? Is that before or after eight?",
+   "level": 2
+  },
+  "w1-ld-011": {
+   "was": "Mia doesn't read in the evening.",
+   "statement": "Mia doesn't play chess.",
+   "answer": false,
+   "explain": "False. There is a ✓ next to “plays chess”.",
+   "hint": "Which sign is next to chess? Which sentence goes with that sign?",
+   "level": 1
+  },
+  "w1-ld-012": {
+   "was": "Pepper drinks water.",
+   "statement": "Pepper stays inside when it rains.",
+   "answer": true,
+   "explain": "True. It doesn't go out in the rain.",
+   "hint": "The card says it with other words. Find the rain.",
+   "level": 3
+  },
+  "w1-ld-013": {
+   "was": "Pepper goes to school.",
+   "statement": "Pepper drinks milk.",
+   "answer": false,
+   "explain": "False. It drinks water, but it doesn't drink milk.",
+   "hint": "There are two drinks on the card. Look at both signs.",
+   "level": 1
+  },
+  "w1-ld-014": {
+   "was": "Pepper plays with a ball, but it doesn't go to school.",
+   "statement": "Pepper sleeps more than half the day.",
+   "answer": true,
+   "explain": "True. A day has 24 hours. Half of it is 12, and Pepper sleeps 14 hours.",
+   "hint": "How many hours does a day have? Do the math!",
+   "level": 3
+  },
+  "w1-ld-015": {
+   "was": "Mia doesn't brush her teeth on Sunday.",
+   "statement": "Mia doesn't brush her teeth on the weekend.",
+   "answer": false,
+   "explain": "False. She brushes her teeth every day.",
+   "hint": "The weekend = Saturday and Sunday. Look at the last two days.",
+   "level": 2
+  },
+  "w1-ld-016": {
+   "was": "Leo and Ana don't play football.",
+   "statement": "Mia and Sam play for the school team.",
+   "answer": false,
+   "explain": "False. Leo and Ana play. Mia and Sam only watch.",
+   "hint": "Four names! Who runs, and who shouts?",
+   "level": 2
+  },
+  "w1-ld-017": {
+   "was": "Sam watches TV at four.",
+   "statement": "Sam watches TV and then goes to the park.",
+   "answer": false,
+   "explain": "False. He doesn't watch TV before dinner.",
+   "hint": "What does Sam do between three and five?",
+   "level": 2
+  },
+  "w1-ld-018": {
+   "was": "Sam does his homework before five o'clock.",
+   "statement": "Sam does his homework before he goes to the park.",
+   "answer": true,
+   "explain": "True. First homework, then at five the park.",
+   "hint": "Put his afternoon in order: sandwich, …",
+   "level": 2
+  },
+  "w1-cd-001": {
+   "was": "Do you like cats, Sam? / ___",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "We have fish for lunch today, Sam."
+    ],
+    [
+     "Sam",
+     "Oh no! ___"
+    ]
+   ],
+   "options": [
+    "I don't eat fish.",
+    "I doesn't eat fish.",
+    "He doesn't eat fish."
+   ],
+   "hint": "Look at the sign next to “fish” on the card. Sam speaks about himself.",
+   "level": 2
+  },
+  "w1-cd-002": {
+   "was": "Do you watch TV in the morning, Mia? / No, ___.",
+   "lines": [
+    [
+     "Sam",
+     "Do you want some of my chicken, Mia?"
+    ],
+    [
+     "Mia",
+     "No, thanks. I ___ meat."
+    ]
+   ],
+   "options": [
+    "don't eat",
+    "doesn't eat",
+    "not eat"
+   ],
+   "hint": "Chicken is meat. Mia speaks about herself.",
+   "level": 1
+  },
+  "w1-cd-003": {
+   "was": "Does Sam play football? / Yes, ___.",
+   "lines": [
+    [
+     "Dad",
+     "Does your friend Sam like animals?"
+    ],
+    [
+     "Mia",
+     "Yes, ___. He loves cats!"
+    ]
+   ],
+   "options": [
+    "he does",
+    "he do",
+    "she does"
+   ],
+   "hint": "Two things: is Sam a boy or a girl, and what is the first word of Dad's question?",
+   "level": 1
+  },
+  "w1-cd-004": {
+   "was": "Do Mia and Sam go to school? / Yes, ___.",
+   "lines": [
+    [
+     "Leo",
+     "Do Mia and Sam live near the school?"
+    ],
+    [
+     "Ana",
+     "Yes, ___. They walk here in five minutes."
+    ]
+   ],
+   "options": [
+    "they do",
+    "they does",
+    "we do"
+   ],
+   "hint": "Ana is not one of the two. How many people does she speak about?",
+   "level": 1,
+   "image": "go-to-school"
+  },
+  "w1-cd-005": {
+   "was": "Mia, do you and Sam go to school? / Yes, ___.",
+   "lines": [
+    [
+     "Grandpa",
+     "Do you two want ice cream?"
+    ],
+    [
+     "Sam",
+     "Yes, ___! Chocolate for me and lemon for Mia."
+    ]
+   ],
+   "options": [
+    "we do",
+    "you do",
+    "they do"
+   ],
+   "hint": "Sam wants ice cream, too! Which word means “Mia and I”?",
+   "level": 2,
+   "image": ""
+  },
+  "w1-cd-006": {
+   "was": "Mia, what do you eat in the morning? / I ___ toast.",
+   "lines": [
+    [
+     "Sam",
+     "What do you have for lunch, Mia?"
+    ],
+    [
+     "Mia",
+     "On Mondays, I ___ a cheese sandwich."
+    ]
+   ],
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "hint": "Does the verb change after “I”?",
+   "level": 1,
+   "image": ""
+  },
+  "w1-cd-007": {
+   "was": "What time ___ you get up, Sam? / I get up at seven.",
+   "lines": [
+    [
+     "Mia",
+     "What time ___ you go to bed, Sam?"
+    ],
+    [
+     "Sam",
+     "At half past nine. And you?"
+    ]
+   ],
+   "options": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Mia says “you”, and “go” is the main verb.",
+   "level": 1
+  },
+  "w1-cd-008": {
+   "was": "Where does Sam play football? / He plays ___.",
+   "lines": [
+    [
+     "Mom",
+     "It's six o'clock, and Sam isn't home. Where does he play football?"
+    ],
+    [
+     "Leo",
+     "___ It's near the school."
+    ]
+   ],
+   "options": [
+    "In the park.",
+    "At five o'clock.",
+    "With his friends."
+   ],
+   "hint": "Mom wants to find him. Does she ask about a place, a time or a person?",
+   "level": 2,
+   "image": "play-football"
+  },
+  "w1-cd-009": {
+   "was": "Does Pepper go to school? / ___ It's a cat!",
+   "lines": [
+    [
+     "Ana",
+     "Does Pepper drink milk?"
+    ],
+    [
+     "Sam",
+     "___ Give it some water, please."
+    ]
+   ],
+   "options": [
+    "No, it doesn't.",
+    "No, it isn't.",
+    "No, it don't."
+   ],
+   "hint": "Find milk on Pepper's card. Then repeat the helper word of the question.",
+   "level": 1
+  },
+  "w1-cd-010": {
+   "was": "___ you study English, Sam? / Yes, I do. I study every day.",
+   "lines": [
+    [
+     "Mia",
+     "___ you have a minute, Ms. Rosa?"
+    ],
+    [
+     "Ms. Rosa",
+     "Yes, I do. What's the problem?"
+    ]
+   ],
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "hint": "Ms. Rosa's answer helps you.",
+   "level": 1,
+   "image": ""
+  },
+  "w1-cd-011": {
+   "was": "Does Mia have breakfast at school? / No, she ___. She has breakfast at home.",
+   "lines": [
+    [
+     "Sam",
+     "Excuse me, does this bus go to the station?"
+    ],
+    [
+     "Driver",
+     "No, it ___. Take bus 12."
+    ]
+   ],
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "hint": "Look at Sam's question: which word comes after “Excuse me”?",
+   "level": 2,
+   "image": ""
+  },
+  "w1-cd-012": {
+   "was": "Ana, do you like cats? / No, ___. I like football!",
+   "lines": [
+    [
+     "Leo",
+     "There is a game on Monday. Are you ready, Ana?"
+    ],
+    [
+     "Ana",
+     "Sorry, ___"
+    ]
+   ],
+   "options": [
+    "I don't play on Mondays.",
+    "I doesn't play on Mondays.",
+    "I play on Mondays."
+   ],
+   "hint": "“Sorry” tells you: yes or no? Then check the card.",
+   "level": 2
+  },
+  "w1-bk-009": {
+   "was": "Look. Sam ___ in a city.",
+   "hint": "This is his home, not a visit.",
+   "level": 1,
+   "image": "live-in-a-city",
+   "prompt": "Look. Sam ___ in a city, on the third floor.",
+   "options": [
+    "lives",
+    "goes",
+    "comes"
+   ],
+   "explain": "Look. Sam lives in a city, on the third floor."
+  },
+  "w1-bk-011": {
+   "was": "Ana ___ a bike to school.",
+   "hint": "Ana = she.",
+   "level": 1,
+   "image": "ride-a-bike",
+   "prompt": "Ana ___ her bike to school, even on cold days.",
+   "options": [
+    "rides",
+    "ride",
+    "riding"
+   ],
+   "explain": "Ana rides her bike to school, even on cold days."
+  },
+  "w1-bk-012": {
+   "was": "Mia ___ with Ana.",
+   "hint": "Only Mia is before the gap. “With Ana” comes later.",
+   "level": 1,
+   "image": "dance",
+   "prompt": "Mia ___ with Ana every Friday.",
+   "options": [
+    "dances",
+    "dance",
+    "dancing"
+   ],
+   "explain": "Mia dances with Ana every Friday."
+  },
+  "w1-bk-013": {
+   "was": "We ___ English.",
+   "hint": "Who are the people? Ms. Rosa and her pupils = we.",
+   "level": 1,
+   "image": "speak-english",
+   "prompt": "“We ___ English in this room,” says Ms. Rosa.",
+   "options": [
+    "speak",
+    "speaks",
+    "speaking"
+   ],
+   "explain": "“We speak English in this room,” says Ms. Rosa."
+  },
+  "w1-bk-014": {
+   "was": "Leo doesn't ___ pizza for breakfast.",
+   "hint": "The ending is in the helper word already.",
+   "level": 1,
+   "image": "eat-pizza",
+   "prompt": "Leo doesn't ___ pizza on school days. Pizza is for Saturday!",
+   "options": [
+    "eat",
+    "eats",
+    "eating"
+   ],
+   "explain": "Leo doesn't eat pizza on school days. Pizza is for Saturday!"
+  },
+  "w1-bk-015": {
+   "was": "Sam and Leo ___ play chess at school.",
+   "hint": "How many players are there? “Talk” is the main verb.",
+   "level": 2,
+   "image": "play-chess",
+   "prompt": "Sam and Leo ___ talk when they play chess. They think!",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "explain": "Sam and Leo don't talk when they play chess. They think!"
+  },
+  "w1-bk-016": {
+   "was": "___ Mia visit her grandma?",
+   "hint": "Mia = she, and “visit” has no -s.",
+   "level": 1,
+   "image": "visit-grandma",
+   "prompt": "___ Mia visit her grandma every week?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "explain": "Does Mia visit her grandma every week?"
+  },
+  "w1-bk-017": {
+   "was": "Does Leo ___ to school?",
+   "hint": "Read the first word of the question. Then choose the simple form.",
+   "level": 1,
+   "image": "walk-to-school",
+   "prompt": "Does Leo ___ to school with a friend? No, he goes alone.",
+   "options": [
+    "walk",
+    "walks",
+    "walking"
+   ],
+   "explain": "Does Leo walk to school with a friend? No, he goes alone."
+  },
+  "w1-bk-019": {
+   "was": "Leo walks to school",
+   "hint": "Who? What does he do? Where to? How long does it take?",
+   "level": 1,
+   "image": "walk-to-school",
+   "sentence": "Leo walks to school in ten minutes."
+  },
+  "w1-bk-020": {
+   "was": "Ana rides a bike",
+   "hint": "Who rides? Ana → her. When?",
+   "level": 1,
+   "image": "ride-a-bike",
+   "sentence": "Ana rides her bike before school."
+  },
+  "w1-bk-021": {
+   "was": "Sam doesn't ride a bike",
+   "hint": "Sam is hungry and not happy yet! The helper word comes after his name.",
+   "level": 2,
+   "image": "",
+   "sentence": "Sam doesn't smile before his breakfast."
+  },
+  "w1-bk-023": {
+   "was": "Where do you live",
+   "hint": "It is a question, so a helper word comes first. “Small” describes the town.",
+   "level": 2,
+   "image": "",
+   "sentence": "Do you live in a small town?"
+  },
+  "w1-bk-025": {
+   "was": "Sam ___ at his friends.",
+   "hint": "Sam = he.",
+   "level": 1,
+   "image": "smile",
+   "text": "Sam ___ at his neighbors every morning.",
+   "pool": [
+    "smiles",
+    "smile",
+    "smiling"
+   ],
+   "cue": "smile",
+   "explain": "Sam smiles at his neighbors every morning."
+  },
+  "w1-bk-026": {
+   "was": "Mia ___ her grandma on Sunday.",
+   "hint": "Tourists: one person or a lot of people?",
+   "level": 2,
+   "image": "",
+   "text": "Tourists ___ this old castle in summer.",
+   "pool": [
+    "visit",
+    "visits",
+    "visiting"
+   ],
+   "cue": "visit",
+   "explain": "Tourists visit this old castle in summer."
+  },
+  "w1-bk-027": {
+   "was": "Ana and Mia ___ at school.",
+   "hint": "Two girls = they.",
+   "level": 1,
+   "image": "dance",
+   "text": "Ana and Mia ___ at every school party.",
+   "pool": [
+    "dance",
+    "dances",
+    "dancing"
+   ],
+   "cue": "dance",
+   "explain": "Ana and Mia dance at every school party."
+  },
+  "w1-bk-028": {
+   "was": "Leo doesn't ___ a bike.",
+   "hint": "One ending is enough: look at the helper word.",
+   "level": 1,
+   "image": "walk-to-school",
+   "text": "Leo doesn't ___ a bike to school. He walks.",
+   "pool": [
+    "ride",
+    "rides",
+    "riding"
+   ],
+   "cue": "ride",
+   "explain": "Leo doesn't ride a bike to school. He walks."
+  },
+  "w1-bk-029": {
+   "was": "Do you ___ in a city?",
+   "hint": "“Do” is here already. Keep the verb simple.",
+   "level": 1,
+   "image": "",
+   "text": "Do you ___ in a city or in a village?",
+   "pool": [
+    "live",
+    "lives",
+    "living"
+   ],
+   "cue": "live",
+   "explain": "Do you live in a city or in a village?"
+  },
+  "w1-bk-030": {
+   "was": "Mia ___ English with Ana.",
+   "hint": "The last word shows it: our guide = she.",
+   "level": 2,
+   "image": "",
+   "text": "Our guide ___ four languages, so everybody understands her.",
+   "pool": [
+    "speaks",
+    "speak",
+    "speaking"
+   ],
+   "cue": "speak",
+   "explain": "Our guide speaks four languages, so everybody understands her."
+  },
+  "w1-vb-001": {
+   "was": "Look. What does Leo do every morning?",
+   "hint": "Is he in water, in bed or on a path?"
+  },
+  "w1-vb-002": {
+   "was": "Look. What does Sam do on Saturday?",
+   "hint": "Look at the water around him."
+  },
+  "w1-vb-003": {
+   "was": "Look. What does Ana do after school?",
+   "hint": "What is in her hand: a crayon, a pen or a microphone?"
+  },
+  "w1-vb-004": {
+   "was": "Look. What does Pepper do in the afternoon?",
+   "hint": "Are the cat's eyes open or closed?"
+  },
+  "w1-vb-005": {
+   "was": "Look. What does Ana do in the park?",
+   "hint": "Is Ana on the ground?"
+  },
+  "w1-vb-006": {
+   "was": "Look. What does Leo do before lunch?",
+   "hint": "Find the soap."
+  },
+  "w1-vb-007": {
+   "was": "Look. What does Sam do on Sunday?",
+   "hint": "Look up at the sky."
+  },
+  "w1-vb-008": {
+   "was": "Look. What does Ana do every evening?",
+   "hint": "What is on her ears?"
+  },
+  "w1-vb-009": {
+   "was": "Sam ___ a kite.",
+   "hint": "The letter before the y is l. What happens to the y?",
+   "level": 1,
+   "image": "v-fly",
+   "prompt": "Sam ___ his kite on windy days.",
+   "options": [
+    "flies",
+    "flys",
+    "fly"
+   ],
+   "explain": "Sam flies his kite on windy days."
+  },
+  "w1-vb-010": {
+   "was": "Leo ___ the ball.",
+   "hint": "He = one person. The verb ends in -ch.",
+   "level": 2,
+   "image": "v-catch",
+   "prompt": "Leo is our goalkeeper. He ___ every ball!",
+   "options": [
+    "catches",
+    "catchs",
+    "catch"
+   ],
+   "explain": "Leo is our goalkeeper. He catches every ball!"
+  },
+  "w1-vb-011": {
+   "was": "He ___ his hands.",
+   "hint": "After -sh, one letter is not enough.",
+   "level": 1,
+   "image": "v-wash",
+   "prompt": "Leo ___ his hands before every meal.",
+   "options": [
+    "washes",
+    "washs",
+    "wash"
+   ],
+   "explain": "Leo washes his hands before every meal."
+  },
+  "w1-vb-012": {
+   "was": "We ___ songs at school.",
+   "hint": "My friends and I = we.",
+   "level": 1,
+   "image": "",
+   "prompt": "My friends and I ___ songs on the school bus.",
+   "options": [
+    "sing",
+    "sings",
+    "singing"
+   ],
+   "explain": "My friends and I sing songs on the school bus."
+  },
+  "w1-vb-013": {
+   "was": "Sam doesn't ___ pizza.",
+   "hint": "The helper word stands before the gap.",
+   "level": 1,
+   "image": "v-cook",
+   "prompt": "Sam doesn't ___ dinner, but he makes great pancakes on Sundays.",
+   "options": [
+    "cook",
+    "cooks",
+    "cooking"
+   ],
+   "explain": "Sam doesn't cook dinner, but he makes great pancakes on Sundays."
+  },
+  "w1-vb-014": {
+   "was": "Pepper ___ sleep at school.",
+   "hint": "Pepper = it. Read the second sentence, too.",
+   "level": 1,
+   "image": "v-sleep",
+   "prompt": "Pepper ___ sleep at night. It sleeps all day!",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "explain": "Pepper doesn't sleep at night. It sleeps all day!"
+  },
+  "w1-vb-015": {
+   "was": "___ Ana climb trees?",
+   "hint": "One girl and a verb without -s.",
+   "level": 1,
+   "image": "v-climb",
+   "prompt": "___ Ana climb this big tree every summer?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "explain": "Does Ana climb this big tree every summer?"
+  },
+  "w1-vb-016": {
+   "was": "Do you ___ in the pool?",
+   "hint": "A question with “you”: the verb stays short.",
+   "level": 1,
+   "image": "",
+   "prompt": "Do you ___ in the sea or in a pool?",
+   "options": [
+    "swim",
+    "swims",
+    "swimming"
+   ],
+   "explain": "Do you swim in the sea or in a pool?"
+  },
+  "w1-vb-017": {
+   "was": "Sam feeds the cat",
+   "hint": "Who gives the food? Who gets it? When?",
+   "level": 1,
+   "image": "v-feed",
+   "sentence": "Sam feeds the cat before breakfast."
+  },
+  "w1-vb-018": {
+   "was": "Ana doesn't jump in class",
+   "hint": "How many times? The number comes after the verb.",
+   "level": 2,
+   "image": "v-jump",
+   "sentence": "Ana jumps fifty times every morning."
+  },
+  "w1-vb-019": {
+   "was": "Does Leo write letters",
+   "hint": "Helper word first. Leo → his.",
+   "level": 2,
+   "image": "v-write",
+   "sentence": "Does Leo write letters to his pen friend?"
+  },
+  "w1-vb-020": {
+   "was": "Mia ___ the window.",
+   "hint": "Mia = she.",
+   "level": 1,
+   "image": "v-open",
+   "text": "Mia ___ the window every morning, because she likes fresh air.",
+   "pool": [
+    "opens",
+    "open",
+    "opening"
+   ],
+   "cue": "open",
+   "explain": "Mia opens the window every morning, because she likes fresh air."
+  },
+  "w1-vb-021": {
+   "was": "She ___ her room on Sunday.",
+   "hint": "Look at the second verb, “finds”.",
+   "level": 1,
+   "image": "v-clean",
+   "text": "Mia ___ her room every Sunday, and then she finds her lost toys.",
+   "pool": [
+    "cleans",
+    "clean",
+    "cleaning"
+   ],
+   "cue": "clean",
+   "explain": "Mia cleans her room every Sunday, and then she finds her lost toys."
+  },
+  "w1-vb-022": {
+   "was": "I ___ in the park every morning.",
+   "hint": "Leo is one boy, but he says “I”.",
+   "level": 1,
+   "image": "v-run",
+   "text": "“I ___ two kilometers every morning,” says Leo.",
+   "pool": [
+    "run",
+    "runs",
+    "running"
+   ],
+   "cue": "run",
+   "explain": "“I run two kilometers every morning,” says Leo."
+  },
+  "w1-vb-023": {
+   "was": "I don't ___ on the wall.",
+   "hint": "After the helper word, use the dictionary form.",
+   "level": 1,
+   "image": "v-draw",
+   "text": "“I don't ___ with a pen. I use crayons,” says Ana.",
+   "pool": [
+    "draw",
+    "draws",
+    "drawing"
+   ],
+   "cue": "draw",
+   "explain": "“I don't draw with a pen. I use crayons,” says Ana."
+  },
+  "w1-vb-024": {
+   "was": "Does Ana ___ to music?",
+   "hint": "The first word of the question has the ending.",
+   "level": 1,
+   "image": "v-listen",
+   "text": "Does Ana ___ to music on the bus?",
+   "pool": [
+    "listen",
+    "listens",
+    "listening"
+   ],
+   "cue": "listen",
+   "explain": "Does Ana listen to music on the bus?"
+  },
+  "w1-cs-018": {
+   "was": "Sam gets up at seven.",
+   "from": "The first bus leaves before seven.",
+   "cue": "Make a question (?).",
+   "sentence": "Does the first bus leave before seven?",
+   "hint": "The first bus = it. Which two words change?",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  }
+ },
+ "add": [
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The words show a person. The small word “with” stays at the end.",
+   "from": "Ana trains **with her dad**.",
+   "sentence": "Who does Ana train with?",
+   "extra": [
+    "do",
+    "trains"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The words show a time. The shop = it.",
+   "from": "The shop opens **at nine**.",
+   "sentence": "What time does the shop open?",
+   "extra": [
+    "do",
+    "opens"
+   ],
+   "also": [
+    "When does the shop open?"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The words show a place. Kangaroos = they.",
+   "from": "Kangaroos live **in Australia**.",
+   "sentence": "Where do kangaroos live?",
+   "extra": [
+    "does",
+    "lives"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "The words show things. After the helper word, the verb is short.",
+   "from": "Mr. Kaya fixes **old bikes**.",
+   "sentence": "What does Mr. Kaya fix?",
+   "extra": [
+    "do",
+    "fixes"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "“Because” is the answer to which question word?",
+   "from": "Bears sleep in winter **because there is no food**.",
+   "sentence": "Why do bears sleep in winter?",
+   "extra": [
+    "does",
+    "sleeps"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "The words don't show a place. They show the way she travels.",
+   "from": "Grandma goes to the market **by bus**.",
+   "sentence": "How does Grandma go to the market?",
+   "extra": [
+    "do",
+    "goes"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The words show a day.",
+   "from": "They play tennis **on Fridays**.",
+   "sentence": "When do they play tennis?",
+   "extra": [
+    "does",
+    "plays"
+   ],
+   "also": [
+    "What day do they play tennis?",
+    "What days do they play tennis?",
+    "Which day do they play tennis?"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Ask about the drink. The time stays in the question.",
+   "from": "Dad drinks **green tea** in the morning.",
+   "sentence": "What does Dad drink in the morning?",
+   "extra": [
+    "do",
+    "drinks"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The underlined person does the action, so you do not need a helper word.",
+   "from": "**My brother** makes the pizza on Fridays.",
+   "sentence": "Who makes the pizza on Fridays?",
+   "extra": [
+    "does",
+    "make"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "Put a question word in the place of the person. Change nothing else!",
+   "from": "**Ana's uncle** lives on a ship.",
+   "sentence": "Who lives on a ship?",
+   "extra": [
+    "does",
+    "live"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "“Under” shows a place.",
+   "from": "Leo puts his phone **under his pillow** at night.",
+   "sentence": "Where does Leo put his phone at night?",
+   "extra": [
+    "do",
+    "puts"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Your question is short. The reason is only in the answer.",
+   "from": "The dog hides **because it hates loud music**.",
+   "sentence": "Why does the dog hide?",
+   "extra": [
+    "do",
+    "hides"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "More than one astronaut. Ask about the place.",
+   "from": "The astronauts sleep **in bags on the wall**.",
+   "sentence": "Where do the astronauts sleep?",
+   "extra": [
+    "does",
+    "sleeps"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "Ask about the number. The word “cookies” comes near the beginning.",
+   "from": "This machine makes **500** cookies an hour.",
+   "sentence": "How many cookies does this machine make an hour?",
+   "extra": [
+    "do",
+    "makes"
+   ],
+   "also": [
+    "How many cookies does this machine make in an hour?"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Check the day first. Then check the time.",
+   "prompt": "Tom's shop opens at nine and closes at five. It doesn't open on Sundays. When do you find Tom in his shop?",
+   "options": [
+    "On Monday at ten.",
+    "On Sunday at ten.",
+    "On Friday at six."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "There are two clues: when this person works, and who needs this person.",
+   "prompt": "“I go to work when you go to bed. I help sick people, and I come home at seven in the morning.” Who says this?",
+   "options": [
+    "A night nurse.",
+    "A baker.",
+    "A school doctor."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "The pie has two things in it. One “doesn't” is enough to say no.",
+   "prompt": "Ana doesn't eat fish. Sam doesn't eat cheese. Leo eats everything. Who eats the fish and cheese pie?",
+   "options": [
+    "Only Leo.",
+    "Leo and Ana.",
+    "Leo and Sam."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "What time is it when Leo comes to the bus stop?",
+   "prompt": "The bus leaves at 8:10. Leo gets up at 8:05, and he needs ten minutes to walk to the bus stop. What happens?",
+   "options": [
+    "The bus leaves without him.",
+    "He waits for the bus for five minutes.",
+    "He gets on the bus at 8:10."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "What does the last sentence tell you about the guitar?",
+   "prompt": "My brother has a guitar, but he ___. It only hangs on the wall.",
+   "options": [
+    "doesn't play it",
+    "don't play it",
+    "plays it every day"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "The word “but” turns the idea around. And Mom is one person.",
+   "prompt": "“Do your parents both cook?” “Dad does, but Mom ___. She hates it!”",
+   "options": [
+    "doesn't",
+    "does",
+    "don't"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "“Only Mia” = Mia, and nobody else.",
+   "prompt": "“Only Mia walks to school.” Which sentence means the same?",
+   "options": [
+    "Her friends don't walk to school.",
+    "Mia doesn't walk to school.",
+    "Mia walks to school with her friends."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "What is the “house on its back”?",
+   "prompt": "It lives in the sea, but it isn't a fish. It carries its house on its back and eats sea plants. What is it?",
+   "options": [
+    "A sea turtle.",
+    "A shark.",
+    "A dolphin."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Is the question about Sam? And what is its first word?",
+   "prompt": "“Does Sam's sister play the piano?” Which answer is right?",
+   "options": [
+    "No, she doesn't.",
+    "No, he doesn't.",
+    "No, she isn't."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Choose what you know for sure. Two sentences are not in the text.",
+   "prompt": "The cook needs eggs, but the farmer doesn't sell eggs on Mondays. Today is Monday. What is true?",
+   "options": [
+    "The cook doesn't get eggs from the farmer today.",
+    "The farmer doesn't have any chickens.",
+    "The cook doesn't need eggs today."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Try all three words with “they”.",
+   "prompt": "Which word does NOT go in this gap? “My cousins ___ in Canada.”",
+   "options": [
+    "works",
+    "live",
+    "study"
+   ],
+   "explain": "My cousins = they: live, study, work.",
+   "target": "affirmative"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Which two days are the weekend? Which one comes first?",
+   "prompt": "Mia's art club meets on the first day of the weekend. When does she paint there?",
+   "options": [
+    "On Saturday.",
+    "On Friday.",
+    "On Monday."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Is the kitchen still hot at three?",
+   "prompt": "The café sells hot food from 12:00 to 2:00. After that, it only sells cakes. Ana comes at 3:00. What does she get?",
+   "options": [
+    "A piece of apple cake.",
+    "A bowl of hot soup.",
+    "Some hot pasta."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "“But Leo doesn't” shows that the sisters are different. How many sisters?",
+   "prompt": "Leo has two sisters. Both of them ___ glasses, but Leo doesn't.",
+   "options": [
+    "wear",
+    "wears",
+    "don't wear"
+   ]
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Check every verb: who does it, one or many?",
+   "title": "Pet Shop Poster",
+   "lines": [
+    "We sell birds, fish and rabbits.",
+    "We open at ten every day.",
+    "Our rabbits eats carrots.",
+    "Do you have a question? Ask us!"
+   ],
+   "wrong": 3,
+   "explain": "Rabbits = they, so the verb has no -s: Our rabbits eat carrots."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Sam writes “I” in every line. Compare the verbs.",
+   "title": "Sam's Morning List",
+   "lines": [
+    "I get up at seven.",
+    "I washes my face.",
+    "I eat breakfast with Dad.",
+    "I walk to school."
+   ],
+   "wrong": 2,
+   "explain": "After “I”, the verb has no ending: I wash my face."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "The facts are all true. Look at the grammar for “it”.",
+   "title": "Fact File: The Owl",
+   "lines": [
+    "An owl has big eyes.",
+    "It flies without noise.",
+    "It don't sleep at night.",
+    "It eats mice and small birds."
+   ],
+   "wrong": 3,
+   "explain": "An owl = it, so we use doesn't: It doesn't sleep at night."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "One verb comes after a helper word. Is it in the short form?",
+   "title": "The Train Museum",
+   "lines": [
+    "We open at 10:00 and close at 6:00.",
+    "Children don't pay.",
+    "Does the museum has a shop? Yes, it does!",
+    "The old train leaves every hour."
+   ],
+   "wrong": 3,
+   "explain": "After does, we use have: Does the museum have a shop?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "The grammar is right. Read what the lines say about Kofi's family.",
+   "title": "My Pen Friend Kofi",
+   "lines": [
+    "Kofi lives in Ghana, and he has two brothers.",
+    "He goes to school with them.",
+    "After school, the three boys swim in the sea.",
+    "He plays alone, because he doesn't have any brothers.",
+    "On Sundays, the whole family eats fish and rice."
+   ],
+   "wrong": 4,
+   "explain": "Line 1 says that he has two brothers. Line 4 says the opposite.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "This time it is a spelling mistake.",
+   "title": "Meet Robot Zip!",
+   "lines": [
+    "Zip cleans the kitchen.",
+    "Zip carrys your bags.",
+    "Zip doesn't eat or sleep.",
+    "Zip speaks ten languages."
+   ],
+   "wrong": 2,
+   "explain": "y after r: the y changes to -ies. Zip carries your bags."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Look at the person in every line: I, Mom, my cousins, we.",
+   "title": "Mia's Diary: Saturday",
+   "lines": [
+    "I love Saturdays!",
+    "Mom makes pancakes, and I help her.",
+    "My cousins come at eleven.",
+    "We plays games all afternoon."
+   ],
+   "wrong": 4,
+   "explain": "We = more than one person: We play games all afternoon."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Read the title again. Where is the camp, and in which season?",
+   "title": "Winter Camp in the Mountains",
+   "lines": [
+    "We sleep in warm wooden houses.",
+    "We ski every morning.",
+    "We lie on the hot beach at lunchtime.",
+    "After dinner, we drink hot chocolate.",
+    "At night, we sit by the fire."
+   ],
+   "wrong": 3,
+   "explain": "It is a winter camp in the mountains. There is no hot beach there.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Find the helper word in every question. Then look at the word after it.",
+   "title": "Questions for a Pilot",
+   "lines": [
+    "Do you speak Spanish?",
+    "How many countries do you know?",
+    "Where do you sleep between two flights?",
+    "What time does you get up?",
+    "Does your family fly with you?"
+   ],
+   "wrong": 4,
+   "explain": "With “you”, we use do: What time do you get up?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 3,
+   "hint": "Be careful with “nobody”: it works like “he” or “she”.",
+   "title": "Class 5B: Our Jobs",
+   "lines": [
+    "Ana waters the plants.",
+    "Leo and Sam clean the board.",
+    "Mia open the windows.",
+    "Nobody forgets our class fish."
+   ],
+   "wrong": 3,
+   "explain": "Mia = she: Mia opens the windows. “Nobody” takes a verb with -s, so line 4 is right."
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "Every question has its answer in the next line. Look for numbers.",
+   "title": "At the Ticket Desk",
+   "lines": [
+    [
+     "Mia",
+     "Excuse me, do you have tickets for the dinosaur show?"
+    ],
+    [
+     "Man",
+     "Yes, we do. How many do you need?"
+    ],
+    [
+     "Mia",
+     "Two, please. How much do they cost?"
+    ],
+    [
+     "Man",
+     "Five dollars each, so ten dollars."
+    ],
+    [
+     "Mia",
+     "Here you are. What time does the show start?"
+    ],
+    [
+     "Man",
+     "At three. Enjoy the dinosaurs!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "Find the line that repeats a word from the line before: kitchen, cat …",
+   "title": "The Strange Noise",
+   "lines": [
+    [
+     "Ana",
+     "Listen! Do you hear that noise?"
+    ],
+    [
+     "Leo",
+     "Yes, I do. It comes from the kitchen."
+    ],
+    [
+     "Ana",
+     "The kitchen? Who is in there?"
+    ],
+    [
+     "Leo",
+     "Nobody. Mom and Dad are at work."
+    ],
+    [
+     "Ana",
+     "Then let's look … Oh! It's the cat, in the cookie box!"
+    ],
+    [
+     "Leo",
+     "Of course! That cat loves cookies."
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "“Because” answers “why”. Then look for the words that come twice.",
+   "title": "The Big Bag",
+   "lines": [
+    [
+     "Sam",
+     "Ana, why do you have such a big bag?"
+    ],
+    [
+     "Ana",
+     "Because I carry my drum in it."
+    ],
+    [
+     "Sam",
+     "A drum? Do you play in a band?"
+    ],
+    [
+     "Ana",
+     "Yes, I do. We practice on Thursdays."
+    ],
+    [
+     "Sam",
+     "Thursdays? I'm free then! Do you need a singer?"
+    ],
+    [
+     "Ana",
+     "Yes, we do! Come this week."
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "How does a phone call begin? After that, follow the questions and answers.",
+   "title": "A Phone Call to Grandpa",
+   "lines": [
+    [
+     "Grandpa",
+     "Hello?"
+    ],
+    [
+     "Mia",
+     "Hi, Grandpa! It's Mia. Do you have time for me?"
+    ],
+    [
+     "Grandpa",
+     "For you? Always! What do you need?"
+    ],
+    [
+     "Mia",
+     "Help with my math. I don't understand fractions."
+    ],
+    [
+     "Grandpa",
+     "Fractions are easy! Do you have a pizza?"
+    ],
+    [
+     "Mia",
+     "No, I don't. Why do I need a pizza?"
+    ],
+    [
+     "Grandpa",
+     "Because we cut it into eight pieces. Then we eat the homework!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "The vet asks three questions. What does the vet know after each answer?",
+   "title": "At the Vet's",
+   "lines": [
+    [
+     "Vet",
+     "Good morning! What's the problem with your dog?"
+    ],
+    [
+     "Leo",
+     "He doesn't eat."
+    ],
+    [
+     "Vet",
+     "Oh dear. Does he drink water?"
+    ],
+    [
+     "Leo",
+     "Yes, he does. He drinks a lot of it."
+    ],
+    [
+     "Vet",
+     "Water is good. And what food do you give him?"
+    ],
+    [
+     "Leo",
+     "The same dry food every day."
+    ],
+    [
+     "Vet",
+     "That's the problem! He wants something new."
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "Who introduces Mateo? Then look for “Spanish” and “goalkeeper”.",
+   "title": "A New Boy in Class",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Class, this is Mateo. He comes from Chile."
+    ],
+    [
+     "Sam",
+     "Hi, Mateo! Do you speak English?"
+    ],
+    [
+     "Mateo",
+     "A little. I speak Spanish at home."
+    ],
+    [
+     "Sam",
+     "My sister studies Spanish! What do you do after school?"
+    ],
+    [
+     "Mateo",
+     "I play football. I'm a goalkeeper."
+    ],
+    [
+     "Sam",
+     "A goalkeeper? Our team needs one!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "Dad changes his order. Which soup comes first, and why does he change it?",
+   "title": "Soup for Two",
+   "lines": [
+    [
+     "Waiter",
+     "Good evening. What do you want to eat?"
+    ],
+    [
+     "Dad",
+     "The fish soup, please. Does it have milk in it?"
+    ],
+    [
+     "Waiter",
+     "Yes, it does. Is that a problem?"
+    ],
+    [
+     "Dad",
+     "Yes, it is. My son doesn't drink milk."
+    ],
+    [
+     "Waiter",
+     "Then try the tomato soup. It only has vegetables in it."
+    ],
+    [
+     "Dad",
+     "Great! Two tomato soups, please."
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "What is “it”? The thing comes first, and the small word comes after it.",
+   "title": "The Old Radio",
+   "lines": [
+    [
+     "Mia",
+     "What do you have in that box, Grandpa?"
+    ],
+    [
+     "Grandpa",
+     "An old radio. It doesn't work."
+    ],
+    [
+     "Mia",
+     "Why do you keep it, then?"
+    ],
+    [
+     "Grandpa",
+     "Because it's from my father. I want to fix it."
+    ],
+    [
+     "Mia",
+     "Do you know how?"
+    ],
+    [
+     "Grandpa",
+     "No, I don't. But I have a smart granddaughter!"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 1,
+   "hint": "✓ = yes: check the ending of the verb. ✗ = no: you need a helper word.",
+   "title": "Robot Zip",
+   "rows": [
+    [
+     "Zip / clean the floor ✓",
+     "Zip cleans the floor.",
+     "It cleans the floor."
+    ],
+    [
+     "Zip / eat pizza ✗",
+     "Zip doesn't eat pizza.",
+     "It doesn't eat pizza."
+    ],
+    [
+     "Zip / speak French ✓",
+     "Zip speaks French.",
+     "It speaks French."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 1,
+   "hint": "Is it one twin or both twins?",
+   "title": "Twins, but Different",
+   "rows": [
+    [
+     "Efe and Eda / share a room ✓",
+     "Efe and Eda share a room.",
+     "They share a room."
+    ],
+    [
+     "they / like the same music ✗",
+     "They don't like the same music.",
+     "Efe and Eda don't like the same music."
+    ],
+    [
+     "Eda / play the drums ✓",
+     "Eda plays the drums.",
+     "She plays the drums."
+    ],
+    [
+     "Efe / like noise ✗",
+     "Efe doesn't like noise.",
+     "He doesn't like noise."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "? = a question. Which helper word comes before the person?",
+   "title": "Questions for a Famous Cook",
+   "rows": [
+    [
+     "you / cook at home ?",
+     "Do you cook at home?"
+    ],
+    [
+     "your children / like your food ?",
+     "Do your children like your food?"
+    ],
+    [
+     "your restaurant / open on Sundays ?",
+     "Does your restaurant open on Sundays?"
+    ],
+    [
+     "what time / you / start work ?",
+     "What time do you start work?"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "One captain, one cook, many sailors, one ship.",
+   "title": "Life on a Ship",
+   "rows": [
+    [
+     "Captain Nur / get up at four ✓",
+     "Captain Nur gets up at four."
+    ],
+    [
+     "the cook / make soup for 40 people ✓",
+     "The cook makes soup for 40 people."
+    ],
+    [
+     "the sailors / watch TV ✗",
+     "The sailors don't watch TV."
+    ],
+    [
+     "the ship / stop at night ✗",
+     "The ship doesn't stop at night."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "Look at the animals first: “a frog” or “ants”?",
+   "title": "Strange but True: Animals",
+   "rows": [
+    [
+     "a frog / drink with its skin ✓",
+     "A frog drinks with its skin."
+    ],
+    [
+     "ants / have ears ✗",
+     "Ants don't have ears."
+    ],
+    [
+     "a butterfly / taste with its feet ✓",
+     "A butterfly tastes with its feet."
+    ],
+    [
+     "dolphins / sleep with one eye open ✓",
+     "Dolphins sleep with one eye open."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 3,
+   "hint": "Question word + helper word + person + verb. The last question has no question word.",
+   "title": "Interview with an Astronaut",
+   "rows": [
+    [
+     "where / you / sleep ?",
+     "Where do you sleep?"
+    ],
+    [
+     "what / astronauts / eat ?",
+     "What do astronauts eat?"
+    ],
+    [
+     "how / you / wash your hair ?",
+     "How do you wash your hair?"
+    ],
+    [
+     "your family / miss you ?",
+     "Does your family miss you?"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 3,
+   "hint": "Three verbs have special endings with “he”. But do you need them after a helper word?",
+   "title": "My Messy Brother",
+   "rows": [
+    [
+     "he / brush his hair ✗",
+     "He doesn't brush his hair.",
+     "My brother doesn't brush his hair."
+    ],
+    [
+     "he / watch films until midnight ✓",
+     "He watches films until midnight.",
+     "My brother watches films until midnight."
+    ],
+    [
+     "he / carry a sandwich in his pocket ✓",
+     "He carries a sandwich in his pocket.",
+     "My brother carries a sandwich in his pocket."
+    ],
+    [
+     "he / have a clean T-shirt ✗",
+     "He doesn't have a clean T-shirt.",
+     "My brother doesn't have a clean T-shirt."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "“Everybody” works like “he” or “she”.",
+   "title": "Our Street",
+   "rows": [
+    [
+     "Mr. Kaya / sell flowers ✓",
+     "Mr. Kaya sells flowers."
+    ],
+    [
+     "the bakery / open on Mondays ✗",
+     "The bakery doesn't open on Mondays."
+    ],
+    [
+     "cars / drive here on Sundays ✗",
+     "Cars don't drive here on Sundays."
+    ],
+    [
+     "everybody / know my dog ✓",
+     "Everybody knows my dog."
+    ]
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "The verb ends in -o, like “do”.",
+   "prompt": "My dad ___ to work by ferry.",
+   "options": [
+    "goes",
+    "gos",
+    "goies"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "Say it: you can hear one more part at the end.",
+   "prompt": "A bee ___ when it flies.",
+   "options": [
+    "buzzes",
+    "buzzs",
+    "buzzies"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "What is before the y: a, e, o, u or another letter?",
+   "prompt": "The scientist ___ rocks from the moon.",
+   "options": [
+    "studies",
+    "studys",
+    "studyes"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "Look at the a before the y. Is the y safe?",
+   "prompt": "My cousin ___ the trumpet in a band.",
+   "options": [
+    "plays",
+    "plaies",
+    "playes"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "The sound changes, but the spelling is easy: a + y.",
+   "prompt": "Our parrot ___ “Hello” to everybody.",
+   "options": [
+    "says",
+    "saies",
+    "sayes"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "There is a u before the y.",
+   "prompt": "Grandma ___ fresh bread on her way home.",
+   "options": [
+    "buys",
+    "buies",
+    "buyes"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "There is an r before the y.",
+   "prompt": "The cook ___ the potatoes in a big pan.",
+   "options": [
+    "fries",
+    "frys",
+    "fryes"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "-ch, -sh, -ss, -x and -o have the same rule.",
+   "prompt": "A frog ___ insects with its long tongue.",
+   "options": [
+    "catches",
+    "catchs",
+    "catchies"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Look at the last two letters of the verb: -sh.",
+   "prompt": "Ana ___ every race in first place.",
+   "options": [
+    "finishes",
+    "finishs",
+    "finishies"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "It is a very short verb. It ends in -o.",
+   "prompt": "Grandpa ___ the crossword every Sunday.",
+   "options": [
+    "does",
+    "dos",
+    "doies"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Check the words with y first. Look at the letter before it.",
+   "prompt": "Three verbs with “he”. Which list is right?",
+   "options": [
+    "enjoys, tries, washes",
+    "enjoies, tries, washes",
+    "enjoys, trys, washes"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Look at the letter before the y in all three verbs.",
+   "prompt": "Which verb changes like “study → studies”?",
+   "options": [
+    "carry",
+    "enjoy",
+    "stay"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Say the three verbs with “it”. Which one does not get longer in sound?",
+   "prompt": "Which verb gets ONLY an -s with “it”?",
+   "options": [
+    "jump",
+    "catch",
+    "finish"
+   ]
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Two of them are right. In one word, the y is safe because of the letter before it.",
+   "prompt": "Which word has a spelling mistake?",
+   "options": [
+    "staies",
+    "hurries",
+    "pays"
+   ],
+   "explain": "staies ✗ → stays ✓ (a + y)"
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 2,
+   "hint": "Read the postcard to the end first. Who does it: my dad, the ships, a seal or I?",
+   "title": "A Postcard from a Lighthouse",
+   "text": "Dear Mia,\n\nWe [live|live] in a lighthouse now! My dad [works|work] at night, because the ships [need|need] our light. I [don't have|not / have] any neighbors here, but a seal [visits|visit] me every morning. It [doesn't say|not / say] “Hello”, but it [likes|like] my fish sandwiches!\n\nLove, Nil",
+   "extra": [
+    "visit",
+    "don't say"
+   ]
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 3,
+   "hint": "Who are the guests? Think about the clues: no keys, bowls, balls. And “everybody” works like “he”.",
+   "title": "A Strange Hotel",
+   "text": "This hotel [doesn't have|not / have] any keys, because the guests [don't open|not / open] doors. Breakfast [starts|start] at six, and everybody [eats|eat] from a bowl on the floor. At ten, a young man [takes|take] all the guests to the park. There, they [run|run] after balls and bark at the birds.\n\nWhat kind of hotel is it? It is a hotel for dogs!",
+   "extra": [
+    "don't have",
+    "eat"
+   ]
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 2,
+   "hint": "Read the answer before you make the question. The dog = he.",
+   "title": "Radio Talk: The Mountain Guide",
+   "talk": [
+    [
+     "Host",
+     "Where [do you sleep|you / sleep] in the mountains?"
+    ],
+    [
+     "Guide",
+     "In a small tent. It [keeps|keep] me warm."
+    ],
+    [
+     "Host",
+     "[Does your dog go|your dog / go] with you?"
+    ],
+    [
+     "Guide",
+     "Yes, [he does|short answer]. He [finds|find] the path in the snow!"
+    ],
+    [
+     "Host",
+     "And [do you see|you / see] any bears?"
+    ],
+    [
+     "Guide",
+     "Yes, but they [don't want|not / want] any trouble."
+    ]
+   ],
+   "extra": [
+    "does you see",
+    "doesn't want"
+   ]
+  },
+  {
+   "bank": "halves",
+   "type": "cloze",
+   "level": 2,
+   "hint": "“This” is one thing. “These” are two or more. Then think: what is the thing for?",
+   "title": "Crazy Inventions",
+   "list": [
+    "This umbrella [opens when it feels rain].",
+    "These slippers [clean the floor when you walk].",
+    "This alarm clock [runs away when it rings].",
+    "These glasses [help you when you read in the dark].",
+    "This fridge [tells you when the milk is old]."
+   ],
+   "extra": [
+    "open when it feels rain"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Read Leo's last line, too. Then check the verbs.",
+   "lines": [
+    [
+     "Leo",
+     "Does your brother do any sports?"
+    ],
+    [
+     "Ana",
+     "___"
+    ],
+    [
+     "Leo",
+     "In a club? Great! Is he fast?"
+    ]
+   ],
+   "options": [
+    "Yes, he does. He swims in a club.",
+    "No, he doesn't. He hates water.",
+    "Yes, he does. He swim in a club."
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "What does “on foot” mean?",
+   "lines": [
+    [
+     "Mia",
+     "How does your mom go to work?"
+    ],
+    [
+     "Sam",
+     "___"
+    ],
+    [
+     "Mia",
+     "On foot? That's healthy!"
+    ]
+   ],
+   "options": [
+    "She walks.",
+    "She walk.",
+    "She drives."
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "hint": "Jeans are always plural in English. What does Leo answer?",
+   "lines": [
+    [
+     "Shop assistant",
+     "These jeans are nice. ___"
+    ],
+    [
+     "Leo",
+     "Yes, I do. But they're very expensive."
+    ]
+   ],
+   "options": [
+    "Do you like them?",
+    "Does you like them?",
+    "Do you like it?"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Ana's last line is the answer. Is it a list of places?",
+   "lines": [
+    [
+     "Ana",
+     "My parents speak three languages."
+    ],
+    [
+     "Sam",
+     "Wow! ___"
+    ],
+    [
+     "Ana",
+     "Turkish, German and English."
+    ]
+   ],
+   "options": [
+    "Which languages do they speak?",
+    "Where do they speak them?",
+    "Which languages does they speak?"
+   ]
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Check the day AND the time.",
+   "card": "w1-pool",
+   "statement": "It is Tuesday, and it is eight o'clock in the morning. The pool is open.",
+   "answer": false,
+   "explain": "The day is right, but the pool opens at nine."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "What does the pool sell? Look at the signs.",
+   "card": "w1-pool",
+   "statement": "Sam has no swimming cap. He buys one at the pool.",
+   "answer": false,
+   "explain": "The pool doesn't sell swimming caps."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "There are two facts in the sentence. Check both signs.",
+   "card": "w1-pool",
+   "statement": "The pool doesn't open every day, but it has a café.",
+   "answer": true,
+   "explain": "✗ opens on Mondays, ✓ has a café."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "How many times a week does it climb down?",
+   "card": "w1-sloth",
+   "statement": "A sloth leaves its tree every day.",
+   "answer": false,
+   "explain": "It climbs down only once a week."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "Read the last sentence of the card, too.",
+   "card": "w1-sloth",
+   "statement": "A sloth is slow in the trees, but it swims well.",
+   "answer": true,
+   "explain": "It moves very slowly, but it is a good swimmer."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "The word “meat” is not on the card. What does a sloth eat?",
+   "card": "w1-sloth",
+   "statement": "A sloth doesn't eat meat.",
+   "answer": true,
+   "explain": "It eats leaves. Leaves are plants, not meat."
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "How many friends is this sentence about: one or all?",
+   "prompt": "One of my friends ___ in a circus family.",
+   "options": [
+    "lives",
+    "live",
+    "living"
+   ]
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Do not stop at the word “uncle”. Who else is there?",
+   "prompt": "My aunt and my uncle ___ a farm, and their son drives the tractor.",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ]
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Is the coffee for Leo? And which word does he use for himself?",
+   "prompt": "“I ___ coffee. The cup on the table is only for my dad,” says Leo.",
+   "options": [
+    "don't drink",
+    "doesn't drink",
+    "drink"
+   ]
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "We ask about the person. A question with “who” has no helper word here.",
+   "prompt": "“Who ___ the plants in summer?” “Our neighbor does.”",
+   "options": [
+    "waters",
+    "water",
+    "does water"
+   ],
+   "target": "question"
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "“News” ends in -s, but look at the little word at the end: it.",
+   "prompt": "The news ___ at eight every evening, and Grandpa watches it.",
+   "options": [
+    "starts",
+    "start",
+    "starting"
+   ]
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 3,
+   "hint": "The question begins with three words about a number.",
+   "sentence": "How many eggs does the cook need for this cake?",
+   "also": [
+    "How many eggs does this cook need for the cake?"
+   ]
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 3,
+   "hint": "Question word, helper word, animal, verb, place.",
+   "sentence": "Why does your dog sleep in my shoe box?",
+   "also": [
+    "Why does my dog sleep in your shoe box?"
+   ]
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 3,
+   "hint": "First say which shops. The day can come last.",
+   "sentence": "The shops in our town don't open on Sundays.",
+   "also": [
+    "In our town the shops don't open on Sundays.",
+    "The shops don't open on Sundays in our town.",
+    "On Sundays the shops don't open in our town."
+   ]
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 3,
+   "hint": "Two short sentences with “but” in the middle. “She” comes in the second one.",
+   "sentence": "My sister goes to bed early but she doesn't sleep.",
+   "also": [
+    "My sister doesn't sleep but she goes to bed early."
+   ]
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 3,
+   "hint": "“Nobody” works like “he” or “she”.",
+   "text": "Nobody in my class ___ the answer, so the teacher helps us.",
+   "pool": [
+    "knows",
+    "know",
+    "knowing"
+   ],
+   "cue": "know",
+   "target": "affirmative"
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 3,
+   "hint": "The first two verbs are for one person. And this one?",
+   "text": "Mom drinks tea and Dad drinks coffee, but my grandparents ___ hot milk.",
+   "pool": [
+    "drink",
+    "drinks",
+    "drinking"
+   ],
+   "cue": "drink"
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 3,
+   "hint": "Do both dogs do it?",
+   "text": "Ana has two dogs. One of them ___ at every bus.",
+   "pool": [
+    "barks",
+    "bark",
+    "barking"
+   ],
+   "cue": "bark"
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 3,
+   "hint": "Milk = it. “Come” is the main verb.",
+   "text": "“Where ___ milk come from?” “From cows!”",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "target": "question"
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 3,
+   "hint": "My brother and I = we. The shopping verb stays, and a helper word comes before it.",
+   "from": "My brother and I do the shopping on Saturdays.",
+   "cue": "Make it negative (−).",
+   "sentence": "My brother and I don't do the shopping on Saturdays.",
+   "extra": [
+    "doesn't",
+    "does"
+   ]
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 3,
+   "hint": "“Everybody” works like “he” or “she”.",
+   "from": "Everybody in your class has a phone.",
+   "cue": "Make a question (?).",
+   "sentence": "Does everybody in your class have a phone?",
+   "extra": [
+    "Do",
+    "has"
+   ]
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 3,
+   "hint": "One baker. And what happens to -ies after a helper word?",
+   "from": "The baker carries the bread to the shop.",
+   "cue": "Make a question (?).",
+   "sentence": "Does the baker carry the bread to the shop?",
+   "extra": [
+    "Do",
+    "carries"
+   ]
+  },
+  {
+   "bank": "fix",
+   "type": "fix",
+   "level": 3,
+   "hint": "How many teeth are the problem?",
+   "sentence": "One of my teeth hurts when I eat ice cream.",
+   "wrongWord": "hurt",
+   "rightWord": "hurts",
+   "pool": [
+    "hurts",
+    "hurting",
+    "to hurt"
+   ]
+  },
+  {
+   "bank": "fix",
+   "type": "fix",
+   "level": 3,
+   "hint": "Which person does the verb go with? “Nobody” is like “he” or “she”.",
+   "sentence": "Nobody likes the food at this camp.",
+   "wrongWord": "like",
+   "rightWord": "likes",
+   "pool": [
+    "likes",
+    "liking",
+    "to like"
+   ]
+  },
+  {
+   "bank": "fix",
+   "type": "fix",
+   "level": 3,
+   "hint": "More than one cousin! Check the word after “What”.",
+   "sentence": "What do your cousins do on rainy days?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "are",
+    "is"
+   ]
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 3,
+   "hint": "You need the same verb twice: first as a helper and then as the main verb.",
+   "from": "Leo does all his homework on Friday.",
+   "cue": "Make a question (?).",
+   "sentence": "Does Leo do all his homework on Friday?",
+   "extra": [
+    "doing",
+    "is"
+   ]
+  }
+ ],
+ "cards": {
+  "sam": {
+   "title": "Sam",
+   "image": "play-football",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "plays football"
+    },
+    {
+     "mark": "yes",
+     "text": "likes cats"
+    },
+    {
+     "mark": "no",
+     "text": "eats fish"
+    },
+    {
+     "mark": "time",
+     "text": "gets up",
+     "time": "7:00"
+    },
+    {
+     "mark": "time",
+     "text": "goes to bed",
+     "time": "9:30"
+    }
+   ]
+  },
+  "mia": {
+   "title": "Mia",
+   "image": "study-english",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "studies English"
+    },
+    {
+     "mark": "yes",
+     "text": "plays chess"
+    },
+    {
+     "mark": "no",
+     "text": "eats meat"
+    },
+    {
+     "mark": "no",
+     "text": "watches TV in the morning"
+    },
+    {
+     "mark": "time",
+     "text": "has breakfast",
+     "time": "7:30"
+    }
+   ]
+  },
+  "pepper": {
+   "title": "Pepper (a cat)",
+   "image": "pepper-drinks-water",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "drinks water"
+    },
+    {
+     "mark": "no",
+     "text": "drinks milk"
+    },
+    {
+     "mark": "yes",
+     "text": "sleeps 14 hours a day"
+    },
+    {
+     "mark": "no",
+     "text": "goes out in the rain"
+    }
+   ]
+  },
+  "ana": {
+   "title": "Ana",
+   "image": "they-play-football",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "plays football"
+    },
+    {
+     "mark": "yes",
+     "text": "trains with her dad"
+    },
+    {
+     "mark": "no",
+     "text": "plays on Mondays"
+    }
+   ]
+  },
+  "mia-evening": {
+   "title": "Mia's evenings",
+   "image": "read-a-book",
+   "text": "After dinner, Mia plays chess with her dad. Then she reads for an hour. She doesn't watch TV."
+  },
+  "football-friends": {
+   "title": "The school team",
+   "text": "Leo and Ana play for the school team. Mia and Sam don't play, but they watch every match and shout, “Go, team!”"
+  },
+  "sam-five": {
+   "title": "Sam's afternoon",
+   "image": "do-homework",
+   "text": "Sam comes home at three. First, he eats a sandwich. Then he does his homework. At five, he goes to the park. He doesn't watch TV before dinner."
+  },
+  "w1-pool": {
+   "title": "City Swimming Pool",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "opens at 9:00"
+    },
+    {
+     "mark": "no",
+     "text": "opens on Mondays"
+    },
+    {
+     "mark": "yes",
+     "text": "has a café"
+    },
+    {
+     "mark": "no",
+     "text": "sells swimming caps"
+    }
+   ]
+  },
+  "w1-sloth": {
+   "title": "The sloth",
+   "text": "A sloth lives in the trees of South America. It eats leaves, sleeps a lot and moves very slowly. It climbs down from its tree only once a week. But in water, it is a good swimmer!"
+  }
+ },
+ "passages": {
+  "rd-p1": {
+   "title": "Mia's Morning",
+   "text": "Mia gets up at seven. She brushes her teeth and puts on her school uniform. Then she has breakfast: cereal, toast and orange juice. She eats fast, because school starts at eight.\n\nDad sits at the table in his pajamas. He reads the newspaper and smiles. “Do you want some more toast?” he asks.\n\n“No, thanks. I don't have time!” says Mia.\n\nDad shows her the newspaper. At the top, it says SUNDAY.",
+   "image": "have-breakfast",
+   "questions": [
+    {
+     "prompt": "What does Mia do before breakfast?",
+     "options": [
+      "She brushes her teeth.",
+      "She reads the newspaper.",
+      "She talks to Dad."
+     ],
+     "hint": "Look at the word “Then”. What comes before it?",
+     "level": 1
+    },
+    {
+     "prompt": "True or false? Dad wears his work clothes at breakfast.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "hint": "What does Dad wear in the kitchen?",
+     "level": 1
+    },
+    {
+     "prompt": "Why does Mia eat fast?",
+     "options": [
+      "She thinks she is late for school.",
+      "She is very hungry today.",
+      "She wants to read the newspaper."
+     ],
+     "hint": "Find the word “because”.",
+     "level": 2
+    },
+    {
+     "prompt": "Why does Dad smile?",
+     "options": [
+      "He knows there is no school today.",
+      "He likes his breakfast.",
+      "He wants some of Mia's toast."
+     ],
+     "hint": "What does Dad know, and Mia not? Read the last word.",
+     "level": 3
+    },
+    {
+     "prompt": "What does Mia probably do next?",
+     "options": [
+      "She takes off her uniform.",
+      "She runs to school.",
+      "She packs her school bag."
+     ],
+     "hint": "Do children need a uniform on this day?",
+     "level": 3
+    },
+    {
+     "prompt": "Which other title fits the story?",
+     "options": [
+      "The Wrong Day",
+      "A Late Breakfast",
+      "Dad Goes to Work"
+     ],
+     "hint": "What is Mia's mistake?",
+     "level": 2
+    }
+   ]
+  },
+  "rd-p2": {
+   "title": "An Email to Grandpa",
+   "text": "Hi Grandpa,\n\nYou ask about my afternoons. I come home at three, and first I do my homework. It takes an hour. At five, I go to the park with Leo and our team. We play football every day, but we don't win. Our team has eleven players, and eight of them want to be the goalkeeper! So nobody runs after the ball.\n\nDo you still have your old football shoes? We need a coach!\n\nLove, Sam",
+   "image": "do-homework",
+   "questions": [
+    {
+     "prompt": "What does Sam do first after school?",
+     "options": [
+      "He does his homework.",
+      "He plays football.",
+      "He visits his grandpa."
+     ],
+     "hint": "Look for the word “first”.",
+     "level": 1
+    },
+    {
+     "prompt": "“It takes an hour.” What is “It”?",
+     "options": [
+      "Sam's homework",
+      "The way to the park",
+      "The football game"
+     ],
+     "hint": "Read the sentence before “It”.",
+     "level": 2
+    },
+    {
+     "prompt": "What is the team's problem?",
+     "options": [
+      "Too many players want the same job.",
+      "They don't have a ball.",
+      "They only play once a week."
+     ],
+     "hint": "What do eight of the players want?",
+     "level": 2
+    },
+    {
+     "prompt": "Which sentence is true?",
+     "options": [
+      "The team plays every day, but it doesn't win.",
+      "The team wins, but it doesn't play every day.",
+      "The team doesn't like the park."
+     ],
+     "hint": "Find the sentence with “but”. Both halves must be right.",
+     "level": 2
+    },
+    {
+     "prompt": "Why does Sam ask about the old shoes?",
+     "options": [
+      "He wants Grandpa to help the team.",
+      "He needs shoes for his homework.",
+      "He wants to give them to Leo."
+     ],
+     "hint": "Read the last sentence before “Love, Sam”.",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p3": {
+   "title": "Pepper's Secret Diary",
+   "text": "6:00 I wake the boy up. He doesn't say thank you.\n\n8:00 The boy goes to school. I don't go. I know everything already.\n\n10:00 Mom cleans the floor with a very loud machine. I hide under the bed.\n\n2:00 I sleep. This is my real job.\n\n4:00 The boy comes home and throws a red ball. I bring it back. He throws it again. He thinks I love this game. I don't! I only play because he looks so happy.",
+   "image": "pepper-plays",
+   "questions": [
+    {
+     "prompt": "Where does Pepper go when it hears the machine?",
+     "options": [
+      "Under the bed.",
+      "To school.",
+      "To the boy."
+     ],
+     "hint": "Look at the notes for the morning.",
+     "level": 1
+    },
+    {
+     "prompt": "True or false? The boy thanks Pepper every morning.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "hint": "Read the first line of the diary.",
+     "level": 1
+    },
+    {
+     "prompt": "Why doesn't Pepper go to school?",
+     "options": [
+      "It thinks it knows everything.",
+      "It sleeps at eight o'clock.",
+      "The machine is too loud."
+     ],
+     "hint": "Read the line for 8:00 to the end.",
+     "level": 2
+    },
+    {
+     "prompt": "What is Pepper's “real job”?",
+     "options": [
+      "To sleep.",
+      "To clean the floor.",
+      "To bring the ball."
+     ],
+     "hint": "The word “This” points to the sentence before it.",
+     "level": 2
+    },
+    {
+     "prompt": "Why does Pepper bring the ball back?",
+     "options": [
+      "It wants to make the boy happy.",
+      "It loves the red ball.",
+      "It wants some food."
+     ],
+     "hint": "The boy has one idea about the game. Pepper has another.",
+     "level": 3
+    },
+    {
+     "prompt": "Which of these comes first in the day?",
+     "options": [
+      "Mom cleans the floor.",
+      "The boy comes home.",
+      "Pepper does its “real job”."
+     ],
+     "hint": "Compare the three times.",
+     "level": 2
+    }
+   ]
+  },
+  "rd-p4": {
+   "title": "Come to the Night Market!",
+   "text": "Every Friday in summer, our street doesn't sleep! The night market opens at seven and closes at midnight. We sell fruit, old books, toys and hot corn. Cars don't drive here on Fridays, so children play in the road.\n\nDo you want to sell your old things? A table costs five dollars. Are you under twelve? You don't pay!\n\nThe market doesn't open when it rains. And please bring a bag: we don't use plastic.",
+   "bank": "reading",
+   "questions": [
+    {
+     "prompt": "What time does the market close?",
+     "options": [
+      "At twelve at night.",
+      "At seven in the evening.",
+      "At five in the morning."
+     ],
+     "hint": "What is another word for “midnight”?",
+     "level": 1
+    },
+    {
+     "prompt": "Why is the road safe for children on Fridays?",
+     "options": [
+      "There are no cars.",
+      "There are no shops.",
+      "It is light all night."
+     ],
+     "hint": "Look at the word before “children play”: so.",
+     "level": 2
+    },
+    {
+     "prompt": "Ana is eleven, and she wants to sell her toys. How much does her table cost?",
+     "options": [
+      "Nothing.",
+      "Five dollars.",
+      "Twelve dollars."
+     ],
+     "hint": "First find Ana's age. Then find the rule for it.",
+     "level": 3
+    },
+    {
+     "prompt": "When does the market stay closed?",
+     "options": [
+      "On a rainy Friday.",
+      "On a hot Friday.",
+      "On a Friday in July."
+     ],
+     "hint": "Look at the weather in the last part.",
+     "level": 2
+    },
+    {
+     "prompt": "“Our street doesn't sleep” means:",
+     "options": [
+      "The street is busy at night.",
+      "Nobody lives in the street.",
+      "The street is dark and quiet."
+     ],
+     "hint": "Streets don't have beds! What do the people do there at ten in the evening?",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p5": {
+   "title": "A Very Good Dad",
+   "text": "The emperor penguin lives in Antarctica. In winter, the mother has one egg. Then she walks to the sea, because she needs food.\n\nThe father stays on the ice with the egg. He keeps it on his feet, under his warm skin. He doesn't eat for two months! It is very cold, so all the fathers stand close together.\n\nThen the mother comes back and brings fish for the baby. Now the father goes to the sea. It is time for his dinner!",
+   "bank": "reading",
+   "questions": [
+    {
+     "prompt": "Where does the mother go?",
+     "options": [
+      "To the sea.",
+      "To the other fathers.",
+      "To a warm country."
+     ],
+     "hint": "She is hungry. Where does she find fish?",
+     "level": 1
+    },
+    {
+     "prompt": "“He keeps it on his feet.” What is “it”?",
+     "options": [
+      "The egg",
+      "The fish",
+      "The ice"
+     ],
+     "hint": "Read the sentence before.",
+     "level": 2
+    },
+    {
+     "prompt": "Why do the fathers stand close together?",
+     "options": [
+      "They want to be warm.",
+      "They want to sleep.",
+      "They want to find fish."
+     ],
+     "hint": "“So” comes after the reason.",
+     "level": 2
+    },
+    {
+     "prompt": "True or false? The father eats fish every day in winter.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "hint": "Find “two months” in the text.",
+     "level": 1
+    },
+    {
+     "prompt": "Why does the father go to the sea at the end?",
+     "options": [
+      "He is very hungry.",
+      "He looks for the mother.",
+      "He wants to show the baby the water."
+     ],
+     "hint": "What does he not do for two months? Read the last sentence, too.",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p6": {
+   "title": "Class Chat: Where Is My Book?",
+   "text": "Ana: Who has my science book? It isn't in my bag!\n\nLeo: Not me. Does it have a cat on the cover?\n\nAna: No, it doesn't. It has a volcano.\n\nSam: Oh! There is a volcano book in our kitchen. My little brother loves it.\n\nAna: What? Why does he have my book?\n\nSam: You and I share a desk. I think I have your book, and you have my book!\n\nAna: You're right! But I need it tonight. The test is tomorrow!\n\nSam: OK. Look out of your window in five minutes.",
+   "bank": "reading",
+   "questions": [
+    {
+     "prompt": "What is on the cover of Ana's book?",
+     "options": [
+      "A volcano.",
+      "A cat.",
+      "A window."
+     ],
+     "hint": "Leo asks about one thing, but Ana says something different.",
+     "level": 1
+    },
+    {
+     "prompt": "Where is Ana's book now?",
+     "options": [
+      "In Sam's kitchen.",
+      "In Ana's bag.",
+      "On Leo's desk."
+     ],
+     "hint": "Who sees the book at home?",
+     "level": 1
+    },
+    {
+     "prompt": "“My little brother loves it.” What does “it” mean?",
+     "options": [
+      "The volcano book",
+      "The kitchen",
+      "The science test"
+     ],
+     "hint": "What does Sam speak about in the sentence before?",
+     "level": 2
+    },
+    {
+     "prompt": "Why does Ana need the book tonight?",
+     "options": [
+      "She has a test tomorrow.",
+      "Leo wants to see it.",
+      "She wants to give it to Sam's brother."
+     ],
+     "hint": "Look at Ana's last message.",
+     "level": 2
+    },
+    {
+     "prompt": "What does Sam do next?",
+     "options": [
+      "He brings the book to Ana's home.",
+      "He looks for his cat.",
+      "He sits at his desk and studies."
+     ],
+     "hint": "Why does he say “Look out of your window”?",
+     "level": 3
+    },
+    {
+     "prompt": "What do we know about Sam and Ana?",
+     "options": [
+      "They live near each other.",
+      "They have the same brother.",
+      "They don't like science."
+     ],
+     "hint": "How many minutes does Sam need?",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p7": {
+   "title": "The School News: Our Bus Driver",
+   "text": "Every morning, Mr. Duman drives our school bus. We all know his loud “Good morning!” But what does he do at night?\n\nHe goes up to the roof of his house. He has a telescope there, and he looks at the stars. “I know the names of 300 stars,” he says. “I also know the names of 42 children. The children are more difficult. Stars don't change their seats!”\n\nOn Saturdays, he invites one class to his roof. He doesn't want any money. He only wants quiet!",
+   "bank": "reading",
+   "questions": [
+    {
+     "prompt": "What does Mr. Duman do at night?",
+     "options": [
+      "He looks at the stars.",
+      "He drives a bus.",
+      "He teaches a class."
+     ],
+     "hint": "What does he have on his roof?",
+     "level": 1
+    },
+    {
+     "prompt": "When does a class visit him?",
+     "options": [
+      "On Saturdays.",
+      "Every morning.",
+      "On school days."
+     ],
+     "hint": "Look at the last part of the text.",
+     "level": 1
+    },
+    {
+     "prompt": "Why are the children more difficult than the stars?",
+     "options": [
+      "They don't always sit in the same places.",
+      "They are very loud in the morning.",
+      "They don't know his name."
+     ],
+     "hint": "Think about “Stars don't change their seats!” What do the children do?",
+     "level": 3
+    },
+    {
+     "prompt": "What does a class need on the roof?",
+     "options": [
+      "To be quiet.",
+      "To pay some money.",
+      "To know 300 stars."
+     ],
+     "hint": "He wants only one thing.",
+     "level": 2
+    },
+    {
+     "prompt": "Where do you find this text?",
+     "options": [
+      "In a school newspaper.",
+      "In a letter to a friend.",
+      "In a book about buses."
+     ],
+     "hint": "Read the title again.",
+     "level": 2
+    }
+   ]
+  },
+  "rd-p8": {
+   "title": "The Monday Thief",
+   "text": "Every Monday, something strange happens in class 5B. Somebody takes the cheese from Leo's sandwich! The bread stays in the box, but the cheese is gone. It doesn't happen on other days.\n\nLeo asks his friends. “I don't like cheese,” says Ana. “I have my own lunch,” says Sam. Mia doesn't say anything. She looks at the floor. There is a black feather near the window.\n\n“Who opens this window?” Mia asks.\n\n“Ms. Rosa does,” says Ana. “Class 5A paints next door on Mondays. She doesn't like the smell.”\n\nThe next Monday, the children hide behind the door at break time. At ten o'clock, a big black bird flies in. It opens the box, takes the cheese and leaves!\n\nNow Leo has two boxes on Mondays. One says LEO. The other one says BIRD.",
+   "bank": "reading",
+   "long": true,
+   "questions": [
+    {
+     "prompt": "What does the thief take?",
+     "options": [
+      "The cheese.",
+      "The bread.",
+      "The lunch box."
+     ],
+     "hint": "One thing stays in the box. One thing goes.",
+     "level": 1
+    },
+    {
+     "prompt": "What does Mia see on the floor?",
+     "options": [
+      "A black feather.",
+      "Some cheese.",
+      "A lunch box."
+     ],
+     "hint": "Read the sentence after “She looks at the floor.”",
+     "level": 1
+    },
+    {
+     "prompt": "Why isn't Ana the thief?",
+     "options": [
+      "She doesn't like cheese.",
+      "She has her own lunch.",
+      "She isn't at school on Mondays."
+     ],
+     "hint": "Two friends answer Leo. Read the right name!",
+     "level": 2
+    },
+    {
+     "prompt": "“It doesn't happen on other days.” What does “It” mean?",
+     "options": [
+      "Somebody takes the cheese.",
+      "Leo has a sandwich.",
+      "The children paint."
+     ],
+     "hint": "What is the strange thing in this story?",
+     "level": 2
+    },
+    {
+     "prompt": "Why is the window open on Mondays?",
+     "options": [
+      "Ms. Rosa doesn't like the smell of paint.",
+      "The children are too hot.",
+      "Ms. Rosa wants to help the bird."
+     ],
+     "hint": "What does class 5A do on Mondays?",
+     "level": 3
+    },
+    {
+     "prompt": "What do the children do first on the next Monday?",
+     "options": [
+      "They hide behind the door.",
+      "They open the window.",
+      "They give the bird some bread."
+     ],
+     "hint": "Find “The next Monday” and read on.",
+     "level": 2
+    },
+    {
+     "prompt": "Why is the feather important?",
+     "options": [
+      "It shows that the thief is a bird.",
+      "It shows that the window is dirty.",
+      "It shows that Mia is the thief."
+     ],
+     "hint": "Which animals have feathers?",
+     "level": 3
+    },
+    {
+     "prompt": "Why does Leo have two boxes now?",
+     "options": [
+      "One is for him, and one is for the bird.",
+      "He is very hungry on Mondays.",
+      "One is for bread, and one is for paint."
+     ],
+     "hint": "Read the names on the boxes.",
+     "level": 3
+    },
+    {
+     "prompt": "How does Leo feel about the bird at the end?",
+     "options": [
+      "He likes it and gives it food.",
+      "He is angry and closes the window.",
+      "He is afraid of it."
+     ],
+     "hint": "Think about the second box.",
+     "level": 2
+    }
+   ]
+  }
+ }
+}

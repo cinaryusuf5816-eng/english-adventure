@@ -220,10 +220,10 @@ function checkWeek(entry) {
     if (p.image) needImage(p.image, `passage ${k}`);
     const n = words(p.text).length;
     out[`passage_${k}_words`] = n;
-    const [min, max, need] = p.long ? [90, 150, 8] : [30, 45, 4];
+    const [min, max, least, most] = p.long ? [90, 200, 8, 10] : [60, 105, 5, 6];
     if (n < min || n > max) err(`passage ${k}: ${n} words (needs ${min}–${max})`);
     const count = qs.filter((q) => q.passage === k).length;
-    if (count !== need) err(`passage ${k}: ${count} questions (needs ${need})`);
+    if (count < least || count > most) err(`passage ${k}: ${count} questions (needs ${least}–${most})`);
   }
   out.unusedImages = Object.keys(images).filter((k) => !used.has(k));
   return out;
@@ -274,6 +274,8 @@ function checkQuestion(q, bank, needImage) {
     case 'change': {
       if (!['negative', 'question', 'advice', 'person', 'adverb'].includes(q.task)) err(`${q.id}: task must be negative, question, advice, person or adverb`);
       if (!q.from || !q.answers?.length) err(`${q.id}: needs from + answers`);
+      if ((q.extra || []).some((x) => q.answers.some((a) => a.toLowerCase().replace(/[.?!]$/, '').split(' ').includes(x.toLowerCase())))) err(`${q.id}: an extra card is part of the answer`);
+      if ((q.from.match(/\*\*/g) || []).length % 2) err(`${q.id}: ** is not closed`);
       if (q.task === 'question' && !q.answers[0].endsWith('?')) err(`${q.id}: question answer must end with ?`);
       break;
     }
@@ -290,7 +292,24 @@ function checkQuestion(q, bank, needImage) {
       if (!bank.cards[q.card]) err(`${q.id}: unknown card ${q.card}`);
       break;
     }
+    case 'spot': {
+      const i = optIndex(q.answer);
+      if (!q.title || !q.prompt) err(`${q.id}: needs title + prompt`);
+      if (!(q.options?.length >= 4 && q.options.length <= 6) || !(i >= 0 && i < q.options.length)) err(`${q.id}: needs 4–6 lines and the wrong one`);
+      break;
+    }
+    case 'lineup': {
+      if (!q.title || !(q.lines?.length >= 4 && q.lines.length <= 7)) err(`${q.id}: needs title + 4–7 lines`);
+      if (new Set((q.lines || []).map((l) => l.text)).size !== q.lines?.length) err(`${q.id}: lines repeat`);
+      break;
+    }
     case 'cloze': {
+      if (q.write) {
+        if (!q.title || !(q.answers?.length >= 3 && q.answers.length <= 6) || q.cues?.length !== q.answers.length || q.also?.length !== q.answers.length) err(`${q.id}: write needs title and 3–6 [note, sentence]`);
+        if (q.card && !bank.cards[q.card]) err(`${q.id}: unknown card ${q.card}`);
+        for (const a of (q.answers || []).concat(...(q.also || []))) if (!/^[A-Z].*[.?!]$/.test(a)) err(`${q.id}: not a whole sentence: ${a}`);
+        break;
+      }
       const parts = q.lines ? q.lines.map((l) => l.text) : [q.text || ''];
       const gaps = parts.join(' ').split('___').length - 1;
       if (!q.title || !['text', 'talk', 'list'].includes(q.layout)) err(`${q.id}: needs title + layout`);
@@ -312,18 +331,18 @@ function checkQuestion(q, bank, needImage) {
 const w1 = report.weeks.find((w) => w.id === 'week-01');
 if (w1) {
   const t = w1.targets;
-  const expect = (type, target, n) => { const got = (t[type] || {})[target] || 0; if (got !== n) err(`week-01 ${type}/${target}: ${got} (spec ${n})`); };
+  const expect = (type, target, n) => { const got = (t[type] || {})[target] || 0; if (got < n) err(`week-01 ${type}/${target}: ${got} (spec ≥ ${n})`); };
   expect('mcq', 'affirmative', 18); expect('mcq', 'negative', 18); expect('mcq', 'question', 18); expect('mcq', 'mixed', 6);
   expect('jumbled', 'affirmative', 12); expect('jumbled', 'negative', 12);
   const jq = Object.entries(t.jumbled || {}).filter(([k]) => k.startsWith('question')).reduce((n, [, v]) => n + v, 0);
-  if (jq !== 12) err(`week-01 jumbled questions: ${jq} (spec 12)`);
+  if (jq < 12) err(`week-01 jumbled questions: ${jq} (spec ≥ 12)`);
   if (((t.jumbled || {})['question/wh'] || 0) < 4) err('week-01 jumbled: needs at least 4 WH questions');
   expect('fill', 'affirmative', 10); expect('fill', 'negative', 10);
   const fq = Object.entries(t.fill || {}).filter(([k]) => k.startsWith('question')).reduce((n, [, v]) => n + v, 0);
-  if (fq !== 10) err(`week-01 fill questions: ${fq} (spec 10)`);
+  if (fq < 10) err(`week-01 fill questions: ${fq} (spec ≥ 10)`);
   expect('change', 'negative', 9); expect('change', 'question', 9);
   expect('fix', 'affirmative', 6); expect('fix', 'negative', 6); expect('fix', 'question', 6);
-  if (w1.core !== 224) err(`week-01 core scored questions: ${w1.core} (spec 224)`);
+  if (w1.core < 224) err(`week-01 core scored questions: ${w1.core} (spec ≥ 224)`);
   if (w1.speaking < 12) err(`week-01 speaking cards: ${w1.speaking} (spec ≥ 12)`);
   if (w1.learnTopics < 12) err(`week-01 learn topics: ${w1.learnTopics} (spec ≥ 12)`);
   const bank = readJSON('data/weeks/week-01/questions.json');

@@ -172,5 +172,5 @@ export function renderNotebookPage(ctx, topics, tIndex) {
       button('Previous lesson', { icon: 'prev', onClick: () => open(prev), attrs: { disabled: !prev } }),
       next
         ? button('Next lesson', { icon: 'next', kind: 'primary', onClick: () => { done(); open(next); } })
-        : button('Practise now', { icon: 'practise', kind: 'gold', onClick: () => { done(); go(['week', week.id, 'practise']); } })));
+        : button('Practice now', { icon: 'practise', kind: 'gold', onClick: () => { done(); go(['week', week.id, 'practise']); } })));
 }

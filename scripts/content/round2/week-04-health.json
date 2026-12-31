@@ -1,0 +1,3350 @@
+{
+ "keep": [
+  "w4-hp-013",
+  "w4-hp-014",
+  "w4-hp-015",
+  "w4-hp-023",
+  "w4-health-text-001",
+  "w4-health-text-002",
+  "w4-health-text-003",
+  "w4-health-who-001",
+  "w4-health-who-002",
+  "w4-health-who-003",
+  "w4-health-riddles-003",
+  "w4-health-riddles-005",
+  "w4-health-riddles-007",
+  "w4-health-riddles-008",
+  "w4-health-riddles-009",
+  "w4-health-riddles-010",
+  "w4-health-riddles-012",
+  "w4-health-riddles-013",
+  "w4-health-riddles-014",
+  "w4-health-riddles-015",
+  "w4-cd-007",
+  "w4-health-talk-002",
+  "w4-health-talk-003",
+  "w4-health-talk-004",
+  "w4-health-talk-006",
+  "w4-health-talk-008",
+  "w4-health-talk-012"
+ ],
+ "fixes": {
+  "w4-hp-001": {
+   "was": "Look at Mia. What's the matter?",
+   "level": 1,
+   "prompt": "Mia loves singing, but today she is quiet. Why?",
+   "options": [
+    "She has a sore throat.",
+    "She has a toothache.",
+    "Her leg hurts."
+   ],
+   "hint": "Where is her hand?",
+   "explain": "She has a sore throat."
+  },
+  "w4-hp-002": {
+   "was": "Look at Sam. What's the matter?",
+   "level": 1,
+   "prompt": "Why is Sam’s elbow in front of his mouth?",
+   "options": [
+    "He is coughing.",
+    "He is eating.",
+    "He has an earache."
+   ],
+   "hint": "He doesn’t want to send germs to his friends.",
+   "explain": "He is coughing."
+  },
+  "w4-hp-003": {
+   "was": "Look at Leo. What's the matter?",
+   "level": 1,
+   "prompt": "What is Leo saying to his mom?",
+   "options": [
+    "“My stomach hurts.”",
+    "“My ear hurts.”",
+    "“I can’t stop sneezing.”"
+   ],
+   "hint": "Where are his hands?",
+   "explain": "“My stomach hurts.”"
+  },
+  "w4-hp-004": {
+   "was": "Look at Ana. What's the matter?",
+   "level": 2,
+   "prompt": "There is a thermometer in Ana’s mouth. What is her mom thinking?",
+   "options": [
+    "“Does she have a fever?”",
+    "“Does she have a toothache?”",
+    "“Does she have an earache?”"
+   ],
+   "hint": "What can a thermometer tell us?",
+   "explain": "“Does she have a fever?”"
+  },
+  "w4-hp-005": {
+   "was": "Look at Sam. What's the matter?",
+   "level": 1,
+   "prompt": "Why isn’t Sam riding his bike now?",
+   "options": [
+    "His leg hurts.",
+    "He is sneezing.",
+    "He has a headache."
+   ],
+   "hint": "What is he holding?",
+   "explain": "His leg hurts."
+  },
+  "w4-hp-006": {
+   "was": "Look at Ana. What's the matter?",
+   "level": 1,
+   "prompt": "What sound is Ana making?",
+   "options": [
+    "“Achoo!”",
+    "“Ha ha ha!”",
+    "“Shh!”"
+   ],
+   "hint": "Why does she need the tissue?",
+   "explain": "“Achoo!”"
+  },
+  "w4-hp-007": {
+   "was": "Look at Leo. What's the matter?",
+   "level": 2,
+   "prompt": "Leo has a problem. Who can help him best?",
+   "options": [
+    "A dentist.",
+    "An eye doctor.",
+    "An animal doctor."
+   ],
+   "hint": "He is holding his cheek. What is under it?",
+   "explain": "A dentist."
+  },
+  "w4-hp-008": {
+   "was": "Look at Mia. What's the matter?",
+   "level": 2,
+   "prompt": "Which sentence fits the picture?",
+   "options": [
+    "Her ear hurts, so she can’t hear well.",
+    "Her tooth hurts, so she can’t eat.",
+    "Her throat hurts, so she can’t talk."
+   ],
+   "hint": "Which part of her head is Mia holding?",
+   "explain": "Her ear hurts, so she can’t hear well."
+  },
+  "w4-hp-009": {
+   "was": "Look at Sam. What's the matter?",
+   "level": 2,
+   "prompt": "Sam isn’t feeling well in class. How should his friends help him?",
+   "options": [
+    "They should speak quietly.",
+    "They should play the drums.",
+    "They should turn on all the lights."
+   ],
+   "hint": "His head hurts. What makes it worse?",
+   "explain": "They should speak quietly."
+  },
+  "w4-hp-010": {
+   "was": "Look at Mia. What's the matter?",
+   "level": 1,
+   "prompt": "Mia isn’t at soccer practice today. Why not?",
+   "options": [
+    "She has a cold.",
+    "She has a broken leg.",
+    "She has a stomachache."
+   ],
+   "hint": "What is next to her on the sofa?",
+   "explain": "She has a cold."
+  },
+  "w4-hp-011": {
+   "was": "head + ache = ___",
+   "level": 2,
+   "prompt": "When you have an earache, your ear hurts. What is a backache?",
+   "options": [
+    "Your back hurts.",
+    "You come back late.",
+    "You have a big back."
+   ],
+   "hint": "What does the second part of the word mean?",
+   "explain": "Your back hurts.",
+   "image": ""
+  },
+  "w4-hp-012": {
+   "was": "Mia can’t hear well today. One side of her head hurts. What’s the matter?",
+   "level": 2,
+   "prompt": "Mia swims every day, and there is often water in her ears. Now one side of her head hurts. What’s the matter?",
+   "options": [
+    "She has an earache.",
+    "She has a toothache.",
+    "She has a sore throat."
+   ],
+   "hint": "Where does the problem begin?",
+   "explain": "She has an earache."
+  },
+  "w4-hp-016": {
+   "was": "Ouch! My ___ hurts.",
+   "level": 1,
+   "prompt": "Sam can’t play basketball today. His ___ hurts when he jumps.",
+   "options": [
+    "leg",
+    "throat",
+    "ear"
+   ],
+   "hint": "Which part of your body works hard when you jump?",
+   "explain": "Sam can’t play basketball today. His leg hurts when he jumps."
+  },
+  "w4-hp-017": {
+   "was": "Mia’s nose is red. She has a ___.",
+   "level": 1,
+   "prompt": "Mia’s nose is running, and her eyes are red. She has a ___.",
+   "options": [
+    "cold",
+    "toothache",
+    "stomachache"
+   ],
+   "hint": "Why does she need so many tissues?",
+   "explain": "Mia’s nose is running, and her eyes are red. She has a cold."
+  },
+  "w4-hp-018": {
+   "was": "Ana is very hot. She has a ___.",
+   "level": 1,
+   "prompt": "Touch Ana’s head. It’s so hot! She has a ___.",
+   "options": [
+    "fever",
+    "cough",
+    "toothache"
+   ],
+   "hint": "The thermometer shows 39.",
+   "explain": "Touch Ana’s head. It’s so hot! She has a fever."
+  },
+  "w4-hp-019": {
+   "was": "Achoo! Ana is ___.",
+   "level": 1,
+   "prompt": "There is a lot of dust in the old library. Achoo! Ana is ___.",
+   "options": [
+    "sneezing",
+    "coughing",
+    "resting"
+   ],
+   "hint": "Dust in the nose! Listen to the sound.",
+   "explain": "There is a lot of dust in the old library. Achoo! Ana is sneezing."
+  },
+  "w4-hp-020": {
+   "was": "Sam is ___ into his elbow.",
+   "level": 1,
+   "prompt": "We can’t hear the movie, because Sam is ___ very loudly.",
+   "options": [
+    "coughing",
+    "resting",
+    "combing"
+   ],
+   "hint": "The noise comes from his throat.",
+   "explain": "We can’t hear the movie, because Sam is coughing very loudly."
+  },
+  "w4-hp-021": {
+   "was": "Mia has ___ earache.",
+   "level": 1,
+   "prompt": "“Where does it hurt?” – “Here, Doctor. It’s my ___,” says Mia.",
+   "options": [
+    "ear",
+    "hear",
+    "year"
+   ],
+   "hint": "You listen with it. Be careful with the spelling!",
+   "explain": "“Where does it hurt?” – “Here, Doctor. It’s my ear,” says Mia."
+  },
+  "w4-hp-022": {
+   "was": "Leo ___ a stomachache.",
+   "level": 2,
+   "prompt": "The twins ___ stomachaches, and their cousin has one, too.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "hint": "How many children are the twins?",
+   "explain": "The twins have stomachaches, and their cousin has one, too.",
+   "image": ""
+  },
+  "w4-hp-024": {
+   "was": "Which one is a health problem?",
+   "level": 2,
+   "prompt": "A cough, a fever, a cold … Which word goes with them?",
+   "options": [
+    "a toothache",
+    "a thermometer",
+    "a tissue"
+   ],
+   "hint": "They are all health problems, not things you can buy.",
+   "explain": "a toothache",
+   "image": ""
+  },
+  "w4-hp-025": {
+   "was": "Too much candy can give you a ___.",
+   "level": 2,
+   "prompt": "Leo eats candy all day, and he never brushes his teeth. This can give him a ___.",
+   "options": [
+    "toothache",
+    "earache",
+    "cough"
+   ],
+   "hint": "Where does the sugar stay after you eat?",
+   "explain": "Leo eats candy all day, and he never brushes his teeth. This can give him a toothache.",
+   "image": "g-candy"
+  },
+  "w4-hp-026": {
+   "was": "When you have a cold, you ___ a lot.",
+   "level": 2,
+   "prompt": "A cold isn’t only a runny nose. You also ___ and sneeze a lot.",
+   "options": [
+    "cough",
+    "comb",
+    "climb"
+   ],
+   "hint": "You cover your mouth when you do this.",
+   "explain": "A cold isn’t only a runny nose. You also cough and sneeze a lot."
+  },
+  "w4-hy-001": {
+   "was": "Look. What is the habit?",
+   "level": 1,
+   "prompt": "What does Mia need for this?",
+   "options": [
+    "A toothbrush and toothpaste.",
+    "A comb and a mirror.",
+    "A towel and some shampoo."
+   ],
+   "hint": "What is she cleaning?",
+   "explain": "A toothbrush and toothpaste."
+  },
+  "w4-hy-002": {
+   "was": "Look. What is the habit?",
+   "level": 1,
+   "prompt": "Sam is nearly ready for school. What is he doing?",
+   "options": [
+    "He is combing his hair.",
+    "He is washing his hair.",
+    "He is cutting his hair."
+   ],
+   "hint": "What is in his hand?",
+   "explain": "He is combing his hair."
+  },
+  "w4-hy-003": {
+   "was": "Look. What is the habit?",
+   "level": 1,
+   "prompt": "It’s seven o’clock, and Leo is still sleepy. What is he doing?",
+   "options": [
+    "He is washing his face.",
+    "He is washing his hands.",
+    "He is brushing his teeth."
+   ],
+   "hint": "The cold water helps him to open his eyes.",
+   "explain": "He is washing his face."
+  },
+  "w4-hy-004": {
+   "was": "Look. What is the habit?",
+   "level": 2,
+   "prompt": "There is no water on the school bus. How can Ana clean her hands?",
+   "options": [
+    "With hand gel.",
+    "With toothpaste.",
+    "With shampoo."
+   ],
+   "hint": "It comes out of a small bottle, and you don’t need a towel.",
+   "explain": "With hand gel."
+  },
+  "w4-hy-005": {
+   "was": "Look. What is the habit?",
+   "level": 2,
+   "prompt": "What is Leo thinking?",
+   "options": [
+    "“They’re too long again.”",
+    "“They’re white and shiny.”",
+    "“They’re too dirty to eat with.”"
+   ],
+   "hint": "He is cutting something. Why?",
+   "explain": "“They’re too long again.”"
+  },
+  "w4-hy-006": {
+   "was": "Look. What is the habit?",
+   "level": 1,
+   "prompt": "Sam comes home from a very muddy soccer game. What does he do first?",
+   "options": [
+    "He takes a shower.",
+    "He combs his hair.",
+    "He brushes his teeth."
+   ],
+   "hint": "He is dirty from head to toe.",
+   "explain": "He takes a shower."
+  },
+  "w4-hy-007": {
+   "was": "Look. What is the habit?",
+   "level": 1,
+   "prompt": "There is tomato sauce on Mia’s mouth. What is she using?",
+   "options": [
+    "A napkin.",
+    "A toothbrush.",
+    "A comb."
+   ],
+   "hint": "You often find it on the table, next to your plate.",
+   "explain": "A napkin."
+  },
+  "w4-hy-008": {
+   "was": "Look. What is the habit?",
+   "level": 2,
+   "prompt": "Which advice fits the picture?",
+   "options": [
+    "“Use soap, not only water.”",
+    "“Brush for two minutes.”",
+    "“Cut them once a week.”"
+   ],
+   "hint": "What is Ana cleaning, and what is she using?",
+   "explain": "“Use soap, not only water.”"
+  },
+  "w4-hy-009": {
+   "was": "I ___ my teeth.",
+   "level": 1,
+   "prompt": "We’re late, Mia! ___ your teeth and put on your shoes.",
+   "options": [
+    "Brush",
+    "Comb",
+    "Cut"
+   ],
+   "hint": "Which verb goes with teeth?",
+   "explain": "We’re late, Mia! Brush your teeth and put on your shoes."
+  },
+  "w4-hy-010": {
+   "was": "I ___ my hair.",
+   "level": 1,
+   "prompt": "Sam’s hair is standing up in the air. He needs a ___.",
+   "options": [
+    "comb",
+    "napkin",
+    "bandage"
+   ],
+   "hint": "It has “teeth”, but it can’t bite.",
+   "explain": "Sam’s hair is standing up in the air. He needs a comb."
+  },
+  "w4-hy-011": {
+   "was": "I ___ my nails.",
+   "level": 2,
+   "prompt": "Leo plays the guitar, so he ___ the nails on his left hand very often.",
+   "options": [
+    "cuts",
+    "combs",
+    "wipes"
+   ],
+   "hint": "Long nails are a problem for guitar players.",
+   "explain": "Leo plays the guitar, so he cuts the nails on his left hand very often."
+  },
+  "w4-hy-012": {
+   "was": "I take a ___.",
+   "level": 2,
+   "prompt": "Sam sings when he ___ a shower. The whole house can hear him!",
+   "options": [
+    "takes",
+    "makes",
+    "washes"
+   ],
+   "hint": "Which verb goes with shower? Think of a bus or a photo.",
+   "explain": "Sam sings when he takes a shower. The whole house can hear him!"
+  },
+  "w4-hy-013": {
+   "was": "I ___ my mouth with a napkin.",
+   "level": 1,
+   "prompt": "There is chocolate on your face! ___ your mouth with this napkin.",
+   "options": [
+    "Wipe",
+    "Comb",
+    "Cut"
+   ],
+   "hint": "What do you do with a napkin?",
+   "explain": "There is chocolate on your face! Wipe your mouth with this napkin."
+  },
+  "w4-hy-014": {
+   "was": "I use hand ___.",
+   "level": 1,
+   "prompt": "Ana has a small bottle of hand ___ in her schoolbag. She uses it when there is no water.",
+   "options": [
+    "gel",
+    "towel",
+    "shower"
+   ],
+   "hint": "It kills germs, and it dries fast.",
+   "explain": "Ana has a small bottle of hand gel in her schoolbag. She uses it when there is no water."
+  },
+  "w4-dr-001": {
+   "was": "Look. Which action is this?",
+   "level": 2,
+   "prompt": "What is the doctor saying to Leo?",
+   "options": [
+    "“Breathe in and out, please.”",
+    "“Open your mouth, please.”",
+    "“Show me your knee, please.”"
+   ],
+   "hint": "The doctor is listening to Leo’s chest.",
+   "explain": "“Breathe in and out, please.”"
+  },
+  "w4-dr-002": {
+   "was": "Look. Which action is this?",
+   "level": 1,
+   "prompt": "What should Mia do next?",
+   "options": [
+    "Throw the tissue away.",
+    "Give the tissue to a friend.",
+    "Put the tissue on her desk."
+   ],
+   "hint": "There are germs on it now.",
+   "explain": "Throw the tissue away."
+  },
+  "w4-dr-003": {
+   "was": "Look. Which action is this?",
+   "level": 2,
+   "prompt": "Which rule goes with this picture?",
+   "options": [
+    "One spoon after breakfast.",
+    "Put it on the cut.",
+    "Use it once for your nose."
+   ],
+   "hint": "What is going into Ana’s mouth?",
+   "explain": "One spoon after breakfast."
+  },
+  "w4-dr-004": {
+   "was": "Look. Which action is this?",
+   "level": 1,
+   "prompt": "What does Sam’s dad want to know?",
+   "options": [
+    "Does Sam have a fever?",
+    "Does Sam have clean hands?",
+    "Does Sam have a cut?"
+   ],
+   "hint": "What does a thermometer show?",
+   "explain": "Does Sam have a fever?"
+  },
+  "w4-dr-005": {
+   "was": "Look. Which action is this?",
+   "level": 1,
+   "prompt": "Why does Leo need a bandage?",
+   "options": [
+    "There is a cut on his knee.",
+    "There is dust in his eye.",
+    "He has a bad cough."
+   ],
+   "hint": "Where is the nurse putting it?",
+   "explain": "There is a cut on his knee."
+  },
+  "w4-dr-006": {
+   "was": "Look. Which action is this?",
+   "level": 2,
+   "prompt": "Ana feels a cough coming, but there is no tissue. What is she using?",
+   "options": [
+    "Her elbow.",
+    "Her hand.",
+    "Her scarf."
+   ],
+   "hint": "It’s part of her arm, but you don’t open doors with it.",
+   "explain": "Her elbow."
+  },
+  "w4-dr-007": {
+   "was": "Look. Which action is this?",
+   "level": 1,
+   "prompt": "Sam is hot and thirsty after the race. What is best for his body?",
+   "options": [
+    "A big glass of water.",
+    "A bag of salty chips.",
+    "A cup of hot chocolate."
+   ],
+   "hint": "No sugar and no salt!",
+   "explain": "A big glass of water."
+  },
+  "w4-dr-008": {
+   "was": "Look. Which action is this?",
+   "level": 1,
+   "prompt": "Who is looking into Leo’s mouth?",
+   "options": [
+    "The dentist.",
+    "The eye doctor.",
+    "The music teacher."
+   ],
+   "hint": "This person knows everything about teeth.",
+   "explain": "The dentist."
+  },
+  "w4-dr-009": {
+   "was": "Look. Which action is this?",
+   "level": 1,
+   "prompt": "Mia feels sick in the math lesson. Where is she now?",
+   "options": [
+    "In the school nurse’s room.",
+    "In the dentist’s chair.",
+    "In bed at home."
+   ],
+   "hint": "She is still at school. Who is she talking to?",
+   "explain": "In the school nurse’s room."
+  },
+  "w4-dr-010": {
+   "was": "Look. Which action is this?",
+   "level": 1,
+   "prompt": "What is the doctor’s advice for Ana?",
+   "options": [
+    "“Stay in bed today.”",
+    "“Go for a long run.”",
+    "“Go back to class.”"
+   ],
+   "hint": "Where is the teddy bear?",
+   "explain": "“Stay in bed today.”"
+  },
+  "w4-dr-011": {
+   "was": "You want to know the problem. You ask:",
+   "level": 1,
+   "prompt": "Leo looks sad and he isn’t talking. What does Ana ask first?",
+   "options": [
+    "“What’s the matter?”",
+    "“What’s the time?”",
+    "“What’s your name?”"
+   ],
+   "hint": "They are old friends. Ana wants to know the problem.",
+   "explain": "“What’s the matter?”",
+   "image": "d-sorry"
+  },
+  "w4-dr-012": {
+   "was": "You want to know how a sick friend is. You ask:",
+   "level": 2,
+   "prompt": "“Much better, thank you! My head doesn’t hurt now.” What is the question?",
+   "options": [
+    "How are you feeling?",
+    "How old are you?",
+    "How do you go home?"
+   ],
+   "hint": "The answer is about the body.",
+   "explain": "How are you feeling?"
+  },
+  "w4-dr-013": {
+   "was": "Another way to say “What’s the matter?”:",
+   "level": 1,
+   "prompt": "You can say it in another way: “What’s the matter?” = “What’s ___?”",
+   "options": [
+    "wrong",
+    "new",
+    "next"
+   ],
+   "hint": "A doctor or a good friend asks this when you don’t look well.",
+   "explain": "You can say it in another way: “What’s the matter?” = “What’s wrong?”"
+  },
+  "w4-dr-014": {
+   "was": "Your friend is sad and hurt. You say:",
+   "level": 1,
+   "prompt": "Ana tells you, “My grandma is in the hospital.” What do you say?",
+   "options": [
+    "“I’m sorry to hear that.”",
+    "“I’m happy to hear that.”",
+    "“Yes, please.”"
+   ],
+   "hint": "Is it good news or bad news?",
+   "explain": "“I’m sorry to hear that.”",
+   "image": ""
+  },
+  "w4-dr-015": {
+   "was": "Sam’s leg hurts. You say:",
+   "level": 2,
+   "prompt": "Leo can’t play in the big game because of his arm. What does Mia say?",
+   "options": [
+    "“That’s too bad!”",
+    "“That’s a good idea!”",
+    "“That’s all right, thanks.”"
+   ],
+   "hint": "Mia knows how much Leo loves the game.",
+   "explain": "“That’s too bad!”",
+   "image": "d-too-bad"
+  },
+  "w4-dr-016": {
+   "was": "Leo has a very big toothache. You say:",
+   "level": 1,
+   "prompt": "Ana’s leg is broken. What is Sam saying?",
+   "options": [
+    "“That’s terrible!”",
+    "“That’s lovely!”",
+    "“That’s easy!”"
+   ],
+   "hint": "Look at his face. How does he feel?",
+   "explain": "“That’s terrible!”",
+   "image": "d-terrible"
+  },
+  "w4-dr-017": {
+   "was": "You give a card to a sick friend. You write:",
+   "level": 1,
+   "prompt": "Leo and Ana are writing “Get well soon!” Who is the card for?",
+   "options": [
+    "A friend who is sick.",
+    "A friend who is ten today.",
+    "A friend who has a new house."
+   ],
+   "hint": "What does “get well” mean?",
+   "explain": "A friend who is sick.",
+   "image": "s-card"
+  },
+  "w4-dr-018": {
+   "was": "The patient asks for advice:",
+   "level": 2,
+   "prompt": "Mia’s cough doesn’t stop, and she wants some advice. What does she ask the doctor?",
+   "options": [
+    "What should I do?",
+    "What do you do?",
+    "What are you doing?"
+   ],
+   "hint": "She isn’t asking about the doctor’s job. She is asking about herself.",
+   "explain": "What should I do?"
+  },
+  "w4-dr-019": {
+   "was": "Leo is with the doctor. Leo is the ___.",
+   "level": 2,
+   "prompt": "The doctor has ten ___ this morning. Leo is the first.",
+   "options": [
+    "patients",
+    "dentists",
+    "thermometers"
+   ],
+   "hint": "They sit in the waiting room.",
+   "explain": "The doctor has ten patients this morning. Leo is the first."
+  },
+  "w4-dr-020": {
+   "was": "At school, sick children go to the ___.",
+   "level": 1,
+   "prompt": "The ___ works at our school. She helps children with cuts and headaches.",
+   "options": [
+    "nurse",
+    "patient",
+    "dentist"
+   ],
+   "hint": "Mia is talking to her in the picture.",
+   "explain": "The nurse works at our school. She helps children with cuts and headaches."
+  },
+  "w4-dr-021": {
+   "was": "Mia has a cold. She shouldn’t go to school. She should stay ___.",
+   "level": 3,
+   "prompt": "The other children are going to school, but Mia is in her pajamas. Why?",
+   "options": [
+    "She is sick today.",
+    "It is Sunday.",
+    "The school is closed."
+   ],
+   "hint": "Look at the other children. Which two answers can’t be right?",
+   "explain": "She is sick today."
+  },
+  "w4-dr-022": {
+   "was": "Dad uses a thermometer to take Sam’s ___.",
+   "level": 3,
+   "prompt": "37 is normal, but Sam’s ___ is 38.5 today.",
+   "options": [
+    "temperature",
+    "thermometer",
+    "medicine"
+   ],
+   "hint": "It isn’t the thing in Dad’s hand. It’s the number.",
+   "explain": "37 is normal, but Sam’s temperature is 38.5 today."
+  },
+  "w4-dr-023": {
+   "was": "The nurse puts a ___ on Leo’s knee.",
+   "level": 1,
+   "prompt": "First, the nurse cleans the cut. Then she puts a ___ on it.",
+   "options": [
+    "bandage",
+    "tissue",
+    "napkin"
+   ],
+   "hint": "It stays on your skin for a day or two.",
+   "explain": "First, the nurse cleans the cut. Then she puts a bandage on it."
+  },
+  "w4-dr-024": {
+   "was": "Ana takes a spoon of ___.",
+   "level": 1,
+   "prompt": "“This ___ tastes awful, but it’s good for my cough,” says Ana.",
+   "options": [
+    "medicine",
+    "shampoo",
+    "bandage"
+   ],
+   "hint": "It’s on the spoon.",
+   "explain": "“This medicine tastes awful, but it’s good for my cough,” says Ana."
+  },
+  "w4-wv-001": {
+   "was": "Germs are very small. We ___ see them.",
+   "level": 1,
+   "prompt": "Why do we need a magnifying glass here?",
+   "options": [
+    "Germs are too small to see.",
+    "Germs are too fast to see.",
+    "Germs come out only at night."
+   ],
+   "hint": "What does the glass do? It makes things look big.",
+   "explain": "Germs are too small to see."
+  },
+  "w4-wv-002": {
+   "was": "Germs are ___.",
+   "level": 1,
+   "prompt": "There are germs on the door, on the desk and on your pencil. They are ___!",
+   "options": [
+    "everywhere",
+    "nowhere",
+    "outside"
+   ],
+   "hint": "Is there a place without germs here?",
+   "explain": "There are germs on the door, on the desk and on your pencil. They are everywhere!"
+  },
+  "w4-wv-003": {
+   "was": "Germs ___ when we sneeze.",
+   "level": 2,
+   "prompt": "What is the problem in this picture?",
+   "options": [
+    "Ana isn’t using a tissue.",
+    "Ana isn’t washing her hands.",
+    "Leo isn’t using hand gel."
+   ],
+   "hint": "How do the germs get to Leo?",
+   "explain": "Ana isn’t using a tissue."
+  },
+  "w4-wv-004": {
+   "was": "Ana throws her used tissue ___.",
+   "level": 1,
+   "prompt": "You don’t need this tissue now. Where should it go?",
+   "options": [
+    "Into the bin.",
+    "Into your pocket.",
+    "Under the desk."
+   ],
+   "hint": "What is Ana doing with it?",
+   "explain": "Into the bin."
+  },
+  "w4-wv-005": {
+   "was": "Sam has dirty hands. He should ___ them.",
+   "level": 1,
+   "prompt": "Look at Sam’s hands! Lunch is ready. What should he do first?",
+   "options": [
+    "Wash them with soap.",
+    "Wipe them on his shirt.",
+    "Sit down and eat."
+   ],
+   "hint": "He doesn’t want germs on his bread.",
+   "explain": "Wash them with soap."
+  },
+  "w4-wv-006": {
+   "was": "A small town in the country is a ___.",
+   "level": 1,
+   "prompt": "Only fifty families live here, and there are no big shops. It’s a ___.",
+   "options": [
+    "village",
+    "city",
+    "hospital"
+   ],
+   "hint": "It’s a small place in the country.",
+   "explain": "Only fifty families live here, and there are no big shops. It’s a village."
+  },
+  "w4-wv-007": {
+   "was": "The children fill bottles at the ___.",
+   "level": 2,
+   "prompt": "There is no tap in the children’s house. Where are they getting water?",
+   "options": [
+    "From the river.",
+    "From a deep well.",
+    "From a shop."
+   ],
+   "hint": "Is the water under the ground or in front of them?",
+   "explain": "From the river."
+  },
+  "w4-wv-008": {
+   "was": "She is ___ a heavy bottle.",
+   "level": 1,
+   "prompt": "The bottle is heavy and the way home is long, but the girl is ___ it.",
+   "options": [
+    "carrying",
+    "wearing",
+    "drinking"
+   ],
+   "hint": "She is walking, and the bottle is in her arms.",
+   "explain": "The bottle is heavy and the way home is long, but the girl is carrying it."
+  },
+  "w4-wv-009": {
+   "was": "People get water from deep under the ground. They use a ___.",
+   "level": 2,
+   "prompt": "A woman puts a bucket on a rope and lets it down. Where is the water?",
+   "options": [
+    "Deep in a well.",
+    "High up in a tank.",
+    "In a glass bottle."
+   ],
+   "hint": "Why is the rope so long?",
+   "explain": "Deep in a well."
+  },
+  "w4-wv-010": {
+   "was": "A solar panel uses the ___ to make power.",
+   "level": 2,
+   "prompt": "The village pump works with solar power. Why does it stop at night?",
+   "options": [
+    "There is no sun.",
+    "There is no water.",
+    "There is no wind."
+   ],
+   "hint": "What gives a solar panel its power?",
+   "explain": "There is no sun."
+  },
+  "w4-wv-011": {
+   "was": "Clean water keeps us ___.",
+   "level": 2,
+   "prompt": "“This water is clean and safe.” What does that mean?",
+   "options": [
+    "You can drink it.",
+    "You should cook it first.",
+    "Only animals can drink it."
+   ],
+   "hint": "What is the girl doing?",
+   "explain": "You can drink it."
+  },
+  "w4-wv-012": {
+   "was": "Sam tells his mom the truth. That is ___.",
+   "level": 2,
+   "prompt": "“It’s my mistake, not the cat’s,” Sam tells his mom. He is being ___.",
+   "options": [
+    "honest",
+    "grateful",
+    "patient"
+   ],
+   "hint": "He isn’t hiding anything. He tells the truth.",
+   "explain": "“It’s my mistake, not the cat’s,” Sam tells his mom. He is being honest.",
+   "image": ""
+  },
+  "w4-wv-013": {
+   "was": "Mia makes a card for her sick friend. That is ___.",
+   "level": 1,
+   "prompt": "Sam is sick, and Mia brings him a card. Which word fits Mia?",
+   "options": [
+    "Kind.",
+    "Angry.",
+    "Honest."
+   ],
+   "hint": "She thinks about her friend and wants to help him.",
+   "explain": "Kind."
+  },
+  "w4-wv-014": {
+   "was": "Leo says “Thank you!” That is ___.",
+   "level": 2,
+   "prompt": "Leo falls off his bike, and Mia helps him up. He is ___ for her help.",
+   "options": [
+    "grateful",
+    "responsible",
+    "honest"
+   ],
+   "hint": "He wants to say “Thank you”.",
+   "explain": "Leo falls off his bike, and Mia helps him up. He is grateful for her help."
+  },
+  "w4-wv-015": {
+   "was": "Ana washes the dishes after lunch. That is ___.",
+   "level": 2,
+   "prompt": "Nobody asks Ana, but she washes the dishes after lunch. She is ___.",
+   "options": [
+    "responsible",
+    "grateful",
+    "scared"
+   ],
+   "hint": "She knows her jobs, and she does them.",
+   "explain": "Nobody asks Ana, but she washes the dishes after lunch. She is responsible."
+  },
+  "w4-wv-016": {
+   "was": "Leo shares his crayons. He is being ___.",
+   "level": 1,
+   "prompt": "Ana has no crayons today. What does Leo say?",
+   "options": [
+    "“You can use mine.”",
+    "“Don’t touch mine!”",
+    "“Where is my lunch?”"
+   ],
+   "hint": "Leo is a kind friend.",
+   "explain": "“You can use mine.”"
+  },
+  "w4-mc-055": {
+   "was": "The doctor asks: “What’s the ___?”",
+   "level": 3,
+   "prompt": "Grandpa looks pale, and he isn’t eating. “What’s the ___, Grandpa?” asks Mia.",
+   "options": [
+    "matter",
+    "wrong",
+    "hurt"
+   ],
+   "hint": "Look at the little word before the gap.",
+   "explain": "Grandpa looks pale, and he isn’t eating. “What’s the matter, Grandpa?” asks Mia.",
+   "image": ""
+  },
+  "w4-mc-056": {
+   "was": "Leo is hurt. Ana says: “I’m ___.”",
+   "level": 2,
+   "prompt": "Dad can hear my cough all night. He is ___ about me.",
+   "options": [
+    "worried",
+    "grateful",
+    "healthy"
+   ],
+   "hint": "How do parents feel when their child is sick?",
+   "explain": "Dad can hear my cough all night. He is worried about me.",
+   "image": ""
+  },
+  "w4-mc-059": {
+   "was": "Germs are very ___.",
+   "level": 2,
+   "prompt": "Which question has the right ending?",
+   "options": [
+    "Where does it hurt?",
+    "Where does it hurt.",
+    "Where does it hurt!"
+   ],
+   "hint": "The doctor wants an answer.",
+   "explain": "Where does it hurt?",
+   "image": ""
+  },
+  "w4-mc-060": {
+   "was": "The water bottle is ___.",
+   "level": 2,
+   "prompt": "Which line in the nurse’s notebook is right?",
+   "options": [
+    "Ana: a cough and an earache",
+    "Ana: a cough and a earache",
+    "Ana: an cough and an earache"
+   ],
+   "hint": "Read it aloud. Which word begins with a vowel sound?",
+   "explain": "Ana: a cough and an earache",
+   "image": ""
+  },
+  "w4-fb-025": {
+   "was": "Mia has ___ earache.",
+   "level": 1,
+   "text": "Sam’s leg hurts. He needs ___ ice pack.",
+   "pool": [
+    "an",
+    "a",
+    "some"
+   ],
+   "hint": "One ice pack. What is the first sound of ice?",
+   "explain": "Sam’s leg hurts. He needs an ice pack.",
+   "image": "h-leg"
+  },
+  "w4-fb-026": {
+   "was": "Sam has ___ headache.",
+   "level": 3,
+   "text": "Please speak quietly. I have ___ awful headache.",
+   "pool": [
+    "an",
+    "a",
+    "some"
+   ],
+   "hint": "Don’t think about headache. Look at the word right after the gap.",
+   "explain": "Please speak quietly. I have an awful headache."
+  },
+  "w4-fb-027": {
+   "was": "Mia has ___ cold.",
+   "level": 3,
+   "text": "Leo has ___ bad earache, so he can’t go swimming.",
+   "pool": [
+    "a",
+    "an",
+    "some"
+   ],
+   "hint": "Be careful! Which word comes right after the gap?",
+   "explain": "Leo has a bad earache, so he can’t go swimming.",
+   "image": ""
+  },
+  "w4-fb-028": {
+   "was": "Leo has ___ toothache.",
+   "level": 3,
+   "text": "Take this medicine, and then rest for ___ hour.",
+   "pool": [
+    "an",
+    "a",
+    "some"
+   ],
+   "hint": "Say hour aloud. Do you hear the first letter?",
+   "explain": "Take this medicine, and then rest for an hour.",
+   "image": ""
+  },
+  "w4-fb-029": {
+   "was": "How are you feeling___",
+   "level": 1,
+   "text": "“How high is his temperature___” asks the nurse.",
+   "pool": [
+    "?",
+    ".",
+    "!"
+   ],
+   "hint": "Does the nurse know the number?",
+   "explain": "“How high is his temperature?” asks the nurse.",
+   "image": ""
+  },
+  "w4-fb-030": {
+   "was": "Write it with a strong feeling: Get well soon___",
+   "level": 1,
+   "text": "Mia is shouting: “Stop! Don’t touch that dirty tissue___”",
+   "pool": [
+    "!",
+    "?",
+    "."
+   ],
+   "hint": "Is Mia’s voice quiet or loud?",
+   "explain": "Mia is shouting: “Stop! Don’t touch that dirty tissue!”",
+   "image": "g-touch"
+  },
+  "w4-fb-031": {
+   "was": "Say it in a normal voice: I have a cold___",
+   "level": 1,
+   "text": "The nurse writes a note: Sam has a cough___",
+   "pool": [
+    ".",
+    "?",
+    "!"
+   ],
+   "hint": "She isn’t asking, and she isn’t shouting. She just writes it down.",
+   "explain": "The nurse writes a note: Sam has a cough.",
+   "image": ""
+  },
+  "w4-fb-032": {
+   "was": "Should I rest___",
+   "level": 1,
+   "text": "Ana doesn’t know what to do: “Should I stay in bed___”",
+   "pool": [
+    "?",
+    ".",
+    "!"
+   ],
+   "hint": "She needs an answer from her mom.",
+   "explain": "Ana doesn’t know what to do: “Should I stay in bed?”"
+  },
+  "w4-fx-017": {
+   "was": "Mia has a earache.",
+   "level": 2,
+   "sentence": "Sam has a cough and an earache.",
+   "wrongWord": "a",
+   "rightWord": "an",
+   "pool": [
+    "an",
+    "two",
+    "some"
+   ],
+   "hint": "There are two health problems. Say each one aloud with the little word before it.",
+   "image": ""
+  },
+  "w4-fx-018": {
+   "was": "Sam have a headache.",
+   "level": 2,
+   "sentence": "My brother and I have sore throats.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "are"
+   ],
+   "hint": "How many people are sick? Look at the verb.",
+   "image": ""
+  },
+  "w4-health-text-004": {
+   "was": "Water for the Village",
+   "level": 3,
+   "image": "",
+   "hint": "There is a clue for every gap in the same sentence or in the next one.",
+   "cloze": {
+    "title": "How Do Astronauts Stay Clean?",
+    "text": "Life in a space station is fun, but it isn’t easy. There is no [shower], because water doesn’t fall down there. It flies around in small balls! Astronauts use wet cloths to clean their [bodies]. They wash their [hair] with a special shampoo that doesn’t need much water.\n\nThey [brush] their teeth twice a day, just like you. They also do sports for two hours every day because their legs should stay [strong]. What about a cold? In space, a runny [nose] doesn’t run, so astronauts need a lot of [tissues]!",
+    "extra": [
+     "tap",
+     "comb"
+    ]
+   }
+  },
+  "w4-health-riddles-001": {
+   "was": "It hurts when you chew an apple or drink cold water.",
+   "level": 1,
+   "prompt": "You use them when you eat. When you are about seven, some of them fall out, and new ones come.",
+   "options": [
+    "teeth",
+    "nails",
+    "ears"
+   ],
+   "hint": "You clean them twice a day.",
+   "explain": "teeth"
+  },
+  "w4-health-riddles-002": {
+   "was": "Your body is very hot, and the thermometer shows 39.",
+   "level": 2,
+   "prompt": "It works day and night, and you can’t see it. It goes faster when you run. The doctor listens to it.",
+   "options": [
+    "your heart",
+    "your stomach",
+    "your throat"
+   ],
+   "hint": "Put your hand on your chest.",
+   "explain": "your heart"
+  },
+  "w4-health-riddles-004": {
+   "was": "Loud music makes this problem much worse, and you put your hand on the side of your head.",
+   "level": 1,
+   "prompt": "You have two of them. They are in the middle of your legs, and children often fall on them.",
+   "options": [
+    "knees",
+    "elbows",
+    "feet"
+   ],
+   "hint": "Your legs bend here when you sit down.",
+   "explain": "knees"
+  },
+  "w4-health-riddles-006": {
+   "was": "You put it on a small cut to keep it clean.",
+   "level": 3,
+   "prompt": "The doctor puts one end in her ears and the other end on your chest. It feels cold!",
+   "options": [
+    "a stethoscope",
+    "a thermometer",
+    "a toothbrush"
+   ],
+   "hint": "She wants to hear your heart. Two of the things are for your mouth.",
+   "explain": "a stethoscope"
+  },
+  "w4-health-riddles-011": {
+   "was": "It is the opposite of light. A full water bottle can be like this.",
+   "level": 2,
+   "prompt": "You are standing still, but the room is going round and round. You should sit down quickly.",
+   "options": [
+    "You feel dizzy.",
+    "You feel hungry.",
+    "You feel grateful."
+   ],
+   "hint": "You can feel like this after a fast ride at the fair, too.",
+   "explain": "You feel dizzy."
+  },
+  "w4-health-riddles-016": {
+   "was": "You write this on a card for a friend in the hospital.",
+   "level": 2,
+   "prompt": "The doctor writes its name on a piece of paper, and you buy it at the pharmacy.",
+   "options": [
+    "medicine",
+    "a fever",
+    "a patient"
+   ],
+   "hint": "You can take it with a spoon.",
+   "explain": "medicine"
+  },
+  "w4-health-riddles-018": {
+   "was": "One child coughs, and the next day five children are sick. What did the germs do?",
+   "level": 2,
+   "prompt": "One child coughs in class, and the next day five children are sick. What do the germs do?",
+   "options": [
+    "They spread.",
+    "They sleep.",
+    "They get clean."
+   ],
+   "hint": "They go from one person to another.",
+   "explain": "They spread."
+  },
+  "w4-health-riddles-017": {
+   "was": "You do this when you put used tissues in the bin.",
+   "level": 2,
+   "prompt": "You do this on the sofa when you are tired or sick. You don’t work, and you don’t play.",
+   "options": [
+    "rest",
+    "spread",
+    "chew"
+   ],
+   "hint": "Your body needs a break.",
+   "explain": "rest"
+  },
+  "w4-ld-012": {
+   "was": "We can see germs with our eyes.",
+   "level": 3,
+   "statement": "A desk can look clean and still have germs on it.",
+   "answer": true,
+   "explain": "True. Germs are on desks, but they are too small to see.",
+   "hint": "Why can’t we see germs?"
+  },
+  "w4-ld-013": {
+   "was": "Germs are on desks and doors.",
+   "level": 1,
+   "statement": "Germs live only on doors.",
+   "answer": false,
+   "explain": "False. They are on desks and pencils, too.",
+   "hint": "Count the places in the card."
+  },
+  "w4-ld-014": {
+   "was": "What should Leo do today? He should run.",
+   "level": 2,
+   "statement": "Leo should play soccer with his friends this afternoon.",
+   "answer": false,
+   "explain": "False. The nurse says, “You shouldn’t run today.”",
+   "hint": "What do you do in a soccer game? What does the nurse say about it?"
+  },
+  "w4-ld-015": {
+   "was": "The nurse puts a bandage on his knee.",
+   "level": 1,
+   "statement": "Leo goes to the hospital with his knee.",
+   "answer": false,
+   "explain": "False. The school nurse helps him.",
+   "hint": "Who puts the bandage on?"
+  },
+  "w4-ld-016": {
+   "was": "The children don't carry heavy bottles now.",
+   "level": 2,
+   "statement": "The new tap makes life easier for the children.",
+   "answer": true,
+   "explain": "True. They don’t carry heavy bottles now.",
+   "hint": "What don’t the children do now?"
+  },
+  "w4-ld-017": {
+   "was": "The water from the tap is dirty.",
+   "level": 3,
+   "statement": "The pump needs the sun.",
+   "answer": true,
+   "explain": "True. It gets its power from a solar panel.",
+   "hint": "Where does the power come from?"
+  },
+  "w4-ld-018": {
+   "was": "Mia is a kind friend.",
+   "level": 3,
+   "statement": "Mia is kind, and she is careful with germs, too.",
+   "answer": true,
+   "explain": "True. She makes a card for Sam, but she doesn’t share his drink.",
+   "hint": "Read all three lines, also the one with the ✗."
+  },
+  "w4-cd-001": {
+   "was": "What's the ___, Mia? / My throat hurts.",
+   "level": 1,
+   "lines": [
+    [
+     "Doctor",
+     "Where does it hurt, Mia?"
+    ],
+    [
+     "Mia",
+     "___ And it’s worse when I eat."
+    ]
+   ],
+   "options": [
+    "Here, in my throat.",
+    "Since Monday.",
+    "Three times a day."
+   ],
+   "hint": "The doctor asks “where”, not “when” or “how often”.",
+   "explain": "Here, in my throat. And it’s worse when I eat."
+  },
+  "w4-cd-005": {
+   "was": "I fell. My arm hurts. / Oh no! ___",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "My hamster is sick. It isn’t eating or playing."
+    ],
+    [
+     "Ana",
+     "Oh no! ___ Is there an animal doctor near here?"
+    ]
+   ],
+   "options": [
+    "Poor little thing!",
+    "Good for you!",
+    "You’re welcome!"
+   ],
+   "hint": "Ana feels sorry for the hamster.",
+   "explain": "Oh no! Poor little thing! Is there an animal doctor near here?"
+  },
+  "w4-cd-011": {
+   "was": "Here, let me help you up. / ___",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "Are you OK, Leo? Take my hand."
+    ],
+    [
+     "Leo",
+     "___ It’s only my knee."
+    ],
+    [
+     "Mia",
+     "Come on, let’s clean it."
+    ]
+   ],
+   "options": [
+    "Thanks, I’m all right.",
+    "No, I’m eleven.",
+    "Sorry, I’m full."
+   ],
+   "hint": "What does Mia want to know?",
+   "explain": "Thanks, I’m all right. It’s only my knee."
+  },
+  "w4-cd-012": {
+   "was": "This card is for you, Sam. Get well ___! / Thanks, Mia!",
+   "level": 1,
+   "lines": [
+    [
+     "Mia",
+     "Look, Sam! This card is from the whole class."
+    ],
+    [
+     "Sam",
+     "___ Please say thank you to everybody."
+    ]
+   ],
+   "options": [
+    "Wow, that’s so kind!",
+    "Oh, that’s too bad!",
+    "No, that’s wrong!"
+   ],
+   "hint": "How does Sam feel when he sees the card?",
+   "explain": "Wow, that’s so kind! Please say thank you to everybody."
+  },
+  "w4-health-talk-007": {
+   "was": "Did you wash your hands? / Yes, but only with water. / ___ Water alone doesn’t take the germs away. / OK, one more time!",
+   "level": 1,
+   "lines": [
+    [
+     "Mom",
+     "Are your hands clean, Sam?"
+    ],
+    [
+     "Sam",
+     "I think so. I always wash them with water."
+    ],
+    [
+     "Mom",
+     "___ Water alone doesn’t take the germs away."
+    ],
+    [
+     "Sam",
+     "OK, one more time!"
+    ]
+   ],
+   "options": [
+    "You should use soap.",
+    "You should use cold water.",
+    "You should use a towel."
+   ],
+   "hint": "Something is missing. It makes a lot of bubbles.",
+   "explain": "You should use soap. Water alone doesn’t take the germs away."
+  },
+  "w4-health-talk-001": {
+   "was": "Good morning, Leo. What’s the matter? / ___ / Since when? / Since last night. I ate a lot of cake.",
+   "level": 2,
+   "lines": [
+    [
+     "Doctor",
+     "Good morning, Leo. What’s the matter?"
+    ],
+    [
+     "Leo",
+     "___"
+    ],
+    [
+     "Doctor",
+     "Since when?"
+    ],
+    [
+     "Leo",
+     "Since the party last night. Five pieces of cake are too many!"
+    ]
+   ],
+   "options": [
+    "I have a stomachache.",
+    "I have a new bike.",
+    "I have a sore leg."
+   ],
+   "hint": "What can too much cake do?",
+   "explain": "I have a stomachache."
+  },
+  "w4-health-talk-005": {
+   "was": "Leo broke his arm. / ___ How is he? / He’s at home. He’s bored. / We should visit him.",
+   "level": 1,
+   "lines": [
+    [
+     "Ana",
+     "Leo is in the hospital. His arm is broken."
+    ],
+    [
+     "Sam",
+     "___ How is he feeling?"
+    ],
+    [
+     "Ana",
+     "He’s OK, but he’s bored."
+    ],
+    [
+     "Sam",
+     "Then we should visit him."
+    ]
+   ],
+   "options": [
+    "That’s terrible!",
+    "That’s funny!",
+    "Good for him!"
+   ],
+   "hint": "Is this good news or bad news?",
+   "explain": "That’s terrible! How is he feeling?"
+  },
+  "w4-health-talk-011": {
+   "was": "I found ten dollars in the hall. / ___ / You’re right. Someone is looking for it. / I can go with you.",
+   "level": 3,
+   "lines": [
+    [
+     "Sam",
+     "Look, there’s a wallet under this bench!"
+    ],
+    [
+     "Ana",
+     "___"
+    ],
+    [
+     "Sam",
+     "You’re right. Somebody is looking for it."
+    ],
+    [
+     "Ana",
+     "I can go with you."
+    ]
+   ],
+   "options": [
+    "You should take it to the office.",
+    "You should put it in your bag.",
+    "You should leave it in the bin."
+   ],
+   "hint": "Which idea is honest? Read Ana’s last line, too.",
+   "explain": "You should take it to the office."
+  },
+  "w4-health-talk-009": {
+   "was": "Mia, are you all right? / My head hurts, and the room is moving. / Sit down, please. Sam, ___ / Yes, Ms. Rosa. I’m going now.",
+   "options": [
+    "can you call the nurse?",
+    "can you close your book?",
+    "can you read the next question?"
+   ],
+   "hint": "Mia needs help quickly. Where is Sam going now?"
+  },
+  "w4-health-talk-010": {
+   "was": "Thank you for the flowers, Ana! / You’re welcome. How is your leg? / ___ I can walk again. / I’m so happy!",
+   "options": [
+    "It’s much better.",
+    "It’s much worse.",
+    "It’s still broken."
+   ],
+   "hint": "Ana is happy when she hears the answer. Is it good news or bad news?"
+  }
+ },
+ "add": [
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "One child has a cough, one has a fever and one has a toothache. Mia’s temperature is 39. Leo isn’t coughing. What is Leo’s problem?",
+   "options": [
+    "a toothache",
+    "a fever",
+    "a cough"
+   ],
+   "hint": "First find Mia’s problem. Then look at the two problems that are left."
+  },
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Four children are waiting for the nurse. Sam is after Leo. Ana is after Sam. Mia is the last one. Who goes in first?",
+   "options": [
+    "Leo",
+    "Sam",
+    "Ana"
+   ],
+   "hint": "Draw a line with four places. Start with Mia."
+  },
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Sam takes his medicine every six hours. He takes it at 8 a.m. and at 2 p.m. When is the next time?",
+   "options": [
+    "At 8 p.m.",
+    "At 6 p.m.",
+    "At 4 p.m."
+   ],
+   "hint": "Count six hours on a clock."
+  },
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 1,
+   "prompt": "I have many teeth, but I never go to the dentist. You use me on your hair.",
+   "options": [
+    "a comb",
+    "a towel",
+    "a dentist"
+   ],
+   "hint": "You use it in front of the mirror."
+  },
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "I dry your whole body, but then I am wet. What am I?",
+   "options": [
+    "a towel",
+    "a shower",
+    "a tissue"
+   ],
+   "hint": "You need it when you come out of the water."
+  },
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 1,
+   "prompt": "I get smaller every time you wash your hands. What am I?",
+   "options": [
+    "a bar of soap",
+    "a towel",
+    "a tap"
+   ],
+   "hint": "Germs hate me."
+  },
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "You can catch me at school, but you can’t throw me. What am I?",
+   "options": [
+    "a cold",
+    "a ball",
+    "a bus"
+   ],
+   "hint": "“Catch” has two meanings here. Think of germs."
+  },
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "It goes up when you are sick, and it comes down when you feel better.",
+   "options": [
+    "your temperature",
+    "your medicine",
+    "your thermometer"
+   ],
+   "hint": "Dad can read it in numbers."
+  },
+  {
+   "bank": "health-riddles",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Five children at camp have stomachaches. All five eat fish at lunch. Ana eats only rice, and she is fine. Everybody drinks the same water. What is probably the problem?",
+   "options": [
+    "The fish.",
+    "The rice.",
+    "The water."
+   ],
+   "hint": "What do the sick children eat that Ana doesn’t eat?"
+  },
+  {
+   "bank": "health-decide",
+   "type": "decide",
+   "level": 1,
+   "card": "health-label",
+   "statement": "A child of four can take this medicine.",
+   "answer": false,
+   "explain": "It is for children from 6 to 12.",
+   "hint": "Look at the numbers in the first sentence."
+  },
+  {
+   "bank": "health-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "health-label",
+   "statement": "You should take the medicine before you eat.",
+   "answer": false,
+   "explain": "You should take it after meals.",
+   "hint": "When exactly is the right time?"
+  },
+  {
+   "bank": "health-decide",
+   "type": "decide",
+   "level": 3,
+   "card": "health-label",
+   "statement": "In one day, a child takes three spoons of this medicine.",
+   "answer": true,
+   "explain": "One spoon, three times a day, makes three spoons.",
+   "hint": "You need a little math here."
+  },
+  {
+   "bank": "health-decide",
+   "type": "decide",
+   "level": 1,
+   "card": "health-hours",
+   "statement": "You should call first.",
+   "answer": true,
+   "explain": "The card says, “Please call before you come.”",
+   "hint": "What does the word please ask you to do?"
+  },
+  {
+   "bank": "health-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "health-hours",
+   "statement": "You can see Dr. Kaya at four o’clock on Saturday.",
+   "answer": false,
+   "explain": "On Saturday, the office closes at 13:00.",
+   "hint": "Four o’clock is 16:00."
+  },
+  {
+   "bank": "health-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "health-hours",
+   "statement": "Dr. Kaya works six days a week.",
+   "answer": true,
+   "explain": "The office is open from Monday to Saturday.",
+   "hint": "Count the days. When is it closed?"
+  },
+  {
+   "bank": "health-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "health-pool",
+   "statement": "Sam has a cut on his foot. It’s a good day for the pool.",
+   "answer": false,
+   "explain": "You shouldn’t swim with a cut.",
+   "hint": "Read the lines with the ✗."
+  },
+  {
+   "bank": "health-decide",
+   "type": "decide",
+   "level": 1,
+   "card": "health-pool",
+   "statement": "You should have a shower first and then swim.",
+   "answer": true,
+   "explain": "The card says, “Take a shower before you swim.”",
+   "hint": "Look for the word before."
+  },
+  {
+   "bank": "health-talk",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Vet",
+     "What’s the matter with Pepper?"
+    ],
+    [
+     "Mia",
+     "She isn’t eating, and she sleeps all day."
+    ],
+    [
+     "Vet",
+     "___"
+    ],
+    [
+     "Mia",
+     "Yes, but only a little water."
+    ]
+   ],
+   "options": [
+    "Is she drinking anything?",
+    "Where does she sleep?",
+    "How old is she?"
+   ],
+   "hint": "Read Mia’s last answer. What does the vet ask about?"
+  },
+  {
+   "bank": "health-talk",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Nurse",
+     "Good morning. Dr. Kaya’s office."
+    ],
+    [
+     "Mom",
+     "Hello. My son has a high fever. ___"
+    ],
+    [
+     "Nurse",
+     "Yes. Is eleven o’clock OK for you?"
+    ]
+   ],
+   "options": [
+    "Can the doctor see him today?",
+    "What time do you close?",
+    "How long should he stay in bed?"
+   ],
+   "hint": "The nurse gives Mom a time to come."
+  },
+  {
+   "bank": "health-talk",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Dad",
+     "Hello. Do you have anything for a cough?"
+    ],
+    [
+     "Pharmacist",
+     "Yes, we do. ___"
+    ],
+    [
+     "Dad",
+     "It’s for my daughter. She’s nine."
+    ]
+   ],
+   "options": [
+    "Who is it for?",
+    "How much is it?",
+    "Where is she now?"
+   ],
+   "hint": "Dad talks about a person in his answer."
+  },
+  {
+   "bank": "health-talk",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Coach",
+     "Your face is very red, Ana. Are you dizzy?"
+    ],
+    [
+     "Ana",
+     "A little. It’s so hot today."
+    ],
+    [
+     "Coach",
+     "___"
+    ],
+    [
+     "Ana",
+     "Thanks. It’s much cooler here."
+    ]
+   ],
+   "options": [
+    "Come and sit under this tree.",
+    "Run to that tree and back.",
+    "Stand here in the sun."
+   ],
+   "hint": "Where does Ana feel better?"
+  },
+  {
+   "bank": "health-talk",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Leo",
+     "Why are you wearing sunglasses in class, Sam?"
+    ],
+    [
+     "Sam",
+     "___"
+    ],
+    [
+     "Leo",
+     "Oh! Does the light hurt?"
+    ],
+    [
+     "Sam",
+     "Yes, but only for two more days."
+    ]
+   ],
+   "options": [
+    "I have a problem with my eyes.",
+    "I have a problem with my ears.",
+    "I want to look like a movie star."
+   ],
+   "hint": "Why does Leo ask about the light?"
+  },
+  {
+   "bank": "health-talk",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Leo",
+     "Hic! I can’t stop this, and water doesn’t help. Hic!"
+    ],
+    [
+     "Mia",
+     "___"
+    ],
+    [
+     "Leo",
+     "Aaah! Not so loud, Mia! … Hey, it’s gone! Thank you!"
+    ]
+   ],
+   "options": [
+    "BOO!",
+    "Shh!",
+    "Bless you!"
+   ],
+   "hint": "What can Mia shout to surprise him?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 1,
+   "prompt": "Grandma’s knee hurts. “No, not the left one!” she tells the doctor. Where should the doctor look?",
+   "options": [
+    "At her right knee.",
+    "At her left knee.",
+    "At her right hand."
+   ],
+   "hint": "Which part of the body is it? Which side is it?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Sam has no fever, and he isn’t coughing. He is fine when he sits, but not when he walks. What’s the matter?",
+   "options": [
+    "His foot hurts.",
+    "He has a cold.",
+    "He has a headache."
+   ],
+   "hint": "What do you use when you walk, but not when you sit?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Ana should drink warm tea, and she shouldn’t shout today. What’s the matter with her?",
+   "options": [
+    "She has a sore throat.",
+    "She has a sore knee.",
+    "She has an earache."
+   ],
+   "hint": "Where does the tea go? Where does a shout come from?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The box has ten pills. Grandpa takes one after breakfast and one after dinner. How many days is the box enough for?",
+   "options": [
+    "Five days.",
+    "Ten days.",
+    "Two days."
+   ],
+   "hint": "How many pills does he take in one day?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Mia can eat soup and bananas, but she can’t eat nuts. One side of her face is big. Who should she see?",
+   "options": [
+    "A dentist.",
+    "An eye doctor.",
+    "An animal doctor."
+   ],
+   "hint": "What do you use for nuts, but not for soup?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 1,
+   "prompt": "It’s only a small cut, and it’s clean now. What does Leo need?",
+   "options": [
+    "A bandage.",
+    "A thermometer.",
+    "A spoon of cough medicine."
+   ],
+   "hint": "Leo isn’t hot, and he isn’t coughing."
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Grandma always puts her medicine high up in the cupboard when the little cousins visit. Why?",
+   "options": [
+    "It isn’t safe for small children.",
+    "It’s too heavy for the table.",
+    "She doesn’t need it."
+   ],
+   "hint": "What can happen when a two-year-old finds the bottle?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Sam washes his hands. Then he plays with a muddy dog. Now he wants to eat an apple. What should he do first?",
+   "options": [
+    "Wash his hands again.",
+    "Eat the apple quickly.",
+    "Brush his teeth."
+   ],
+   "hint": "Are his hands still clean?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Your friend has a bad cold. You want to be kind, but you don’t want to catch the cold. What should you do?",
+   "options": [
+    "Send a funny message.",
+    "Drink from the same cup.",
+    "Sit very close and talk."
+   ],
+   "hint": "Which idea is nice and also safe from germs?"
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Leo sleeps well and eats well. But his head hurts when he reads, and he can’t see the board. Who should he see?",
+   "options": [
+    "An eye doctor.",
+    "A dentist.",
+    "A sports coach."
+   ],
+   "hint": "There are two clues: a book and the board."
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The thermometer shows 45! But Ana is laughing and dancing, and her head isn’t hot. What is probably true?",
+   "options": [
+    "The thermometer isn’t working.",
+    "Ana has a very high fever.",
+    "Ana needs a lot of medicine."
+   ],
+   "hint": "Is Ana really sick? Look at what she is doing."
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "In which sentence is “patient” NOT a person?",
+   "options": [
+    "Be patient. The doctor is coming soon.",
+    "The patient in room 5 is asleep.",
+    "The doctor has ten patients today."
+   ],
+   "hint": "The word has two meanings. One tells us how you should wait."
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "It’s 10:30. There are two people before Leo, and the doctor needs fifteen minutes for each of them. When can she see Leo?",
+   "options": [
+    "At 11:00.",
+    "At 10:45.",
+    "At 11:15."
+   ],
+   "hint": "Add fifteen minutes, and then add fifteen again."
+  },
+  {
+   "bank": "health-hard",
+   "type": "mcq",
+   "level": 1,
+   "prompt": "It’s noisy, Ana is holding her ears, and she is looking at the door. What does she want?",
+   "options": [
+    "A quiet place.",
+    "A glass of water.",
+    "A warm blanket."
+   ],
+   "hint": "What is the problem in the room?"
+  },
+  {
+   "bank": "health-more",
+   "type": "fill",
+   "level": 3,
+   "text": "The doctor is looking at ___ X-ray of Leo’s arm.",
+   "pool": [
+    "an",
+    "a",
+    "some"
+   ],
+   "hint": "Say the letter X aloud. How does the sound begin?"
+  },
+  {
+   "bank": "health-more",
+   "type": "fill",
+   "level": 3,
+   "text": "You can trust Sam. He is ___ honest boy.",
+   "pool": [
+    "an",
+    "a",
+    "some"
+   ],
+   "hint": "One letter in honest is silent. Which sound do you hear first?"
+  },
+  {
+   "bank": "health-more",
+   "type": "fix",
+   "level": 2,
+   "sentence": "Drink a cup of tea and eat an orange.",
+   "wrongWord": "a",
+   "rightWord": "an",
+   "pool": [
+    "an",
+    "two",
+    "some"
+   ],
+   "hint": "There are two things in this advice. Check the little word before each one."
+  },
+  {
+   "bank": "health-more",
+   "type": "fix",
+   "level": 1,
+   "sentence": "Does your left ear hurt when you swim?",
+   "wrongWord": "hurts",
+   "rightWord": "hurt",
+   "pool": [
+    "hurt",
+    "hurting",
+    "to hurt"
+   ],
+   "hint": "The question already has does. What happens to the verb?"
+  },
+  {
+   "bank": "health-text",
+   "type": "cloze",
+   "level": 3,
+   "title": "Why Does It Hurt?",
+   "list": [
+    "Sam forgets his sun hat at the beach, so [his nose is red and hot].",
+    "Mia walks all day in new shoes, so [her feet are sore].",
+    "Grandpa reads without his glasses, so [his eyes are tired].",
+    "Ana sits next to the drums at the concert, so [her ears hurt].",
+    "Leo eats six hot dogs at the fair, so [he has a stomachache]."
+   ],
+   "extra": [
+    "his ears hurt",
+    "she has a toothache"
+   ],
+   "hint": "Read the cause. Which part of the body has a problem? Is it he or she?"
+  },
+  {
+   "bank": "health-text",
+   "type": "cloze",
+   "level": 1,
+   "title": "The Video Doctor",
+   "talk": [
+    [
+     "Dr. Kaya",
+     "Hello, Leo! I can see you, but I can’t [hear] you."
+    ],
+    [
+     "Leo",
+     "Sorry! Is it OK now? I have a bad [cough], Doctor. Listen!"
+    ],
+    [
+     "Dr. Kaya",
+     "I see. Do you have a fever, too?"
+    ],
+    [
+     "Leo",
+     "No. My [temperature] is normal."
+    ],
+    [
+     "Dr. Kaya",
+     "Good. Now open your [mouth], please. Hmm … it’s very dark in there."
+    ],
+    [
+     "Leo",
+     "That’s our cat, Doctor. She is sitting on the [computer]!"
+    ]
+   ],
+   "extra": [
+    "knee",
+    "toothache"
+   ],
+   "hint": "Read the next line, too. It often has the clue."
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "In the Nurse’s Room",
+   "lines": [
+    "Knock before you come in.",
+    "Sit down and wait.",
+    "Don’t touches the medicine.",
+    "Tell the nurse where it hurts."
+   ],
+   "wrong": 3,
+   "explain": "After “don’t” we use the verb without -s: Don’t touch the medicine.",
+   "hint": "Look at the verbs. Rules use the short form."
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "A Message for Sam",
+   "lines": [
+    "Dear Sam,",
+    "I’m sorry about your leg.",
+    "Do you has any good books there?",
+    "I can bring you some comics.",
+    "Get well soon! Ana"
+   ],
+   "wrong": 3,
+   "explain": "After “do” we use “have”: Do you have any good books there?",
+   "hint": "Check the question first."
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "How to Brush Your Teeth",
+   "lines": [
+    "Put some toothpaste on your brush.",
+    "Brush for two minutes.",
+    "Don’t forget the teeth at the back.",
+    "Dry your teeth with a comb.",
+    "Rinse your brush with water."
+   ],
+   "wrong": 4,
+   "explain": "You use a comb for your hair, not for your teeth.",
+   "hint": "Think about the things you need for this job.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "What to Do When You Have a Cold",
+   "lines": [
+    "Stay warm.",
+    "Drink a lot of water.",
+    "Share your cup with your friends.",
+    "Use a clean tissue every time.",
+    "Go to bed early."
+   ],
+   "wrong": 3,
+   "explain": "You shouldn’t share your cup, because germs can spread.",
+   "hint": "Four lines are good advice. One line makes other people sick.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "The Nurse’s Notebook: Tuesday",
+   "lines": [
+    "9:10 Leo has a cut on his hand.",
+    "10:00 Ana has an headache.",
+    "11:20 Sam has an earache.",
+    "1:00 Mia has a sore throat."
+   ],
+   "wrong": 2,
+   "explain": "“Headache” begins with an h sound: Ana has a headache.",
+   "hint": "Look at the little words a and an."
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "My Hospital Diary",
+   "lines": [
+    "It’s my second day in the hospital.",
+    "The nurses are very kind.",
+    "My room have a big window.",
+    "Mom visits me every afternoon.",
+    "I miss my cat!"
+   ],
+   "wrong": 3,
+   "explain": "My room = it: My room has a big window.",
+   "hint": "Check the verb after each person or thing."
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Medicine for Leo",
+   "lines": [
+    "It’s for his cough.",
+    "He should take one spoon twice a day.",
+    "He takes it after breakfast and after dinner.",
+    "He takes it five times a day.",
+    "The bottle is in the fridge."
+   ],
+   "wrong": 4,
+   "explain": "Twice a day means two times: after breakfast and after dinner.",
+   "hint": "Count the times in each line. Two lines say the same thing.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Poster: Stop the Germs!",
+   "lines": [
+    "Germs are everywhere.",
+    "They travels on hands and phones.",
+    "You can’t see them.",
+    "Soap takes them away."
+   ],
+   "wrong": 2,
+   "explain": "They = germs: They travel on hands and phones.",
+   "hint": "Is it one germ or many germs?"
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Fact File: Your Heart",
+   "lines": [
+    "Your heart is in your chest.",
+    "It works day and night.",
+    "It go faster when you run.",
+    "It sends blood around your body.",
+    "It never takes a break."
+   ],
+   "wrong": 3,
+   "explain": "It = your heart: It goes faster when you run.",
+   "hint": "All the lines are true. Check the grammar after It."
+  },
+  {
+   "bank": "health-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "In the First-Aid Box",
+   "lines": [
+    "Bandages for small cuts",
+    "A thermometer for a fever",
+    "Scissors for a toothache",
+    "An ice pack for a hurt knee"
+   ],
+   "wrong": 3,
+   "explain": "Scissors are for cutting bandages. They can’t help a toothache.",
+   "hint": "Match every thing with its problem.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "health-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "At the Doctor’s",
+   "lines": [
+    [
+     "Doctor",
+     "Good morning, Leo. What’s the matter?"
+    ],
+    [
+     "Leo",
+     "My stomach hurts, Doctor."
+    ],
+    [
+     "Doctor",
+     "I see. When does it hurt?"
+    ],
+    [
+     "Leo",
+     "Always after birthday parties."
+    ],
+    [
+     "Doctor",
+     "Parties? How many pieces of cake do you eat there?"
+    ],
+    [
+     "Leo",
+     "Only four. And some ice cream."
+    ]
+   ],
+   "hint": "Who speaks first at the doctor’s? Then look for the words that come back in the next line."
+  },
+  {
+   "bank": "health-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "At the Pharmacy",
+   "lines": [
+    [
+     "Pharmacist",
+     "Hello. Can I help you?"
+    ],
+    [
+     "Dad",
+     "Yes, please. I need something for a cough."
+    ],
+    [
+     "Pharmacist",
+     "Is it for you?"
+    ],
+    [
+     "Dad",
+     "No, it’s for my son. He’s eight."
+    ],
+    [
+     "Pharmacist",
+     "Then take this one. It’s for children."
+    ],
+    [
+     "Dad",
+     "Thank you. How often should he take it?"
+    ],
+    [
+     "Pharmacist",
+     "Three times a day, after meals."
+    ]
+   ],
+   "hint": "Every answer belongs to one question. Find the pairs first."
+  },
+  {
+   "bank": "health-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "A Call to School",
+   "lines": [
+    [
+     "Secretary",
+     "Green Hill School, good morning."
+    ],
+    [
+     "Mom",
+     "Good morning. This is Sam’s mom. He’s sick today."
+    ],
+    [
+     "Secretary",
+     "Oh, I’m sorry. What’s wrong with him?"
+    ],
+    [
+     "Mom",
+     "He has a fever and a bad cough."
+    ],
+    [
+     "Secretary",
+     "Then he should stay in bed. Who is his teacher?"
+    ],
+    [
+     "Mom",
+     "Ms. Rosa. Can you tell her, please?"
+    ]
+   ],
+   "hint": "The person who answers the phone says the name of the school."
+  },
+  {
+   "bank": "health-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "In the Dentist’s Chair",
+   "lines": [
+    [
+     "Dentist",
+     "Open wide, please. Which tooth is it?"
+    ],
+    [
+     "Ana",
+     "Ah … this one, at the back."
+    ],
+    [
+     "Dentist",
+     "I see it. There’s a small hole in it."
+    ],
+    [
+     "Ana",
+     "A hole? Is it because of candy?"
+    ],
+    [
+     "Dentist",
+     "Maybe. How often do you eat it?"
+    ],
+    [
+     "Ana",
+     "Only on days that end in “y”!"
+    ]
+   ],
+   "hint": "“This one”, “a hole”, “it”: what do these words go back to?"
+  },
+  {
+   "bank": "health-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "Pepper Sees the Vet",
+   "lines": [
+    [
+     "Vet",
+     "Hello! Who is my next patient?"
+    ],
+    [
+     "Mia",
+     "This is Pepper. She has a problem with her ear."
+    ],
+    [
+     "Vet",
+     "Which one? The left or the right?"
+    ],
+    [
+     "Mia",
+     "The right one. She scratches it all day."
+    ],
+    [
+     "Vet",
+     "Let me look. Ah! There’s a little leaf in it."
+    ],
+    [
+     "Mia",
+     "A leaf? So she isn’t sick!"
+    ]
+   ],
+   "hint": "First the vet needs a name, then the problem."
+  },
+  {
+   "bank": "health-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "Too Loud!",
+   "lines": [
+    [
+     "Sam",
+     "Why are you holding your head, Leo?"
+    ],
+    [
+     "Leo",
+     "It hurts. The music is so loud in here."
+    ],
+    [
+     "Sam",
+     "Then let’s go outside."
+    ],
+    [
+     "Leo",
+     "Good idea. And can you bring me some water?"
+    ],
+    [
+     "Sam",
+     "Sure. Here you are."
+    ],
+    [
+     "Leo",
+     "Thanks! I’m feeling better already."
+    ]
+   ],
+   "hint": "What is the problem? What do the friends do about it? How does it end?"
+  },
+  {
+   "bank": "health-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "A Dangerous Book",
+   "lines": [
+    [
+     "Nurse",
+     "Come in, Ana. What’s wrong with your finger?"
+    ],
+    [
+     "Ana",
+     "There’s a cut on it, from my new book."
+    ],
+    [
+     "Nurse",
+     "From a book? Books are dangerous!"
+    ],
+    [
+     "Ana",
+     "Ha ha! Do I need a bandage?"
+    ],
+    [
+     "Nurse",
+     "Yes, but only a small one. Blue or yellow?"
+    ],
+    [
+     "Ana",
+     "Yellow, please. It’s my favorite color."
+    ]
+   ],
+   "hint": "Find the question for “Yellow, please”. Then find the line before that question."
+  },
+  {
+   "bank": "health-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "A Visit to Grandpa",
+   "lines": [
+    [
+     "Leo",
+     "Hi, Grandpa! We have something for you."
+    ],
+    [
+     "Grandpa",
+     "For me? What’s in the bag?"
+    ],
+    [
+     "Leo",
+     "Some grapes and a puzzle book."
+    ],
+    [
+     "Grandpa",
+     "Wonderful! I can do one puzzle every day."
+    ],
+    [
+     "Leo",
+     "How many days are you staying in the hospital?"
+    ],
+    [
+     "Grandpa",
+     "Only two more. The doctor is happy with me."
+    ]
+   ],
+   "hint": "The bag comes first. “Days” comes from the line before."
+  },
+  {
+   "bank": "health-write",
+   "type": "write",
+   "level": 1,
+   "title": "What’s the Matter?",
+   "rows": [
+    [
+     "I / headache",
+     "I have a headache."
+    ],
+    [
+     "Ana / earache",
+     "Ana has an earache.",
+     "Ana’s got an earache."
+    ],
+    [
+     "Leo’s tooth / hurt",
+     "Leo’s tooth hurts.",
+     "Leo’s tooth is hurting."
+    ],
+    [
+     "the twins / sore throats",
+     "The twins have sore throats."
+    ]
+   ],
+   "hint": "have or has? a or an? Don’t forget the period."
+  },
+  {
+   "bank": "health-write",
+   "type": "write",
+   "level": 1,
+   "title": "The Doctor’s Advice",
+   "rows": [
+    [
+     "you / rest in bed ✓",
+     "You should rest in bed."
+    ],
+    [
+     "you / drink warm tea ✓",
+     "You should drink warm tea."
+    ],
+    [
+     "you / go swimming ✗",
+     "You shouldn’t go swimming.",
+     "You should not go swimming."
+    ],
+    [
+     "you / share your towel ✗",
+     "You shouldn’t share your towel.",
+     "You should not share your towel."
+    ]
+   ],
+   "hint": "✓ = good idea, ✗ = bad idea."
+  },
+  {
+   "bank": "health-write",
+   "type": "write",
+   "level": 2,
+   "title": "Questions for the Patient",
+   "rows": [
+    [
+     "where / it / hurt?",
+     "Where does it hurt?"
+    ],
+    [
+     "how / you / feel today?",
+     "How do you feel today?",
+     "How are you feeling today?"
+    ],
+    [
+     "you / have / a cough?",
+     "Do you have a cough?"
+    ],
+    [
+     "how often / you / take your medicine?",
+     "How often do you take your medicine?"
+    ]
+   ],
+   "hint": "Which questions need do, and which one needs does?"
+  },
+  {
+   "bank": "health-write",
+   "type": "write",
+   "level": 2,
+   "title": "Right Now in the Nurse’s Room",
+   "rows": [
+    [
+     "Sam / sneeze",
+     "Sam is sneezing.",
+     "Sam’s sneezing."
+    ],
+    [
+     "the nurse / clean / Leo’s cut",
+     "The nurse is cleaning Leo’s cut."
+    ],
+    [
+     "Ana and Mia / wait",
+     "Ana and Mia are waiting."
+    ],
+    [
+     "I / write / a get-well card",
+     "I am writing a get-well card.",
+     "I’m writing a get-well card."
+    ]
+   ],
+   "hint": "It is happening now: am, is or are + -ing."
+  },
+  {
+   "bank": "health-write",
+   "type": "write",
+   "level": 3,
+   "title": "Problem and Advice",
+   "rows": [
+    [
+     "Sam’s hands / dirty / so / he / wash them ✓",
+     "Sam’s hands are dirty, so he should wash them.",
+     "Sam’s hands are dirty so he should wash them."
+    ],
+    [
+     "Leo / toothache / so / he / see a dentist ✓",
+     "Leo has a toothache, so he should see a dentist.",
+     "Leo has a toothache so he should see a dentist."
+    ],
+    [
+     "Ana / cold / so / she / share her cup ✗",
+     "Ana has a cold, so she shouldn’t share her cup.",
+     "Ana has a cold, so she should not share her cup.",
+     "Ana has a cold so she shouldn’t share her cup."
+    ]
+   ],
+   "hint": "First write the problem with is, are or has. Then give the advice: ✓ or ✗."
+  },
+  {
+   "bank": "health-write",
+   "type": "write",
+   "level": 3,
+   "title": "A Message to a Sick Friend",
+   "rows": [
+    [
+     "I / sorry / about your arm",
+     "I’m sorry about your arm.",
+     "I am sorry about your arm."
+    ],
+    [
+     "it / still / hurt?",
+     "Does it still hurt?"
+    ],
+    [
+     "you / need / anything?",
+     "Do you need anything?"
+    ],
+    [
+     "we / can visit you / on Sunday",
+     "We can visit you on Sunday.",
+     "On Sunday, we can visit you.",
+     "On Sunday we can visit you."
+    ]
+   ],
+   "hint": "Two of these are questions. Which helper word do they need?"
+  }
+ ],
+ "cards": {
+  "health-label": {
+   "title": "Cough Medicine",
+   "text": "For children from 6 to 12. Take one spoon three times a day, after meals. Shake the bottle first. Don’t take this medicine for more than five days. Keep it away from small children."
+  },
+  "health-hours": {
+   "title": "Dr. Kaya: Office Hours",
+   "text": "Monday to Friday: 9:00 to 17:00. Saturday: 10:00 to 13:00. Sunday: closed. Please call before you come. Bring a list of your medicines."
+  },
+  "health-pool": {
+   "title": "Healthy at the Pool",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "Take a shower before you swim."
+    },
+    {
+     "mark": "yes",
+     "text": "Dry your ears after you swim."
+    },
+    {
+     "mark": "no",
+     "text": "Swim with a cold or a cut."
+    },
+    {
+     "mark": "no",
+     "text": "Eat in the water."
+    }
+   ]
+  }
+ },
+ "passages": {
+  "rd-p2": {
+   "title": "Water, Homework and a Goat",
+   "image": "c-tap",
+   "text": "Hi Mia,\n\nLook at this photo! My sister and I are washing our hands at our new tap. The big tank is full of clean water. There is a solar panel, too, because the pump works with the sun.\n\nThe river is two kilometers away. My sister doesn’t walk there now, so she has more time for homework. She isn’t very happy about that!\n\nThere is only one rule: “Close the tap!” But our goat can’t read. She opens it with her nose every morning.\n\nYour friend Kofi",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Who has a new tap?",
+     "options": [
+      "Kofi and his sister.",
+      "Mia and her sister.",
+      "Kofi and Mia."
+     ],
+     "hint": "Who writes the message, and who reads it?"
+    },
+    {
+     "level": 1,
+     "prompt": "What does the pump need?",
+     "options": [
+      "The sun.",
+      "The wind.",
+      "The river."
+     ],
+     "hint": "There is a solar panel."
+    },
+    {
+     "level": 1,
+     "prompt": "Why does Kofi’s sister have more time now?",
+     "options": [
+      "She doesn’t walk to the river.",
+      "She doesn’t have homework.",
+      "She doesn’t wash her hands."
+     ],
+     "hint": "How far away is the river?"
+    },
+    {
+     "level": 2,
+     "prompt": "“She isn’t very happy about that!” What is “that”?",
+     "options": [
+      "More time for homework.",
+      "The long way to the river.",
+      "The rule about the tap."
+     ],
+     "hint": "Read the sentence before it."
+    },
+    {
+     "level": 2,
+     "prompt": "Who doesn’t follow the rule?",
+     "options": [
+      "The goat.",
+      "Kofi.",
+      "Kofi’s sister."
+     ],
+     "hint": "Who can’t read it?"
+    },
+    {
+     "level": 3,
+     "prompt": "What does Kofi’s family probably do every morning?",
+     "options": [
+      "They close the tap again.",
+      "They walk to the river.",
+      "They wash the goat."
+     ],
+     "hint": "What does the goat do? What is the rule?"
+    }
+   ]
+  },
+  "health-story-water": {
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Why is Amina often late for school?",
+     "options": [
+      "She walks a long way for water.",
+      "She plays with the cows.",
+      "She helps the workers."
+     ],
+     "hint": "What does she do every morning?"
+    },
+    {
+     "level": 1,
+     "prompt": "When is the bottle heavy?",
+     "options": [
+      "On the way home.",
+      "On the way to the river.",
+      "On the way to school."
+     ],
+     "hint": "When is there water in it?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why isn’t the river water good for the children?",
+     "options": [
+      "Animals drink there, too.",
+      "It is too cold.",
+      "The river is too deep."
+     ],
+     "hint": "Who else goes to the river?"
+    },
+    {
+     "level": 1,
+     "prompt": "What do the workers do first?",
+     "options": [
+      "They dig a well.",
+      "They put up a solar panel.",
+      "They open the tap."
+     ],
+     "hint": "Look at the order in the third part."
+    },
+    {
+     "level": 1,
+     "prompt": "“Cows drink there too.” Where is “there”?",
+     "options": [
+      "At the river.",
+      "At the well.",
+      "At Amina’s house."
+     ],
+     "hint": "Read the sentence before it."
+    },
+    {
+     "level": 2,
+     "prompt": "First it takes one hour, and now it takes two minutes. Why?",
+     "options": [
+      "The water is in the village now.",
+      "Amina’s bottle is small now.",
+      "Amina runs to the river now."
+     ],
+     "hint": "Where does Amina fill her bottle at the end?"
+    },
+    {
+     "level": 3,
+     "prompt": "Which sentence is NOT true?",
+     "options": [
+      "The workers clean the river.",
+      "The workers dig a deep well.",
+      "The pump works with the sun."
+     ],
+     "hint": "Two of them are in the third part of the story."
+    },
+    {
+     "level": 1,
+     "prompt": "What is Amina’s new job at school?",
+     "options": [
+      "She teaches small children.",
+      "She carries bottles.",
+      "She looks after the pump."
+     ],
+     "hint": "Read the last two sentences."
+    },
+    {
+     "level": 3,
+     "prompt": "What is probably different for the children in the village now?",
+     "options": [
+      "They don’t get so many stomachaches.",
+      "They are late for school every day.",
+      "They drink water with the cows."
+     ],
+     "hint": "Think about the old water and the new water."
+    },
+    {
+     "level": 2,
+     "prompt": "What is another good title for this story?",
+     "options": [
+      "Clean Water Changes a Day",
+      "Amina and Her Cows",
+      "The Long Way to the City"
+     ],
+     "hint": "Think about the beginning and the end."
+    }
+   ]
+  },
+  "health-story-monday": {
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Which part of her body does Mia NOT talk about?",
+     "options": [
+      "Her stomach.",
+      "Her throat.",
+      "Her leg."
+     ],
+     "hint": "Three things “hurt” in the first part. Find them."
+    },
+    {
+     "level": 1,
+     "prompt": "What does Mom learn from the thermometer?",
+     "options": [
+      "Mia doesn’t have a fever.",
+      "Mia has a bad cold.",
+      "Mia should see a doctor."
+     ],
+     "hint": "What does normal mean here?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Mia look at the floor?",
+     "options": [
+      "She isn’t telling the truth.",
+      "She can’t find her notes.",
+      "Her foot hurts."
+     ],
+     "hint": "Can you have a cold in your leg?"
+    },
+    {
+     "level": 1,
+     "prompt": "What is the real problem?",
+     "options": [
+      "Mia is scared of a test.",
+      "Mia is late for school.",
+      "Mia is angry with Mom."
+     ],
+     "hint": "What does Mia say after she is quiet?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Mom say thank you?",
+     "options": [
+      "Mia tells the truth in the end.",
+      "Mia gets up quickly.",
+      "Mia makes breakfast."
+     ],
+     "hint": "Which value does Mom talk about?"
+    },
+    {
+     "level": 2,
+     "prompt": "What do Mom and Mia do at breakfast?",
+     "options": [
+      "They study math together.",
+      "They call the school.",
+      "They take her temperature again."
+     ],
+     "hint": "What do they look at?"
+    },
+    {
+     "level": 1,
+     "prompt": "“Seven out of ten!” What is Mia talking about?",
+     "options": [
+      "Her test.",
+      "Her temperature.",
+      "The time."
+     ],
+     "hint": "She shouts this after school."
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Mom ask about Mia’s leg after school?",
+     "options": [
+      "She is making a joke.",
+      "She is very worried.",
+      "She wants to call the doctor."
+     ],
+     "hint": "What do they both do then?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does this story teach us?",
+     "options": [
+      "Tell the truth and ask for help.",
+      "Stay in bed when there is a test.",
+      "Never go to school with a cold."
+     ],
+     "hint": "What makes Mia’s day better?"
+    }
+   ]
+  },
+  "health-story-sneeze": {
+   "bank": "health-story",
+   "title": "The Journey of a Sneeze",
+   "image": "g-spread",
+   "text": "Hi! I’m Gus, and I’m a germ. You can’t see me, but I’m having a great day. Right now, I’m in Ana’s nose. It’s warm and dark here.\n\nAh … ah … ACHOO! Wow, I’m flying! Where is Ana’s tissue? She doesn’t have one. Perfect!\n\nNow I’m on Leo’s hand. He wants to eat a sandwich. Come on, Leo, touch your mouth!\n\nOh no, he is walking to the bathroom. There is water … and SOAP! Goodbye, everybody! Please don’t tell Ana about tissues.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Who is telling the story?",
+     "options": [
+      "A germ.",
+      "Ana.",
+      "Leo."
+     ],
+     "hint": "Read the first sentence."
+    },
+    {
+     "level": 1,
+     "prompt": "Where does the journey begin?",
+     "options": [
+      "In Ana’s nose.",
+      "On Leo’s hand.",
+      "In the bathroom."
+     ],
+     "hint": "It’s a warm, dark place."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Gus say “Perfect!”?",
+     "options": [
+      "Ana has no tissue.",
+      "Leo has a sandwich.",
+      "The nose is warm."
+     ],
+     "hint": "Read the sentence before this word."
+    },
+    {
+     "level": 2,
+     "prompt": "What does Gus want Leo to do?",
+     "options": [
+      "Eat with dirty hands.",
+      "Wash his hands.",
+      "Use a tissue."
+     ],
+     "hint": "How can Gus get into Leo’s mouth?"
+    },
+    {
+     "level": 2,
+     "prompt": "What happens to Gus at the end?",
+     "options": [
+      "Soap and water take him away.",
+      "Leo eats him with the sandwich.",
+      "He goes back to Ana."
+     ],
+     "hint": "Why does he say goodbye?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why shouldn’t we tell Ana about tissues? What is Gus thinking?",
+     "options": [
+      "“Tissues stop germs like me.”",
+      "“Tissues are bad for Ana.”",
+      "“Tissues make people sneeze.”"
+     ],
+     "hint": "Is Gus a friend of clean habits?"
+    }
+   ]
+  },
+  "health-story-nurse": {
+   "bank": "health-story",
+   "title": "School News: Five Minutes with Nurse Kim",
+   "image": "a-nurse",
+   "text": "Mia: How many children visit you every day, Nurse Kim?\n\nNurse Kim: About ten. But on Mondays, there are twenty!\n\nMia: Why on Mondays?\n\nNurse Kim: Good question! There are often tests on Mondays. Some children only need a glass of water and a kind word.\n\nMia: What do you do first when a child comes in?\n\nNurse Kim: I listen. Then I take a temperature or put on a bandage.\n\nMia: And do you often get sick?\n\nNurse Kim: Me? Never! I wash my hands all day. I … ah … ACHOO! Oh dear.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "When is Nurse Kim very busy?",
+     "options": [
+      "On Mondays.",
+      "On Fridays.",
+      "On the weekend."
+     ],
+     "hint": "When do twenty children come?"
+    },
+    {
+     "level": 1,
+     "prompt": "What does the nurse do before everything else?",
+     "options": [
+      "She listens to the child.",
+      "She takes a temperature.",
+      "She puts on a bandage."
+     ],
+     "hint": "Look for the word first in Mia’s question."
+    },
+    {
+     "level": 2,
+     "prompt": "Why do so many children come on that day?",
+     "options": [
+      "Some of them are nervous about tests.",
+      "They want to talk to Mia.",
+      "They play dangerous games then."
+     ],
+     "hint": "What often happens on Mondays?"
+    },
+    {
+     "level": 3,
+     "prompt": "What is this text?",
+     "options": [
+      "An interview for a school newspaper.",
+      "A letter to a sick friend.",
+      "A page from the nurse’s diary."
+     ],
+     "hint": "Look at the title. Who asks the questions?"
+    },
+    {
+     "level": 3,
+     "prompt": "Which sentence is true?",
+     "options": [
+      "Not all the visitors are really sick.",
+      "All the visitors have a fever.",
+      "All the visitors need medicine."
+     ],
+     "hint": "What do some children “only” need?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why is the end funny?",
+     "options": [
+      "She says “never”, and then she sneezes.",
+      "Mia sneezes in the interview.",
+      "She doesn’t like Mia’s question."
+     ],
+     "hint": "Read her last answer again."
+    }
+   ]
+  },
+  "health-story-letter": {
+   "bank": "health-story",
+   "title": "A Letter from Room 12",
+   "image": "d-get-well",
+   "text": "Dear class,\n\nThank you for the flowers! Ana brings new ones every day, and now my room smells like a garden.\n\nMy leg is in a cast, so I can’t walk, but my bed has wheels! My roommate, Joe, is 81. He tells great stories about the sea, but at night he snores like a ship.\n\nThe doctor says I shouldn’t laugh too much, because my leg moves and then it hurts. So please don’t send any more jokes, Sam. (OK, just one more!)\n\nSee you on Monday. There is space on my cast for all your names!\n\nLove, Leo",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where is Leo?",
+     "options": [
+      "In the hospital.",
+      "On a ship.",
+      "In a garden."
+     ],
+     "hint": "What do the doctor, the roommate and the bed with wheels tell you?"
+    },
+    {
+     "level": 1,
+     "prompt": "Why can’t he walk?",
+     "options": [
+      "His leg is in a cast.",
+      "He is too tired.",
+      "He is laughing too much."
+     ],
+     "hint": "Read the second part."
+    },
+    {
+     "level": 2,
+     "prompt": "Who is Joe?",
+     "options": [
+      "Another patient.",
+      "Leo’s doctor.",
+      "Leo’s grandpa."
+     ],
+     "hint": "Where does Joe sleep?"
+    },
+    {
+     "level": 3,
+     "prompt": "“He snores like a ship.” What does Leo mean?",
+     "options": [
+      "Joe is very loud at night.",
+      "Joe works on a ship at night.",
+      "Joe talks about the sea at night."
+     ],
+     "hint": "Think of the big horn on a ship. What sound does it make?"
+    },
+    {
+     "level": 3,
+     "prompt": "How does Leo feel about Sam’s jokes?",
+     "options": [
+      "He really likes them.",
+      "He thinks they are boring.",
+      "He is angry about them."
+     ],
+     "hint": "Read the words in the brackets ( )."
+    },
+    {
+     "level": 2,
+     "prompt": "What can the class do on Monday?",
+     "options": [
+      "Write their names on Leo’s cast.",
+      "Play soccer with Leo.",
+      "Send flowers to Joe."
+     ],
+     "hint": "Read the end of the letter."
+    }
+   ]
+  },
+  "health-story-purple": {
+   "bank": "health-story",
+   "title": "The Purple Tongues",
+   "long": true,
+   "text": "It is Wednesday morning at Pine Lake Camp. Sam runs into the nurse’s tent. “Help! My tongue is purple!” he says. Five minutes later, two girls come in. Their tongues are purple, too!\n\nNurse Dora takes their temperatures. They are all normal. Nobody has a sore throat, and nobody feels dizzy. “Strange,” she says. “Do you want some breakfast?” “No, thank you,” says Sam quickly. “We’re full.”\n\nThen Ana comes in with her notebook. Ana loves mysteries. “Where do you play before breakfast?” she asks. “On the path behind the lake,” says one of the girls. “It’s our secret place.”\n\nAna and the nurse walk there together. Behind the lake, there are green bushes with hundreds of small, dark berries. Nurse Dora looks at them closely and laughs. “Blueberries! These are safe, but you should always ask an adult first. Some berries can make you very sick.”\n\nThat evening, there is blueberry cake for everybody. Now the whole camp has purple tongues, and Nurse Dora has one, too!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where does the story happen?",
+     "options": [
+      "At a camp.",
+      "At a school.",
+      "At a hospital."
+     ],
+     "hint": "There is a tent, and there is a lake."
+    },
+    {
+     "level": 1,
+     "prompt": "Why does Sam go to the nurse?",
+     "options": [
+      "His tongue is a strange color.",
+      "His throat is sore.",
+      "He feels dizzy."
+     ],
+     "hint": "What does he shout?"
+    },
+    {
+     "level": 1,
+     "prompt": "What does Nurse Dora do first?",
+     "options": [
+      "She takes their temperatures.",
+      "She walks to the lake.",
+      "She makes a cake."
+     ],
+     "hint": "Read the second part."
+    },
+    {
+     "level": 2,
+     "prompt": "Which sentence about the three children is true?",
+     "options": [
+      "They look strange, but they feel fine.",
+      "They look fine, but they feel dizzy.",
+      "They have a fever and a sore throat."
+     ],
+     "hint": "What is purple? What is normal?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why don’t the children want breakfast?",
+     "options": [
+      "They are full of berries.",
+      "They don’t like the camp food.",
+      "They are too sick to eat."
+     ],
+     "hint": "Where are they before breakfast?"
+    },
+    {
+     "level": 2,
+     "prompt": "How does Ana help?",
+     "options": [
+      "She asks a good question.",
+      "She finds the right medicine.",
+      "She tastes the berries."
+     ],
+     "hint": "What does she do with her notebook?"
+    },
+    {
+     "level": 1,
+     "prompt": "“It’s our secret place.” Where is it?",
+     "options": [
+      "Behind the lake.",
+      "In the nurse’s tent.",
+      "In the kitchen."
+     ],
+     "hint": "Where do Ana and the nurse walk?"
+    },
+    {
+     "level": 2,
+     "prompt": "What is the nurse’s advice about wild berries?",
+     "options": [
+      "Ask an adult before you eat them.",
+      "Never eat them.",
+      "Eat them only in the evening."
+     ],
+     "hint": "Which word comes after “you should always”?"
+    },
+    {
+     "level": 2,
+     "prompt": "Who has a purple tongue at the end?",
+     "options": [
+      "Everybody at the camp.",
+      "Only Sam and the two girls.",
+      "Everybody, but not the nurse."
+     ],
+     "hint": "What does everybody eat that evening?"
+    },
+    {
+     "level": 3,
+     "prompt": "What is another good title for this story?",
+     "options": [
+      "Ana Solves a Sweet Mystery",
+      "A Terrible Illness at the Lake",
+      "Sam’s Sore Throat"
+     ],
+     "hint": "Is anybody really sick?"
+    }
+   ]
+  }
+ }
+}

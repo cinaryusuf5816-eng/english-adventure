@@ -1,0 +1,4363 @@
+{
+ "keep": [
+  "w5-fill-035",
+  "w5-fill-036",
+  "w5-fill-038",
+  "w5-mixed-fill-002",
+  "w5-mixed-fill-003",
+  "w5-mixed-fill-004",
+  "w5-mixed-fill-006",
+  "w5-mixed-fill-007",
+  "w5-mixed-fill-008",
+  "w5-mixed-fill-009",
+  "w5-mixed-fill-010",
+  "w5-mixed-fill-011",
+  "w5-mixed-fill-012",
+  "w5-mixed-fill-013",
+  "w5-mixed-fill-014",
+  "w5-mixed-fill-015",
+  "w5-mixed-fill-016",
+  "w5-mixed-fill-017",
+  "w5-mixed-fill-018",
+  "w5-mixed-fill-019",
+  "w5-mixed-fill-020",
+  "w5-mixed-fill-021",
+  "w5-mixed-fill-023",
+  "w5-mixed-fill-024",
+  "w5-mixed-text-001",
+  "w5-mixed-text-002",
+  "w5-mixed-text-003",
+  "w5-mixed-text-004",
+  "w5-mixed-text-005",
+  "w5-mixed-text-006",
+  "w5-mixed-sort-001",
+  "w5-mixed-sort-002",
+  "w5-mixed-sort-003",
+  "w5-mixed-sort-004",
+  "w5-mcq-040",
+  "w5-mcq-041",
+  "w5-mcq-048",
+  "w5-mixed-sign-002",
+  "w5-mixed-sign-003",
+  "w5-mixed-sign-006",
+  "w5-mixed-sign-007",
+  "w5-mixed-sign-008",
+  "w5-mixed-sign-011",
+  "w5-mixed-sign-012",
+  "w5-mixed-sign-013",
+  "w5-mixed-sign-015",
+  "w5-mixed-sign-016",
+  "w5-words-riddles-001",
+  "w5-words-riddles-008",
+  "w5-words-riddles-009",
+  "w5-words-riddles-010",
+  "w5-words-riddles-012",
+  "w5-words-riddles-013",
+  "w5-words-riddles-014",
+  "w5-words-riddles-017",
+  "w5-words-riddles-018",
+  "w5-dialogue-003",
+  "w5-dialogue-006",
+  "w5-dialogue-011",
+  "w5-dialogue-015",
+  "w5-school-talk-003",
+  "w5-school-talk-005",
+  "w5-school-talk-008",
+  "w5-school-talk-012",
+  "w5-school-life-005",
+  "w5-school-life-006",
+  "w5-school-life-010",
+  "w5-school-life-014",
+  "w5-school-life-015"
+ ],
+ "fixes": {
+  "w5-mixed-compare-001": {
+   "was": "The sign says “No food.” We ___ eat here.",
+   "level": 1,
+   "prompt": "The sign at the pool says “No food.” Leo ___ eat his sandwich next to the water.",
+   "options": [
+    "can’t",
+    "doesn’t have to",
+    "has to"
+   ],
+   "hint": "Is a sandwich OK in this place?"
+  },
+  "w5-mixed-compare-002": {
+   "was": "Lunch is free. We ___ pay for it.",
+   "level": 1,
+   "prompt": "Lunch is free for all pupils. Ana ___ bring any money.",
+   "options": [
+    "doesn’t have to",
+    "can’t",
+    "has to"
+   ],
+   "hint": "Does Ana need money? Think about the price."
+  },
+  "w5-mixed-compare-003": {
+   "was": "The light is red. You ___ cross the road now.",
+   "level": 1,
+   "prompt": "The ice on the lake is very thin. The boys ___ walk on it.",
+   "options": [
+    "can’t",
+    "don’t have to",
+    "have to"
+   ],
+   "hint": "Is it safe?"
+  },
+  "w5-mixed-compare-004": {
+   "was": "There are pencils on every desk. You ___ bring a pencil.",
+   "level": 1,
+   "prompt": "There are enough paints and brushes for everybody, so Sam ___ bring his own.",
+   "options": [
+    "doesn’t have to",
+    "can’t",
+    "has to"
+   ],
+   "hint": "Is it a problem if Sam comes with empty hands?"
+  },
+  "w5-mixed-compare-005": {
+   "was": "The sign says “No phones.” You ___ use your phone here.",
+   "level": 1,
+   "prompt": "The plane is going up. Passengers ___ walk around now.",
+   "options": [
+    "can’t",
+    "don’t have to",
+    "have to"
+   ],
+   "hint": "Where is everybody when the plane goes up?"
+  },
+  "w5-mixed-compare-006": {
+   "was": "It is Sunday. We ___ get up early today.",
+   "level": 1,
+   "prompt": "It’s Sunday, and Grandpa is still in bed at ten. He ___ get up early today.",
+   "options": [
+    "doesn’t have to",
+    "can’t",
+    "has to"
+   ],
+   "hint": "Does he have a job or a plan this morning?"
+  },
+  "w5-mixed-compare-007": {
+   "was": "The ice is very thin. We ___ walk on it.",
+   "level": 1,
+   "prompt": "“Don’t touch!” says the vet. We can look at the baby bird, but we ___ pick it up.",
+   "options": [
+    "can’t",
+    "don’t have to",
+    "have to"
+   ],
+   "hint": "What does the vet say? Only looking is OK."
+  },
+  "w5-mixed-compare-008": {
+   "was": "A costume is optional. You ___ wear one.",
+   "level": 1,
+   "prompt": "The invitation says, “Costumes are optional.” Mia ___ wear one.",
+   "options": [
+    "doesn’t have to",
+    "can’t",
+    "has to"
+   ],
+   "hint": "“Optional” means that you choose."
+  },
+  "w5-mixed-compare-009": {
+   "was": "The museum sign says “Don’t touch.” You ___ touch the paintings.",
+   "level": 2,
+   "prompt": "Visitors can come to the hospital from two to four. It’s five o’clock now, so we ___ see my uncle.",
+   "options": [
+    "can’t",
+    "don’t have to",
+    "have to"
+   ],
+   "hint": "Look at the time. Is the door open for visitors?"
+  },
+  "w5-mixed-compare-010": {
+   "was": "We have a dishwasher. We ___ wash the dishes by hand.",
+   "level": 2,
+   "prompt": "Our new dishwasher is great. Dad ___ wash the plates by hand now.",
+   "options": [
+    "doesn’t have to",
+    "can’t",
+    "has to"
+   ],
+   "hint": "Who does the work now: Dad or the machine?"
+  },
+  "w5-mixed-compare-011": {
+   "was": "The bus rule says “Stay seated.” You ___ stand up now.",
+   "level": 2,
+   "prompt": "In space, soup flies away from an open cup. An astronaut ___ drink it like we do at home.",
+   "options": [
+    "can’t",
+    "doesn’t have to",
+    "has to"
+   ],
+   "hint": "Is it possible up there?"
+  },
+  "w5-mixed-compare-012": {
+   "was": "We have lots of time. We ___ hurry.",
+   "level": 2,
+   "prompt": "The film starts at six, and it’s only four o’clock. The twins ___ hurry.",
+   "options": [
+    "don’t have to",
+    "can’t",
+    "have to"
+   ],
+   "hint": "How much time do they have?"
+  },
+  "w5-mixed-compare-013": {
+   "was": "It is a test. The teacher says “Close your books.” We ___ look at them.",
+   "level": 2,
+   "prompt": "In this memory game, you see ten cards for one minute. After that, a player ___ look again. That’s cheating!",
+   "options": [
+    "can’t",
+    "doesn’t have to",
+    "has to"
+   ],
+   "hint": "Is cheating OK in a game?"
+  },
+  "w5-mixed-compare-014": {
+   "was": "The game is easy. You ___ read all the rules.",
+   "level": 3,
+   "prompt": "At the ice rink: “Skates: always. Helmet: your choice. Dogs: no!” Which sentence is right?",
+   "options": [
+    "You don’t have to wear a helmet, and you can’t bring a dog.",
+    "You can’t wear a helmet, and you don’t have to bring a dog.",
+    "You have to wear a helmet, and you can’t bring a dog."
+   ],
+   "hint": "Take the helmet first, then the dog."
+  },
+  "w5-mixed-compare-015": {
+   "was": "We want to swim, but the pool is closed. We ___ swim today.",
+   "level": 3,
+   "prompt": "Quiz rule: “You can say ‘pass,’ but nobody can help you.” What is true for Ana?",
+   "options": [
+    "She doesn’t have to answer, but she can’t ask a friend.",
+    "She has to answer, and she can’t ask a friend.",
+    "She doesn’t have to answer, and she can ask a friend."
+   ],
+   "hint": "There are two parts in the rule. Check both."
+  },
+  "w5-mixed-compare-016": {
+   "was": "You can write or draw your answer. You ___ write it.",
+   "level": 3,
+   "prompt": "A café sign says, “Children eat free today. Pets, please wait outside!” Sam is nine, and he has his rabbit with him.",
+   "options": [
+    "He doesn’t have to pay, but his rabbit can’t come in.",
+    "He doesn’t have to pay, and his rabbit can come in.",
+    "He has to pay, and his rabbit can’t come in."
+   ],
+   "hint": "First the money, then the pet."
+  },
+  "w5-fill-033": {
+   "was": "Bring both things: your backpack ___ your pencil case.",
+   "level": 1,
+   "text": "There are two rules on this ship: wear a life jacket ___ stay away from the edge.",
+   "pool": [
+    "and",
+    "but",
+    "or"
+   ],
+   "hint": "Do you follow one rule or both?",
+   "image": ""
+  },
+  "w5-fill-034": {
+   "was": "We do both things: listen ___ take notes.",
+   "level": 1,
+   "text": "My uncle can play the guitar ___ the drums at the same time! He plays the drums with his feet.",
+   "pool": [
+    "and",
+    "but",
+    "or"
+   ],
+   "hint": "He does both things together.",
+   "image": ""
+  },
+  "w5-fill-037": {
+   "was": "Pick just one: a story ___ a comic.",
+   "level": 1,
+   "text": "This ticket is for one ride only. You can choose the Ferris wheel ___ the bumper cars.",
+   "pool": [
+    "or",
+    "and",
+    "but"
+   ],
+   "hint": "How many rides can you take?",
+   "image": ""
+  },
+  "w5-mixed-fill-001": {
+   "was": "The sign says “No dogs.” We ___ bring Biscuit inside.",
+   "level": 1,
+   "text": "There are very big waves today, and the flag on the beach is red. Leo ___ swim now.",
+   "pool": [
+    "can’t",
+    "doesn’t have to",
+    "has to"
+   ],
+   "hint": "Is the sea safe today?"
+  },
+  "w5-mixed-fill-005": {
+   "was": "This is a hospital. Visitors ___ shout.",
+   "level": 1,
+   "text": "It’s late, and the patients are sleeping. Visitors ___ make noise in the hospital.",
+   "pool": [
+    "can’t",
+    "don’t have to",
+    "have to"
+   ],
+   "hint": "Think of the people in the beds."
+  },
+  "w5-mixed-fill-022": {
+   "was": "Wait! The light is red. You ___ stop.",
+   "level": 2,
+   "text": "In soccer, the goalkeeper can catch the ball with her hands, but the other players ___.",
+   "pool": [
+    "can’t",
+    "don’t have to",
+    "have to"
+   ],
+   "hint": "What happens when another player touches the ball with a hand?"
+  },
+  "w5-mcq-037": {
+   "was": "What kind of rule is this? “Leo must wear a uniform every school day.”",
+   "level": 1,
+   "prompt": "You have to put your bag in a box and show your passport. You can’t take a big bottle of water with you. Where are you?",
+   "options": [
+    "At the airport.",
+    "At the cinema.",
+    "At the train station."
+   ],
+   "hint": "Where do people need a passport?",
+   "image": ""
+  },
+  "w5-mcq-038": {
+   "was": "What kind of rule is this? “The teacher needs everyone’s signed form.”",
+   "level": 1,
+   "prompt": "You can bring flowers, but you have to be quiet, and you can’t stay after eight. Where are you?",
+   "options": [
+    "In a hospital.",
+    "In a flower shop.",
+    "At a birthday party."
+   ],
+   "hint": "Who are the flowers for?",
+   "image": ""
+  },
+  "w5-mcq-039": {
+   "was": "What kind of rule is this? “Everyone must sit while the bus is moving.”",
+   "level": 1,
+   "prompt": "You don’t have to buy a ticket today. Which sign do you see at the door?",
+   "options": [
+    "“Free entry on Sundays”",
+    "“Tickets: second floor”",
+    "“Closed on Sundays”"
+   ],
+   "hint": "How much money do you need?",
+   "image": ""
+  },
+  "w5-mcq-042": {
+   "was": "What kind of rule is this? “You can bring a spare pencil, but we have extras.”",
+   "level": 2,
+   "prompt": "You can’t go in now, but you can come back tomorrow. Which sign is on the door?",
+   "options": [
+    "“Closed on Mondays”",
+    "“Staff only”",
+    "“Please close the door”"
+   ],
+   "hint": "Which sign is only about today?",
+   "image": ""
+  },
+  "w5-mcq-043": {
+   "was": "What kind of rule is this? “You can bring a jacket, but you don’t have to.”",
+   "level": 1,
+   "prompt": "You have to walk slowly here. Which sign do you see?",
+   "options": [
+    "“Wet floor!”",
+    "“Free Wi-Fi”",
+    "“Push to open”"
+   ],
+   "hint": "When can people fall?",
+   "image": ""
+  },
+  "w5-mcq-044": {
+   "was": "What kind of rule is this? “Mia can sing, read a poem or just watch.”",
+   "level": 2,
+   "prompt": "“You have to be 140 cm or taller for this ride.” Who can go on it?",
+   "options": [
+    "Sam: 142 cm.",
+    "Mia: 138 cm.",
+    "Ana: 135 cm."
+   ],
+   "hint": "Compare the numbers.",
+   "image": ""
+  },
+  "w5-mcq-045": {
+   "was": "What kind of rule is this? “You can’t run in the hall.”",
+   "level": 2,
+   "prompt": "There is a box of apples in front of the farm. The sign says, “Take one, please!” What is true?",
+   "options": [
+    "You can have an apple, but not two.",
+    "You have to pay for one apple.",
+    "You can fill your bag with apples."
+   ],
+   "hint": "Read the number in the sign.",
+   "image": ""
+  },
+  "w5-mcq-046": {
+   "was": "What kind of rule is this? “You can’t eat or drink in the library.”",
+   "level": 2,
+   "prompt": "On a boat: “Life jackets on at all times!” Which sentence means the same?",
+   "options": [
+    "You have to wear your life jacket all the time.",
+    "You can take off your life jacket when the sun is out.",
+    "You don’t have to wear a life jacket in good weather."
+   ],
+   "hint": "“At all times”: is there a moment without it?",
+   "image": ""
+  },
+  "w5-mcq-047": {
+   "was": "What kind of rule is this? “You can’t stand up on the moving bus.”",
+   "level": 2,
+   "prompt": "In the forest: “Campers, no fires, please!” What can the campers have for dinner here?",
+   "options": [
+    "Cheese sandwiches.",
+    "Fish from the fire.",
+    "Hot tomato soup."
+   ],
+   "hint": "Which food doesn’t have to be hot?",
+   "image": ""
+  },
+  "w5-mixed-sign-001": {
+   "was": "A sign at the zoo: “Do not feed the animals.”",
+   "level": 1,
+   "hint": "Is it OK to do it? Look at “Do not.”"
+  },
+  "w5-mixed-sign-004": {
+   "was": "A poster: “Costume party! No costume? No problem!”",
+   "level": 1,
+   "prompt": "An e-mail from the football coach: “Training is at five. No ball? No problem!”",
+   "options": [
+    "Players don’t have to bring a ball.",
+    "Players can’t bring a ball.",
+    "Players have to bring a ball."
+   ],
+   "hint": "The coach has some balls. So what is necessary?"
+  },
+  "w5-mixed-sign-005": {
+   "was": "On the plane: “Fasten your seat belt.”",
+   "level": 2,
+   "prompt": "On the label of a sweater: “Wash by hand only.”",
+   "options": [
+    "You can’t put it in the washing machine.",
+    "You don’t have to wash it.",
+    "You have to wash your hands first."
+   ],
+   "hint": "“Only” means: no other way."
+  },
+  "w5-mixed-sign-009": {
+   "was": "At the cinema: “Please turn off your phone.”",
+   "level": 2,
+   "prompt": "In the library: “Food and drinks in the garden only, please.” Mia is hungry, and she has an apple.",
+   "options": [
+    "She has to go out before she eats it.",
+    "She can’t eat it anywhere here.",
+    "She can eat it at her table."
+   ],
+   "hint": "Which place is OK for food?"
+  },
+  "w5-mixed-sign-010": {
+   "was": "On the test: “Use a pencil. No pens.”",
+   "level": 3,
+   "prompt": "On a game box: “2–4 players, age 8+.” Sam is nine, and his sister is eight. They want to play. What is true?",
+   "options": [
+    "They can play it without other people.",
+    "They have to find one more player.",
+    "His sister can’t play. She is too young."
+   ],
+   "hint": "Check two things: how many players and how old."
+  },
+  "w5-mixed-sign-014": {
+   "was": "Mia says: “I don’t have to go, but I’m going!” How does she feel?",
+   "level": 2,
+   "prompt": "Mia says, “I don’t have to go to the science fair, but I’m going!” How does she feel?",
+   "options": [
+    "Excited. It’s her own idea.",
+    "Angry. It’s a rule.",
+    "Sad. She can’t go."
+   ],
+   "hint": "Nobody tells Mia to go. So why is she going?"
+  },
+  "w5-decide-001": {
+   "was": "The library opens at nine.",
+   "level": 1,
+   "statement": "It is half past eight. Ana can go into the library now.",
+   "answer": false,
+   "explain": "False. The library opens at nine.",
+   "hint": "When does the library open?"
+  },
+  "w5-decide-002": {
+   "was": "You can check out three books.",
+   "level": 2,
+   "statement": "Leo wants to take three books home. He has to leave one at the library.",
+   "answer": true,
+   "explain": "True. He can check out only two books.",
+   "hint": "How many books can one person take?"
+  },
+  "w5-decide-003": {
+   "was": "You have to show your card.",
+   "level": 1,
+   "statement": "Mia’s card is at home today. She can check out a book without it.",
+   "answer": false,
+   "explain": "False. You have to show your card.",
+   "hint": "What do you have to show?"
+  },
+  "w5-decide-004": {
+   "was": "You can take a comic home.",
+   "level": 2,
+   "statement": "Sam loves comics. He can read one at a table in the library.",
+   "answer": true,
+   "explain": "True. You can read a comic there, but you can’t take one home.",
+   "hint": "There are two parts in the comic rule."
+  },
+  "w5-decide-005": {
+   "was": "You can get on without waiting in line.",
+   "level": 1,
+   "statement": "You have to sit next to the driver.",
+   "answer": false,
+   "explain": "False. You can choose any free seat.",
+   "hint": "What does the card say about seats?"
+  },
+  "w5-decide-006": {
+   "was": "You can choose any free seat.",
+   "level": 2,
+   "statement": "Leo is hungry on the bus. He has to wait with his sandwich.",
+   "answer": true,
+   "explain": "True. You can’t eat on this bus.",
+   "hint": "Look at the last rule."
+  },
+  "w5-decide-007": {
+   "was": "You can stand while the bus moves.",
+   "level": 2,
+   "statement": "The bus is moving. Mia can walk to her friend at the back.",
+   "answer": false,
+   "explain": "False. You have to stay seated while the bus is moving.",
+   "hint": "What do you have to do when the bus moves?"
+  },
+  "w5-decide-008": {
+   "was": "You can’t eat on this bus.",
+   "level": 1,
+   "statement": "The seat by the window is free. Ana can take it.",
+   "answer": true,
+   "explain": "True. You can choose any free seat.",
+   "hint": "What does “any” mean?"
+  },
+  "w5-decide-009": {
+   "was": "They have to wear white shirts.",
+   "level": 1,
+   "statement": "Ana can wear her green shirt for the photo.",
+   "answer": false,
+   "explain": "False. They have to wear white shirts.",
+   "hint": "Which color is the rule?"
+  },
+  "w5-decide-010": {
+   "was": "They have to wear a tie.",
+   "level": 1,
+   "statement": "Leo doesn’t have to wear a tie.",
+   "answer": true,
+   "explain": "True. A tie is optional.",
+   "hint": "Do you know the word “optional”?"
+  },
+  "w5-decide-011": {
+   "was": "They can bring a jacket.",
+   "level": 2,
+   "statement": "Leo’s orange sneakers are OK for the photo.",
+   "answer": false,
+   "explain": "False. Only black shoes are OK in the photo.",
+   "hint": "What does the card say about feet?"
+  },
+  "w5-decide-012": {
+   "was": "They have to wear the jacket in the photo.",
+   "level": 2,
+   "statement": "Ana has a jacket with her. She can take it off for the photo.",
+   "answer": true,
+   "explain": "True. They don’t have to wear the jacket in the photo.",
+   "hint": "Read the part after “but.”"
+  },
+  "w5-decide-013": {
+   "was": "The trip is on Thursday.",
+   "level": 1,
+   "statement": "Leo has to make sandwiches for the trip.",
+   "answer": false,
+   "explain": "False. Lunch is provided. That means the children get it there.",
+   "hint": "“Provided” means somebody gives it to you."
+  },
+  "w5-decide-014": {
+   "was": "They have to bring a water bottle.",
+   "level": 2,
+   "statement": "Sam’s parents don’t have to sign anything.",
+   "answer": false,
+   "explain": "False. The children have to bring a signed form.",
+   "hint": "What is on the list next to the water bottle?"
+  },
+  "w5-decide-015": {
+   "was": "They have to bring their lunch.",
+   "level": 2,
+   "statement": "The monkeys are Mia’s favorite. She can go and see them alone.",
+   "answer": false,
+   "explain": "False. The children have to stay together at the zoo.",
+   "hint": "Who does Mia have to stay with?"
+  },
+  "w5-decide-016": {
+   "was": "They have to ask the guide before taking pictures.",
+   "level": 2,
+   "statement": "Before Ana takes a picture, she has to talk to the guide.",
+   "answer": true,
+   "explain": "True. The children have to ask the guide first.",
+   "hint": "What comes first: the question or the picture?"
+  },
+  "w5-decide-017": {
+   "was": "Mia wants to finish a page by Friday.",
+   "level": 2,
+   "statement": "Mia has to be ready before the weekend.",
+   "answer": true,
+   "explain": "True. She wants to read the page by Friday.",
+   "hint": "“By Friday” means on Friday or earlier."
+  },
+  "w5-decide-018": {
+   "was": "Leo will read the page for Mia.",
+   "level": 2,
+   "statement": "Leo has to read the page to Mia.",
+   "answer": false,
+   "explain": "False. Mia reads, and Leo listens to her.",
+   "hint": "Who reads and who listens?"
+  },
+  "w5-decide-019": {
+   "was": "Mia will practise with Leo every day.",
+   "level": 2,
+   "statement": "Leo has to find a little time for Mia every day.",
+   "answer": true,
+   "explain": "True. He listens to her for five minutes every day.",
+   "hint": "How many minutes, and how often?"
+  },
+  "w5-decide-020": {
+   "was": "Mia will practise at the gym on Thursday.",
+   "level": 1,
+   "statement": "On Thursday, Mia’s place for practice is the gym.",
+   "answer": false,
+   "explain": "False. On Thursday, she practices at the library.",
+   "hint": "Find Thursday in the plan."
+  },
+  "w5-school-actions-001": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "Sam’s pencil is broken, and the quiz starts now. What can Mia do?",
+   "options": [
+    "Lend him a pencil.",
+    "Throw his paper away.",
+    "Take the quiz for him."
+   ],
+   "hint": "Sam can give it back after the quiz."
+  },
+  "w5-school-actions-002": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "Sam doesn’t need this old paper anymore. What does he have to do?",
+   "options": [
+    "Throw it away.",
+    "Check it out.",
+    "Share it."
+   ],
+   "hint": "Look at the bin."
+  },
+  "w5-school-actions-003": {
+   "was": "Look. What is the action?",
+   "level": 2,
+   "prompt": "Ana can’t look at a friend’s paper, and she can’t ask for help now. What is she doing?",
+   "options": [
+    "She’s taking a quiz.",
+    "She’s sharing a book.",
+    "She’s cleaning up."
+   ],
+   "hint": "When do you have to work alone?"
+  },
+  "w5-school-actions-004": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "There is only one flower book for two pupils. What do Mia and Leo have to do?",
+   "options": [
+    "Share it.",
+    "Throw it away.",
+    "Clean it up."
+   ],
+   "hint": "One book, two readers!"
+  },
+  "w5-school-actions-005": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "Oh no, there is water on the desk! What does Ana have to do?",
+   "options": [
+    "Clean up.",
+    "Wait in line.",
+    "Check out."
+   ],
+   "hint": "She has a yellow cloth in her hand."
+  },
+  "w5-school-actions-006": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "The lesson is starting. What is Leo doing?",
+   "options": [
+    "He’s sitting down.",
+    "He’s standing up.",
+    "He’s waiting in line."
+   ],
+   "hint": "Where are his legs? Look at the chair."
+  },
+  "w5-school-actions-007": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "Sam wants to give his chair to an old man. What does he have to do first?",
+   "options": [
+    "Stand up.",
+    "Sit down.",
+    "Raise his hand."
+   ],
+   "hint": "The chair has to be free."
+  },
+  "w5-school-actions-008": {
+   "was": "Look. What is the action?",
+   "level": 2,
+   "prompt": "Mia doesn’t have to buy this book. She can read it at home and bring it back in two weeks. What is she doing?",
+   "options": [
+    "She’s checking out a book.",
+    "She’s lending a book to a friend.",
+    "She’s taking a quiz."
+   ],
+   "hint": "You do this at the library desk."
+  },
+  "w5-school-actions-009": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "In this class, you can’t shout your answer. What do you have to do first?",
+   "options": [
+    "Raise your hand.",
+    "Stand up and speak.",
+    "Wait in line."
+   ],
+   "hint": "Look at Ana’s arm."
+  },
+  "w5-school-actions-010": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "The children can’t all get on the bus at the same time. What do they have to do?",
+   "options": [
+    "Wait in line.",
+    "Raise their hands.",
+    "Clean up."
+   ],
+   "hint": "They stand one behind another."
+  },
+  "w5-school-actions-011": {
+   "was": "Look. What is the action?",
+   "level": 2,
+   "prompt": "Mia doesn’t have to take Leo’s book, but she is kind. What is she doing?",
+   "options": [
+    "She’s helping him.",
+    "She’s checking out his book.",
+    "She’s throwing his book away."
+   ],
+   "hint": "Leo has too many books."
+  },
+  "w5-school-actions-012": {
+   "was": "Look. What is the action?",
+   "level": 1,
+   "prompt": "Leo and Ana don’t have their bags today. What do they have to do with their books?",
+   "options": [
+    "Carry them.",
+    "Lend them.",
+    "Throw them away."
+   ],
+   "hint": "Look at their arms."
+  },
+  "w5-school-actions-013": {
+   "was": "Mia takes a book home and will bring it back next week. She can ___ a book.",
+   "level": 2,
+   "prompt": "“You can check out three DVDs.” What does it mean?",
+   "options": [
+    "You can take them home and bring them back.",
+    "You can buy them at a low price.",
+    "You can watch them only in the library."
+   ],
+   "hint": "Is it for one week or forever?",
+   "image": "",
+   "explain": "To check out = to take something home from the library and bring it back later."
+  },
+  "w5-school-actions-014": {
+   "was": "Before you get on the bus, stand one behind another. What do you do?",
+   "level": 2,
+   "prompt": "Where do people often have to wait in line?",
+   "options": [
+    "At the ticket desk.",
+    "In the quiz room.",
+    "On the running track."
+   ],
+   "hint": "Think of a place where everybody wants the same thing.",
+   "image": ""
+  },
+  "w5-school-actions-015": {
+   "was": "Sam needs a pencil until the end of class. Mia can ___ him one.",
+   "level": 2,
+   "prompt": "Sam: “Can you ___ me your ruler? You can have it back before math.”",
+   "options": [
+    "lend",
+    "share",
+    "carry"
+   ],
+   "hint": "He wants it only for a short time. Look at “me,” too.",
+   "image": "can-you",
+   "explain": "Can you lend me your ruler?"
+  },
+  "w5-school-actions-016": {
+   "was": "You want to speak in class. What can you do first?",
+   "level": 1,
+   "prompt": "Ms. Rosa asks, “Who can spell ‘giraffe’?” Ana can do it. What does she do now?",
+   "options": [
+    "She raises her hand.",
+    "She takes a quiz.",
+    "She sits down."
+   ],
+   "hint": "How does the teacher know that Ana has an answer?"
+  },
+  "w5-school-actions-017": {
+   "was": "Sam gets up from his chair. What is the action?",
+   "level": 1,
+   "prompt": "Look at Sam. Which words are the opposite of “sit down”?",
+   "options": [
+    "stand up",
+    "clean up",
+    "check out"
+   ],
+   "hint": "Up or down? And is he on the chair?"
+  },
+  "w5-school-actions-018": {
+   "was": "Ana answers questions on her own as a short test. What does she do?",
+   "level": 2,
+   "prompt": "“We have a science quiz tomorrow.” What do the pupils have to do this evening?",
+   "options": [
+    "Learn the science words.",
+    "Take the quiz at home.",
+    "Sign a form."
+   ],
+   "hint": "The questions come tomorrow.",
+   "image": ""
+  },
+  "w5-school-actions-019": {
+   "was": "There is water on the desk. Ana can ___ the spill.",
+   "level": 2,
+   "prompt": "The art lesson is over, and there is paint on the desk. Leo: “You don’t have to ___ alone, Ana. I have a cloth, too.”",
+   "options": [
+    "clean up",
+    "throw away",
+    "check out"
+   ],
+   "hint": "What can two people do with two cloths?",
+   "image": "of-course",
+   "explain": "You don’t have to clean up alone, Ana."
+  },
+  "w5-school-actions-020": {
+   "was": "Mia and Leo use the same book. What do they do?",
+   "level": 1,
+   "prompt": "Sam has a big sandwich, but Leo has no lunch. What can Sam say?",
+   "options": [
+    "“We can share it.”",
+    "“You can lend it to me.”",
+    "“We have to throw it away.”"
+   ],
+   "hint": "Half for Sam, half for Leo.",
+   "image": ""
+  },
+  "w5-school-places-001": {
+   "was": "Look. What place is this?",
+   "level": 1,
+   "prompt": "Ms. Rosa is talking, and the pupils have to listen. Where are they?",
+   "options": [
+    "In a classroom.",
+    "In a hall.",
+    "In a cafeteria."
+   ],
+   "hint": "Look at the desks and the green board."
+  },
+  "w5-school-places-002": {
+   "was": "Look. What place is this?",
+   "level": 1,
+   "prompt": "Leo and Ana can take these home for two weeks, but they can’t talk loudly here. Where are they?",
+   "options": [
+    "In the library.",
+    "In the gym.",
+    "In the cafeteria."
+   ],
+   "hint": "What is on the shelves?"
+  },
+  "w5-school-places-003": {
+   "was": "Look. What place is this?",
+   "level": 1,
+   "prompt": "You can run and jump here, but you can’t wear dirty shoes. Where are Leo and Sam?",
+   "options": [
+    "In the gym.",
+    "In the hall.",
+    "In the auditorium."
+   ],
+   "hint": "Look at the ball."
+  },
+  "w5-school-places-004": {
+   "was": "Look. What place is this?",
+   "level": 1,
+   "prompt": "Sam and Ana can walk here between two lessons, but they can’t run. What place is it?",
+   "options": [
+    "A hall.",
+    "A gym.",
+    "A classroom."
+   ],
+   "hint": "There are lockers on the wall."
+  },
+  "w5-school-places-005": {
+   "was": "Look. What place is this?",
+   "level": 1,
+   "prompt": "Mia has to speak clearly here, because there are many rows of seats. What place is it?",
+   "options": [
+    "An auditorium.",
+    "A classroom.",
+    "A cafeteria."
+   ],
+   "hint": "Look at the stage and the red curtain."
+  },
+  "w5-school-places-006": {
+   "was": "Look. What place is this?",
+   "level": 1,
+   "prompt": "Ana wants to talk to the head of the school. Where does she have to go?",
+   "options": [
+    "To the principal’s office.",
+    "To the library.",
+    "To the auditorium."
+   ],
+   "hint": "The head of the school has a big desk and a chair there."
+  },
+  "w5-school-places-007": {
+   "was": "Look. What place is this?",
+   "level": 1,
+   "prompt": "Leo doesn’t have to bring a sandwich from home. Where can he get hot food?",
+   "options": [
+    "In the cafeteria.",
+    "In the auditorium.",
+    "In the principal’s office."
+   ],
+   "hint": "Look at Leo’s tray."
+  },
+  "w5-school-places-008": {
+   "was": "Who helps at school in this picture?",
+   "level": 1,
+   "prompt": "You have to show her your card before you take a book home. Who is she?",
+   "options": [
+    "A librarian.",
+    "A principal.",
+    "A cafeteria worker."
+   ],
+   "hint": "What is on the shelves behind her?"
+  },
+  "w5-school-places-009": {
+   "was": "Who helps at school in this picture?",
+   "level": 1,
+   "prompt": "The big game is at four, and he has to mop the floor before it. Who is he?",
+   "options": [
+    "A janitor.",
+    "A principal.",
+    "A bus driver."
+   ],
+   "hint": "What does this person hold in his hands?"
+  },
+  "w5-school-places-010": {
+   "was": "Who helps at school in this picture?",
+   "level": 1,
+   "prompt": "She has to wear a white hat at work, and she can cook for 200 pupils. Who is she?",
+   "options": [
+    "A cafeteria worker.",
+    "A librarian.",
+    "A teacher."
+   ],
+   "hint": "What is on her tray?"
+  },
+  "w5-school-places-011": {
+   "was": "Who helps at school in this picture?",
+   "level": 2,
+   "prompt": "He doesn’t have to teach every day, but he has to know all the teachers. Who is he?",
+   "options": [
+    "The principal.",
+    "The janitor.",
+    "The bus driver."
+   ],
+   "hint": "He is the head of the school."
+  },
+  "w5-school-places-012": {
+   "was": "Who helps at school in this picture?",
+   "level": 1,
+   "prompt": "She has to explain things again and again, but she never gets angry. Who is she?",
+   "options": [
+    "A teacher.",
+    "A cafeteria worker.",
+    "A janitor."
+   ],
+   "hint": "What is behind her?"
+  },
+  "w5-school-places-013": {
+   "was": "Where can we play indoor basketball?",
+   "level": 1,
+   "prompt": "It’s raining, so the basketball team can’t play outside. Where can they play?",
+   "options": [
+    "In the gym.",
+    "In the library.",
+    "In the hall."
+   ],
+   "hint": "They need a high room with a hoop."
+  },
+  "w5-school-places-014": {
+   "was": "Where can Leo get a plate of lunch?",
+   "level": 2,
+   "prompt": "Which rule is for the cafeteria?",
+   "options": [
+    "“You have to bring your tray back.”",
+    "“You can check out two comics.”",
+    "“You have to knock at the principal’s door.”"
+   ],
+   "hint": "What do you do there at noon?",
+   "image": ""
+  },
+  "w5-school-places-015": {
+   "was": "Who can help Mia borrow a book?",
+   "level": 2,
+   "prompt": "Mia has to find a book about volcanoes, but there are 5,000 books here! Who can help her?",
+   "options": [
+    "The librarian.",
+    "The janitor.",
+    "The principal."
+   ],
+   "hint": "Who knows all these shelves?",
+   "image": "librarian"
+  },
+  "w5-school-places-016": {
+   "was": "Who can mop the wet gym floor?",
+   "level": 2,
+   "prompt": "“Stop, please! You can’t walk here now. The floor is wet.” Who says this?",
+   "options": [
+    "The janitor.",
+    "The librarian.",
+    "The bus driver."
+   ],
+   "hint": "Who works with water and a mop?"
+  },
+  "w5-school-places-017": {
+   "was": "Where is there a stage and rows of seats?",
+   "level": 2,
+   "prompt": "The school play starts at six. The actors have to be ready behind the stage. Where do the parents have to go?",
+   "options": [
+    "To the auditorium.",
+    "To the gym.",
+    "To the principal’s office."
+   ],
+   "hint": "Where can many people sit and watch?"
+  },
+  "w5-school-places-018": {
+   "was": "Where does the person who leads the school work?",
+   "level": 2,
+   "prompt": "Which place can’t you find inside the school building?",
+   "options": [
+    "The playground.",
+    "The hall.",
+    "The auditorium."
+   ],
+   "hint": "Where do you need a jacket in winter?",
+   "image": ""
+  },
+  "w5-school-places-019": {
+   "was": "Who helps pupils learn in the classroom?",
+   "level": 1,
+   "prompt": "He has to stop at every red light, and he can’t leave without the children. Who is he?",
+   "options": [
+    "The bus driver.",
+    "The janitor.",
+    "The principal."
+   ],
+   "hint": "His job has four wheels.",
+   "image": "school-bus"
+  },
+  "w5-school-places-020": {
+   "was": "We walk through it to get to another classroom.",
+   "level": 2,
+   "prompt": "Your classroom door is on the left, and the library door is on the right. What do you have to walk through?",
+   "options": [
+    "The hall.",
+    "The gym.",
+    "The stage."
+   ],
+   "hint": "It is between the two doors."
+  },
+  "w5-clothes-001": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "Dad doesn’t have to wear a suit at work. He can wear these blue pants. What are they?",
+   "options": [
+    "Jeans.",
+    "Shorts.",
+    "Socks."
+   ],
+   "hint": "They are long, blue and strong."
+  },
+  "w5-clothes-002": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "You have to take off your shoes in the judo room, but you can keep these on. What are they?",
+   "options": [
+    "Socks.",
+    "Sneakers.",
+    "Shorts."
+   ],
+   "hint": "They are soft, and you wear them under your shoes."
+  },
+  "w5-clothes-003": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "You can’t wear black school shoes in the gym. What do you have to wear?",
+   "options": [
+    "Sneakers.",
+    "Sandals.",
+    "Boots."
+   ],
+   "hint": "Which shoes are good for running?"
+  },
+  "w5-clothes-004": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "It has a collar and many buttons, and Leo has to iron it for the photo. What is it?",
+   "options": [
+    "A shirt.",
+    "A T-shirt.",
+    "A jacket."
+   ],
+   "hint": "It is thin and white."
+  },
+  "w5-clothes-005": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "Dad has to wear this at the office, but on Sundays his neck is free. What is it?",
+   "options": [
+    "A tie.",
+    "A belt.",
+    "A shirt."
+   ],
+   "hint": "It is long and thin, and it goes around the neck."
+  },
+  "w5-clothes-006": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "It’s snowing, so Sam can’t go out in shorts. What does he have to put on?",
+   "options": [
+    "Long pants.",
+    "A tie.",
+    "A T-shirt."
+   ],
+   "hint": "His legs have to be warm."
+  },
+  "w5-clothes-007": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "Ana can wear pants to the concert, or she can wear this. What is it?",
+   "options": [
+    "A skirt.",
+    "A shirt.",
+    "A jacket."
+   ],
+   "hint": "Be careful: two of the words look nearly the same!"
+  },
+  "w5-clothes-008": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "You can wear these to a wedding, but you can’t play soccer in them. What are they?",
+   "options": [
+    "Black shoes.",
+    "Sneakers.",
+    "Socks."
+   ],
+   "hint": "They go on your feet, and they are not for sports."
+  },
+  "w5-clothes-009": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "It’s sunny, but the wind is cold. What do you have to take with you?",
+   "options": [
+    "A jacket.",
+    "A skirt.",
+    "A T-shirt."
+   ],
+   "hint": "You can close it with a zipper."
+  },
+  "w5-clothes-010": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "It has short sleeves and no buttons, and you don’t have to iron it. What is it?",
+   "options": [
+    "A T-shirt.",
+    "A shirt.",
+    "A jacket."
+   ],
+   "hint": "You often wear it in summer."
+  },
+  "w5-clothes-011": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "The players can run fast in these, but their knees get cold. What are they?",
+   "options": [
+    "Shorts.",
+    "Jeans.",
+    "Pants."
+   ],
+   "hint": "You can see the players’ knees."
+  },
+  "w5-clothes-012": {
+   "was": "Look. What is this?",
+   "level": 1,
+   "prompt": "Everybody at Zoe’s school has to wear the same jacket, shirt and tie. What do we call these clothes?",
+   "options": [
+    "A uniform.",
+    "A costume.",
+    "Casual clothes."
+   ],
+   "hint": "Every pupil looks the same."
+  },
+  "w5-clothes-013": {
+   "was": "What is the blue piece of fabric around Leo’s collar?",
+   "level": 1,
+   "prompt": "Look at the photo. What does Leo have to wear, but Ana doesn’t?",
+   "options": [
+    "A tie.",
+    "A white shirt.",
+    "Black shoes."
+   ],
+   "hint": "Compare their necks."
+  },
+  "w5-clothes-014": {
+   "was": "Which top has buttons and a collar?",
+   "level": 2,
+   "prompt": "Leo: “I have to find a white button. There is one missing on my ___.”",
+   "options": [
+    "shirt",
+    "T-shirt",
+    "sock"
+   ],
+   "hint": "Which of these clothes closes with buttons?"
+  },
+  "w5-clothes-015": {
+   "was": "Sam’s long pants are blue denim. What are they?",
+   "level": 1,
+   "prompt": "Today the friends don’t have to wear a uniform. What is Sam wearing?",
+   "options": [
+    "A T-shirt and jeans.",
+    "A jacket and shorts.",
+    "A shirt and a tie."
+   ],
+   "hint": "Sam has red hair."
+  },
+  "w5-clothes-016": {
+   "was": "What do you put on before your sneakers?",
+   "level": 2,
+   "prompt": "“I can find only one! Now I have to wear a green one and a blue one.” What is Leo looking for?",
+   "options": [
+    "A sock.",
+    "A tie.",
+    "A jacket."
+   ],
+   "hint": "You always need two of them.",
+   "image": ""
+  },
+  "w5-clothes-017": {
+   "was": "Which shoes are made for running and sports?",
+   "level": 2,
+   "prompt": "Which rule is about shoes?",
+   "options": [
+    "“Only sneakers in the gym, please.”",
+    "“You don’t have to wear a tie.”",
+    "“You can leave your jacket here.”"
+   ],
+   "hint": "Which rule is for your feet?",
+   "image": ""
+  },
+  "w5-clothes-018": {
+   "was": "What is like pants but has much shorter legs?",
+   "level": 2,
+   "prompt": "Grandpa’s old pants have a hole in the knee. Grandma cuts both legs. What can he wear now?",
+   "options": [
+    "Shorts.",
+    "A skirt.",
+    "Jeans."
+   ],
+   "hint": "The legs are not long anymore."
+  },
+  "w5-clothes-019": {
+   "was": "What do we call the whole matching school outfit?",
+   "level": 2,
+   "prompt": "Which one can’t you wear on your feet?",
+   "options": [
+    "A tie.",
+    "Socks.",
+    "Sneakers."
+   ],
+   "hint": "Two of them belong together.",
+   "image": ""
+  },
+  "w5-clothes-020": {
+   "was": "What can you zip up over your shirt when it is cool?",
+   "level": 2,
+   "prompt": "Mom: “You don’t have to wear it now, but you have to take it with you. The mountain is cold.” What is “it”?",
+   "options": [
+    "A jacket.",
+    "A T-shirt.",
+    "A tie."
+   ],
+   "hint": "It has to keep Leo warm."
+  },
+  "w5-words-riddles-002": {
+   "was": "You stand behind other people and wait for your turn.",
+   "level": 1,
+   "prompt": "Fifty people want ice cream, but there is only one ice cream truck. What do they have to do?",
+   "options": [
+    "wait in line",
+    "raise their hands",
+    "take a quiz"
+   ],
+   "hint": "One after another!"
+  },
+  "w5-words-riddles-003": {
+   "was": "The floor is wet and the desks are dirty. What do you do?",
+   "level": 2,
+   "prompt": "After a party, nobody wants to do this, but somebody has to.",
+   "options": [
+    "clean up",
+    "sit down",
+    "wait in line"
+   ],
+   "hint": "There are cups and paper on the floor."
+  },
+  "w5-words-riddles-004": {
+   "was": "This person keeps the school clean and fixes small things.",
+   "level": 2,
+   "prompt": "I can open every door in the school, and I have to repair the broken chairs.",
+   "options": [
+    "a janitor",
+    "a librarian",
+    "a teacher"
+   ],
+   "hint": "This person also has a mop."
+  },
+  "w5-words-riddles-005": {
+   "was": "This person is the head of the school.",
+   "level": 2,
+   "prompt": "I don’t have to give lessons, but all the teachers listen to me.",
+   "options": [
+    "a principal",
+    "a cafeteria worker",
+    "a bus driver"
+   ],
+   "hint": "This person has an office in the school."
+  },
+  "w5-words-riddles-006": {
+   "was": "It is a big room with a stage and many seats.",
+   "level": 2,
+   "prompt": "When the lights go off here, you can’t talk. You have to look at the stage.",
+   "options": [
+    "an auditorium",
+    "a cafeteria",
+    "a gym"
+   ],
+   "hint": "You watch a show in this room."
+  },
+  "w5-words-riddles-007": {
+   "was": "You play basketball in this big room.",
+   "level": 1,
+   "prompt": "You don’t have to be quiet in this room, and your face can get very red here.",
+   "options": [
+    "a gym",
+    "a library",
+    "an office"
+   ],
+   "hint": "You wear sneakers in this room."
+  },
+  "w5-words-riddles-011": {
+   "was": "You put them on before your shoes.",
+   "level": 2,
+   "prompt": "We are always two. When you wear boots, nobody can see us.",
+   "options": [
+    "socks",
+    "sneakers",
+    "shorts"
+   ],
+   "hint": "We are inside the boots."
+  },
+  "w5-words-riddles-015": {
+   "was": "You do something again and again to get better at it.",
+   "level": 2,
+   "prompt": "Nobody can play the piano well on the first day. You have to do this every day.",
+   "options": [
+    "practice",
+    "check out",
+    "raise your hand"
+   ],
+   "hint": "You do the same thing again and again, and you get better."
+  },
+  "w5-words-riddles-016": {
+   "was": "Your friend is trying hard but is sad. What can you say?",
+   "level": 1,
+   "prompt": "It’s small and flat. You have to show it before you can take a book home.",
+   "options": [
+    "a library card",
+    "a bus ticket",
+    "a permission form"
+   ],
+   "hint": "Your name and a number are on it."
+  },
+  "w5-dialogue-004": {
+   "was": "Can I help you wipe the desk? / ___ I’ve finished.",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "Can I carry your notebook for you?"
+    ],
+    [
+     "Sam",
+     "___ It isn’t heavy at all."
+    ]
+   ],
+   "options": [
+    "No, thank you.",
+    "Yes, please.",
+    "You’re welcome."
+   ],
+   "hint": "Does Sam need help with a small notebook?",
+   "image": "no-thank-you"
+  },
+  "w5-dialogue-012": {
+   "was": "Could you hear my speech? / ___ Your words were very clear.",
+   "level": 1,
+   "lines": [
+    [
+     "Mia",
+     "Can you hear me at the back?"
+    ],
+    [
+     "Ana",
+     "___ Your voice is very clear."
+    ]
+   ],
+   "options": [
+    "Yes, I can.",
+    "Yes, you do.",
+    "No, I can’t."
+   ],
+   "hint": "The question starts with “Can you …?” Is there a problem?"
+  },
+  "w5-school-talk-001": {
+   "was": "Excuse me. Can I check out this book? / Of course. Do you have your card? / ___ / No problem. What’s your name?",
+   "level": 2,
+   "lines": [
+    [
+     "Leo",
+     "Excuse me. Can I check out this book?"
+    ],
+    [
+     "Librarian",
+     "Of course. Do you have your card?"
+    ],
+    [
+     "Leo",
+     "___"
+    ],
+    [
+     "Librarian",
+     "No problem. What’s your name?"
+    ]
+   ],
+   "options": [
+    "Sorry, it’s at home.",
+    "Yes, here it is.",
+    "No, you can’t."
+   ],
+   "hint": "She asks for his name. Why does she need it?"
+  },
+  "w5-school-talk-002": {
+   "was": "Do we have to dress up for the photo? / Yes. A white shirt and dark pants or a skirt. / ___ / No, you don’t. Sneakers are fine.",
+   "level": 2,
+   "lines": [
+    [
+     "Ana",
+     "Do we have to dress up for the photo?"
+    ],
+    [
+     "Ms. Rosa",
+     "Yes. A white shirt and dark pants or a skirt."
+    ],
+    [
+     "Ana",
+     "___"
+    ],
+    [
+     "Ms. Rosa",
+     "No, you don’t. Sneakers are fine."
+    ]
+   ],
+   "options": [
+    "Do we have to wear black shoes?",
+    "Can we wear sneakers?",
+    "Does Leo have to wear a tie?"
+   ],
+   "hint": "“No, you don’t.” Which question goes with this answer?"
+  },
+  "w5-school-talk-004": {
+   "was": "Why are you still in bed? / I don’t have to go to school today. / ___ / Oh no! I thought it was Sunday!",
+   "level": 2,
+   "lines": [
+    [
+     "Mom",
+     "Why are you still in bed, Leo?"
+    ],
+    [
+     "Leo",
+     "I don’t have to go to school today."
+    ],
+    [
+     "Mom",
+     "___"
+    ],
+    [
+     "Leo",
+     "Oh no! Where is my bag?"
+    ]
+   ],
+   "options": [
+    "Yes, you do. It’s Monday!",
+    "No, you don’t. It’s Sunday.",
+    "Yes, you can. Sleep well!"
+   ],
+   "hint": "Why does Leo need his bag now?"
+  },
+  "w5-school-talk-006": {
+   "was": "I failed again. I can’t do this trick. / ___ / Really? You think so? / Yes! You were much better this time.",
+   "level": 2,
+   "lines": [
+    [
+     "Sam",
+     "I can’t do this trick. I always fall."
+    ],
+    [
+     "Leo",
+     "___"
+    ],
+    [
+     "Sam",
+     "Really? You think so?"
+    ],
+    [
+     "Leo",
+     "Yes! Look, your feet are in the right place now."
+    ]
+   ],
+   "options": [
+    "Keep trying! You’re almost there.",
+    "You’re right. It’s too hard for you.",
+    "Be careful! You can’t skate here."
+   ],
+   "hint": "Leo sees something good. What does he say?"
+  },
+  "w5-school-talk-007": {
+   "was": "Good morning! Tickets, please. / My brother is four. ___ / No, he doesn’t. Children under six travel free. / Great! Then one ticket, please.",
+   "level": 2,
+   "lines": [
+    [
+     "Driver",
+     "Good morning! Tickets, please."
+    ],
+    [
+     "Ana",
+     "My brother is four. ___"
+    ],
+    [
+     "Driver",
+     "No, he doesn’t. Children under six travel free."
+    ],
+    [
+     "Ana",
+     "Great! Then one ticket, please."
+    ]
+   ],
+   "options": [
+    "Does he have to have a ticket?",
+    "Do I have to buy a ticket for him?",
+    "Can he travel without a ticket?"
+   ],
+   "hint": "Look at the short answer: “No, he …”"
+  },
+  "w5-school-talk-009": {
+   "was": "Come in, Sam. You aren’t in trouble. / Oh, good! ___ / I want to say thank you. You helped the new girl. / It was easy. She’s really nice.",
+   "level": 2,
+   "lines": [
+    [
+     "Principal",
+     "Come in, Sam. Don’t worry, there’s no problem."
+    ],
+    [
+     "Sam",
+     "Oh, good! ___"
+    ],
+    [
+     "Principal",
+     "Because I want to say thank you. You’re very kind to the new girl."
+    ],
+    [
+     "Sam",
+     "It’s easy. She’s really nice."
+    ]
+   ],
+   "options": [
+    "Why do I have to be here?",
+    "Where do I have to sit?",
+    "Can I go now?"
+   ],
+   "hint": "The principal’s answer starts with “Because.”"
+  },
+  "w5-school-talk-010": {
+   "was": "You finished early, Mia. Well done! / What do I have to do now? / ___ You can read or draw. / Great! I have a new comic.",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "I’m ready, Ms. Rosa. Here’s my quiz."
+    ],
+    [
+     "Ms. Rosa",
+     "Well done! You’re fast today."
+    ],
+    [
+     "Mia",
+     "What do I have to do now?"
+    ],
+    [
+     "Ms. Rosa",
+     "___ You can read or draw."
+    ]
+   ],
+   "options": [
+    "You don’t have to do anything special.",
+    "You have to start again.",
+    "You can’t do anything before the bell."
+   ],
+   "hint": "She can choose. Is there more work for her?"
+  },
+  "w5-school-talk-011": {
+   "was": "Do you have to take lunch on the trip? / Yes, and a bottle of water. / And money? / ___ The tickets are free.",
+   "level": 2,
+   "lines": [
+    [
+     "Dad",
+     "Do you have to take lunch on the trip?"
+    ],
+    [
+     "Leo",
+     "Yes, and a bottle of water."
+    ],
+    [
+     "Dad",
+     "And money?"
+    ],
+    [
+     "Leo",
+     "___ The tickets are free."
+    ]
+   ],
+   "options": [
+    "No, we don’t have to bring any.",
+    "Yes, we have to bring ten dollars.",
+    "No, she doesn’t have to."
+   ],
+   "hint": "Do they need money for free tickets? Who is Leo talking about?"
+  },
+  "w5-school-life-001": {
+   "was": "Look. What can you see?",
+   "level": 1,
+   "prompt": "These children don’t have to walk to school. Their classroom comes to them! What is it?",
+   "options": [
+    "A boat.",
+    "A bus.",
+    "A train."
+   ],
+   "hint": "What is under the classroom?"
+  },
+  "w5-school-life-002": {
+   "was": "Look. What can you see?",
+   "level": 1,
+   "prompt": "Ana and Leo can hear birds during the lesson, and they don’t have to sit at a desk. Where are they?",
+   "options": [
+    "In a forest.",
+    "On a farm.",
+    "On a playground."
+   ],
+   "hint": "What is behind Ana and Leo?"
+  },
+  "w5-school-life-003": {
+   "was": "Look. What can you see?",
+   "level": 1,
+   "prompt": "The tree is too tall for this classroom. What does it have to grow through?",
+   "options": [
+    "The roof.",
+    "The door.",
+    "The window."
+   ],
+   "hint": "Look at the red part on top."
+  },
+  "w5-school-life-004": {
+   "was": "Look. What can you see?",
+   "level": 1,
+   "prompt": "You can’t come in with these boots! What is on them?",
+   "options": [
+    "Mud.",
+    "Snow.",
+    "Paint."
+   ],
+   "hint": "It is brown and wet."
+  },
+  "w5-school-life-007": {
+   "was": "You want the help someone offers. What do you say?",
+   "level": 1,
+   "prompt": "You can’t reach a book on the top shelf. A tall girl asks, “Can I help you?” What do you say?",
+   "options": [
+    "Yes, please.",
+    "No, thanks. I’m fine.",
+    "You’re welcome."
+   ],
+   "hint": "Do you need her help?",
+   "image": ""
+  },
+  "w5-school-life-008": {
+   "was": "You don’t need the help someone offers. What do you say?",
+   "level": 1,
+   "prompt": "Your classmate says, “Thank you for your help!” What do you answer?",
+   "options": [
+    "You’re welcome.",
+    "Yes, please.",
+    "No, thank you."
+   ],
+   "hint": "Your classmate is happy. You don’t need or want anything.",
+   "image": ""
+  },
+  "w5-school-life-009": {
+   "was": "At Sam’s school a tie is optional. What does optional mean?",
+   "level": 1,
+   "prompt": "At Zoe’s school, a tie is optional. Which sentence is true?",
+   "options": [
+    "Zoe doesn’t have to wear a tie.",
+    "Zoe can’t wear a tie.",
+    "Zoe has to wear a tie."
+   ],
+   "hint": "Zoe can choose.",
+   "image": "clothes-tie"
+  },
+  "w5-school-life-011": {
+   "was": "The teacher says “Stay with me at the zoo.” What do pupils have to do?",
+   "level": 1,
+   "prompt": "At the zoo, Ms. Rosa says, “You can’t walk away alone.” What do the pupils have to do?",
+   "options": [
+    "Stay with the group.",
+    "Wait on the bus.",
+    "Hold the guide’s hand."
+   ],
+   "hint": "What is the opposite of “alone”?"
+  },
+  "w5-school-life-012": {
+   "was": "Ana is learning a new dance step. How can you encourage her?",
+   "level": 2,
+   "prompt": "Your friend is sad after a chess game. She thinks she can’t play well. What is a kind answer?",
+   "options": [
+    "“You can do it! Let’s practice together.”",
+    "“You’re right. Chess isn’t for you.”",
+    "“You don’t have to be so slow.”"
+   ],
+   "hint": "Which words give her new energy?",
+   "image": ""
+  },
+  "w5-school-life-013": {
+   "was": "Mia spoke clearly in her show. What is positive feedback?",
+   "level": 2,
+   "prompt": "Mia is practicing her speech. Which comment helps her the most?",
+   "options": [
+    "“Your voice is clear, but you can speak more slowly.”",
+    "“Good. Now it’s late, and I have to go home for dinner.”",
+    "“You can’t do this.”"
+   ],
+   "hint": "A good comment says what is fine and what can be better.",
+   "image": "practice"
+  },
+  "w5-school-life-016": {
+   "was": "How can you compare the boat school to your school?",
+   "level": 2,
+   "prompt": "What is the same at a boat school and at your school?",
+   "options": [
+    "Pupils have to listen to the teacher.",
+    "Pupils have to go home by boat.",
+    "Pupils can’t run, because the floor moves."
+   ],
+   "hint": "Which sentence is true for both places?"
+  },
+  "w5-school-life-017": {
+   "was": "The children listen to their teacher outside instead of indoors. What is different?",
+   "level": 2,
+   "prompt": "Which problem can a forest school have?",
+   "options": [
+    "It rains, and the notebooks get wet.",
+    "The classroom is too small.",
+    "The pupils can’t see any trees."
+   ],
+   "hint": "There is no roof over Ana and Leo."
+  },
+  "w5-school-life-018": {
+   "was": "A tree grows through the top of the classroom. What do we call that part?",
+   "level": 2,
+   "prompt": "It’s fall, and there is a big tree in the classroom. What do the pupils have to do every week?",
+   "options": [
+    "Clean up the leaves.",
+    "Paint the roof.",
+    "Carry the desks outside."
+   ],
+   "hint": "What comes down from a tree in the fall?"
+  },
+  "w5-school-life-019": {
+   "was": "It rains and the soil gets wet and sticky. What is it called?",
+   "level": 1,
+   "prompt": "It’s a rainy day, and the class is visiting a farm. What do the pupils have to wear?",
+   "options": [
+    "Boots.",
+    "Sandals.",
+    "White socks."
+   ],
+   "hint": "What is the ground like?"
+  },
+  "w5-school-life-020": {
+   "was": "You have to follow both bus rules. Which sentence is right?",
+   "level": 2,
+   "prompt": "What do you have to do BEFORE you get on the bus?",
+   "options": [
+    "Wait in line.",
+    "Choose a seat.",
+    "Stay seated."
+   ],
+   "hint": "Two of these happen inside the bus."
+  }
+ },
+ "add": [
+  {
+   "bank": "mixed-fill",
+   "type": "fill",
+   "level": 2,
+   "text": "“___ pay for my little sister?” “No, you don’t. She’s only two.”",
+   "pool": [
+    "Do I have to",
+    "Can I",
+    "Does I have to"
+   ],
+   "hint": "Look at the short answer. Which question does it go with?"
+  },
+  {
+   "bank": "mixed-fill",
+   "type": "fill",
+   "level": 2,
+   "text": "“___ sit at this table?” “Of course you can! It’s free.”",
+   "pool": [
+    "Can we",
+    "Do we have to",
+    "We can"
+   ],
+   "hint": "The answer helps. And it is a question!"
+  },
+  {
+   "bank": "mixed-fill",
+   "type": "fill",
+   "level": 3,
+   "text": "“Does Mr. Kaya have to wear a tie at work?” “No, he ___. He’s a farmer!”",
+   "pool": [
+    "doesn’t",
+    "can’t",
+    "don’t"
+   ],
+   "hint": "The short answer uses the first word of the question."
+  },
+  {
+   "bank": "mixed-fill",
+   "type": "fill",
+   "level": 3,
+   "text": "“Can Zoe go on the roller coaster?” “No, she ___. She’s too small.”",
+   "pool": [
+    "can’t",
+    "doesn’t",
+    "isn’t"
+   ],
+   "hint": "The short answer uses the first word of the question."
+  },
+  {
+   "bank": "mixed-fill",
+   "type": "fill",
+   "level": 2,
+   "text": "Put the fish on the top shelf! Pepper ___ open the kitchen door with one paw.",
+   "pool": [
+    "can",
+    "can’t",
+    "has to"
+   ],
+   "hint": "Why is the fish in danger?"
+  },
+  {
+   "bank": "mixed-fill",
+   "type": "fill",
+   "level": 3,
+   "text": "A night guard ___ sleep at work, but he can drink a lot of coffee.",
+   "pool": [
+    "can’t",
+    "doesn’t have to",
+    "don’t have to"
+   ],
+   "hint": "What is his job? Look at the person, too."
+  },
+  {
+   "bank": "mixed-text",
+   "type": "cloze",
+   "level": 2,
+   "title": "At the Pool Desk",
+   "talk": [
+    [
+     "Leo",
+     "Hello! [Can I bring] my water gun?"
+    ],
+    [
+     "Clerk",
+     "Sorry, you [can’t use] it here. There are babies in the water."
+    ],
+    [
+     "Leo",
+     "OK. And [do I have to wear] a cap?"
+    ],
+    [
+     "Clerk",
+     "Yes, you [do]. It’s the rule for all swimmers."
+    ],
+    [
+     "Leo",
+     "My sister is a baby. She has no hair! [Does she have to wear] a cap, too?"
+    ],
+    [
+     "Clerk",
+     "No, she [doesn’t]. But she [has to stay] in the small pool with your mom."
+    ]
+   ],
+   "extra": [
+    "Do she have to wear",
+    "have to stay"
+   ],
+   "hint": "Read the answers, too. They show what the question is."
+  },
+  {
+   "bank": "mixed-text",
+   "type": "cloze",
+   "level": 3,
+   "title": "The Silent Restaurant",
+   "text": "In this restaurant, guests [can’t talk]. The waiters are silent, too! You [have to show] your order with your hands. Do you want fish? Then swim with your fingers! You [don’t have to pay] for bread and water. They are free. A crying baby [doesn’t have to leave], because babies don’t know the rule. But my dad laughs all the time, so he [has to sit] outside! We [can wave] to him through the window.",
+   "extra": [
+    "have to sit",
+    "can’t wave"
+   ],
+   "hint": "What is the special rule here? Then look at the person before each gap."
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 1,
+   "card": "mixwords-jump",
+   "statement": "Zoe is five. She can jump here alone.",
+   "answer": false,
+   "explain": "Children under six can jump only with an adult.",
+   "hint": "Is five under six?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "mixwords-jump",
+   "statement": "Grandpa wants to jump, too. He has to wear the special socks.",
+   "answer": true,
+   "explain": "The rule is for everybody.",
+   "hint": "Who is the sock rule for?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 1,
+   "card": "mixwords-jump",
+   "statement": "Sam has to pay for his socks.",
+   "answer": false,
+   "explain": "The socks are free.",
+   "hint": "How much are the socks?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "mixwords-jump",
+   "statement": "Leo has to take off his watch before he jumps.",
+   "answer": true,
+   "explain": "You can’t wear a watch on the trampolines.",
+   "hint": "Which things are not OK on the trampolines?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "mixwords-parrot",
+   "statement": "Ana can say a Turkish word.",
+   "answer": true,
+   "explain": "You can use any language.",
+   "hint": "What does the card say about languages?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "mixwords-parrot",
+   "statement": "Sam forgets a word. He can’t play anymore.",
+   "answer": false,
+   "explain": "He has to make a parrot noise, but he doesn’t have to leave the game.",
+   "hint": "What happens after the parrot noise?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 3,
+   "card": "mixwords-parrot",
+   "statement": "Mia is the fourth player. She has to say four words.",
+   "answer": true,
+   "explain": "She says the three old words and adds a new one.",
+   "hint": "Count: how many old words, how many new ones?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 1,
+   "card": "mixwords-parrot",
+   "statement": "Leo can look at his notes.",
+   "answer": false,
+   "explain": "You can’t write anything down.",
+   "hint": "Can Leo use a pencil in this game?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "mixwords-ship",
+   "statement": "Sam swims very well, so he doesn’t have to go to the safety lesson.",
+   "answer": false,
+   "explain": "Every passenger has to come to the lesson.",
+   "hint": "Look at the word “every.”"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "mixwords-ship",
+   "statement": "It’s eleven at night. Ana has to look at the stars through a window.",
+   "answer": true,
+   "explain": "Everybody has to be inside after ten.",
+   "hint": "Where are the passengers at eleven?"
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 2,
+   "card": "mixwords-ship",
+   "statement": "Mia’s brother is three. His ice cream is free.",
+   "answer": true,
+   "explain": "Children under four don’t have to pay for ice cream.",
+   "hint": "Compare his age with the rule."
+  },
+  {
+   "bank": "mixed-decide",
+   "type": "decide",
+   "level": 3,
+   "card": "mixwords-ship",
+   "statement": "Leo is in the captain’s room before dinner. He is breaking a rule.",
+   "answer": false,
+   "explain": "Passengers can visit the captain before dinner. They only can’t touch the buttons.",
+   "hint": "Is the visit a problem, or only the buttons?"
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 1,
+   "from": "**Ana** can open the secret box.",
+   "sentence": "Who can open the secret box?",
+   "hint": "You ask about the person. The other words stay in their places."
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 1,
+   "from": "Mia has to feed **the penguins**.",
+   "sentence": "What does Mia have to feed?",
+   "hint": "Is it a person, a thing or a place? Then you need a helper word before “Mia.”"
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 2,
+   "from": "Visitors can park their bikes **behind the museum**.",
+   "sentence": "Where can visitors park their bikes?",
+   "hint": "You ask about a place. The helper word comes before “visitors.”"
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 2,
+   "from": "The divers have to come up **at four o’clock**.",
+   "sentence": "When do the divers have to come up?",
+   "also": [
+    "What time do the divers have to come up?"
+   ],
+   "hint": "You ask about the time. One helper word is new."
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 2,
+   "from": "The guard has to check the door **because the alarm is on**.",
+   "sentence": "Why does the guard have to check the door?",
+   "hint": "You ask for the reason. Be careful with the verb after the helper word."
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 2,
+   "from": "The twins have to go to the theater **by tram**.",
+   "sentence": "How do the twins have to go to the theater?",
+   "hint": "You ask about the way they travel."
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 2,
+   "from": "**The captain** has to sleep next to the radio.",
+   "sentence": "Who has to sleep next to the radio?",
+   "hint": "You ask about the person. Do you need a new helper word here?"
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 3,
+   "from": "Leo can’t eat **nuts**.",
+   "sentence": "What can’t Leo eat?",
+   "hint": "You ask about the food. The question is negative, too."
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 3,
+   "from": "Sam can hold his breath **for one minute**.",
+   "sentence": "How long can Sam hold his breath?",
+   "hint": "Is one minute a clock time or a number of seconds?"
+  },
+  {
+   "bank": "mixed-ask",
+   "type": "change",
+   "level": 3,
+   "from": "A player has to collect **ten** cards.",
+   "sentence": "How many cards does a player have to collect?",
+   "hint": "You ask about the number. The thing comes right after the question words."
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The museum is free for children under twelve, but big bags have to stay at the door. Leo is ten, and he has a big backpack. What is true?",
+   "options": [
+    "He doesn’t have to pay, but he can’t take his backpack in.",
+    "He has to pay, but he can take his backpack in.",
+    "He doesn’t have to pay, and he can take his backpack in."
+   ],
+   "explain": "He doesn’t have to pay, but he can’t take his backpack in. Ten is under twelve, so it is free. But his backpack is big, so it stays at the door.",
+   "hint": "Check his age. Then check his bag."
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "School starts at 8:30, and the bus takes half an hour. There is a bus at 7:50 and one at 8:20. Which bus does Sam have to take?",
+   "options": [
+    "The bus at 7:50.",
+    "The bus at 8:20.",
+    "He can take any bus."
+   ],
+   "explain": "The bus at 7:50. 7:50 + 30 minutes = 8:20. The other bus arrives at 8:50, and that is too late.",
+   "hint": "When does each bus arrive at the school?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Every player gets three cards. You can change one card, but you don’t have to. Ana loves her cards. What does she do?",
+   "options": [
+    "She keeps all three cards.",
+    "She has to change one card.",
+    "She asks for a fourth card."
+   ],
+   "explain": "She keeps all three cards. She can change a card, but she doesn’t have to. She loves her cards, so she keeps them.",
+   "hint": "Is it necessary to change a card?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "On this island, nobody can sit when the king is standing, and nobody can talk when he is sleeping. The king is asleep on his sofa. What is true for visitors?",
+   "options": [
+    "They can sit, but they can’t talk.",
+    "They can talk, but they can’t sit.",
+    "They have to stand and be quiet."
+   ],
+   "explain": "They can sit, but they can’t talk. The king isn’t standing, so visitors can sit. He is sleeping, so they can’t talk.",
+   "hint": "Is the king standing? Is he sleeping?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Leo has a match on Saturday. Mom has to work, and Dad can’t drive. Grandma has a car and doesn’t have to do anything on Saturday. Who can take Leo there?",
+   "options": [
+    "Grandma.",
+    "Mom.",
+    "Dad."
+   ],
+   "explain": "Grandma. Mom has to work, and Dad can’t drive. Grandma has a car and a free day.",
+   "hint": "Who has time and can drive?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Mia can’t eat eggs, and Sam can’t eat fish. Which lunch can they share?",
+   "options": [
+    "Rice with vegetables.",
+    "An egg sandwich.",
+    "Tuna salad."
+   ],
+   "explain": "Rice with vegetables. There are no eggs and no fish in it, so it is OK for Mia and for Sam.",
+   "hint": "The lunch has to be OK for both friends."
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "A robot dog can’t get wet, and it has to sleep on its charger. Tonight it’s raining. Where does it have to sleep?",
+   "options": [
+    "In the house, on its charger.",
+    "In the garden, on its charger.",
+    "In the house, on the sofa."
+   ],
+   "explain": "In the house, on its charger. It can’t get wet, so it has to be in the house. And it has to sleep on its charger.",
+   "hint": "You need a dry place, but that is not all."
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "In this race, every runner has to run one lap, and nobody can run twice. There are four laps, but only three runners. What do they have to do?",
+   "options": [
+    "Find one more runner.",
+    "Run very fast.",
+    "Ask one runner to run twice."
+   ],
+   "explain": "Find one more runner. Four laps need four runners, because nobody can run twice.",
+   "hint": "Count the laps and the runners."
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "It’s three o’clock. The dentist says to Ana, “You can’t eat for two hours.” When can she have her sandwich?",
+   "options": [
+    "At five o’clock.",
+    "At four o’clock.",
+    "At three o’clock."
+   ],
+   "explain": "At five o’clock. 3:00 + two hours = 5:00.",
+   "hint": "Start at three and add the time."
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Forest sign: “Berries: help yourself! Mushrooms: only with a guide.” The twins are alone in the forest. What is true?",
+   "options": [
+    "They can take berries, but no mushrooms.",
+    "They can take mushrooms, but no berries.",
+    "They can’t take anything without a guide."
+   ],
+   "explain": "They can take berries, but no mushrooms. Berries are OK for everybody, but they have no guide, so mushrooms are not OK.",
+   "hint": "Which part of the sign is about guides?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Mr. Kaya’s ticket is for the top bed on the night train, but he can’t climb. What does he have to ask?",
+   "options": [
+    "“Can you change beds with me?”",
+    "“Do I have to show my ticket?”",
+    "“Can I open the window?”"
+   ],
+   "explain": "“Can you change beds with me?” He can’t climb to the top bed, so he needs a different bed.",
+   "hint": "What is the problem with his bed?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Camels can walk for a week without water, but horses can’t. The next water is five days away. Which animal do the travelers have to take?",
+   "options": [
+    "A camel.",
+    "A horse.",
+    "It isn’t important."
+   ],
+   "explain": "A camel. A horse can’t walk for five days without water, but a camel can.",
+   "hint": "Five days: is it a problem for both animals?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "“Do I have to come to the practice?” “Only if you speak in the play.” Leo is a tree in the play, and trees don’t say a word.",
+   "options": [
+    "Leo doesn’t have to come.",
+    "Leo has to come.",
+    "Leo can’t be in the play."
+   ],
+   "explain": "Leo doesn’t have to come. Only the speakers have to come. A tree doesn’t speak.",
+   "hint": "Does Leo speak in the play?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Sam has to finish his homework before he can play. It’s five o’clock, the homework takes one hour, and dinner is at seven. How long can he play before dinner?",
+   "options": [
+    "One hour.",
+    "Two hours.",
+    "He can’t play today."
+   ],
+   "explain": "One hour. The homework is ready at six, and dinner is at seven.",
+   "hint": "When is the homework ready?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Library computer: “30 minutes for each person. Nobody waiting? Stay longer!” Ana starts at 4:00. It’s 4:30 now, and two people are waiting. What is true?",
+   "options": [
+    "She has to stop now.",
+    "She can stay longer.",
+    "She can’t stop before 5:00."
+   ],
+   "explain": "She has to stop now. Her 30 minutes are over, and other people are waiting.",
+   "hint": "How long is she there? And is she alone?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Captain Lee has to get up at five in the morning, and she has to sleep for eight hours. When does she have to be asleep?",
+   "options": [
+    "At nine in the evening.",
+    "At ten in the evening.",
+    "At eleven in the evening."
+   ],
+   "explain": "At nine in the evening. 5:00 – eight hours = 9:00 in the evening.",
+   "hint": "Count back from five."
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "“You can have a pet,” says Mom, “but it can’t be noisy, and I don’t want to walk it every day.” Which pet can Mia have?",
+   "options": [
+    "A fish.",
+    "A dog.",
+    "A parrot."
+   ],
+   "explain": "A fish. A parrot is noisy, and a dog needs a walk every day.",
+   "hint": "Find a quiet pet that doesn’t need walks."
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Two sentences mean the same. Which one is DIFFERENT?",
+   "options": [
+    "You don’t have to open this door.",
+    "You can’t open this door.",
+    "This door has to stay closed."
+   ],
+   "explain": "You don’t have to open this door. “Can’t open” and “has to stay closed” mean: it is not OK. “Don’t have to open” means: you can choose.",
+   "hint": "Imagine that you open the door. When is that OK?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "“Your cousin can come to the picnic, but he doesn’t have to.” He stays at home. Is that OK?",
+   "options": [
+    "Yes. It’s his choice.",
+    "No. He has to come.",
+    "No. He can’t stay at home."
+   ],
+   "explain": "Yes. It’s his choice. He can come, but he doesn’t have to.",
+   "hint": "Is the picnic necessary for him?"
+  },
+  {
+   "bank": "mixed-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "A guard can’t leave the gate before the next guard comes. It’s midnight, and the next guard is late. What does he have to do?",
+   "options": [
+    "Stay at the gate.",
+    "Go home at midnight.",
+    "Close the gate and go to bed."
+   ],
+   "explain": "Stay at the gate. He can’t leave before the next guard comes.",
+   "hint": "Can he leave when he is alone?"
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Rules of the Snail Race",
+   "lines": [
+    "Every snail has to start behind the line.",
+    "You can’t push your snail.",
+    "You can give your snail some lettuce.",
+    "A snail doesn’t has to be fast."
+   ],
+   "wrong": 4,
+   "explain": "After “doesn’t” we use “have”: A snail doesn’t have to be fast.",
+   "hint": "Look at the small words before and after “to.”"
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "Night Rules on the Ship",
+   "lines": [
+    "Passengers can sleep until eight.",
+    "Everybody have to wear a life jacket on deck.",
+    "You can’t visit the engine room.",
+    "You don’t have to bring a towel."
+   ],
+   "wrong": 2,
+   "explain": "“Everybody” is like he or she: Everybody has to wear a life jacket on deck.",
+   "hint": "Look at the person in every line."
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "A Note for the Babysitter",
+   "lines": [
+    "Zoe can watch one cartoon.",
+    "She has to brush her teeth before bed.",
+    "She can’t has chocolate at night.",
+    "You don’t have to read the whole book."
+   ],
+   "wrong": 3,
+   "explain": "After “can’t” we use the base verb: She can’t have chocolate at night.",
+   "hint": "Which verb form comes after the helper word?"
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "The Quiet Room",
+   "lines": [
+    "You can read a book here.",
+    "You can’t talk on the phone.",
+    "You can lie on the big pillows.",
+    "You have to sing loudly."
+   ],
+   "wrong": 4,
+   "explain": "It is a quiet room, so people can’t sing loudly there.",
+   "prompt": "One line does not fit the title. Which one?",
+   "hint": "Read the title again. What kind of room is it?"
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Grandpa’s Lazy Sunday",
+   "lines": [
+    "I don’t have to work today.",
+    "I can stay in my pajamas.",
+    "I have to get up at five.",
+    "I can read my newspaper in the garden."
+   ],
+   "wrong": 3,
+   "explain": "On a lazy day, he doesn’t have to get up at five.",
+   "prompt": "One line does not fit a lazy day. Which one?",
+   "hint": "What does a lazy day look like?"
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "At the Climbing Wall",
+   "lines": [
+    "You can wear your own shoes.",
+    "You don’t have to bring a rope.",
+    "Beginners can’t climb alone.",
+    "Children under ten has to come with an adult."
+   ],
+   "wrong": 4,
+   "explain": "“Children” is like they: Children under ten have to come with an adult.",
+   "hint": "One person or more than one?"
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Questions for the Astronaut",
+   "lines": [
+    "Can you sleep in space?",
+    "What can you see from the window?",
+    "Does the astronauts have to exercise?",
+    "Do you have to eat from a bag?"
+   ],
+   "wrong": 3,
+   "explain": "“The astronauts” is like they: Do the astronauts have to exercise?",
+   "hint": "Look at the first word of each question and the person after it."
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Robot for Sale",
+   "lines": [
+    "It can cook and clean.",
+    "It cans speak ten languages.",
+    "It doesn’t have to sleep.",
+    "You have to charge it once a day.",
+    "It can’t swim, so keep it dry."
+   ],
+   "wrong": 2,
+   "explain": "“Can” never changes: It can speak ten languages.",
+   "hint": "One helper word has a wrong ending."
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Free Concert in the Park",
+   "lines": [
+    "The music starts at six.",
+    "You can bring your dog.",
+    "You can’t park on the grass.",
+    "You have to pay ten dollars at the gate.",
+    "You don’t have to bring a chair."
+   ],
+   "wrong": 4,
+   "explain": "The concert is free, so you don’t have to pay.",
+   "prompt": "One line does not fit the title. Which one?",
+   "hint": "Read the title again. What do you know about this concert?"
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "On the Movie Set",
+   "lines": [
+    "The actors have to know their lines.",
+    "Nobody can talk when the camera is on.",
+    "The director don’t have to wear a costume.",
+    "Visitors can watch from the balcony."
+   ],
+   "wrong": 3,
+   "explain": "“The director” is he or she: The director doesn’t have to wear a costume.",
+   "hint": "Find the line about one person and check the helper word."
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "My Sister Is a Vet",
+   "lines": [
+    "She has to get up at night sometimes.",
+    "She can hold a snake.",
+    "She can’t to work without coffee.",
+    "She doesn’t have to wear a suit."
+   ],
+   "wrong": 3,
+   "explain": "There is no “to” after “can’t”: She can’t work without coffee.",
+   "hint": "One line has a word too many."
+  },
+  {
+   "bank": "mixed-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Welcome to the Underwater Hotel",
+   "lines": [
+    "Guests can see fish from their beds.",
+    "You can’t open the windows.",
+    "You don’t have to be a good swimmer.",
+    "You can sit in the sun on your balcony.",
+    "The doors have to stay closed at all times."
+   ],
+   "wrong": 4,
+   "explain": "The hotel is under water, so there is no sun and no balcony.",
+   "prompt": "One line does not make sense. Which one?",
+   "hint": "Where is this hotel? Imagine your room."
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "At the Airport",
+   "lines": [
+    [
+     "Officer",
+     "Good morning. Can I see your passport?"
+    ],
+    [
+     "Sam",
+     "Here it is. Do I have to take off my shoes, too?"
+    ],
+    [
+     "Officer",
+     "No, you don’t. But your jacket has to go in the box."
+    ],
+    [
+     "Sam",
+     "My jacket? But my hamster is in the pocket!"
+    ],
+    [
+     "Officer",
+     "A hamster? Then I have to call my boss."
+    ]
+   ],
+   "hint": "First the passport. Then follow the clothes."
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "A Seat at the Theater",
+   "lines": [
+    [
+     "Ana",
+     "Excuse me. Can I sit here?"
+    ],
+    [
+     "Woman",
+     "I’m sorry, you can’t. This seat is for my husband."
+    ],
+    [
+     "Ana",
+     "OK. And the seat behind you? Is it free, too?"
+    ],
+    [
+     "Woman",
+     "Yes, it is. But you can’t see well from there."
+    ],
+    [
+     "Ana",
+     "That’s no problem. I’m very tall!"
+    ]
+   ],
+   "hint": "Who is looking for a seat? How many seats do they talk about?"
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "Who Can Walk the Dog?",
+   "lines": [
+    [
+     "Dad",
+     "Who has to walk the dog today, Mia?"
+    ],
+    [
+     "Mia",
+     "Tom does. It’s his day."
+    ],
+    [
+     "Dad",
+     "But he can’t go out. He’s ill."
+    ],
+    [
+     "Mia",
+     "Poor Tom! Then I can do it."
+    ],
+    [
+     "Dad",
+     "Thank you! And take an umbrella. It’s raining."
+    ]
+   ],
+   "hint": "Who does “he” mean? That person’s name comes first."
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "The Magic Hat",
+   "lines": [
+    [
+     "Leo",
+     "Can you pull a rabbit out of this hat?"
+    ],
+    [
+     "Magician",
+     "Of course I can. But first, you have to close your eyes."
+    ],
+    [
+     "Leo",
+     "Why do I have to close them?"
+    ],
+    [
+     "Magician",
+     "Because it’s a secret trick!"
+    ],
+    [
+     "Leo",
+     "OK, they’re closed. Can I open them now?"
+    ],
+    [
+     "Magician",
+     "Yes, you can. Look, here’s the rabbit!"
+    ]
+   ],
+   "hint": "When are Leo’s eyes open, and when are they closed?"
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "Pizza on the Phone",
+   "lines": [
+    [
+     "Waiter",
+     "Hello, Pizza Roma! How can I help you?"
+    ],
+    [
+     "Ana",
+     "Hi! Can I have a large pizza, please?"
+    ],
+    [
+     "Waiter",
+     "Sure. Do you want olives on it?"
+    ],
+    [
+     "Ana",
+     "No, thanks. My brother can’t eat them."
+    ],
+    [
+     "Waiter",
+     "No problem. That’s eight dollars."
+    ],
+    [
+     "Ana",
+     "Do I have to pay now?"
+    ],
+    [
+     "Waiter",
+     "No, you don’t. You can pay at the door."
+    ]
+   ],
+   "hint": "First the pizza, then the olives, then the money."
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "Lost at the Market",
+   "lines": [
+    [
+     "Police officer",
+     "Hello, little girl. Are you lost?"
+    ],
+    [
+     "Zoe",
+     "No, my mom is lost! I can’t find her."
+    ],
+    [
+     "Police officer",
+     "I see. What is she wearing?"
+    ],
+    [
+     "Zoe",
+     "A red hat."
+    ],
+    [
+     "Police officer",
+     "Is that her, next to the cheese?"
+    ],
+    [
+     "Zoe",
+     "Yes! Mom, you have to stay with me!"
+    ]
+   ],
+   "hint": "The officer needs some information before he can find Mom."
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "No Homework Today?",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Sam, where is your homework?"
+    ],
+    [
+     "Sam",
+     "It’s on my computer. I can’t print it."
+    ],
+    [
+     "Ms. Rosa",
+     "You don’t have to print it. You can write it by hand."
+    ],
+    [
+     "Sam",
+     "But my hand hurts!"
+    ],
+    [
+     "Ms. Rosa",
+     "Really? Then you can’t play volleyball today."
+    ],
+    [
+     "Sam",
+     "Oh! It’s much better now!"
+    ]
+   ],
+   "hint": "Each answer uses an idea from the line before: print, hand, volleyball."
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "In the Recording Studio",
+   "lines": [
+    [
+     "Mia",
+     "Can I start singing now?"
+    ],
+    [
+     "Engineer",
+     "Not yet. You have to wait for the red light."
+    ],
+    [
+     "Mia",
+     "I can see it! It’s on."
+    ],
+    [
+     "Engineer",
+     "Good. But you can’t wear that bracelet. It makes noise."
+    ],
+    [
+     "Mia",
+     "OK, it’s in my pocket now."
+    ],
+    [
+     "Engineer",
+     "Perfect. One, two, three, go!"
+    ]
+   ],
+   "hint": "What does “it” mean in each line?"
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "A New Game",
+   "lines": [
+    [
+     "Leo",
+     "Do you want to play “Silent Zoo”?"
+    ],
+    [
+     "Ana",
+     "Maybe. What do we have to do?"
+    ],
+    [
+     "Leo",
+     "One player has to be an animal, but he can’t make a sound."
+    ],
+    [
+     "Ana",
+     "So how can I guess the animal?"
+    ],
+    [
+     "Leo",
+     "You have to look at his hands and feet."
+    ],
+    [
+     "Ana",
+     "OK, I’m looking. … You’re a penguin!"
+    ]
+   ],
+   "hint": "First the name of the game, then the rules, then the first try."
+  },
+  {
+   "bank": "mixed-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "Grandpa’s New Tablet",
+   "lines": [
+    [
+     "Grandpa",
+     "Mia, can you help me with this tablet?"
+    ],
+    [
+     "Mia",
+     "Sure, Grandpa. What’s the problem?"
+    ],
+    [
+     "Grandpa",
+     "I can’t hear the music."
+    ],
+    [
+     "Mia",
+     "Do you have your headphones on?"
+    ],
+    [
+     "Grandpa",
+     "No. Do I have to wear them?"
+    ],
+    [
+     "Mia",
+     "Yes, you do. The music is in the headphones!"
+    ]
+   ],
+   "hint": "First he asks for help. Then he explains the problem."
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 1,
+   "title": "Mia at the Fire Station",
+   "rows": [
+    [
+     "Mia / try on a helmet (OK)",
+     "Mia can try on a helmet."
+    ],
+    [
+     "she / touch the red button (not OK)",
+     "She can’t touch the red button."
+    ],
+    [
+     "visitors / wear a yellow vest (rule)",
+     "Visitors have to wear a yellow vest."
+    ],
+    [
+     "Mia / buy a ticket (not necessary)",
+     "Mia doesn’t have to buy a ticket."
+    ]
+   ],
+   "hint": "OK, not OK, a rule or not necessary? Then look at the person."
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 1,
+   "title": "A Job in the Bakery",
+   "rows": [
+    [
+     "the baker / start work at four (rule)",
+     "The baker has to start work at four."
+    ],
+    [
+     "he / wear a suit (not necessary)",
+     "He doesn’t have to wear a suit."
+    ],
+    [
+     "he / eat warm bread (OK)",
+     "He can eat warm bread."
+    ],
+    [
+     "cats / come into the kitchen (not OK)",
+     "Cats can’t come into the kitchen."
+    ]
+   ],
+   "hint": "One person or more? The baker is one person, but cats …"
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 2,
+   "title": "Questions before the Camp",
+   "rows": [
+    [
+     "we / bring lunch? (necessary?)",
+     "Do we have to bring lunch?"
+    ],
+    [
+     "I / take my camera? (OK?)",
+     "Can I take my camera?"
+    ],
+    [
+     "Leo / share a tent? (necessary?)",
+     "Does Leo have to share a tent?"
+    ],
+    [
+     "where / we / wash our clothes? (possible?)",
+     "Where can we wash our clothes?"
+    ]
+   ],
+   "hint": "“Necessary?” and “OK?” need different questions. Don’t forget the question mark."
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 2,
+   "title": "Superhero Rules",
+   "rows": [
+    [
+     "a superhero / fly at night (OK)",
+     "A superhero can fly at night."
+    ],
+    [
+     "he / help people every day (rule)",
+     "He has to help people every day."
+    ],
+    [
+     "he / tell his real name (not OK)",
+     "He can’t tell his real name."
+    ],
+    [
+     "his cat / wear a cape (not necessary)",
+     "His cat doesn’t have to wear a cape."
+    ]
+   ],
+   "hint": "Every line is about one person or one animal."
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 2,
+   "title": "A Week without My Phone",
+   "rows": [
+    [
+     "I / call my friends (not possible)",
+     "I can’t call my friends."
+    ],
+    [
+     "I / write letters (possible)",
+     "I can write letters."
+    ],
+    [
+     "my sister / wake me up (necessary)",
+     "My sister has to wake me up."
+    ],
+    [
+     "I / answer messages (not necessary)",
+     "I don’t have to answer messages."
+    ]
+   ],
+   "hint": "Three lines are about “I.” Which one is different?"
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 1,
+   "title": "At the Penguin House",
+   "rows": [
+    [
+     "the penguins / swim fast (possible)",
+     "The penguins can swim fast."
+    ],
+    [
+     "they / fly (not possible)",
+     "They can’t fly."
+    ],
+    [
+     "the keeper / count them at night (necessary)",
+     "The keeper has to count them at night."
+    ],
+    [
+     "they / wear a coat (not necessary)",
+     "They don’t have to wear a coat."
+    ]
+   ],
+   "hint": "Penguins are “they.” The keeper is “he” or “she.”"
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 2,
+   "title": "The “Frozen Statue” Game",
+   "rows": [
+    [
+     "the dancers / stop with the music (rule)",
+     "The dancers have to stop with the music."
+    ],
+    [
+     "a statue / laugh (not OK)",
+     "A statue can’t laugh."
+    ],
+    [
+     "it / close its eyes (OK)",
+     "It can close its eyes."
+    ],
+    [
+     "the winner / dance again (not necessary)",
+     "The winner doesn’t have to dance again."
+    ]
+   ],
+   "hint": "Read the word in ( ) first. Then choose the helper words."
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 3,
+   "title": "Answers from the Swimming Coach",
+   "rows": [
+    [
+     "Can I wear goggles? (yes)",
+     "Yes, you can."
+    ],
+    [
+     "Does my sister have to dive? (no)",
+     "No, she doesn’t."
+    ],
+    [
+     "Do I have to take a shower first? (yes)",
+     "Yes, you do."
+    ],
+    [
+     "Can my dogs swim here? (no)",
+     "No, they can’t."
+    ]
+   ],
+   "hint": "Write short answers. The first word of the question helps you."
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 3,
+   "title": "One Can, One Can’t",
+   "rows": [
+    [
+     "Leo / climb the rope (possible) – Ana (not possible)",
+     "Leo can climb the rope, but Ana can’t."
+    ],
+    [
+     "Sam / get up early (necessary) – Mia (not necessary)",
+     "Sam has to get up early, but Mia doesn’t.",
+     "Sam has to get up early, but Mia doesn’t have to."
+    ],
+    [
+     "the twins / skate (possible) – their dad (not possible)",
+     "The twins can skate, but their dad can’t."
+    ]
+   ],
+   "hint": "Join two people with “but.” The second part is short."
+  },
+  {
+   "bank": "mixed-write",
+   "type": "write",
+   "level": 2,
+   "title": "Life on the Space Station",
+   "rows": [
+    [
+     "the astronauts / drink from bags (necessary)",
+     "The astronauts have to drink from bags."
+    ],
+    [
+     "they / walk on the floor (not possible)",
+     "They can’t walk on the floor."
+    ],
+    [
+     "Captain Lee / see sixteen sunrises a day (possible)",
+     "Captain Lee can see sixteen sunrises a day."
+    ],
+    [
+     "she / wash her uniform (not necessary)",
+     "She doesn’t have to wash her uniform."
+    ]
+   ],
+   "hint": "Look at the person first: they or she?"
+  },
+  {
+   "bank": "words-riddles",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "It has two arms, but it can’t hug you. You have to carry it on your back.",
+   "options": [
+    "a backpack",
+    "a jacket",
+    "a chair"
+   ],
+   "explain": "a backpack",
+   "hint": "Your books and your lunch can be in it."
+  },
+  {
+   "bank": "words-riddles",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "It has to be strong, because the snow sits on it all winter.",
+   "options": [
+    "a roof",
+    "a floor",
+    "a door"
+   ],
+   "explain": "a roof",
+   "hint": "It is the top part of a house."
+  },
+  {
+   "bank": "words-riddles",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "It has a door and a number, but nobody can live in it. Your books can stay there.",
+   "options": [
+    "a locker",
+    "a library",
+    "an office"
+   ],
+   "explain": "a locker",
+   "hint": "There are many of them in the school hall."
+  },
+  {
+   "bank": "words-riddles",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "It’s short. You can’t open your book, and you have to write your name first.",
+   "options": [
+    "a quiz",
+    "a comic",
+    "a field trip"
+   ],
+   "explain": "a quiz",
+   "hint": "Your teacher reads your answers."
+  },
+  {
+   "bank": "words-riddles",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "This person has to sit all day at work, but travels a long way every day.",
+   "options": [
+    "a bus driver",
+    "a librarian",
+    "a principal"
+   ],
+   "explain": "a bus driver",
+   "hint": "The chair moves, too!"
+  },
+  {
+   "bank": "school-talk",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Sam",
+     "Excuse me. Can I change my seat?"
+    ],
+    [
+     "Flight attendant",
+     "___ The plane is going down now."
+    ],
+    [
+     "Sam",
+     "OK. How long do I have to wait?"
+    ],
+    [
+     "Flight attendant",
+     "About ten minutes."
+    ]
+   ],
+   "options": [
+    "Not now. You have to stay in your seat.",
+    "Yes, of course you can.",
+    "No, you don’t have to change it."
+   ],
+   "hint": "Sam has to wait. So what is the answer?"
+  },
+  {
+   "bank": "school-talk",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Zoe",
+     "Can I play in the match tomorrow?"
+    ],
+    [
+     "Doctor",
+     "___ Your foot isn’t ready."
+    ],
+    [
+     "Zoe",
+     "Oh no! Can I watch it?"
+    ],
+    [
+     "Doctor",
+     "Of course. You can sit with your team."
+    ]
+   ],
+   "options": [
+    "No, I’m sorry, you can’t.",
+    "No, you don’t have to.",
+    "Yes, but be careful."
+   ],
+   "hint": "Is it a choice for Zoe, or is it not OK?"
+  },
+  {
+   "bank": "school-talk",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Ana",
+     "This comic is four dollars. ___"
+    ],
+    [
+     "Seller",
+     "No, you don’t. Your mom can pay with her card."
+    ],
+    [
+     "Ana",
+     "Great! She’s right behind me."
+    ]
+   ],
+   "options": [
+    "Do I have to pay in cash?",
+    "Can I pay by card?",
+    "Does my mom have to come in?"
+   ],
+   "hint": "Look at the first three words of the seller’s answer."
+  },
+  {
+   "bank": "school-talk",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Grandpa",
+     "This box is so heavy!"
+    ],
+    [
+     "Leo",
+     "___"
+    ],
+    [
+     "Grandpa",
+     "Thank you, Leo! You take that side."
+    ]
+   ],
+   "options": [
+    "Let me help you.",
+    "Can you help me?",
+    "You’re welcome."
+   ],
+   "hint": "Who needs help here, and who gives it?"
+  },
+  {
+   "bank": "school-talk",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Mia",
+     "Can you lend me your umbrella, Dad?"
+    ],
+    [
+     "Dad",
+     "___"
+    ],
+    [
+     "Mia",
+     "No problem. I’m back at four."
+    ]
+   ],
+   "options": [
+    "Yes, but you have to bring it back before five.",
+    "Yes, and you don’t have to bring it back.",
+    "No, sorry. I can’t find it."
+   ],
+   "hint": "Why does Mia say the time?"
+  },
+  {
+   "bank": "school-life",
+   "type": "mcq",
+   "level": 1,
+   "prompt": "The lesson starts at nine. It’s ten past nine, and Sam is at the classroom door. What does he have to say?",
+   "options": [
+    "“Sorry, I’m late.”",
+    "“Good job, everybody!”",
+    "“You’re welcome.”"
+   ],
+   "explain": "“Sorry, I’m late.”",
+   "hint": "Look at the two times."
+  },
+  {
+   "bank": "school-life",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Leo’s permission form is on his desk, but his parents’ names aren’t on it. Can he go on the trip?",
+   "options": [
+    "Not yet. His parents have to sign it first.",
+    "Yes. He doesn’t have to do anything.",
+    "Yes. He can sign it for them."
+   ],
+   "explain": "Not yet. His parents have to sign it first.",
+   "hint": "Who has to say yes to the trip?"
+  },
+  {
+   "bank": "school-life",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Four pupils have to share one computer. What is a fair rule?",
+   "options": [
+    "“Everybody can use it for ten minutes.”",
+    "“The fastest pupil can keep it.”",
+    "“Only two of us can use it.”"
+   ],
+   "explain": "“Everybody can use it for ten minutes.”",
+   "hint": "“Fair” means it is good for all four."
+  },
+  {
+   "bank": "school-life",
+   "type": "mcq",
+   "level": 1,
+   "prompt": "A new pupil can’t find the gym. What is the kindest answer?",
+   "options": [
+    "“Come with me. I can show you.”",
+    "“You have to find it alone.”",
+    "“You don’t have to play.”"
+   ],
+   "explain": "“Come with me. I can show you.”",
+   "hint": "Which answer really helps?"
+  },
+  {
+   "bank": "school-life",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "On the trip, Leo looks around. He can’t see his group! Which rule helps him now?",
+   "options": [
+    "“Stay in one place and wait for us.”",
+    "“Go home alone.”",
+    "“Look for us in every street.”"
+   ],
+   "explain": "“Stay in one place and wait for us.”",
+   "hint": "The teacher is looking for him. How can she find him fast?"
+  }
+ ],
+ "cards": {
+  "mixwords-jump": {
+   "title": "Kangaroo Trampoline Park",
+   "text": "Everybody has to wear special socks. You don’t have to buy them: they are free. One ticket is for one hour. Children under six can jump only with an adult. You can’t wear a watch or take food on the trampolines."
+  },
+  "mixwords-parrot": {
+   "title": "The Parrot Game",
+   "text": "Sit in a circle. The first player says a word. The next player has to say all the words again and add a new one. You can use any language, but you can’t write anything down. Do you forget a word? You have to make a parrot noise, but you don’t have to leave the game."
+  },
+  "mixwords-ship": {
+   "title": "A Night on the Sea Star",
+   "text": "Every passenger has to come to the safety lesson at five. You can visit the captain before dinner, but you can’t touch the buttons in his room. Children under four don’t have to pay for ice cream. Everybody has to be inside after ten."
+  }
+ },
+ "passages": {
+  "first-day": {
+   "title": "Leo’s First Day",
+   "text": "It’s Leo’s first day at his new school. In the hall, one of his books falls. “Let me help you,” says Mia, and she picks it up.\n\n“Do I have to carry all my books every day?” asks Leo. “No, you don’t,” says Mia. “You can leave them in your locker. But you can’t open it without your number.”\n\nAt noon, Leo is in front of locker 47. It doesn’t open! Mia laughs. “Leo, you can’t put your books in there. That’s my locker. Yours is 74!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Why does Mia pick up a book?",
+     "options": [
+      "Leo’s book is on the floor.",
+      "She has to read it for class.",
+      "It’s her book."
+     ],
+     "hint": "What happens in the hall?"
+    },
+    {
+     "level": 1,
+     "prompt": "What isn’t necessary for Leo?",
+     "options": [
+      "Carrying all his books every day.",
+      "Remembering his locker number.",
+      "Coming to school every day."
+     ],
+     "hint": "Find Mia’s answer to his first question."
+    },
+    {
+     "level": 2,
+     "prompt": "What does Leo have to know?",
+     "options": [
+      "The number of his locker.",
+      "The names of all his books.",
+      "The way to Mia’s house."
+     ],
+     "hint": "Think: what does he need for the door of his locker?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why can’t Leo open locker 47?",
+     "options": [
+      "It isn’t his locker.",
+      "It is broken.",
+      "It is full of books."
+     ],
+     "hint": "Read the last two sentences."
+    },
+    {
+     "level": 2,
+     "prompt": "What does “it” mean in “It doesn’t open”?",
+     "options": [
+      "The locker.",
+      "The school door.",
+      "The book."
+     ],
+     "hint": "Read the sentence before."
+    },
+    {
+     "level": 3,
+     "prompt": "What is Leo’s mistake at noon?",
+     "options": [
+      "He mixes up two numbers.",
+      "He forgets his books at home.",
+      "He is late for lunch."
+     ],
+     "hint": "Look closely at 47 and 74."
+    }
+   ]
+  },
+  "photo-day": {
+   "title": "Two Schools, Two Rules",
+   "text": "Hi Eren,\n\nTomorrow is photo day! We have to wear a white shirt and black shoes. Leo has to wear a blue tie, too, but I don’t have to. Lucky me! What are the rules at your school?\n\nAna\n\nHi Ana,\n\nWe can wear any color, but we can’t wear hats. My favorite T-shirt is green. There is only one problem: the wall behind us is green, too! In the photo, you can only see my head and my arms. Now Mom says I have to find another color.\n\nEren",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Who has to wear a tie?",
+     "options": [
+      "Leo.",
+      "Ana.",
+      "Eren."
+     ],
+     "hint": "Ana writes about it in the first e-mail."
+    },
+    {
+     "level": 1,
+     "prompt": "What is not OK in the photo at Eren’s school?",
+     "options": [
+      "A hat.",
+      "A green T-shirt.",
+      "A white shirt."
+     ],
+     "hint": "Find “but” in Eren’s e-mail."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Ana write “Lucky me!”?",
+     "options": [
+      "A tie isn’t necessary for her.",
+      "She has new black shoes.",
+      "She doesn’t have to be in the photo."
+     ],
+     "hint": "Read the sentence before “Lucky me!”"
+    },
+    {
+     "level": 2,
+     "prompt": "What is the problem with Eren’s T-shirt?",
+     "options": [
+      "It is the same color as the wall.",
+      "It is too small for him.",
+      "It is against the school rules."
+     ],
+     "hint": "Why can you only see his head and his arms?"
+    },
+    {
+     "level": 2,
+     "prompt": "What is true about both schools?",
+     "options": [
+      "There is a rule about clothes.",
+      "Everybody has to wear white.",
+      "Pupils can wear any color."
+     ],
+     "hint": "Check each sentence with Ana’s school and with Eren’s school."
+    },
+    {
+     "level": 3,
+     "prompt": "What does Eren probably do next?",
+     "options": [
+      "He looks for a red or blue T-shirt.",
+      "He paints the wall.",
+      "He buys a tie like Leo’s."
+     ],
+     "hint": "What does his mom say?"
+    }
+   ]
+  },
+  "boat-school": {
+   "title": "A Classroom on the Water",
+   "text": "SCHOOL NEWS\n\nNila lives in Bangladesh. In the rainy season, there is water everywhere, and she can’t walk to school. She doesn’t have to! Her school is a boat, and it stops near her house every morning.\n\n“We have to wait for our teacher before we get on,” says Nila. “We can’t run, and we can’t all stand on one side. Can you guess why?”\n\nThere are desks, books and a computer on board. After class, Nila can take a book home. She has to keep it dry!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Why does Nila’s school come to her by boat?",
+     "options": [
+      "She can’t get to school on foot.",
+      "She lives far away from the river.",
+      "Her teacher can’t drive a bus."
+     ],
+     "hint": "What is the weather like, and what is on the ground?"
+    },
+    {
+     "level": 1,
+     "prompt": "What do the children have to do before they get on?",
+     "options": [
+      "Wait for the teacher.",
+      "Take a book from home.",
+      "Stand on one side."
+     ],
+     "hint": "Listen to Nila. Find “before.”"
+    },
+    {
+     "level": 3,
+     "prompt": "Why can’t all the children stand on one side?",
+     "options": [
+      "The boat can turn over.",
+      "The desks can get wet.",
+      "The teacher can’t hear them."
+     ],
+     "hint": "Imagine a small boat with everybody on the left."
+    },
+    {
+     "level": 2,
+     "prompt": "What does “it” mean in “She has to keep it dry”?",
+     "options": [
+      "The book.",
+      "The boat.",
+      "The computer."
+     ],
+     "hint": "What does Nila take home?"
+    },
+    {
+     "level": 2,
+     "prompt": "Which sentence is NOT true?",
+     "options": [
+      "Nila has to walk to the boat for an hour.",
+      "There is a computer on the boat.",
+      "The children can’t run on the boat."
+     ],
+     "hint": "Where does the boat stop?"
+    },
+    {
+     "level": 2,
+     "prompt": "What kind of text is this?",
+     "options": [
+      "A text in a school newspaper.",
+      "A letter from a teacher.",
+      "A list of rules for sailors."
+     ],
+     "hint": "Look at the first line of the text."
+    }
+   ]
+  },
+  "forest-school": {
+   "title": "A Lesson under the Trees",
+   "text": "Friday\n\nToday our classroom has no walls! We are in the forest with Ms. Rosa. We can sit on the logs, and we don’t have to whisper. But when Ms. Rosa rings her little bell, everybody has to stop and listen.\n\nEach of us has to find five different leaves and draw them. We can’t pick flowers, and we can’t go past the red rope.\n\nLeo is sad. He has only four leaves. “You don’t have to look far,” I tell him. The fifth leaf is in his hair!\n\nAna",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Whose diary is this?",
+     "options": [
+      "Ana’s.",
+      "Leo’s.",
+      "Ms. Rosa’s."
+     ],
+     "hint": "Where do people write their names in a diary or a letter?"
+    },
+    {
+     "level": 1,
+     "prompt": "The bell rings. What do the children have to do?",
+     "options": [
+      "Stop and listen.",
+      "Go home.",
+      "Look for flowers."
+     ],
+     "hint": "Read the sentence with “bell.”"
+    },
+    {
+     "level": 2,
+     "prompt": "“Our classroom has no walls.” What does Ana mean?",
+     "options": [
+      "The lesson is outside.",
+      "The school is very old.",
+      "The classroom is very big."
+     ],
+     "hint": "Where are the children today?"
+    },
+    {
+     "level": 2,
+     "prompt": "What is the red rope for?",
+     "options": [
+      "It shows how far they can go.",
+      "It holds the logs together.",
+      "It is for a jumping game."
+     ],
+     "hint": "What can’t they do near the rope?"
+    },
+    {
+     "level": 2,
+     "prompt": "What is OK in this lesson?",
+     "options": [
+      "Talking to a friend.",
+      "Picking a flower.",
+      "Walking past the rope."
+     ],
+     "hint": "“We don’t have to whisper.” What does that mean?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why doesn’t Leo have to look far?",
+     "options": [
+      "The last leaf is on his head.",
+      "Ana has a leaf for him.",
+      "Four leaves are enough."
+     ],
+     "hint": "The last sentence is funny. Why?"
+    }
+   ]
+  },
+  "tree-school": {
+   "title": "A Tree in the Classroom",
+   "text": "HELLO, NEW PUPILS!\n\nI’m ninety years old, and I live in your classroom. I’m too tall for it, so I grow through a hole in the roof. Here are my rules:\n\nYou can read under my branches.\n\nYou can’t climb me during a lesson.\n\nYou have to water me on Mondays.\n\nYou don’t have to pick up my leaves every day. Once a week is fine.\n\nWhen it rains, some water comes in. Then your teacher has to sit next to me. Don’t worry, she has a big umbrella!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Who is speaking in this text?",
+     "options": [
+      "The tree.",
+      "The teacher.",
+      "An old pupil."
+     ],
+     "hint": "Who is ninety years old and too tall?"
+    },
+    {
+     "level": 1,
+     "prompt": "What do the pupils have to do on Mondays?",
+     "options": [
+      "Give the tree water.",
+      "Pick up the leaves.",
+      "Sit under the umbrella."
+     ],
+     "hint": "Find “Mondays.”"
+    },
+    {
+     "level": 2,
+     "prompt": "Which pupil is following the rules?",
+     "options": [
+      "Mia is reading under the branches.",
+      "Sam is climbing the tree in a lesson.",
+      "Leo never picks up a leaf."
+     ],
+     "hint": "Check each pupil with the list."
+    },
+    {
+     "level": 2,
+     "prompt": "What is true about the leaves?",
+     "options": [
+      "Pupils have to pick them up every week.",
+      "Pupils have to pick them up every day.",
+      "Pupils can’t touch them."
+     ],
+     "hint": "“Once a week is fine.”"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does water come into the classroom?",
+     "options": [
+      "There is a hole in the roof.",
+      "The pupils water the tree too much.",
+      "The teacher leaves the window open."
+     ],
+     "hint": "How can the tree be taller than the classroom?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does the teacher need an umbrella indoors?",
+     "options": [
+      "She sits next to the tree on rainy days.",
+      "She has to go out in the rain.",
+      "The leaves fall on her books."
+     ],
+     "hint": "Put two sentences together: the rain and her place."
+    }
+   ]
+  },
+  "zoo-trip": {
+   "title": "Trip to the Zoo",
+   "text": "Dear families,\n\nOur zoo trip is on Friday. Every child has to bring a signed form and a water bottle. They don’t have to bring lunch: the zoo café cooks for us. They can bring a camera, but phones have to stay at home.\n\nOne more thing: please, no straw hats! Gina the giraffe can reach very far over the fence, and she thinks hats are salad.\n\nSam, please tell your dad about Gina. He is coming with us, and we all know his hat!\n\nMs. Rosa",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What does every child have to bring?",
+     "options": [
+      "A form and some water.",
+      "Lunch and some water.",
+      "A form and a camera."
+     ],
+     "hint": "Find “has to bring.”"
+    },
+    {
+     "level": 1,
+     "prompt": "Why don’t the children have to bring lunch?",
+     "options": [
+      "They can eat at the zoo café.",
+      "They are at home at noon.",
+      "They can’t eat at the zoo."
+     ],
+     "hint": "Who cooks on Friday?"
+    },
+    {
+     "level": 2,
+     "prompt": "Mia wants to take photos at the zoo. What can she use?",
+     "options": [
+      "A camera.",
+      "Her phone.",
+      "Her phone or a camera."
+     ],
+     "hint": "One of the two things has to stay at home."
+    },
+    {
+     "level": 2,
+     "prompt": "Why are straw hats a bad idea?",
+     "options": [
+      "The giraffe can eat them.",
+      "They are too hot in summer.",
+      "People behind them can’t see."
+     ],
+     "hint": "What does Gina think about hats?"
+    },
+    {
+     "level": 3,
+     "prompt": "What do we know about Sam’s dad?",
+     "options": [
+      "He often wears a straw hat.",
+      "He works at the zoo.",
+      "He can’t come on Friday."
+     ],
+     "hint": "“We all know his hat!”"
+    },
+    {
+     "level": 2,
+     "prompt": "Who is this letter for?",
+     "options": [
+      "The children’s parents.",
+      "The zoo workers.",
+      "The cook at the café."
+     ],
+     "hint": "Look at the first line."
+    }
+   ]
+  },
+  "mixed-story-museum": {
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What can the children do in the museum?",
+     "options": [
+      "Take photos without a flash.",
+      "Touch the dinosaur.",
+      "Go around alone."
+     ],
+     "hint": "Read the teacher’s rules on the bus."
+    },
+    {
+     "level": 1,
+     "prompt": "What isn’t necessary today?",
+     "options": [
+      "Writing.",
+      "Staying together.",
+      "Listening to the teacher."
+     ],
+     "hint": "Which rule has “don’t have to”?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does the sign next to the dinosaur probably say?",
+     "options": [
+      "“Please don’t touch.”",
+      "“No photos.”",
+      "“Please sit down.”"
+     ],
+     "hint": "What does Sam want to do?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Ana draw?",
+     "options": [
+      "Because she likes drawing.",
+      "Because Ms. Rosa tells her to.",
+      "Because she can’t take photos."
+     ],
+     "hint": "Is drawing a rule for Ana?"
+    },
+    {
+     "level": 3,
+     "prompt": "How many children are in the class?",
+     "options": [
+      "Twenty-four.",
+      "Twenty-three.",
+      "Twenty-two."
+     ],
+     "hint": "Ms. Rosa counts the children, but one isn’t there."
+    },
+    {
+     "level": 2,
+     "prompt": "Which rule does Ana forget?",
+     "options": [
+      "“We have to stay together.”",
+      "“You can’t use a flash.”",
+      "“You don’t have to write.”"
+     ],
+     "hint": "Why does everyone have to go back?"
+    },
+    {
+     "level": 2,
+     "prompt": "What happens first?",
+     "options": [
+      "Ms. Rosa explains the rules.",
+      "Ana sits down on the floor.",
+      "Ms. Rosa counts the children."
+     ],
+     "hint": "Look at the beginning of the story."
+    },
+    {
+     "level": 2,
+     "prompt": "Three visitors are watching Ana. Why?",
+     "options": [
+      "They like her picture.",
+      "They can’t see the dinosaur.",
+      "They have to wait for the guide."
+     ],
+     "hint": "What is Ana doing on the floor?"
+    },
+    {
+     "level": 3,
+     "prompt": "How does the story end for Ana?",
+     "options": [
+      "Her mistake brings her a nice surprise.",
+      "She has to pay for her picture.",
+      "She can’t come to the museum again."
+     ],
+     "hint": "What does the guide ask her?"
+    }
+   ]
+  },
+  "mixed-story-newboy": {
+   "text": "Deniz is new in Leo’s class. His old school is far away, in the mountains. At break, everybody asks him questions.\n\n“Do pupils have to wear a uniform there?” asks Mia. “No, they don’t,” says Deniz. “But in winter, they have to wear boots in class!” “Can they go home for lunch?” asks Sam. “Yes, they can. The village is small. My old house is two minutes from the school.”\n\nLeo tells him about this school. “We have to wear a uniform, and we can’t run in the hall. But we don’t have to bring food. The cafeteria is great.”\n\nDeniz is quiet for a moment. “I miss my old teacher,” he says. “Can I write to her from here?” “Of course!” says Ana. “And you don’t have to do it alone. We can all write something!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where is Deniz’s old school?",
+     "options": [
+      "In the mountains.",
+      "By the sea.",
+      "In a big city."
+     ],
+     "hint": "Read the first part."
+    },
+    {
+     "level": 1,
+     "prompt": "What do the pupils there have to wear in winter?",
+     "options": [
+      "Boots.",
+      "A uniform.",
+      "A tie."
+     ],
+     "hint": "Think of the weather in the mountains."
+    },
+    {
+     "level": 2,
+     "prompt": "Why can the pupils there go home for lunch?",
+     "options": [
+      "The village is very small.",
+      "The school has no lunch break.",
+      "A bus takes them home."
+     ],
+     "hint": "How far is Deniz’s old house from the school?"
+    },
+    {
+     "level": 2,
+     "prompt": "Which rule is only at Leo’s school?",
+     "options": [
+      "Pupils have to wear a uniform.",
+      "Pupils have to wear boots in class.",
+      "Pupils can go home for lunch."
+     ],
+     "hint": "Compare the two schools."
+    },
+    {
+     "level": 2,
+     "prompt": "Why don’t the pupils have to bring food to Leo’s school?",
+     "options": [
+      "They can eat in the cafeteria.",
+      "They can go home at noon.",
+      "They can’t eat at school."
+     ],
+     "hint": "Where do they have lunch?"
+    },
+    {
+     "level": 2,
+     "prompt": "How does Deniz feel when he is quiet?",
+     "options": [
+      "A little sad.",
+      "Very angry.",
+      "Bored."
+     ],
+     "hint": "Read his next words. Who is he thinking about?"
+    },
+    {
+     "level": 2,
+     "prompt": "Who does “her” mean in “Can I write to her?”",
+     "options": [
+      "His old teacher.",
+      "Ana.",
+      "His mom."
+     ],
+     "hint": "Read the sentence before."
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Ana say, “You don’t have to do it alone”?",
+     "options": [
+      "She and the others want to help.",
+      "She thinks Deniz can’t write.",
+      "She wants to go to the mountains."
+     ],
+     "hint": "Read Ana’s last sentence."
+    },
+    {
+     "level": 3,
+     "prompt": "What is probably in the letter?",
+     "options": [
+      "Lines from many children.",
+      "Only Deniz’s name.",
+      "A list of uniform rules."
+     ],
+     "hint": "“We can all …” What does Ana want to do?"
+    }
+   ]
+  },
+  "mixed-story-island": {
+   "bank": "mixed-story",
+   "title": "Welcome to Backwards Island!",
+   "text": "Dear visitor, please read our rules:\n\n1. You can’t walk forward on the beach. You have to walk backward.\n\n2. In the morning, you have to say “Good night!”\n\n3. You can eat your ice cream first, but then you have to finish your soup.\n\n4. You don’t have to pay in our shops. The shop has to give YOU a coin!\n\n5. Children don’t have to go to bed at night, but everybody has to sleep at lunchtime.\n\nQuestions? You can ask our king at any time. He is seven years old.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What do people say here at eight in the morning?",
+     "options": [
+      "“Good night!”",
+      "“Good morning!”",
+      "“Goodbye!”"
+     ],
+     "hint": "Read rule 2."
+    },
+    {
+     "level": 2,
+     "prompt": "Mia takes a banana from a shop. What happens?",
+     "options": [
+      "She gets a coin.",
+      "She has to pay a coin.",
+      "She has to give the banana back."
+     ],
+     "hint": "Who has to give the money here?"
+    },
+    {
+     "level": 1,
+     "prompt": "When does everybody have to sleep?",
+     "options": [
+      "In the middle of the day.",
+      "At night.",
+      "After breakfast."
+     ],
+     "hint": "When do people have lunch?"
+    },
+    {
+     "level": 2,
+     "prompt": "What comes after the ice cream?",
+     "options": [
+      "Soup.",
+      "Cake.",
+      "Sleep."
+     ],
+     "hint": "Read rule 3 to the end."
+    },
+    {
+     "level": 3,
+     "prompt": "Which visitor is following the rules?",
+     "options": [
+      "Sam is walking backward to the sea.",
+      "Leo is running forward on the beach.",
+      "Ana is leaving her soup on the table."
+     ],
+     "hint": "Check each visitor with rules 1 and 3."
+    },
+    {
+     "level": 3,
+     "prompt": "What is surprising about the king?",
+     "options": [
+      "He is a child.",
+      "He can’t answer questions.",
+      "He is always asleep."
+     ],
+     "hint": "How old is he?"
+    }
+   ]
+  },
+  "mixed-story-chat": {
+   "bank": "mixed-story",
+   "title": "The Class Chat",
+   "text": "Mia: Tomorrow is Ms. Rosa’s birthday! It’s a surprise, so we can’t tell her.\n\nLeo: Can I bring a cake?\n\nMia: Yes, but Ana can’t eat nuts.\n\nLeo: OK, a banana cake. Do we have to buy a present?\n\nAna: No, we don’t. We can make a big card.\n\nSam: I have to be at the dentist at nine. Can we start at ten?\n\nMia: Sure. Before she comes in, everybody has to hide.\n\nMs. Rosa: What a nice plan! Ten o’clock is fine for me, and I love banana cake.\n\nLeo: Oh no! Wrong chat!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What are the children planning?",
+     "options": [
+      "A surprise for their teacher.",
+      "A birthday party for Ana.",
+      "A visit to the dentist."
+     ],
+     "hint": "Whose birthday is it?"
+    },
+    {
+     "level": 1,
+     "prompt": "Why does Leo choose a banana cake?",
+     "options": [
+      "It’s OK for Ana, too.",
+      "It’s easy to make.",
+      "Sam doesn’t like nuts."
+     ],
+     "hint": "Who has a problem with some cakes?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why can’t they start at nine?",
+     "options": [
+      "Sam can’t be there.",
+      "The cake isn’t ready.",
+      "Ms. Rosa has to work."
+     ],
+     "hint": "Who has to go somewhere first?"
+    },
+    {
+     "level": 2,
+     "prompt": "Which thing is not necessary?",
+     "options": [
+      "A present from a shop.",
+      "A quiet place to hide.",
+      "A cake without nuts."
+     ],
+     "hint": "Find “No, we don’t.”"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Leo write “Oh no!”?",
+     "options": [
+      "Ms. Rosa can read the chat.",
+      "Ms. Rosa can’t come at ten.",
+      "Ms. Rosa doesn’t like bananas."
+     ],
+     "hint": "Who is writing just before Leo?"
+    },
+    {
+     "level": 3,
+     "prompt": "What can’t the children do now?",
+     "options": [
+      "Surprise Ms. Rosa.",
+      "Make a card.",
+      "Start at ten."
+     ],
+     "hint": "What does Ms. Rosa know now?"
+    }
+   ]
+  },
+  "mixed-story-castle": {
+   "bank": "mixed-story",
+   "title": "Night Tour at Grey Castle",
+   "text": "Every Saturday, 8–10 p.m.\n\nTickets: adults $6, children $3. Children under five don’t have to pay, but they have to hold an adult’s hand.\n\nEvery visitor has to bring a flashlight. There are no lamps in the castle!\n\nYou can wear a costume if you like.\n\nYou can’t use the east stairs. They are 600 years old, and some steps are missing.\n\nCan you hear small feet behind you? You don’t have to be afraid. It’s only Boris. He lives here, and he has to catch the mice.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What does every visitor have to bring?",
+     "options": [
+      "A flashlight.",
+      "A costume.",
+      "A lamp for the castle."
+     ],
+     "hint": "What do you need in a dark place?"
+    },
+    {
+     "level": 2,
+     "prompt": "Dad, Leo (ten) and his sister (four) go to the castle. How much do they have to pay?",
+     "options": [
+      "$9",
+      "$12",
+      "$6"
+     ],
+     "hint": "How old is the sister? Then add the other two tickets."
+    },
+    {
+     "level": 1,
+     "prompt": "What is optional?",
+     "options": [
+      "Wearing a costume.",
+      "Bringing a flashlight.",
+      "Holding a small child’s hand."
+     ],
+     "hint": "Look for “if you like.”"
+    },
+    {
+     "level": 2,
+     "prompt": "Why can’t people use the east stairs?",
+     "options": [
+      "It’s dangerous.",
+      "They are too dark.",
+      "They are only for the king."
+     ],
+     "hint": "What is missing there?"
+    },
+    {
+     "level": 3,
+     "prompt": "Who is Boris?",
+     "options": [
+      "A cat.",
+      "A ghost.",
+      "A tour guide."
+     ],
+     "hint": "He has small feet and a special job. What does he catch?"
+    },
+    {
+     "level": 2,
+     "prompt": "When can’t you take this tour?",
+     "options": [
+      "On Sunday evening.",
+      "On Saturday at nine.",
+      "On Saturday at eight."
+     ],
+     "hint": "Read the first line."
+    }
+   ]
+  },
+  "mixed-story-cake": {
+   "bank": "mixed-story",
+   "long": true,
+   "title": "The Case of the Empty Plate",
+   "text": "“My apple cake!” cries Mr. Bruno, the school cook. The plate on the kitchen table is empty. On the floor, there are some crumbs and a small, wet footprint.\n\nDetective Mia opens her notebook. “Who can come into the kitchen?” “Pupils can’t come in,” says Mr. Bruno. “But Mr. Hill has to clean the floor at ten, and Ms. Rosa can use the coffee machine.”\n\n“It isn’t me!” says Ms. Rosa. “I can’t eat apples. They make me sick.” Mr. Hill, the janitor, shows his big boots. “I have to wear these at work.” Mia looks at the small footprint again and smiles.\n\n“Do you have to keep the window open?” she asks. “No, I don’t,” says Mr. Bruno, “but it’s so hot in here.”\n\nMia follows the crumbs to the school pond. There sits a very round duck with cake on its beak!\n\n“Ducks can’t read the rules on your door,” laughs Mia. “So you have to close that window, Mr. Bruno!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What is Mr. Bruno’s problem?",
+     "options": [
+      "His cake isn’t there anymore.",
+      "His plate is broken.",
+      "His kitchen is too small."
+     ],
+     "hint": "Read the first two sentences."
+    },
+    {
+     "level": 1,
+     "prompt": "Why does Mr. Hill go into the kitchen?",
+     "options": [
+      "He has to clean it.",
+      "He wants some coffee.",
+      "He has to help the cook."
+     ],
+     "hint": "What is his job at ten o’clock?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why can’t it be Ms. Rosa?",
+     "options": [
+      "Apples are bad for her.",
+      "She can’t go into the kitchen.",
+      "She has very big feet."
+     ],
+     "hint": "What does she say about the cake?"
+    },
+    {
+     "level": 2,
+     "prompt": "How does Mia know that it isn’t Mr. Hill?",
+     "options": [
+      "His boots are too big for the footprint.",
+      "He doesn’t like apple cake.",
+      "He isn’t at school today."
+     ],
+     "hint": "Compare his boots with the mark on the floor."
+    },
+    {
+     "level": 2,
+     "prompt": "Is an open window necessary in the kitchen?",
+     "options": [
+      "No, but the cook likes fresh air.",
+      "Yes, it’s a school rule.",
+      "Yes, the janitor needs it."
+     ],
+     "hint": "Read Mr. Bruno’s answer about the window."
+    },
+    {
+     "level": 2,
+     "prompt": "What shows Mia the way to the pond?",
+     "options": [
+      "The crumbs.",
+      "The janitor.",
+      "The coffee."
+     ],
+     "hint": "What does she follow?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why is the footprint wet?",
+     "options": [
+      "The duck comes from the pond.",
+      "The plate is full of water.",
+      "It’s raining outside."
+     ],
+     "hint": "Where does the thief live?"
+    },
+    {
+     "level": 3,
+     "prompt": "How does the duck get into the kitchen?",
+     "options": [
+      "Through the window.",
+      "Through the door, with Ms. Rosa.",
+      "In Mr. Hill’s bucket."
+     ],
+     "hint": "What does Mr. Bruno have to close now?"
+    },
+    {
+     "level": 3,
+     "prompt": "Which clue is the first one in the story?",
+     "options": [
+      "The footprint on the floor.",
+      "The cake on the duck’s beak.",
+      "The open window."
+     ],
+     "hint": "Put the clues in the order of the text."
+    }
+   ]
+  }
+ }
+}

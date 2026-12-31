@@ -1,0 +1,5565 @@
+{
+ "keep": [
+  "w4-mc-051",
+  "w4-mc-052",
+  "w4-mc-053",
+  "w4-mc-054",
+  "w4-mc-058",
+  "w4-hy-024",
+  "w4-hy-025",
+  "w4-fb-012",
+  "w4-fb-013",
+  "w4-fb-014",
+  "w4-fb-015",
+  "w4-fb-016",
+  "w4-fb-018",
+  "w4-jb-036",
+  "w4-fx-015",
+  "w4-often-times-001",
+  "w4-often-times-004",
+  "w4-often-times-006",
+  "w4-often-times-007",
+  "w4-often-times-008",
+  "w4-often-times-009",
+  "w4-often-times-010",
+  "w4-often-times-011",
+  "w4-often-same-002",
+  "w4-often-same-003",
+  "w4-often-same-004",
+  "w4-often-same-006",
+  "w4-often-same-007",
+  "w4-often-same-008",
+  "w4-often-same-009",
+  "w4-often-same-010",
+  "w4-often-same-011",
+  "w4-often-same-012",
+  "w4-often-same-014",
+  "w4-often-think-001",
+  "w4-often-think-002",
+  "w4-often-think-003",
+  "w4-often-think-004",
+  "w4-often-think-011",
+  "w4-often-think-013",
+  "w4-ld-006",
+  "w4-ld-007",
+  "w4-ld-008",
+  "w4-ld-010",
+  "w4-often-decide-007",
+  "w4-often-decide-011",
+  "w4-often-decide-013",
+  "w4-often-dialogue-001",
+  "w4-often-dialogue-003",
+  "w4-often-dialogue-004",
+  "w4-often-dialogue-008",
+  "w4-often-dialogue-009",
+  "w4-often-dialogue-010",
+  "w4-often-chart-001",
+  "w4-often-chart-002",
+  "w4-often-halves-001",
+  "w4-often-halves-003"
+ ],
+ "fixes": {
+  "w4-often-gap-001": {
+   "was": "Every night, seven nights a week! Mia ___ brushes her teeth.",
+   "level": 1,
+   "prompt": "Sam has an alarm clock with three loud bells. He is ___ late for school.",
+   "options": [
+    "never",
+    "always",
+    "usually"
+   ],
+   "hint": "Do three loud bells help him or not?"
+  },
+  "w4-often-gap-002": {
+   "was": "Four days on foot, one day by bus. Sam ___ walks to school.",
+   "level": 1,
+   "prompt": "The library is closed on Mondays. So it is ___ open, but not every day.",
+   "options": [
+    "usually",
+    "never",
+    "always"
+   ],
+   "hint": "One day of seven is missing."
+  },
+  "w4-often-gap-003": {
+   "was": "Some days yes, some days no. Ana ___ uses hand gel.",
+   "level": 2,
+   "prompt": "The moon goes around the Earth about ___ a month.",
+   "options": [
+    "once",
+    "twice",
+    "every"
+   ],
+   "hint": "How many full moons do we see in one month?"
+  },
+  "w4-often-gap-004": {
+   "was": "Not one time! Leo ___ bites his nails.",
+   "level": 1,
+   "prompt": "A red light ___ means “stop”. It is the same in every country.",
+   "options": [
+    "always",
+    "sometimes",
+    "never"
+   ],
+   "hint": "Is there a country where red means “go”?"
+  },
+  "w4-often-gap-005": {
+   "was": "Before every meal! I ___ wash my hands.",
+   "level": 2,
+   "prompt": "In the desert, it rains only two or three days a year. People there ___ need an umbrella.",
+   "options": [
+    "sometimes",
+    "always",
+    "usually"
+   ],
+   "hint": "Two or three days: is that zero? Is it a lot?"
+  },
+  "w4-often-gap-006": {
+   "was": "Most days, but not on Sunday. We ___ have dinner at seven.",
+   "level": 1,
+   "prompt": "Our train is on time from Monday to Thursday, but not on Friday. So it is ___ on time.",
+   "options": [
+    "usually",
+    "always",
+    "never"
+   ],
+   "hint": "Four good days and one bad day."
+  },
+  "w4-often-gap-007": {
+   "was": "Two or three days a month. They ___ ride bikes to school.",
+   "level": 2,
+   "prompt": "The goalkeeper wears number 1 in every match. She ___ changes her number.",
+   "options": [
+    "never",
+    "always",
+    "usually"
+   ],
+   "hint": "Read the verb: wears the same number, or changes it?"
+  },
+  "w4-often-gap-008": {
+   "was": "Zero times! We ___ eat with dirty hands.",
+   "level": 1,
+   "prompt": "My old watch is broken. It ___ shows three o’clock, day and night!",
+   "options": [
+    "always",
+    "sometimes",
+    "never"
+   ],
+   "hint": "Do the hands of this watch move?"
+  },
+  "w4-often-gap-009": {
+   "was": "Monday to Sunday, every day! Dad ___ makes breakfast.",
+   "level": 2,
+   "prompt": "Mr. Kaya is a baker. People want warm bread at six, so he ___ sleeps until nine.",
+   "options": [
+    "never",
+    "usually",
+    "always"
+   ],
+   "hint": "What time does a baker start work?"
+  },
+  "w4-often-gap-010": {
+   "was": "Six nights a week. Mia ___ reads in bed.",
+   "level": 3,
+   "prompt": "Grandpa’s phone is ___ in his pocket. Today it is on the table, and that is a surprise!",
+   "options": [
+    "usually",
+    "always",
+    "never"
+   ],
+   "hint": "It is a surprise today. So where is the phone on most days?"
+  },
+  "w4-often-gap-011": {
+   "was": "Some weekends, not all. Sam ___ plays chess.",
+   "level": 2,
+   "prompt": "Ana drinks hot tea in winter and cold lemonade in summer. She ___ drinks hot drinks.",
+   "options": [
+    "sometimes",
+    "always",
+    "never"
+   ],
+   "hint": "Think of the whole year, not only of winter."
+  },
+  "w4-often-gap-012": {
+   "was": "Zero times! Pepper is a cat. It ___ drinks cola.",
+   "level": 2,
+   "prompt": "The school bus has 40 seats, and 40 children ride on it every day. There is ___ an empty seat.",
+   "options": [
+    "never",
+    "sometimes",
+    "always"
+   ],
+   "hint": "40 seats – 40 children = ?"
+  },
+  "w4-often-gap-013": {
+   "was": "Every time he rides his bike. Leo ___ wears a helmet.",
+   "level": 1,
+   "prompt": "Our island is hot all year. It ___ snows here.",
+   "options": [
+    "never",
+    "always",
+    "usually"
+   ],
+   "hint": "Hot all year: what does that mean for snow?"
+  },
+  "w4-often-gap-014": {
+   "was": "Most mornings. My sister ___ combs her hair.",
+   "level": 2,
+   "prompt": "The space station goes around the Earth 16 ___ a day.",
+   "options": [
+    "times",
+    "time",
+    "once"
+   ],
+   "hint": "16 is more than one. Which word do we need after a number?"
+  },
+  "w4-often-gap-015": {
+   "was": "One or two times a month. Mom ___ cooks fish.",
+   "level": 1,
+   "prompt": "New Year’s Day comes ___ a year, on January 1.",
+   "options": [
+    "once",
+    "twice",
+    "every"
+   ],
+   "hint": "On how many days of the year do we say “Happy New Year!” at midnight?"
+  },
+  "w4-often-gap-016": {
+   "was": "Not one time! They ___ share toothbrushes.",
+   "level": 1,
+   "prompt": "The twins have piano lessons on Tuesday and Saturday: ___ a week.",
+   "options": [
+    "twice",
+    "once",
+    "three times"
+   ],
+   "hint": "Count the days with a lesson, not the children."
+  },
+  "w4-often-gap-017": {
+   "was": "Every morning! Ana ___ makes her bed.",
+   "level": 2,
+   "prompt": "Our clock says “Cuckoo!” ___ hour: at one, at two, at three …",
+   "options": [
+    "every",
+    "once",
+    "twice"
+   ],
+   "hint": "Look at the word after the gap. There is no “a” or “an” before it."
+  },
+  "w4-often-gap-018": {
+   "was": "Most afternoons. My friends ___ play in the park.",
+   "level": 1,
+   "prompt": "Pepper asks for food ten times a day. Mia gives it food ___ a day: at breakfast and at dinner.",
+   "options": [
+    "twice",
+    "once",
+    "ten times"
+   ],
+   "hint": "Count the meals, not the “meows”."
+  },
+  "w4-often-gap-019": {
+   "was": "Some evenings, not all. I ___ help in the kitchen.",
+   "level": 1,
+   "prompt": "Some Sundays we go to the lake, and some Sundays we stay at home. We ___ go to the lake.",
+   "options": [
+    "sometimes",
+    "always",
+    "never"
+   ],
+   "hint": "Some Sundays yes, some Sundays no."
+  },
+  "w4-often-gap-020": {
+   "was": "Not one night! My brother ___ goes to bed late.",
+   "level": 1,
+   "prompt": "Robo is a robot. It ___ sleeps, but it needs a new battery every week.",
+   "options": [
+    "never",
+    "always",
+    "usually"
+   ],
+   "hint": "Does a machine need a bed?"
+  },
+  "w4-often-gap-021": {
+   "was": "Every time! We ___ say thank you.",
+   "level": 3,
+   "prompt": "The magician says “Abracadabra!” before every trick. He ___ forgets his magic word.",
+   "options": [
+    "never",
+    "always",
+    "sometimes"
+   ],
+   "hint": "Is there a trick without the word? Now look at the verb after the gap."
+  },
+  "w4-often-gap-022": {
+   "was": "Five or six evenings a week. Leo ___ takes a shower.",
+   "level": 2,
+   "prompt": "Leo has lunch at school from Monday to Friday. He ___ has lunch at home.",
+   "options": [
+    "sometimes",
+    "never",
+    "always"
+   ],
+   "hint": "Where is Leo at the weekend?"
+  },
+  "w4-often-gap-023": {
+   "was": "Some nights yes, some nights no. Grandpa ___ watches TV.",
+   "level": 2,
+   "prompt": "My sister talks in her sleep, but only when she has a fever. She ___ talks in her sleep.",
+   "options": [
+    "sometimes",
+    "usually",
+    "never"
+   ],
+   "hint": "How many days a year does a child have a fever?"
+  },
+  "w4-often-gap-024": {
+   "was": "Zero times! Sam ___ throws paper on the floor.",
+   "level": 3,
+   "prompt": "It is April 23. The town is full of flags. We see so many flags only ___ a year.",
+   "options": [
+    "once",
+    "twice",
+    "three times"
+   ],
+   "hint": "How many days in the year have this date?"
+  },
+  "w4-mc-048": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "It’s a fact about bats. Which sentence is right?",
+   "options": [
+    "Bats usually hang upside down.",
+    "Bats hang usually upside down.",
+    "Bats usually hangs upside down."
+   ],
+   "hint": "Bats = they. Which word stands just after “bats”?",
+   "image": ""
+  },
+  "w4-hy-022": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "A line from a book about the sea: which sentence is right?",
+   "options": [
+    "The captain usually stands at the front of the ship.",
+    "The captain usually stand at the front of the ship.",
+    "The captain stands usually at the front of the ship."
+   ],
+   "hint": "Where does the word for “on most days” go? And how many captains are there?",
+   "image": ""
+  },
+  "w4-mc-049": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "You are writing about a cook. Which question is right?",
+   "options": [
+    "How often does the cook taste the soup?",
+    "How often do the cook taste the soup?",
+    "How often the cook tastes the soup?"
+   ],
+   "hint": "One cook: he or they? The little word comes before “the cook”.",
+   "image": ""
+  },
+  "w4-hy-021": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "We are going on a trip. Which sentence is right?",
+   "options": [
+    "I always check my bag before a trip.",
+    "I check always my bag before a trip.",
+    "Always I check my bag before a trip."
+   ],
+   "hint": "Who → how often → what does the person do?",
+   "image": ""
+  },
+  "w4-hy-023": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "It’s a long drive. Which sentence is right?",
+   "options": [
+    "She sometimes sings in the car.",
+    "She sometimes sing in the car.",
+    "She sometimes singing in the car."
+   ],
+   "hint": "Look only at the verb. The person is “she”.",
+   "image": ""
+  },
+  "w4-hy-026": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "Leo’s guitar sounds terrible. Which question is right?",
+   "options": [
+    "How often does he change the strings?",
+    "How often does he changes the strings?",
+    "How often he changes the strings?"
+   ],
+   "hint": "You need a helper word. Then the -s goes away from the other verb.",
+   "image": ""
+  },
+  "w4-often-sentence-001": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "It’s dark, and the film is starting. Which sentence is right?",
+   "options": [
+    "The cinema is always dark.",
+    "The cinema always dark.",
+    "The cinema does always dark."
+   ],
+   "hint": "“Dark” is not a verb. Which small verb do we need?"
+  },
+  "w4-often-sentence-002": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "Which sentence is right?",
+   "options": [
+    "Our neighbor’s dog never barks at night.",
+    "Our neighbor’s dog barks never at night.",
+    "Our neighbor’s dog never bark at night."
+   ],
+   "hint": "One dog. And the word for 0% comes before the verb."
+  },
+  "w4-often-sentence-003": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "Leo is opening the fridge again. Which question is right?",
+   "options": [
+    "Are you always hungry after school?",
+    "Do you always hungry after school?",
+    "Are always you hungry after school?"
+   ],
+   "hint": "Say it without the word for 100% first. Then put that word after “you”."
+  },
+  "w4-often-sentence-004": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "A fact about animals: which sentence is right?",
+   "options": [
+    "Kangaroos never walk backwards.",
+    "Kangaroos never walks backwards.",
+    "Kangaroos walk never backwards."
+   ],
+   "hint": "Kangaroos = they."
+  },
+  "w4-often-sentence-005": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "Which sentence is right?",
+   "options": [
+    "Ms. Rosa is sometimes very funny.",
+    "Ms. Rosa sometimes very funny.",
+    "Ms. Rosa does sometimes very funny."
+   ],
+   "hint": "“Funny” tells us what she is like. Which verb goes with it?"
+  },
+  "w4-often-sentence-006": {
+   "was": "Which sentence is right?",
+   "level": 3,
+   "prompt": "Your friend’s brother is in bed again. Which question is right?",
+   "options": [
+    "How often is your brother ill?",
+    "How often does your brother ill?",
+    "How often your brother is ill?"
+   ],
+   "hint": "“Ill” is not a verb. In a question, what comes before “your brother”?"
+  },
+  "w4-often-sentence-007": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "Which sentence is right?",
+   "options": [
+    "The farmer usually milks the cows at five.",
+    "The farmer milks usually the cows at five.",
+    "The farmer usually milk the cows at five."
+   ],
+   "hint": "One farmer. First how often, then the verb."
+  },
+  "w4-often-sentence-008": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "The twins are best friends. Which sentence is right?",
+   "options": [
+    "The twins are never angry with each other.",
+    "The twins never angry with each other.",
+    "The twins is never angry with each other."
+   ],
+   "hint": "Two people. Which form of “be” do they need?"
+  },
+  "w4-often-sentence-009": {
+   "was": "Which sentence is right?",
+   "level": 3,
+   "prompt": "Which sentence is right?",
+   "options": [
+    "My uncle doesn’t usually work on Saturdays.",
+    "My uncle doesn’t usually works on Saturdays.",
+    "My uncle not usually works on Saturdays."
+   ],
+   "hint": "A negative sentence needs a helper. What happens to the other verb then?"
+  },
+  "w4-often-sentence-010": {
+   "was": "Which sentence is right?",
+   "level": 3,
+   "prompt": "You are at the theater. Which question is right?",
+   "options": [
+    "Do the actors always wear masks?",
+    "Do always the actors wear masks?",
+    "Does the actors always wear masks?"
+   ],
+   "hint": "Helper + who + how often + verb."
+  },
+  "w4-often-sentence-011": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "Which question is right?",
+   "options": [
+    "How often does the mail carrier come?",
+    "How often does the mail carrier comes?",
+    "How often the mail carrier comes?"
+   ],
+   "hint": "There is only one -s in this question. Which word has it?"
+  },
+  "w4-often-sentence-012": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "It’s half past nine, and I’m tired. Which sentence is right?",
+   "options": [
+    "I’m usually in bed at nine.",
+    "I usually in bed at nine.",
+    "I’m usually go to bed at nine."
+   ],
+   "hint": "“I’m” and “go” don’t stand together. And a sentence needs a verb!"
+  },
+  "w4-often-sentence-013": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "Which sentence is right?",
+   "options": [
+    "Dolphins sometimes jump out of the water.",
+    "Dolphins sometimes jumps out of the water.",
+    "Dolphins jump out sometimes of the water."
+   ],
+   "hint": "Dolphins = they. And “out of” stays together."
+  },
+  "w4-often-sentence-014": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "You are at the aquarium. Which question is right?",
+   "options": [
+    "How often do sharks eat?",
+    "How often does sharks eat?",
+    "How often sharks eat?"
+   ],
+   "hint": "Sharks: one or many?"
+  },
+  "w4-often-sentence-015": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "prompt": "Which sentence is right?",
+   "options": [
+    "It never snows here in July.",
+    "It snows never here in July.",
+    "It never snow here in July."
+   ],
+   "hint": "“It” is like he and she."
+  },
+  "w4-often-sentence-016": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "prompt": "Which question is right?",
+   "options": [
+    "Does your grandma usually win at cards?",
+    "Does your grandma usually wins at cards?",
+    "Do your grandma usually win at cards?"
+   ],
+   "hint": "Your grandma = she. Use the -s only one time."
+  },
+  "w4-often-sentence-017": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "Look at Ana’s plan: Tuesday – guitar, Friday – guitar. Which sentence is right?",
+   "options": [
+    "Ana plays the guitar twice a week.",
+    "Ana plays the guitar two time a week.",
+    "Ana plays the guitar twice in week."
+   ],
+   "hint": "2 × has its own word. And which small word means “in one” week?"
+  },
+  "w4-often-sentence-018": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "Which sentence is right?",
+   "options": [
+    "The rocket club meets every two weeks.",
+    "The rocket club meets every two week.",
+    "The rocket club meets all two weeks."
+   ],
+   "hint": "Two is more than one, so look at the last word."
+  },
+  "w4-often-sentence-019": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "The night sky changes. Which sentence is right?",
+   "options": [
+    "The moon is sometimes round.",
+    "The moon sometimes round.",
+    "The moon does sometimes round."
+   ],
+   "hint": "“Round” is what the moon looks like. It is not an action."
+  },
+  "w4-often-sentence-020": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "Which question is right?",
+   "options": [
+    "How often do Leo and Ana meet?",
+    "How often does Leo and Ana meet?",
+    "How often Leo and Ana meet?"
+   ],
+   "hint": "Count the people before you choose the helper."
+  },
+  "w4-often-sentence-021": {
+   "was": "Which question is right?",
+   "level": 1,
+   "prompt": "A line from a detective book: which sentence is right?",
+   "options": [
+    "A real detective never forgets a face.",
+    "A real detective forgets never a face.",
+    "A real detective never forget a face."
+   ],
+   "hint": "One detective. The word for “zero times” stands before the action."
+  },
+  "w4-often-sentence-022": {
+   "was": "Which question is right?",
+   "level": 3,
+   "prompt": "Which question is right?",
+   "options": [
+    "Does it always rain in April?",
+    "Does it always rains in April?",
+    "Is it always rain in April?"
+   ],
+   "hint": "“Rain” is a verb here. Which helper does a verb need?"
+  },
+  "w4-often-sentence-023": {
+   "was": "Which question is right?",
+   "level": 3,
+   "prompt": "My sister is one year old. Which sentence is right?",
+   "options": [
+    "I don’t always understand her.",
+    "I not always understand her.",
+    "I don’t understand always her."
+   ],
+   "hint": "Negative helper + how often + verb."
+  },
+  "w4-often-sentence-024": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "The teacher is asking a boy. Which question is right?",
+   "options": [
+    "How often are you late?",
+    "How often do you late?",
+    "How often you are late?"
+   ],
+   "hint": "“Late” is not a verb. What comes before “you” in a question?"
+  },
+  "w4-often-sentence-025": {
+   "was": "Which question is right?",
+   "level": 1,
+   "prompt": "Which sentence is right?",
+   "options": [
+    "Grandma’s soup is always too hot.",
+    "Grandma’s soup always too hot.",
+    "Grandma’s soup are always too hot."
+   ],
+   "hint": "Every sentence needs a verb. One soup!"
+  },
+  "w4-often-sentence-026": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "There is a big box in the hall. Which question is right?",
+   "options": [
+    "Does Pepper sometimes sleep in it?",
+    "Does Pepper sometimes sleeps in it?",
+    "Is Pepper sometimes sleep in it?"
+   ],
+   "hint": "“Sleep” is an action. Which helper does it need, and what form does it have?"
+  },
+  "w4-often-sentence-027": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "Two of these sentences are wrong. Which one is right?",
+   "options": [
+    "My parents never use the elevator.",
+    "My parents never uses the elevator.",
+    "My parents use never the elevator."
+   ],
+   "hint": "Parents = they."
+  },
+  "w4-often-sentence-028": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "The pilot is in the air on Monday, Wednesday and Friday. Which sentence is right?",
+   "options": [
+    "He flies three times a week.",
+    "He flies three time a week.",
+    "He flys three times a week."
+   ],
+   "hint": "Check the spelling of the verb, then the word after the number."
+  },
+  "w4-often-sentence-029": {
+   "was": "Which question is right?",
+   "level": 3,
+   "prompt": "Zeynep trains every day, but not on Sunday. Which sentence is right and true?",
+   "options": [
+    "She trains six days a week.",
+    "She trains six day a week.",
+    "She always trains on Sundays."
+   ],
+   "hint": "One sentence has a mistake, and one is good English but not true."
+  },
+  "w4-often-sentence-030": {
+   "was": "Which question is right?",
+   "level": 3,
+   "prompt": "The Tigers: 10 matches, 0 wins. Which sentence is right and true?",
+   "options": [
+    "The Tigers never win.",
+    "The Tigers never wins.",
+    "The Tigers sometimes win."
+   ],
+   "hint": "First think: is it true? Then look at the verb."
+  },
+  "w4-often-sentence-031": {
+   "was": "Which question is right?",
+   "level": 2,
+   "prompt": "Dad’s office is very quiet. Which question is right?",
+   "options": [
+    "How often does the phone ring?",
+    "How often does the phone rings?",
+    "How often do the phone ring?"
+   ],
+   "hint": "One phone = it."
+  },
+  "w4-often-sentence-032": {
+   "was": "Which question is right?",
+   "level": 3,
+   "prompt": "There are five people on a bus with fifty seats. Which sentence is right?",
+   "options": [
+    "The bus isn’t usually full.",
+    "The bus doesn’t usually full.",
+    "The bus not usually full."
+   ],
+   "hint": "“Full” is not a verb. Which negative form do we need?"
+  },
+  "w4-fb-011": {
+   "was": "Mia brushes her teeth every morning and every night. She ___ brushes her teeth.",
+   "level": 2,
+   "text": "The vet doesn’t work at weekends. She ___ answers her phone on Sunday, but only when an animal is very ill.",
+   "pool": [
+    "sometimes",
+    "always",
+    "never"
+   ],
+   "cue": "",
+   "hint": "Some Sundays there is a very ill animal, and some Sundays there isn’t.",
+   "image": ""
+  },
+  "w4-fb-017": {
+   "was": "Leo washes his face most mornings. He ___ washes his face in the morning.",
+   "level": 2,
+   "text": "Ela’s parents have a hotel by the sea, so in summer they ___ long hours.",
+   "pool": [
+    "work",
+    "works",
+    "working"
+   ],
+   "cue": "work",
+   "hint": "Who works: Ela, or her parents?",
+   "image": ""
+  },
+  "w4-fb-019": {
+   "was": "How often ___ you brush your teeth?",
+   "level": 1,
+   "text": "How often ___ your parents dance?",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "cue": "",
+   "hint": "Mom and Dad: one person or two?",
+   "image": ""
+  },
+  "w4-fb-020": {
+   "was": "How often ___ Sam take a shower?",
+   "level": 1,
+   "text": "How often ___ this old car stop on the road?",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "“Stop” is an action, and there is one car.",
+   "image": ""
+  },
+  "w4-fb-021": {
+   "was": "How often ___ Ana use hand gel?",
+   "level": 2,
+   "text": "“How often ___ your cousin ill?” “Only once or twice a year.”",
+   "pool": [
+    "is",
+    "does",
+    "do"
+   ],
+   "cue": "",
+   "hint": "Is “ill” an action? No! Which verb do we use with it?",
+   "image": ""
+  },
+  "w4-fb-022": {
+   "was": "How often ___ they wash their hands?",
+   "level": 2,
+   "text": "“How often ___ the shops busy?” “Every Saturday!”",
+   "pool": [
+    "are",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "“Busy” is not an action. Is it one shop or more?",
+   "image": ""
+  },
+  "w4-often-do-001": {
+   "was": "How often ___ Mia brush her teeth?",
+   "level": 1,
+   "text": "How often ___ a spider make a new web? Almost every day!",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "A spider = it. And “make” is an action."
+  },
+  "w4-often-do-002": {
+   "was": "How often ___ Sam walk to school?",
+   "level": 1,
+   "text": "How often ___ the bees visit this flower?",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "cue": "",
+   "hint": "The bees = they."
+  },
+  "w4-often-do-003": {
+   "was": "How often ___ Ana forget her homework?",
+   "level": 1,
+   "text": "How often ___ your robot need a new battery?",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "Your robot = it."
+  },
+  "w4-often-do-004": {
+   "was": "How often ___ Leo bite his nails?",
+   "level": 2,
+   "text": "How often ___ the Wolves and the Bears play against each other?",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "cue": "",
+   "hint": "These are two teams."
+  },
+  "w4-often-do-005": {
+   "was": "How often ___ you wash your hands?",
+   "level": 2,
+   "text": "“How often ___ your little brother angry?” “When he is tired!”",
+   "pool": [
+    "is",
+    "does",
+    "do"
+   ],
+   "cue": "",
+   "hint": "“Angry” tells us how he feels. It is not an action."
+  },
+  "w4-often-do-006": {
+   "was": "How often ___ we have dinner at seven?",
+   "level": 2,
+   "text": "“Ms. Rosa, how often ___ I late?” asks Leo. “Never!” she says.",
+   "pool": [
+    "am",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "Say it without the question: “I … late.” Which verb is it?"
+  },
+  "w4-often-do-007": {
+   "was": "How often ___ they ride bikes to school?",
+   "level": 1,
+   "text": "How often ___ it rain in London in November?",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "Here “rain” is an action, and “it” is like he and she."
+  },
+  "w4-often-do-008": {
+   "was": "How often ___ we eat with dirty hands?",
+   "level": 2,
+   "text": "How often ___ you and your sister cook for the family?",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "cue": "",
+   "hint": "You and your sister: can you say “you two”?"
+  },
+  "w4-often-do-009": {
+   "was": "How often ___ Dad make breakfast?",
+   "level": 3,
+   "text": "How often ___ everyone in your family eat together?",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "cue": "",
+   "hint": "We say “everyone is here”, not “everyone are here”. So is it like he or like they?"
+  },
+  "w4-often-do-010": {
+   "was": "How often ___ Mia read in bed?",
+   "level": 2,
+   "text": "How often does the museum ___ a new dinosaur?",
+   "pool": [
+    "get",
+    "gets",
+    "getting"
+   ],
+   "cue": "get",
+   "hint": "The -s is already in the question. Where is it?"
+  },
+  "w4-often-do-011": {
+   "was": "How often ___ Sam play chess?",
+   "level": 2,
+   "text": "How often does your aunt ___ to Istanbul?",
+   "pool": [
+    "fly",
+    "flies",
+    "flying"
+   ],
+   "cue": "fly",
+   "hint": "After the helper word, the verb has no ending."
+  },
+  "w4-often-do-012": {
+   "was": "How often ___ Pepper drink milk?",
+   "level": 2,
+   "text": "Does Grandpa usually ___ his glasses at home?",
+   "pool": [
+    "forget",
+    "forgets",
+    "forgetting"
+   ],
+   "cue": "forget",
+   "hint": "Don’t look only at “Grandpa”. Look at the first word of the question, too."
+  },
+  "w4-often-do-013": {
+   "was": "How often ___ Leo wear a helmet?",
+   "level": 1,
+   "text": "How often do the guards ___ the doors of the bank?",
+   "pool": [
+    "check",
+    "checks",
+    "checking"
+   ],
+   "cue": "check",
+   "hint": "Many guards, and a question with a helper word."
+  },
+  "w4-often-do-014": {
+   "was": "How often ___ my sister comb her hair?",
+   "level": 3,
+   "text": "Does the baby always ___ at night?",
+   "pool": [
+    "cry",
+    "cries",
+    "crying"
+   ],
+   "cue": "cry",
+   "hint": "“Always” doesn’t change the verb. Which word at the beginning does?"
+  },
+  "w4-often-do-015": {
+   "was": "How often ___ Mom cook fish?",
+   "level": 1,
+   "text": "The Kite Festival is in May. We have it ___ a year.",
+   "pool": [
+    "once",
+    "twice",
+    "every"
+   ],
+   "cue": "",
+   "hint": "How many Mays are there in a year?"
+  },
+  "w4-often-do-016": {
+   "was": "How often ___ they share their snacks?",
+   "level": 1,
+   "text": "The guard dog walks around the house at 6 a.m. and at 6 p.m.: ___ a day.",
+   "pool": [
+    "twice",
+    "once",
+    "six times"
+   ],
+   "cue": "",
+   "hint": "Count the walks, not the numbers on the clock."
+  },
+  "w4-often-do-017": {
+   "was": "How often ___ Ana make her bed?",
+   "level": 1,
+   "text": "Nurse Elif looks at the patient at 8, 12, 4 and 8 o’clock: four ___ a day.",
+   "pool": [
+    "times",
+    "time",
+    "hours"
+   ],
+   "cue": "",
+   "hint": "Four is more than one. She doesn’t stay for the whole afternoon!"
+  },
+  "w4-often-do-018": {
+   "was": "How often ___ my friends play in the park?",
+   "level": 2,
+   "text": "Mom’s phone rings twenty times ___ day.",
+   "pool": [
+    "a",
+    "in",
+    "the"
+   ],
+   "cue": "",
+   "hint": "Think of “once … week” or “twice … month”. It is the same little word."
+  },
+  "w4-often-do-019": {
+   "was": "How often ___ you help in the kitchen?",
+   "level": 2,
+   "text": "The bus to the airport leaves ___ thirty minutes: at 7:00, at 7:30, at 8:00 …",
+   "pool": [
+    "every",
+    "once",
+    "always"
+   ],
+   "cue": "",
+   "hint": "The time between two buses is the same all day."
+  },
+  "w4-often-do-020": {
+   "was": "How often ___ my brother go to bed late?",
+   "level": 1,
+   "text": "___ do you change the water in the fish tank? Every Sunday.",
+   "pool": [
+    "How often",
+    "How many",
+    "How long"
+   ],
+   "cue": "",
+   "hint": "The answer is about Sundays: this Sunday, next Sunday …"
+  },
+  "w4-often-do-021": {
+   "was": "How often ___ we say thank you?",
+   "level": 1,
+   "text": "Mr. Kaya’s shop is open from Monday to Sunday. He opens it ___ morning at eight.",
+   "pool": [
+    "every",
+    "always",
+    "once"
+   ],
+   "cue": "",
+   "hint": "Which word stands before “morning”, without “in the”?"
+  },
+  "w4-often-do-022": {
+   "was": "How often ___ Leo take a shower?",
+   "level": 2,
+   "text": "Once a ___, on February 14, the post office is full of red cards.",
+   "pool": [
+    "year",
+    "month",
+    "week"
+   ],
+   "cue": "",
+   "hint": "How often is it February 14?"
+  },
+  "w4-often-do-023": {
+   "was": "How often ___ Grandpa watch TV?",
+   "level": 2,
+   "text": "The children get pocket money on the first of May, the first of June, the first of July …: once a ___.",
+   "pool": [
+    "month",
+    "week",
+    "year"
+   ],
+   "cue": "",
+   "hint": "How long is it from one “first” to the next?"
+  },
+  "w4-often-do-024": {
+   "was": "How often ___ Sam throw paper on the floor?",
+   "level": 2,
+   "text": "The little vacuum robot starts at 9:00 and at 17:00, from Monday to Sunday: twice a ___.",
+   "pool": [
+    "day",
+    "week",
+    "hour"
+   ],
+   "cue": "",
+   "hint": "9:00 and 17:00 are both on Monday, and both on Tuesday …"
+  },
+  "w4-often-verb-001": {
+   "was": "Mia always ___ her teeth.",
+   "level": 1,
+   "text": "The clown always ___ on the same banana!",
+   "pool": [
+    "falls",
+    "fall",
+    "falling"
+   ],
+   "cue": "fall",
+   "hint": "One clown = he."
+  },
+  "w4-often-verb-002": {
+   "was": "Sam usually ___ to school.",
+   "level": 1,
+   "text": "Airplanes never ___ over the old castle.",
+   "pool": [
+    "fly",
+    "flies",
+    "flying"
+   ],
+   "cue": "fly",
+   "hint": "Many airplanes = they."
+  },
+  "w4-often-verb-003": {
+   "was": "Ana sometimes ___ hand gel.",
+   "level": 1,
+   "text": "The moon sometimes ___ behind the clouds.",
+   "pool": [
+    "hides",
+    "hide",
+    "hiding"
+   ],
+   "cue": "hide",
+   "hint": "The moon = it."
+  },
+  "w4-often-verb-004": {
+   "was": "Leo never ___ his nails.",
+   "level": 2,
+   "text": "My aunt is a pilot. She usually ___ at night.",
+   "pool": [
+    "flies",
+    "fly",
+    "flys"
+   ],
+   "cue": "fly",
+   "hint": "She + verb. Be careful with the last letter: y!"
+  },
+  "w4-often-verb-005": {
+   "was": "I always ___ my hands.",
+   "level": 1,
+   "text": "I never ___ scary films alone.",
+   "pool": [
+    "watch",
+    "watches",
+    "watching"
+   ],
+   "cue": "watch",
+   "hint": "The person is “I”."
+  },
+  "w4-often-verb-006": {
+   "was": "We usually ___ dinner at seven.",
+   "level": 1,
+   "text": "Mia sometimes ___ letters to her future self.",
+   "pool": [
+    "writes",
+    "write",
+    "writing"
+   ],
+   "cue": "write",
+   "hint": "Mia = she."
+  },
+  "w4-often-verb-007": {
+   "was": "They sometimes ___ bikes to school.",
+   "level": 2,
+   "text": "The goalkeeper is good, but he sometimes ___ the ball with one hand only.",
+   "pool": [
+    "catches",
+    "catch",
+    "catchs"
+   ],
+   "cue": "catch",
+   "hint": "He + verb. After “ch” one letter is not enough."
+  },
+  "w4-often-verb-008": {
+   "was": "We never ___ with dirty hands.",
+   "level": 2,
+   "text": "Hakan always ___ with music. His brother needs a quiet room.",
+   "pool": [
+    "studies",
+    "study",
+    "studys"
+   ],
+   "cue": "study",
+   "hint": "Hakan = he. What happens to a “y” after “d”?"
+  },
+  "w4-often-verb-009": {
+   "was": "Dad always ___ breakfast.",
+   "level": 1,
+   "text": "The children usually ___ a sandcastle first and then swim.",
+   "pool": [
+    "build",
+    "builds",
+    "building"
+   ],
+   "cue": "build",
+   "hint": "“Children” is more than one child."
+  },
+  "w4-often-verb-010": {
+   "was": "Mia usually ___ to music in bed.",
+   "level": 1,
+   "text": "A good cook always ___ the soup first.",
+   "pool": [
+    "tastes",
+    "taste",
+    "tasting"
+   ],
+   "cue": "taste",
+   "hint": "A good cook = he or she."
+  },
+  "w4-often-verb-011": {
+   "was": "Sam sometimes ___ chess.",
+   "level": 2,
+   "text": "My dad usually ___ the shopping on Fridays.",
+   "pool": [
+    "does",
+    "do",
+    "dos"
+   ],
+   "cue": "do",
+   "hint": "This verb is short, but it takes two letters after “he”."
+  },
+  "w4-often-verb-012": {
+   "was": "Pepper never ___ cola.",
+   "level": 3,
+   "text": "An ant is small, but it sometimes ___ food bigger than its body.",
+   "pool": [
+    "carries",
+    "carry",
+    "carrys"
+   ],
+   "cue": "carry",
+   "hint": "It + verb. Look at the letter before the “y”."
+  },
+  "w4-often-verb-013": {
+   "was": "Leo always ___ a helmet.",
+   "level": 2,
+   "text": "Leo and his sister always ___ the last cookie.",
+   "pool": [
+    "share",
+    "shares",
+    "sharing"
+   ],
+   "cue": "share",
+   "hint": "Two people, one cookie."
+  },
+  "w4-often-verb-014": {
+   "was": "My sister usually ___ her hair.",
+   "level": 2,
+   "text": "Nobody is perfect! Our teacher sometimes ___ a word wrong on the board.",
+   "pool": [
+    "spells",
+    "spell",
+    "spelling"
+   ],
+   "cue": "spell",
+   "hint": "Who does it? One person."
+  },
+  "w4-often-verb-015": {
+   "was": "Mom sometimes ___ fish.",
+   "level": 2,
+   "text": "The mechanic usually ___ ten bikes a day.",
+   "pool": [
+    "fixes",
+    "fix",
+    "fixs"
+   ],
+   "cue": "fix",
+   "hint": "One mechanic. And think of “box – boxes”."
+  },
+  "w4-often-verb-016": {
+   "was": "They never ___ toothbrushes.",
+   "level": 2,
+   "text": "The stars ___ always there, but in the daytime we don’t see them.",
+   "pool": [
+    "are",
+    "is",
+    "do"
+   ],
+   "cue": "be",
+   "hint": "More than one star. The sentence says where, not what they do."
+  },
+  "w4-often-verb-017": {
+   "was": "Ana always ___ her bed.",
+   "level": 1,
+   "text": "I ___ never bored at the space museum.",
+   "pool": [
+    "am",
+    "is",
+    "do"
+   ],
+   "cue": "be",
+   "hint": "“Bored” is a feeling. Which small verb goes with “I”?"
+  },
+  "w4-often-verb-018": {
+   "was": "My friends usually ___ in the park.",
+   "level": 2,
+   "text": "Before a holiday, the bakery ___ usually very busy.",
+   "pool": [
+    "is",
+    "are",
+    "does"
+   ],
+   "cue": "be",
+   "hint": "One bakery, and “busy” is not an action."
+  },
+  "w4-often-verb-019": {
+   "was": "I sometimes ___ in the kitchen.",
+   "level": 2,
+   "text": "Put on a hat in winter, too! The sun is ___ strong up here in the snow.",
+   "pool": [
+    "always",
+    "never",
+    "once"
+   ],
+   "cue": "",
+   "hint": "Why does a person need a hat for the sun in winter?"
+  },
+  "w4-often-verb-020": {
+   "was": "My brother never ___ to bed late.",
+   "level": 1,
+   "text": "Ice is ___ warm. Warm ice is water!",
+   "pool": [
+    "never",
+    "always",
+    "sometimes"
+   ],
+   "cue": "",
+   "hint": "Is there warm ice?"
+  },
+  "w4-often-verb-021": {
+   "was": "We always ___ thank you.",
+   "level": 1,
+   "text": "In April the weather changes every hour: sun, rain, sun, rain! It is ___ sunny.",
+   "pool": [
+    "sometimes",
+    "always",
+    "never"
+   ],
+   "cue": "",
+   "hint": "Is it sunny all the time, some of the time or not at all?"
+  },
+  "w4-often-verb-022": {
+   "was": "Leo usually ___ a shower.",
+   "level": 3,
+   "text": "Our parrot talks a lot, but it ___ always say nice things.",
+   "pool": [
+    "doesn’t",
+    "don’t",
+    "isn’t"
+   ],
+   "cue": "",
+   "hint": "“But” tells you: this is negative. Now look at the verb “say” and at “it”."
+  },
+  "w4-often-verb-023": {
+   "was": "Grandpa sometimes ___ TV.",
+   "level": 2,
+   "text": "We ___ usually eat in front of the TV, but today is the big final!",
+   "pool": [
+    "don’t",
+    "doesn’t",
+    "aren’t"
+   ],
+   "cue": "",
+   "hint": "Today is different from other days. “Eat” is an action."
+  },
+  "w4-often-verb-024": {
+   "was": "Sam never ___ paper on the floor.",
+   "level": 3,
+   "text": "My brother ___ usually quiet, but now he is reading a good book.",
+   "pool": [
+    "isn’t",
+    "doesn’t",
+    "aren’t"
+   ],
+   "cue": "",
+   "hint": "“Quiet” is not an action. And what is different now?"
+  },
+  "w4-jb-024": {
+   "was": "How often does Sam take a shower",
+   "level": 2,
+   "sentence": "How often does the museum change its pictures?",
+   "hint": "Two question words, then the helper, then the place.",
+   "image": ""
+  },
+  "w4-jb-025": {
+   "was": "How often does Mia brush her teeth",
+   "level": 2,
+   "sentence": "How often do astronauts call their families?",
+   "hint": "Question words + helper + who + verb. Who calls?",
+   "image": ""
+  },
+  "w4-jb-026": {
+   "was": "How often do you wash your hands",
+   "level": 2,
+   "sentence": "How often are you tired on Mondays?",
+   "hint": "There is no do or does here. Which word comes before “you”?",
+   "image": ""
+  },
+  "w4-jb-027": {
+   "was": "How often does Leo cut his nails",
+   "level": 2,
+   "sentence": "How often is your best friend late?",
+   "hint": "“Your best friend” stays together. What comes before it?",
+   "image": ""
+  },
+  "w4-jb-028": {
+   "was": "How often do they comb their hair",
+   "level": 3,
+   "sentence": "How often do you and your sister cook together?",
+   "hint": "Two people are in this question. Keep them together, after the helper.",
+   "addAnswer": [
+    "How often do your sister and you cook together?"
+   ],
+   "image": ""
+  },
+  "w4-jb-029": {
+   "was": "Ana always washes her hands",
+   "level": 2,
+   "sentence": "The sea is always cold in March.",
+   "hint": "The word for 100% comes after “is”.",
+   "image": ""
+  },
+  "w4-jb-030": {
+   "was": "Mia always brushes her teeth",
+   "level": 2,
+   "sentence": "Our coach is never angry after a match.",
+   "hint": "What is the coach like? Begin with him or her.",
+   "image": ""
+  },
+  "w4-jb-031": {
+   "was": "Sam usually takes a shower",
+   "level": 2,
+   "sentence": "My parents are usually busy in the morning.",
+   "hint": "Who? + are + how often + what are they like?",
+   "addAnswer": [
+    "Usually my parents are busy in the morning.",
+    "In the morning my parents are usually busy."
+   ],
+   "image": "",
+   "prompt": "Make a sentence."
+  },
+  "w4-jb-032": {
+   "was": "Leo usually washes his face",
+   "level": 2,
+   "sentence": "Mr. Kaya is sometimes very funny.",
+   "hint": "Put “very” just before the word it makes stronger.",
+   "addAnswer": [
+    "Sometimes Mr. Kaya is very funny.",
+    "Mr. Kaya is very funny sometimes."
+   ],
+   "image": "",
+   "prompt": "Make a sentence."
+  },
+  "w4-jb-033": {
+   "was": "Ana sometimes uses hand gel",
+   "level": 3,
+   "sentence": "The old elevator sometimes stops between two floors.",
+   "hint": "What stops? Where does it stop? The place comes last.",
+   "addAnswer": [
+    "Sometimes the old elevator stops between two floors.",
+    "The old elevator stops between two floors sometimes."
+   ],
+   "image": "",
+   "prompt": "Make a sentence."
+  },
+  "w4-jb-034": {
+   "was": "We never eat with dirty hands",
+   "level": 2,
+   "sentence": "Real friends never laugh at your mistakes.",
+   "hint": "What don’t real friends do? “Laugh at” stays together.",
+   "image": ""
+  },
+  "w4-jb-035": {
+   "was": "He never cuts his nails",
+   "level": 2,
+   "sentence": "Is the water in the lake always clean?",
+   "hint": "It is a yes/no question. Begin with the small verb.",
+   "addAnswer": [
+    "Is the water always clean in the lake?"
+   ],
+   "image": ""
+  },
+  "w4-often-order-001": {
+   "was": "Mia always feeds her cat",
+   "level": 1,
+   "sentence": "The baby always laughs at Pepper.",
+   "hint": "Who laughs? Who is so funny?"
+  },
+  "w4-often-order-002": {
+   "was": "Sam usually walks to school",
+   "level": 1,
+   "sentence": "Firefighters sometimes work at night.",
+   "hint": "Begin with the people. End with the time.",
+   "addAnswer": [
+    "Sometimes firefighters work at night.",
+    "Firefighters work at night sometimes.",
+    "At night firefighters sometimes work.",
+    "Sometimes at night firefighters work."
+   ],
+   "prompt": "Make a sentence."
+  },
+  "w4-often-order-003": {
+   "was": "Ana sometimes forgets her homework",
+   "level": 1,
+   "sentence": "Grandpa’s soup is always delicious.",
+   "hint": "Whose soup? What is it like?",
+   "prompt": "Make a sentence."
+  },
+  "w4-often-order-004": {
+   "was": "Leo never bites his nails",
+   "level": 1,
+   "sentence": "I never eat pizza with a spoon.",
+   "hint": "I + 0% + verb + food. The spoon comes last."
+  },
+  "w4-often-order-005": {
+   "was": "I always wash my hands",
+   "level": 1,
+   "sentence": "We play tennis twice a week.",
+   "hint": "The answer to “How often?” stands at the end.",
+   "addAnswer": [
+    "Twice a week we play tennis."
+   ]
+  },
+  "w4-often-order-006": {
+   "was": "We usually have dinner at seven",
+   "level": 1,
+   "sentence": "The market opens every Saturday morning.",
+   "hint": "What opens? When?",
+   "addAnswer": [
+    "Every Saturday morning the market opens."
+   ]
+  },
+  "w4-often-order-007": {
+   "was": "They sometimes ride bikes to school",
+   "level": 1,
+   "sentence": "Polar bears never meet penguins.",
+   "hint": "They live at two different ends of the Earth. Who comes first? Look at the capital letter."
+  },
+  "w4-often-order-008": {
+   "was": "We never run in the classroom",
+   "level": 1,
+   "sentence": "My uncle usually travels by train.",
+   "hint": "Who? How often? What does he do? How?",
+   "addAnswer": [
+    "Usually my uncle travels by train."
+   ]
+  },
+  "w4-often-order-009": {
+   "was": "Dad always makes breakfast",
+   "level": 1,
+   "sentence": "The stars are always beautiful here.",
+   "hint": "“Here” is the last word. What is beautiful?",
+   "addAnswer": [
+    "Here the stars are always beautiful."
+   ]
+  },
+  "w4-often-order-010": {
+   "was": "Mia usually reads in bed",
+   "level": 1,
+   "sentence": "Ana sometimes writes songs for her band.",
+   "hint": "Who writes? What? Who is it for?",
+   "addAnswer": [
+    "Sometimes Ana writes songs for her band.",
+    "Ana writes songs for her band sometimes."
+   ],
+   "prompt": "Make a sentence."
+  },
+  "w4-often-order-011": {
+   "was": "Sam sometimes plays chess",
+   "level": 1,
+   "sentence": "He goes to the barber once a month.",
+   "hint": "First the person and the place, then how often.",
+   "addAnswer": [
+    "Once a month he goes to the barber."
+   ],
+   "prompt": "Make a sentence."
+  },
+  "w4-often-order-012": {
+   "was": "Pepper never drinks cola",
+   "level": 1,
+   "sentence": "The baker makes fresh bread three times a day.",
+   "hint": "Who makes what? The number of times comes last.",
+   "addAnswer": [
+    "Three times a day the baker makes fresh bread."
+   ]
+  },
+  "w4-often-order-013": {
+   "was": "Leo always wears a helmet",
+   "level": 2,
+   "sentence": "My homework isn’t always easy.",
+   "hint": "What isn’t easy? The word for 100% stands after the negative word."
+  },
+  "w4-often-order-014": {
+   "was": "My sister usually combs her hair",
+   "level": 2,
+   "sentence": "She doesn’t usually wear a hat.",
+   "hint": "Who + negative helper + how often + verb.",
+   "addAnswer": [
+    "Usually she doesn’t wear a hat."
+   ]
+  },
+  "w4-often-order-015": {
+   "was": "How often does Sam play chess",
+   "level": 1,
+   "sentence": "Do you always sing in the car?",
+   "hint": "The helper starts the question. The place comes last."
+  },
+  "w4-often-order-016": {
+   "was": "How often does Pepper drink milk",
+   "level": 2,
+   "sentence": "Does your dog sometimes run away?",
+   "hint": "Helper + who + how often + action. “Run away” stays together.",
+   "addAnswer": [
+    "Does your dog run away sometimes?"
+   ]
+  },
+  "w4-often-order-017": {
+   "was": "How often does Leo wear a helmet",
+   "level": 2,
+   "sentence": "Are the shops usually open on Sunday?",
+   "hint": "There is no action here: “open” tells us what the shops are like."
+  },
+  "w4-often-order-018": {
+   "was": "How often does my sister comb her hair",
+   "level": 2,
+   "sentence": "How often does the team choose a new captain?",
+   "hint": "Find the helper. It stands before “the team”."
+  },
+  "w4-often-order-019": {
+   "was": "How often does Mom cook fish",
+   "level": 2,
+   "sentence": "How often do your neighbors water their garden?",
+   "hint": "Here “water” is an action. Who does it?"
+  },
+  "w4-often-order-020": {
+   "was": "How often do they share their snacks",
+   "level": 2,
+   "sentence": "The train isn’t usually late in summer.",
+   "hint": "What isn’t late? The season comes last.",
+   "addAnswer": [
+    "In summer the train isn’t usually late.",
+    "Usually the train isn’t late in summer."
+   ]
+  },
+  "w4-often-order-021": {
+   "was": "How often does Ana make her bed",
+   "level": 3,
+   "sentence": "Why do cats always land on their feet?",
+   "hint": "Question word + helper + who + how often + verb."
+  },
+  "w4-often-order-022": {
+   "was": "How often do my friends play in the park",
+   "level": 1,
+   "sentence": "A good detective always looks twice.",
+   "hint": "Who looks? The number of times is the last word."
+  },
+  "w4-often-order-023": {
+   "was": "How often do you help in the kitchen",
+   "level": 2,
+   "sentence": "The farmer feeds his hens twice a day.",
+   "hint": "Who gives food? Who gets it? How often?",
+   "addAnswer": [
+    "Twice a day the farmer feeds his hens."
+   ]
+  },
+  "w4-often-order-024": {
+   "was": "How often does my brother go to bed late",
+   "level": 3,
+   "sentence": "What do you usually do on rainy days?",
+   "hint": "There are two words “do”: one is the helper, and one is the verb."
+  },
+  "w4-often-order-025": {
+   "was": "How often do we say thank you",
+   "level": 3,
+   "sentence": "Who always sits next to you at lunch?",
+   "hint": "“Who” is the person here, so you don’t need do or does.",
+   "addAnswer": [
+    "Who always sits at lunch next to you?"
+   ]
+  },
+  "w4-often-order-026": {
+   "was": "How often does Leo take a shower",
+   "level": 3,
+   "sentence": "Why are you always hungry after swimming?",
+   "hint": "“Hungry” is not a verb. What stands before “you”?"
+  },
+  "w4-often-order-027": {
+   "was": "How often does Grandpa watch TV",
+   "level": 3,
+   "sentence": "Where does Grandma usually hide the chocolate?",
+   "hint": "Place word + helper + who + how often + action."
+  },
+  "w4-often-order-028": {
+   "was": "How often does Sam throw paper on the floor",
+   "level": 2,
+   "sentence": "This clock is always five minutes fast.",
+   "hint": "What is wrong with the clock? “Fast” is the last word."
+  },
+  "w4-cs-016": {
+   "was": "Leo washes his face.",
+   "level": 1,
+   "from": "The bus stops here.",
+   "cue": "Ask with How often.",
+   "sentence": "How often does the bus stop here?",
+   "hint": "One bus. Where does the -s go in the question?",
+   "image": ""
+  },
+  "w4-cs-017": {
+   "was": "Ana uses hand gel.",
+   "level": 1,
+   "from": "Your cousins call you.",
+   "cue": "Ask with How often.",
+   "sentence": "How often do your cousins call you?",
+   "hint": "More than one cousin. Which helper do they need?",
+   "image": ""
+  },
+  "w4-cs-018": {
+   "was": "Mia brushes her teeth.",
+   "level": 2,
+   "from": "You are late for practice.",
+   "cue": "Ask with How often.",
+   "sentence": "How often are you late for practice?",
+   "hint": "There is no action here. The small verb moves in front of the person.",
+   "image": ""
+  },
+  "w4-often-change-018": {
+   "was": "Sam walks to school.",
+   "level": 2,
+   "from": "This volcano wakes up.",
+   "cue": "Ask with How often.",
+   "sentence": "How often does this volcano wake up?",
+   "hint": "The volcano = it. The other verb loses its -s."
+  },
+  "w4-often-change-020": {
+   "was": "Leo bites his nails.",
+   "level": 3,
+   "from": "The baby is awake at night.",
+   "cue": "Ask with How often.",
+   "sentence": "How often is the baby awake at night?",
+   "hint": "Is “awake” an action? If not, you don’t need does."
+  },
+  "w4-often-change-021": {
+   "was": "We have dinner at seven.",
+   "level": 2,
+   "from": "Ana and Mia exchange books.",
+   "cue": "Ask with How often.",
+   "sentence": "How often do Ana and Mia exchange books?",
+   "hint": "Count the girls. Then choose the helper."
+  },
+  "w4-often-change-022": {
+   "was": "They ride bikes to school.",
+   "level": 3,
+   "from": "The cook tries a new recipe.",
+   "cue": "Ask with How often.",
+   "sentence": "How often does the cook try a new recipe?",
+   "hint": "Write the verb as you find it in a dictionary."
+  },
+  "w4-often-change-023": {
+   "was": "We eat with dirty hands.",
+   "level": 3,
+   "from": "Mr. Kaya has a day off.",
+   "cue": "Ask with How often.",
+   "sentence": "How often does Mr. Kaya have a day off?",
+   "hint": "“Has” changes in a question. What is its first form?"
+  },
+  "w4-often-change-024": {
+   "was": "Dad makes breakfast.",
+   "level": 2,
+   "from": "The players change their shirts.",
+   "cue": "Ask with How often.",
+   "sentence": "How often do the players change their shirts?",
+   "hint": "The players = they."
+  },
+  "w4-often-change-025": {
+   "was": "Mia reads in bed.",
+   "level": 3,
+   "from": "Your phone battery is empty.",
+   "cue": "Ask with How often.",
+   "sentence": "How often is your phone battery empty?",
+   "hint": "“Empty” is not a verb. Which word goes in front of “your phone battery”?"
+  },
+  "w4-often-change-026": {
+   "was": "Sam plays chess.",
+   "level": 2,
+   "from": "The moon is full.",
+   "cue": "Ask with How often.",
+   "sentence": "How often is the moon full?",
+   "hint": "You don’t need a helper: the small verb moves."
+  },
+  "w4-often-change-027": {
+   "was": "Pepper drinks milk.",
+   "level": 2,
+   "from": "An elephant takes a bath.",
+   "cue": "Ask with How often.",
+   "sentence": "How often does an elephant take a bath?",
+   "hint": "One elephant. The -s goes to the helper."
+  },
+  "w4-often-change-001": {
+   "was": "I wash my hands.",
+   "level": 1,
+   "from": "The school corridor is noisy.",
+   "cue": "Add “always”.",
+   "sentence": "The school corridor is always noisy.",
+   "hint": "With the verb “be”, the new word comes after it."
+  },
+  "w4-often-change-002": {
+   "was": "We have dinner at seven.",
+   "level": 2,
+   "from": "We are at home on Sunday evenings.",
+   "cue": "Add “usually”.",
+   "sentence": "We are usually at home on Sunday evenings.",
+   "hint": "Is the verb “be” or an action? That tells you the place.",
+   "addAnswer": [
+    "Usually we are at home on Sunday evenings.",
+    "On Sunday evenings we are usually at home.",
+    "Usually on Sunday evenings we are at home."
+   ]
+  },
+  "w4-often-change-003": {
+   "was": "They ride bikes to school.",
+   "level": 1,
+   "from": "The wind is very strong here.",
+   "cue": "Add “sometimes”.",
+   "sentence": "The wind is sometimes very strong here.",
+   "hint": "The best place is after the small verb.",
+   "addAnswer": [
+    "Sometimes the wind is very strong here.",
+    "The wind is very strong here sometimes."
+   ]
+  },
+  "w4-often-change-004": {
+   "was": "We eat with dirty hands.",
+   "level": 1,
+   "from": "My grandparents are bored.",
+   "cue": "Add “never”.",
+   "sentence": "My grandparents are never bored.",
+   "hint": "Find the verb first. Is it an action?"
+  },
+  "w4-often-change-005": {
+   "was": "Dad makes breakfast.",
+   "level": 1,
+   "from": "Sailors look at the sky.",
+   "cue": "Add “always”.",
+   "sentence": "Sailors always look at the sky.",
+   "hint": "“Look” is an action. Does the new word go before it or after it?"
+  },
+  "w4-often-change-006": {
+   "was": "Mia reads in bed.",
+   "level": 2,
+   "from": "Does Leo win at chess?",
+   "cue": "Add “usually”.",
+   "sentence": "Does Leo usually win at chess?",
+   "hint": "The helper and the name don’t move. Put the new word next to the action."
+  },
+  "w4-often-change-007": {
+   "was": "Sam plays chess.",
+   "level": 2,
+   "from": "Do you dream about school?",
+   "cue": "Add “sometimes”.",
+   "sentence": "Do you sometimes dream about school?",
+   "hint": "Who dreams? The new word comes after this person.",
+   "addAnswer": [
+    "Do you dream about school sometimes?"
+   ]
+  },
+  "w4-often-change-008": {
+   "was": "Pepper drinks cola.",
+   "level": 2,
+   "from": "The ghost in the story speaks.",
+   "cue": "Add “never”.",
+   "sentence": "The ghost in the story never speaks.",
+   "hint": "“The ghost in the story” stays together. Then comes the new word."
+  },
+  "w4-often-change-009": {
+   "was": "Leo wears a helmet.",
+   "level": 2,
+   "from": "Are the lions hungry?",
+   "cue": "Add “always”.",
+   "sentence": "Are the lions always hungry?",
+   "hint": "First the small verb, then the animals, then the new word."
+  },
+  "w4-often-change-010": {
+   "was": "My sister combs her hair.",
+   "level": 3,
+   "from": "My aunt doesn’t drive to work.",
+   "cue": "Add “usually”.",
+   "sentence": "My aunt doesn’t usually drive to work.",
+   "hint": "There are two verbs here: a helper and an action. Put the word between them.",
+   "addAnswer": [
+    "My aunt usually doesn’t drive to work.",
+    "Usually my aunt doesn’t drive to work."
+   ]
+  },
+  "w4-often-change-011": {
+   "was": "Mom cooks fish.",
+   "level": 2,
+   "from": "The guard locks the gate every time.",
+   "cue": "Use “always”, not “every time”.",
+   "sentence": "The guard always locks the gate.",
+   "hint": "The new word doesn’t stand at the end. What does the guard do?"
+  },
+  "w4-often-change-012": {
+   "was": "They share toothbrushes.",
+   "level": 2,
+   "from": "We don’t eat in bed.",
+   "cue": "Use “never”, not “don’t”.",
+   "sentence": "We never eat in bed.",
+   "hint": "“Never” is already negative. How many negative words do we need?"
+  },
+  "w4-often-change-013": {
+   "was": "Ana makes her bed.",
+   "level": 2,
+   "from": "On most days, Dad is home before six.",
+   "cue": "Use “usually”, not “on most days”.",
+   "sentence": "Dad is usually home before six.",
+   "hint": "Begin with the person. The verb is “be”.",
+   "addAnswer": [
+    "Usually Dad is home before six."
+   ]
+  },
+  "w4-often-change-014": {
+   "was": "My friends play in the park.",
+   "level": 2,
+   "from": "On some days, the lake is green.",
+   "cue": "Use “sometimes”, not “on some days”.",
+   "sentence": "The lake is sometimes green.",
+   "hint": "What color is the lake? The new word stands next to the verb.",
+   "addAnswer": [
+    "Sometimes the lake is green.",
+    "The lake is green sometimes."
+   ]
+  },
+  "w4-often-change-015": {
+   "was": "I help in the kitchen.",
+   "level": 2,
+   "from": "Leo plays the drums on Monday and Friday.",
+   "cue": "Count the days. Use “a week”.",
+   "sentence": "Leo plays the drums twice a week.",
+   "hint": "How many days are there? One word is enough for this number.",
+   "addAnswer": [
+    "Twice a week Leo plays the drums.",
+    "Leo plays the drums two times a week.",
+    "Leo plays the drums two days a week."
+   ]
+  },
+  "w4-often-change-016": {
+   "was": "My brother goes to bed late.",
+   "level": 3,
+   "from": "The shop gets fresh fish at 6:00, 12:00 and 17:00 every day.",
+   "cue": "Count. Use “a day”.",
+   "sentence": "The shop gets fresh fish three times a day.",
+   "hint": "Count the times on the clock. You don’t need “every”.",
+   "addAnswer": [
+    "Three times a day the shop gets fresh fish."
+   ]
+  },
+  "w4-fx-011": {
+   "was": "How often do Sam take a shower?",
+   "level": 1,
+   "sentence": "How often does your uncle go fishing?",
+   "wrongWord": "do",
+   "rightWord": "does",
+   "pool": [
+    "does",
+    "is",
+    "are"
+   ],
+   "hint": "One uncle. Check the helper word.",
+   "image": ""
+  },
+  "w4-fx-012": {
+   "was": "How often does you brush your teeth?",
+   "level": 1,
+   "sentence": "How often do you lose your keys?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "are",
+    "is"
+   ],
+   "hint": "Which helper word goes with “you”?",
+   "image": ""
+  },
+  "w4-fx-013": {
+   "was": "How often does Ana uses hand gel?",
+   "level": 1,
+   "sentence": "How often does a snake change its skin?",
+   "wrongWord": "changes",
+   "rightWord": "change",
+   "pool": [
+    "change",
+    "changing",
+    "to change"
+   ],
+   "hint": "There are two words with -s for one snake. One is too much.",
+   "image": ""
+  },
+  "w4-fx-014": {
+   "was": "Ana always wash her hands.",
+   "level": 1,
+   "sentence": "The queen in this film always wears a blue hat.",
+   "wrongWord": "wear",
+   "rightWord": "wears",
+   "pool": [
+    "wears",
+    "wearing",
+    "to wear"
+   ],
+   "hint": "The queen = she. Check the action.",
+   "image": ""
+  },
+  "w4-fx-016": {
+   "was": "We always eat with dirty hands.",
+   "level": 1,
+   "sentence": "Vampires hate the sun. They never go out at noon.",
+   "wrongWord": "always",
+   "rightWord": "never",
+   "pool": [
+    "never",
+    "usually",
+    "sometimes"
+   ],
+   "hint": "Read the first sentence again. Is there a lot of sun at noon?",
+   "image": ""
+  },
+  "w4-often-fix-001": {
+   "was": "Mia always brush her teeth.",
+   "level": 2,
+   "sentence": "We have art on Monday and on Thursday. That is twice a week.",
+   "wrongWord": "once",
+   "rightWord": "twice",
+   "pool": [
+    "twice",
+    "every",
+    "three"
+   ],
+   "hint": "Count the art days."
+  },
+  "w4-often-fix-002": {
+   "was": "Sam usually walk to school.",
+   "level": 2,
+   "sentence": "How often is Leo hungry? Every hour!",
+   "wrongWord": "does",
+   "rightWord": "is",
+   "pool": [
+    "is",
+    "do",
+    "has"
+   ],
+   "hint": "“Hungry” is not an action."
+  },
+  "w4-often-fix-003": {
+   "was": "Ana sometimes use hand gel.",
+   "level": 2,
+   "sentence": "How often are your shoes dirty after football?",
+   "wrongWord": "do",
+   "rightWord": "are",
+   "pool": [
+    "are",
+    "is",
+    "does"
+   ],
+   "hint": "Is “dirty” an action? No! And we wear two shoes, not one."
+  },
+  "w4-often-fix-004": {
+   "was": "Leo never bite his nails.",
+   "level": 2,
+   "sentence": "The little ferry leaves every hour.",
+   "wrongWord": "hours",
+   "rightWord": "hour",
+   "pool": [
+    "hour",
+    "clock",
+    "o’clock"
+   ],
+   "hint": "With “every”, we usually speak about one: every day, every week …"
+  },
+  "w4-often-fix-005": {
+   "was": "I always washes my hands.",
+   "level": 2,
+   "sentence": "I go to the eye doctor once a year.",
+   "wrongWord": "one",
+   "rightWord": "once",
+   "pool": [
+    "once",
+    "first",
+    "ones"
+   ],
+   "hint": "1 × has its own word. It is not the number itself."
+  },
+  "w4-often-fix-006": {
+   "was": "We usually has dinner at seven.",
+   "level": 1,
+   "sentence": "The school bell rings eight times a day.",
+   "wrongWord": "time",
+   "rightWord": "times",
+   "pool": [
+    "times",
+    "hour",
+    "clock"
+   ],
+   "hint": "Eight is more than one."
+  },
+  "w4-often-fix-007": {
+   "was": "They sometimes rides bikes to school.",
+   "level": 1,
+   "sentence": "My grandparents never drink coffee at night.",
+   "wrongWord": "drinks",
+   "rightWord": "drink",
+   "pool": [
+    "drink",
+    "drinking",
+    "to drink"
+   ],
+   "hint": "Grandma and Grandpa: they!"
+  },
+  "w4-often-fix-008": {
+   "was": "We never eats with dirty hands.",
+   "level": 2,
+   "sentence": "Does your dad usually sing in the shower?",
+   "wrongWord": "sings",
+   "rightWord": "sing",
+   "pool": [
+    "sing",
+    "singing",
+    "to sing"
+   ],
+   "hint": "The question already has a helper with -s."
+  },
+  "w4-often-fix-009": {
+   "was": "Dad always make breakfast.",
+   "level": 1,
+   "sentence": "The sun never rises in the west.",
+   "wrongWord": "always",
+   "rightWord": "never",
+   "pool": [
+    "never",
+    "usually",
+    "sometimes"
+   ],
+   "hint": "Where does the sun come up? Think of a map."
+  },
+  "w4-often-fix-010": {
+   "was": "Mia usually write in her diary.",
+   "level": 3,
+   "sentence": "Ela does karate three times a week.",
+   "wrongWord": "makes",
+   "rightWord": "does",
+   "pool": [
+    "does",
+    "do",
+    "plays"
+   ],
+   "hint": "We don’t “play” this sport: there is no ball. Which verb goes with it?"
+  },
+  "w4-often-fix-011": {
+   "was": "Sam sometimes play chess.",
+   "level": 2,
+   "sentence": "Mia doesn’t always finish her soup.",
+   "wrongWord": "don’t",
+   "rightWord": "doesn’t",
+   "pool": [
+    "doesn’t",
+    "isn’t",
+    "not"
+   ],
+   "hint": "Mia = she. Which negative helper goes with an action?"
+  },
+  "w4-often-fix-012": {
+   "was": "Pepper never drink cola.",
+   "level": 2,
+   "sentence": "Are you usually hungry before lunch?",
+   "wrongWord": "Do",
+   "rightWord": "Are",
+   "pool": [
+    "Are",
+    "Is",
+    "Does"
+   ],
+   "hint": "There is no action in this question."
+  },
+  "w4-often-fix-013": {
+   "was": "Leo always wear a helmet.",
+   "level": 1,
+   "sentence": "The cat next door is always on our roof.",
+   "wrongWord": "are",
+   "rightWord": "is",
+   "pool": [
+    "is",
+    "be",
+    "does"
+   ],
+   "hint": "How many cats are there?"
+  },
+  "w4-often-fix-014": {
+   "was": "My sister usually comb her hair.",
+   "level": 2,
+   "sentence": "Our piano teacher is never angry.",
+   "wrongWord": "has",
+   "rightWord": "is",
+   "pool": [
+    "is",
+    "does",
+    "are"
+   ],
+   "hint": "“Angry” is a feeling. Which verb do we use with feelings?"
+  },
+  "w4-often-fix-015": {
+   "was": "How often does Sam plays chess?",
+   "level": 1,
+   "sentence": "How often do the trains stop at this station?",
+   "wrongWord": "stops",
+   "rightWord": "stop",
+   "pool": [
+    "stop",
+    "stopping",
+    "to stop"
+   ],
+   "hint": "Trains = they. And the question already has a helper."
+  },
+  "w4-often-fix-016": {
+   "was": "How often do Pepper drink milk?",
+   "level": 1,
+   "sentence": "My dentist sometimes gives me a new toothbrush.",
+   "wrongWord": "give",
+   "rightWord": "gives",
+   "pool": [
+    "gives",
+    "giving",
+    "to give"
+   ],
+   "hint": "One dentist = he or she."
+  },
+  "w4-often-fix-017": {
+   "was": "How often does Leo wears a helmet?",
+   "level": 1,
+   "sentence": "Birds never have teeth.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "are"
+   ],
+   "hint": "“Birds” is more than one bird."
+  },
+  "w4-often-fix-018": {
+   "was": "How often do my sister comb her hair?",
+   "level": 2,
+   "sentence": "My big brother always finishes his homework first.",
+   "wrongWord": "finish",
+   "rightWord": "finishes",
+   "pool": [
+    "finishes",
+    "finishing",
+    "finishs"
+   ],
+   "hint": "He + verb. Two letters are missing."
+  },
+  "w4-often-fix-019": {
+   "was": "How often does Mom cooks fish?",
+   "level": 1,
+   "sentence": "Our bank is closed on Sundays. It is never open on that day.",
+   "wrongWord": "always",
+   "rightWord": "never",
+   "pool": [
+    "never",
+    "usually",
+    "sometimes"
+   ],
+   "hint": "Closed or open? The two sentences say the same."
+  },
+  "w4-often-fix-020": {
+   "was": "How often does they share their snacks?",
+   "level": 3,
+   "sentence": "How often does Sam’s team lose?",
+   "wrongWord": "loses",
+   "rightWord": "lose",
+   "pool": [
+    "lose",
+    "losing",
+    "loose"
+   ],
+   "hint": "One team, one helper with -s. And be careful: one word here means “not tight”."
+  },
+  "w4-often-fix-021": {
+   "was": "How often does Ana makes her bed?",
+   "level": 2,
+   "sentence": "The night bus comes every twenty minutes.",
+   "wrongWord": "minute",
+   "rightWord": "minutes",
+   "pool": [
+    "minutes",
+    "a minute",
+    "minute’s"
+   ],
+   "hint": "Twenty is more than one."
+  },
+  "w4-often-fix-022": {
+   "was": "How often does my friends play in the park?",
+   "level": 2,
+   "sentence": "Why are you always late on Tuesdays?",
+   "wrongWord": "do",
+   "rightWord": "are",
+   "pool": [
+    "are",
+    "is",
+    "does"
+   ],
+   "hint": "“Late” is not an action, and the person is “you”."
+  },
+  "w4-often-fix-023": {
+   "was": "How often do you helps in the kitchen?",
+   "level": 3,
+   "sentence": "Who usually feeds the school rabbits?",
+   "wrongWord": "feed",
+   "rightWord": "feeds",
+   "pool": [
+    "feeds",
+    "feeding",
+    "to feed"
+   ],
+   "hint": "With “who” as the person, the verb is like he or she."
+  },
+  "w4-often-fix-024": {
+   "was": "How often do my brother go to bed late?",
+   "level": 2,
+   "sentence": "What do penguins usually eat?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "are",
+    "is"
+   ],
+   "hint": "Penguins = they, and “eat” is an action."
+  },
+  "w4-often-fix-025": {
+   "was": "How often do we says thank you?",
+   "level": 3,
+   "sentence": "I don’t usually take photos of food.",
+   "wrongWord": "not",
+   "rightWord": "don’t",
+   "pool": [
+    "don’t",
+    "am",
+    "doesn’t"
+   ],
+   "hint": "A negative sentence with an action needs a helper."
+  },
+  "w4-often-fix-026": {
+   "was": "How often do Leo take a shower?",
+   "level": 3,
+   "sentence": "Leo isn’t usually afraid of spiders.",
+   "wrongWord": "doesn’t",
+   "rightWord": "isn’t",
+   "pool": [
+    "isn’t",
+    "aren’t",
+    "don’t"
+   ],
+   "hint": "“Afraid” is a feeling, not an action."
+  },
+  "w4-often-fix-027": {
+   "was": "How often does Grandpa watches TV?",
+   "level": 2,
+   "sentence": "Once a month our class cleans the beach.",
+   "wrongWord": "clean",
+   "rightWord": "cleans",
+   "pool": [
+    "cleans",
+    "cleaning",
+    "to clean"
+   ],
+   "hint": "Our class = one group = it."
+  },
+  "w4-often-fix-028": {
+   "was": "How often do Sam throw paper on the floor?",
+   "level": 2,
+   "sentence": "How often do Leo and Sam practice penalties?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "are",
+    "is"
+   ],
+   "hint": "How many boys are there?"
+  },
+  "w4-often-think-005": {
+   "was": "Leo drinks milk 7 days a week, juice 3 days a week and cola 0 days a week. Which sentence is wrong?",
+   "level": 3,
+   "hint": "Check every sentence with the numbers: 7, 3 and 0."
+  },
+  "w4-often-think-006": {
+   "was": "Mia: “I usually take the bus.” Sam: “I always walk.” It is raining. Who is on foot?",
+   "level": 3,
+   "hint": "One of them has the same plan every day, in sun and in rain."
+  },
+  "w4-often-think-007": {
+   "was": "Dad never works on Sunday. Today he is at work. What day is it NOT?",
+   "level": 3,
+   "hint": "There is one day in the week when Dad is never at work."
+  },
+  "w4-often-think-010": {
+   "was": "Mia takes one new book from the library every two weeks. How many new books does she take in four weeks?",
+   "level": 3,
+   "hint": "Draw four weeks. When does she go to the library?"
+  },
+  "w4-hy-017": {
+   "was": "Sam takes a shower five evenings a week. How often?",
+   "level": 2,
+   "prompt": "In April, our cat is home before dark on 25 days. On the other days, it comes home late. How often is it home before dark?",
+   "options": [
+    "usually",
+    "always",
+    "never"
+   ],
+   "hint": "April has 30 days. Is 25 all of them, or nearly all?",
+   "image": ""
+  },
+  "w4-hy-018": {
+   "was": "Ana uses hand gel two days a week. How often?",
+   "level": 1,
+   "prompt": "On some Fridays, there is a street singer on the bridge. On other Fridays, nobody is there. How often does the singer come on Fridays?",
+   "options": [
+    "sometimes",
+    "always",
+    "never"
+   ],
+   "hint": "Some Fridays yes, some Fridays no.",
+   "image": ""
+  },
+  "w4-hy-015": {
+   "was": "Mia brushes her teeth every morning and every night. How often?",
+   "level": 2,
+   "prompt": "There are four Saturdays this month. Sam feeds the ducks on all four. How often does he feed them?",
+   "options": [
+    "Every Saturday.",
+    "Twice a week.",
+    "On some Saturdays."
+   ],
+   "hint": "Is there a Saturday this month without Sam and the ducks?",
+   "image": ""
+  },
+  "w4-hy-016": {
+   "was": "We don’t eat with dirty hands. Not one time. How often?",
+   "level": 1,
+   "prompt": "Our school has a winter play, a spring play and a summer play. How often is there a play?",
+   "options": [
+    "Three times a year.",
+    "Once a year.",
+    "Three times a month."
+   ],
+   "hint": "Count the seasons. How long is it from winter to winter?",
+   "image": ""
+  },
+  "w4-hy-019": {
+   "was": "Leo cuts his nails one time every week. How often?",
+   "level": 3,
+   "prompt": "The baby wakes up at ten, at one, at four and at seven o’clock. How often does she wake up?",
+   "options": [
+    "Every three hours.",
+    "Every hour.",
+    "Three times a week."
+   ],
+   "hint": "How long does she sleep between ten and one? And between one and four?",
+   "image": ""
+  },
+  "w4-hy-020": {
+   "was": "Mia brushes her teeth in the morning and at night. How often?",
+   "level": 3,
+   "prompt": "The animal magazine comes out in January, March, May, July … How often does it come out?",
+   "options": [
+    "Every two months.",
+    "Every month.",
+    "Twice a month."
+   ],
+   "hint": "Which months are missing in the list?",
+   "image": ""
+  },
+  "w4-often-times-002": {
+   "was": "Only on Friday = ___",
+   "level": 1,
+   "prompt": "Only on December 31 = ___",
+   "options": [
+    "once a year",
+    "once a month",
+    "every day"
+   ],
+   "hint": "On how many evenings of the year do we wait for the new year?"
+  },
+  "w4-often-times-003": {
+   "was": "On Monday and on Thursday = ___",
+   "level": 1,
+   "prompt": "On Saturday and Sunday, but not on the other days = ___",
+   "options": [
+    "twice a week",
+    "twice a day",
+    "every day"
+   ],
+   "hint": "Count the days. Is the answer about one day or about one week?"
+  },
+  "w4-often-times-005": {
+   "was": "Ana swims on Tuesday and Saturday. She swims ___.",
+   "level": 1,
+   "prompt": "Leo phones his cousin on Wednesday evening and on Sunday morning. He phones him ___.",
+   "options": [
+    "twice a week",
+    "every evening",
+    "twice a day"
+   ],
+   "hint": "How many calls are there from Monday to Sunday?"
+  },
+  "w4-often-times-012": {
+   "was": "The sun comes up ___.",
+   "level": 1,
+   "prompt": "After every winter, there is a spring. Spring comes ___.",
+   "options": [
+    "once a year",
+    "twice a year",
+    "every month"
+   ],
+   "hint": "How many winters are there in twelve months?"
+  },
+  "w4-often-same-001": {
+   "was": "Ana swims on Monday, Wednesday and Friday.",
+   "level": 2,
+   "prompt": "The ice-cream truck comes on Tuesday, Thursday and Saturday.",
+   "options": [
+    "It comes three times a week.",
+    "It comes every three weeks.",
+    "It comes three times a day."
+   ],
+   "hint": "Count the days. Then read the last word of each answer."
+  },
+  "w4-often-same-005": {
+   "was": "Mia brushes her teeth in the morning and at night.",
+   "level": 2,
+   "prompt": "The puppet theater has a show at 3:00 and a show at 6:00, every day.",
+   "options": [
+    "There are two shows a day.",
+    "There are two shows a week.",
+    "There is a show every two hours."
+   ],
+   "hint": "How long is it from 3:00 to 6:00? And how many shows does one day have?"
+  },
+  "w4-often-same-013": {
+   "was": "Leo’s room is clean only when Grandma visits.",
+   "level": 2,
+   "prompt": "Our dog barks only when it sees a cat.",
+   "options": [
+    "Our dog sometimes barks.",
+    "Our dog always barks.",
+    "Our dog never barks."
+   ],
+   "hint": "Does the dog see a cat all the time?"
+  },
+  "w4-often-think-008": {
+   "was": "Who has the best habit?",
+   "level": 2,
+   "prompt": "Grandma is away for a month. Who is the best helper for her garden?",
+   "options": [
+    "Ana: “I never forget to water plants.”",
+    "Leo: “I sometimes forget to water plants.”",
+    "Sam: “I never remember to water plants.”"
+   ],
+   "hint": "Read twice: forget and remember are opposites!"
+  },
+  "w4-often-think-009": {
+   "was": "Which habit should Leo change first?",
+   "level": 2,
+   "prompt": "Which sentence is NOT possible?",
+   "options": [
+    "The sun sometimes comes up in the evening.",
+    "It sometimes rains when the sun is out.",
+    "The moon is sometimes in the sky in the daytime."
+   ],
+   "hint": "Think about the real sky. Two of these things happen."
+  },
+  "w4-often-think-012": {
+   "was": "Sam cuts his nails every Sunday. Today is Wednesday, and they are long. What does Sam say?",
+   "level": 3,
+   "prompt": "The garbage truck comes every Tuesday and Friday. Today is Wednesday, and the trash can is full. When does the truck come next?",
+   "options": [
+    "On Friday.",
+    "On Tuesday.",
+    "Tomorrow."
+   ],
+   "hint": "Start at Wednesday and count the days: which truck day comes first?"
+  },
+  "w4-often-think-014": {
+   "was": "Which answer does NOT fit? “How often do you see your cousins?”",
+   "level": 2,
+   "prompt": "Which answer does NOT fit? “How often do you go camping?”",
+   "options": [
+    "In the mountains.",
+    "Twice a year.",
+    "Every summer."
+   ],
+   "hint": "Two answers tell us how many times. What does the other one tell us?"
+  },
+  "w4-ld-009": {
+   "was": "Ana sometimes uses hand gel.",
+   "level": 2,
+   "statement": "Ana uses hand gel on most days.",
+   "answer": false,
+   "explain": "False. She uses it on two days: Tuesday and Sunday.",
+   "hint": "How many days are there in the hand gel line? Is that more than half of the week?"
+  },
+  "w4-ld-011": {
+   "was": "Ana never washes her hands.",
+   "level": 2,
+   "statement": "There is no day when Ana doesn’t wash her hands.",
+   "answer": true,
+   "explain": "True. She washes them every day.",
+   "hint": "“No day” and “doesn’t”: two negatives. Say it in another way."
+  },
+  "w4-often-decide-001": {
+   "was": "Ana always makes her bed.",
+   "level": 2,
+   "statement": "Ana sometimes forgets to make her bed.",
+   "answer": false,
+   "explain": "False. She makes it 7 days a week.",
+   "hint": "A week has seven days. Is one missing in the line about the bed?"
+  },
+  "w4-often-decide-002": {
+   "was": "Ana usually walks to school.",
+   "level": 2,
+   "statement": "On one school day a week, Ana doesn’t walk to school.",
+   "answer": true,
+   "explain": "True. She walks on 4 of 5 days.",
+   "hint": "5 – 4 = ?"
+  },
+  "w4-often-decide-003": {
+   "was": "Ana never plays chess.",
+   "level": 1,
+   "statement": "Ana plays chess twice a week.",
+   "answer": true,
+   "explain": "True. She plays on 2 days.",
+   "hint": "Which word do we use for “2 ×”?"
+  },
+  "w4-often-decide-004": {
+   "was": "Ana sometimes drinks cola.",
+   "level": 1,
+   "statement": "Ana sometimes has a cola with her lunch.",
+   "answer": false,
+   "explain": "False. She drinks cola on 0 days: never.",
+   "hint": "Find the number for cola."
+  },
+  "w4-often-decide-005": {
+   "was": "Dad makes breakfast every day.",
+   "level": 1,
+   "statement": "There is somebody in the kitchen every morning.",
+   "answer": true,
+   "explain": "True. Dad always makes breakfast.",
+   "hint": "Who gets the food ready in the morning?"
+  },
+  "w4-often-decide-006": {
+   "was": "Mom always drives to work.",
+   "level": 2,
+   "statement": "You never see Mom on a bus.",
+   "answer": false,
+   "explain": "False. She sometimes takes the bus.",
+   "hint": "Mom has a car. But does she use it every day?"
+  },
+  "w4-often-decide-008": {
+   "was": "His sister never helps in the garden.",
+   "level": 1,
+   "statement": "Leo’s sister works in the garden every day.",
+   "answer": false,
+   "explain": "False. She sometimes helps there.",
+   "hint": "Which word tells you how often she helps?"
+  },
+  "w4-often-decide-009": {
+   "was": "They never have lunch with dirty hands.",
+   "level": 3,
+   "statement": "On most days, they need the dining room for lunch.",
+   "answer": false,
+   "explain": "False. They usually eat in the garden.",
+   "hint": "Where does the class have lunch on most days? Is that inside?"
+  },
+  "w4-often-decide-010": {
+   "was": "They never eat in the garden.",
+   "level": 2,
+   "statement": "They sometimes eat inside.",
+   "answer": true,
+   "explain": "True. They usually eat in the garden, but not always.",
+   "hint": "“Usually” is not 100%. What do they do on the other days?"
+  },
+  "w4-often-decide-012": {
+   "was": "They sometimes throw paper on the floor.",
+   "level": 2,
+   "statement": "You see a lot of paper on their floor.",
+   "answer": false,
+   "explain": "False. They never throw paper on the floor.",
+   "hint": "What do they do with paper?"
+  },
+  "w4-often-decide-014": {
+   "was": "Pepper always wakes up at six.",
+   "level": 3,
+   "statement": "At seven in the morning, Pepper is usually awake.",
+   "answer": true,
+   "explain": "True. It usually wakes up at six.",
+   "hint": "Pepper opens its eyes at …? Now add one hour."
+  },
+  "w4-often-decide-015": {
+   "was": "Some days, Pepper sits on Mia’s homework.",
+   "level": 2,
+   "statement": "On some days, there is a cat on Mia’s homework.",
+   "answer": true,
+   "explain": "True. Pepper sometimes sits on it.",
+   "hint": "Find the word “homework” in the text."
+  },
+  "w4-often-decide-016": {
+   "was": "Pepper sometimes eats carrots.",
+   "level": 1,
+   "statement": "Pepper loves carrots.",
+   "answer": false,
+   "explain": "False. It never eats carrots.",
+   "hint": "What do you know about Pepper’s food?"
+  },
+  "w4-often-answer-001": {
+   "was": "How often does Mia brush her teeth? (7 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-002": {
+   "was": "How often does Sam walk to school? (4 of 5 school days)",
+   "delete": true
+  },
+  "w4-often-answer-003": {
+   "was": "How often does Ana use hand gel? (2 or 3 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-004": {
+   "was": "How often does Leo bite his nails? (0 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-005": {
+   "was": "How often do you wash your hands? (7 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-006": {
+   "was": "How often do we have dinner at seven? (5 or 6 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-007": {
+   "was": "How often do they ride bikes to school? (2 or 3 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-008": {
+   "was": "How often do we eat with dirty hands? (0 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-009": {
+   "was": "How often does Dad make breakfast? (7 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-010": {
+   "was": "How often does Mia read in bed? (5 or 6 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-011": {
+   "was": "How often does Sam play chess? (2 or 3 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-012": {
+   "was": "How often does Pepper take a bath? (0 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-013": {
+   "was": "How often does Leo wear a helmet? (7 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-014": {
+   "was": "How often does my sister comb her hair? (5 or 6 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-015": {
+   "was": "How often does Mom cook fish? (2 or 3 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-016": {
+   "was": "How often do they share toothbrushes? (0 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-017": {
+   "was": "How often does Ana make her bed? (7 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-018": {
+   "was": "How often do my friends play in the park? (5 or 6 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-019": {
+   "was": "How often do you help in the kitchen? (2 or 3 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-020": {
+   "was": "How often does my brother go to bed late? (0 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-021": {
+   "was": "How often do we say thank you? (7 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-022": {
+   "was": "How often does Leo take a shower? (5 or 6 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-023": {
+   "was": "How often does Grandpa watch TV? (2 or 3 days a week)",
+   "delete": true
+  },
+  "w4-often-answer-024": {
+   "was": "How often does Sam throw paper on the floor? (0 days a week)",
+   "delete": true
+  },
+  "w4-cd-008": {
+   "was": "How often do you brush your teeth? / ___",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "How often do you feed your turtle?"
+    ],
+    [
+     "Mia",
+     "___"
+    ]
+   ],
+   "options": [
+    "Once a day, in the morning.",
+    "Yes, I do.",
+    "In its little house."
+   ],
+   "hint": "The question is not “Do you …?” and not “Where …?”",
+   "image": ""
+  },
+  "w4-cd-009": {
+   "was": "How often ___ Sam take a shower? / He usually takes a shower in the evening.",
+   "level": 1,
+   "lines": [
+    [
+     "Ana",
+     "How often ___ the choir sing at school?"
+    ],
+    [
+     "Leo",
+     "Every Friday. Come and listen!"
+    ]
+   ],
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "A choir has many people, but it is one group: it. And “sing” is an action.",
+   "image": ""
+  },
+  "w4-often-dialogue-002": {
+   "was": "How often ___ your mom cook fish? / Once a week.",
+   "level": 2,
+   "lines": [
+    [
+     "Ana",
+     "How often ___ your grandparents here?"
+    ],
+    [
+     "Mia",
+     "Only once a month. They live in another city."
+    ]
+   ],
+   "options": [
+    "are",
+    "do",
+    "is"
+   ],
+   "hint": "There is no action in this question. Count the people: Grandma and Grandpa."
+  },
+  "w4-often-dialogue-005": {
+   "was": "Do you brush your teeth at night? / Yes, I ___ brush them. Every night!",
+   "level": 1,
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Leo, your shoes are wet again!"
+    ],
+    [
+     "Leo",
+     "Sorry! I ___ walk through the park, and the grass is wet every morning."
+    ]
+   ],
+   "options": [
+    "always",
+    "never",
+    "once"
+   ],
+   "hint": "Are Leo’s shoes wet on one day or every day?"
+  },
+  "w4-often-dialogue-006": {
+   "was": "Do you drink cola? / No, I ___ drink cola. I don’t like it.",
+   "level": 1,
+   "lines": [
+    [
+     "Waiter",
+     "Cheese on your pizza?"
+    ],
+    [
+     "Mia",
+     "No, thank you. I ___ eat cheese. It makes me ill."
+    ]
+   ],
+   "options": [
+    "never",
+    "always",
+    "usually"
+   ],
+   "hint": "Does Mia want to be ill?"
+  },
+  "w4-often-dialogue-007": {
+   "was": "Does Sam walk to school? / He ___ walks, but he takes the bus on Fridays.",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "Does your team win every match?"
+    ],
+    [
+     "Ana",
+     "Not every match, but we ___ win: eight of ten this year!"
+    ]
+   ],
+   "options": [
+    "usually",
+    "always",
+    "never"
+   ],
+   "hint": "Eight of ten: is it all, most or zero?"
+  },
+  "w4-often-text-001": {
+   "was": "Captain Clean",
+   "hint": "What does a superhero do every day, on most days, on some days and on no day? The numbers in the text help you."
+  },
+  "w4-often-text-002": {
+   "was": "Our Class Fish",
+   "hint": "Find the people and the fish first. One, or more than one? That gives you the verb ending."
+  },
+  "w4-often-text-003": {
+   "was": "Grandma’s Tablet",
+   "hint": "Who does it: Grandma or “we”? In a question, a helper word comes before the person."
+  },
+  "w4-often-text-004": {
+   "was": "The Goalkeeper",
+   "hint": "Read to the end first. Rain, home, other cities: these words tell you how often."
+  },
+  "w4-often-text-005": {
+   "was": "A Letter from the Dentist",
+   "hint": "Is the sentence about one child or many children? Look for the reason after each gap."
+  },
+  "w4-often-chart-003": {
+   "was": "Questions about Zoe",
+   "hint": "The card is about one girl. Some gaps ask a question, and some gaps give the answer."
+  },
+  "w4-often-talk-001": {
+   "was": "Leo’s Hair",
+   "hint": "Who combs the hair, and who only looks at it? One of the gaps says what Leo’s mom does."
+  },
+  "w4-often-talk-002": {
+   "was": "The New Dog",
+   "hint": "Read the answers first: they help you with Sam’s questions. How many people walk the dog?"
+  },
+  "w4-often-talk-003": {
+   "was": "A Sports Survey",
+   "hint": "Count the days in Leo’s answer. Then look at Mom and Dad: one person each."
+  },
+  "w4-often-talk-004": {
+   "was": "The Late Bus",
+   "hint": "“Late” is not an action, but “snow” is one here. Which gaps are questions?"
+  },
+  "w4-often-halves-002": {
+   "was": "How often …?",
+   "hint": "Look at the question first: days, animals, lessons or a messy room?",
+   "cloze": {
+    "title": "How often …?",
+    "list": [
+     "How often do you see your cousins? — [Once a year, in summer.]",
+     "How often does the sun rise? — [Every morning!]",
+     "How often does a cat read a book? — [Never!]",
+     "How often do we have English? — [Four times a week, but not on Friday.]",
+     "How often does Leo clean his room? — [Only when Grandma visits. Look at the floor!]"
+    ],
+    "extra": [
+     "Yes, it does.",
+     "In the classroom."
+    ]
+   }
+  }
+ },
+ "add": [
+  {
+   "bank": "often-change",
+   "type": "change",
+   "level": 2,
+   "from": "I am always careful on my bike.",
+   "cue": "Change “I” to “Sam”.",
+   "sentence": "Sam is always careful on his bike.",
+   "hint": "Two more words change: the verb and “my”.",
+   "extra": [
+    "am",
+    "my"
+   ]
+  },
+  {
+   "bank": "often-change",
+   "type": "change",
+   "level": 2,
+   "from": "We usually have a picnic in May.",
+   "cue": "Change “we” to “my aunt”.",
+   "sentence": "My aunt usually has a picnic in May.",
+   "hint": "My aunt = she. Look at the verb again.",
+   "extra": [
+    "have",
+    "is"
+   ],
+   "also": [
+    "Usually my aunt has a picnic in May.",
+    "In May my aunt usually has a picnic."
+   ]
+  },
+  {
+   "bank": "often-change",
+   "type": "change",
+   "level": 3,
+   "from": "He never does his homework on the bus.",
+   "cue": "Change “he” to “they”.",
+   "sentence": "They never do their homework on the bus.",
+   "hint": "Which word tells us whose homework it is? It changes, too.",
+   "extra": [
+    "does",
+    "his"
+   ]
+  },
+  {
+   "bank": "often-change",
+   "type": "change",
+   "level": 3,
+   "from": "Does your brother always tell the truth?",
+   "cue": "Change “your brother” to “your friends”.",
+   "sentence": "Do your friends always tell the truth?",
+   "hint": "One person or many? Look at the first word.",
+   "extra": [
+    "Does",
+    "tells"
+   ]
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-ferry",
+   "level": 1,
+   "statement": "On Tuesdays, the ferry goes to the island three times.",
+   "answer": true,
+   "explain": "From Monday to Friday, it goes at 8:00, 12:00 and 16:00.",
+   "hint": "Tuesday is between Monday and Friday. Count the times."
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-ferry",
+   "level": 2,
+   "statement": "At the weekend, the ferry goes only once.",
+   "answer": true,
+   "explain": "It goes on Saturday at 10:00 and not on Sunday.",
+   "hint": "A weekend has two days. Read both lines."
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-ferry",
+   "level": 2,
+   "statement": "Dogs never travel on this ferry.",
+   "answer": false,
+   "explain": "Dogs are free, so they travel, too.",
+   "hint": "What does “free” mean here: no money or no dogs?"
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-ferry",
+   "level": 3,
+   "statement": "From Monday to Friday, there is a ferry every three hours.",
+   "answer": false,
+   "explain": "There is a ferry every four hours.",
+   "hint": "How long is it from 8:00 to 12:00?"
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-station",
+   "level": 1,
+   "statement": "The astronauts exercise on Sundays, too.",
+   "answer": true,
+   "explain": "They exercise every day.",
+   "hint": "Is there a free day in the text?"
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-station",
+   "level": 1,
+   "statement": "An astronaut has a shower every evening.",
+   "answer": false,
+   "explain": "They never take a shower.",
+   "hint": "What do they use for washing?"
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-station",
+   "level": 2,
+   "statement": "The astronauts eat their own salad every day.",
+   "answer": false,
+   "explain": "They only sometimes grow salad.",
+   "hint": "How often do they grow it?"
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-station",
+   "level": 3,
+   "statement": "There are days when the astronauts don’t talk to their families.",
+   "answer": true,
+   "explain": "They talk to them only once or twice a week.",
+   "hint": "A week has seven days. How many of them are “family days”?"
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-tigers",
+   "level": 1,
+   "statement": "At home, the Tigers always win.",
+   "answer": true,
+   "explain": "They win 5 of 5 matches at home.",
+   "hint": "Look at the first line. Is there a bad day?"
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-tigers",
+   "level": 2,
+   "statement": "The Tigers never win in other cities.",
+   "answer": false,
+   "explain": "They win one match there.",
+   "hint": "One is a small number, but is it zero?"
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-tigers",
+   "level": 2,
+   "statement": "The Tigers practice twice a week.",
+   "answer": false,
+   "explain": "They practice three times a week.",
+   "hint": "Count the days in the practice line."
+  },
+  {
+   "bank": "often-decide",
+   "type": "decide",
+   "card": "often-tigers",
+   "level": 3,
+   "statement": "When the Tigers play in another city, they usually lose.",
+   "answer": true,
+   "explain": "They lose 4 of 5 matches there.",
+   "hint": "4 of 5: is that all, most or some?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Tourist",
+     "Is it always so hot here?"
+    ],
+    [
+     "Shop owner",
+     "___ In January it even snows!"
+    ]
+   ],
+   "options": [
+    "Not always.",
+    "Yes, always.",
+    "Yes, every day."
+   ],
+   "hint": "Hot days and snow: does it stay the same all year?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Sam",
+     "How often do you practice the violin?"
+    ],
+    [
+     "Ana",
+     "Every day."
+    ],
+    [
+     "Sam",
+     "___"
+    ],
+    [
+     "Ana",
+     "For thirty minutes."
+    ]
+   ],
+   "options": [
+    "How long do you play?",
+    "How often do you play?",
+    "How many violins do you have?"
+   ],
+   "hint": "Read the last line. “Thirty minutes” tells us about time, not about times."
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Doctor",
+     "Do you usually sleep well?"
+    ],
+    [
+     "Dad",
+     "___ But this week my neighbor is building a wall, day and night!"
+    ]
+   ],
+   "options": [
+    "Yes, I do.",
+    "No, I don’t.",
+    "Yes, I am."
+   ],
+   "hint": "“But” means: this week is different from other weeks."
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Mia",
+     "Are you always so quiet?"
+    ],
+    [
+     "New boy",
+     "___ With my old friends, I talk all day!"
+    ]
+   ],
+   "options": [
+    "No, I’m not.",
+    "No, I don’t.",
+    "Yes, I am."
+   ],
+   "hint": "Look at the first word of the question. Then read what he says about his friends."
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Leo",
+     "How often does this comic come out?"
+    ],
+    [
+     "Seller",
+     "Once a month. The next one comes on May 1."
+    ],
+    [
+     "Leo",
+     "Oh no, four more weeks! Today is only ___."
+    ]
+   ],
+   "options": [
+    "April 3",
+    "May 3",
+    "April 29"
+   ],
+   "hint": "Go back four weeks from May 1."
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Coach",
+     "How often do you run, Sam?"
+    ],
+    [
+     "Sam",
+     "___ a week: on Monday, Wednesday, Friday and Sunday."
+    ]
+   ],
+   "options": [
+    "Four times",
+    "Three times",
+    "Twice"
+   ],
+   "hint": "Count Sam’s running days."
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Mom",
+     "Where are your glasses, Grandpa?"
+    ],
+    [
+     "Grandpa",
+     "On my head! They are ___ there. I need them all day."
+    ]
+   ],
+   "options": [
+    "always",
+    "never",
+    "once"
+   ],
+   "hint": "Grandpa needs them all day long."
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Ana",
+     "Do you drink coffee in the morning, Ms. Rosa?"
+    ],
+    [
+     "Ms. Rosa",
+     "___, but not today. The coffee machine is broken."
+    ]
+   ],
+   "options": [
+    "Usually",
+    "Never",
+    "Once a year"
+   ],
+   "hint": "Is this morning like her other mornings?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Reporter",
+     "___"
+    ],
+    [
+     "Firefighter",
+     "Two or three times a week. But in summer, every day!"
+    ]
+   ],
+   "options": [
+    "How often is there a fire?",
+    "Where is the fire?",
+    "How big is the fire?"
+   ],
+   "hint": "Read the answer first. Does it tell us a place, a size or a number of times?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Reporter",
+     "How often do you go home, Captain?"
+    ],
+    [
+     "Captain",
+     "___"
+    ],
+    [
+     "Reporter",
+     "Only once a year? Do you miss your family?"
+    ]
+   ],
+   "options": [
+    "Every December.",
+    "Every weekend.",
+    "Every month."
+   ],
+   "hint": "The reporter understands the answer. What does the reporter say?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Sam",
+     "Listen to that tap! ___ does it drip?"
+    ],
+    [
+     "Mom",
+     "All the time, day and night!"
+    ]
+   ],
+   "options": [
+    "How often",
+    "How old",
+    "How many"
+   ],
+   "hint": "“All the time” is the answer to which question?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Leo",
+     "I’m never hungry in the morning."
+    ],
+    [
+     "Mia",
+     "So what do you have for breakfast?"
+    ],
+    [
+     "Leo",
+     "___"
+    ]
+   ],
+   "options": [
+    "Usually nothing.",
+    "Always three eggs.",
+    "Every morning."
+   ],
+   "hint": "Think about Leo’s first sentence. Does he want a big breakfast?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Ana",
+     "Is the library open at weekends?"
+    ],
+    [
+     "Sam",
+     "It’s open ___ Saturday, but never on Sunday."
+    ]
+   ],
+   "options": [
+    "every",
+    "always",
+    "usually"
+   ],
+   "hint": "Which word stands just before the name of a day?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Mia",
+     "Why is Pepper sitting at the door?"
+    ],
+    [
+     "Dad",
+     "It’s five o’clock. Mom ___ comes home at five, and Pepper knows it."
+    ]
+   ],
+   "options": [
+    "always",
+    "never",
+    "once"
+   ],
+   "hint": "Pepper is waiting. So what does it know about five o’clock?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Ana",
+     "Do you usually have lunch alone?"
+    ],
+    [
+     "Leo",
+     "No, ___. My friend is ill today."
+    ]
+   ],
+   "options": [
+    "I usually sit with Emre",
+    "I usually sit alone",
+    "I never sit with my friends"
+   ],
+   "hint": "Today is not like other days. Where is Leo’s friend on other days?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Ana",
+     "My parents are on a ship. They call me on Mondays and Thursdays."
+    ],
+    [
+     "Leo",
+     "So they call you ___."
+    ]
+   ],
+   "options": [
+    "twice a week",
+    "twice a month",
+    "every day"
+   ],
+   "hint": "How many call days are there from Monday to Sunday?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Leo",
+     "You ___ late on Mondays, Sam!"
+    ],
+    [
+     "Sam",
+     "I know. My bus is very slow on that day."
+    ]
+   ],
+   "options": [
+    "are always",
+    "do always",
+    "always"
+   ],
+   "hint": "“Late” is not an action. Which verb is missing?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Vet",
+     "How often does your parrot eat?"
+    ],
+    [
+     "Ana",
+     "___"
+    ],
+    [
+     "Vet",
+     "Four times? That’s a lot! Twice is enough."
+    ]
+   ],
+   "options": [
+    "At breakfast, lunch, tea and dinner.",
+    "In the morning and in the evening.",
+    "At breakfast, lunch and dinner."
+   ],
+   "hint": "Count the meals in every answer. Which number does the vet say?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Mia",
+     "How often do you clean your bike?"
+    ],
+    [
+     "Leo",
+     "After every rainy day."
+    ],
+    [
+     "Mia",
+     "So in a week with a lot of rain, ___"
+    ]
+   ],
+   "options": [
+    "you clean it many times!",
+    "you never clean it!",
+    "you clean it only once!"
+   ],
+   "hint": "More rainy days: more or less work for Leo?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Sam",
+     "My big brother is never angry."
+    ],
+    [
+     "Ana",
+     "Never?"
+    ],
+    [
+     "Sam",
+     "Well, ___: when I take his phone."
+    ]
+   ],
+   "options": [
+    "sometimes he is",
+    "sometimes he does",
+    "he never is"
+   ],
+   "hint": "There is one thing that he doesn’t like. And “angry” goes with which verb?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Guide",
+     "This clock tower opens only once a year."
+    ],
+    [
+     "Tourist",
+     "Oh! When does it open?"
+    ],
+    [
+     "Guide",
+     "___"
+    ]
+   ],
+   "options": [
+    "On April 23.",
+    "Every Saturday.",
+    "At ten every morning."
+   ],
+   "hint": "Two answers mean “many times a year”."
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "Does your sister play in goal?"
+    ],
+    [
+     "Ana",
+     "___ She hates goal! She wants to run."
+    ]
+   ],
+   "options": [
+    "Never.",
+    "Always.",
+    "Usually."
+   ],
+   "hint": "Does she like it?"
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Neighbor",
+     "How often does Leo ___ his fish?"
+    ],
+    [
+     "Mom",
+     "Every morning before school."
+    ]
+   ],
+   "options": [
+    "feed",
+    "feeds",
+    "feeding"
+   ],
+   "hint": "The question already has “does”."
+  },
+  {
+   "bank": "often-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "Do you like horror films?"
+    ],
+    [
+     "Sam",
+     "No! I ___ watch them. I’m too scared to sleep after a horror film."
+    ]
+   ],
+   "options": [
+    "never",
+    "always",
+    "usually"
+   ],
+   "hint": "Sam wants to sleep well."
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 1,
+   "from": "Ana goes to the climbing wall **twice a week**.",
+   "sentence": "How often does Ana go to the climbing wall?",
+   "extra": [
+    "do",
+    "goes"
+   ],
+   "hint": "The underlined words are a number of times."
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 1,
+   "from": "The twins argue **every day**.",
+   "sentence": "How often do the twins argue?",
+   "extra": [
+    "does",
+    "is"
+   ],
+   "hint": "Two children argue. Which helper do they need?"
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 2,
+   "from": "This comet comes back **every 76 years**.",
+   "sentence": "How often does this comet come back?",
+   "extra": [
+    "comes",
+    "do"
+   ],
+   "hint": "It is a very long time, but it still tells you how many times."
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 2,
+   "from": "I usually get up **at seven**.",
+   "sentence": "What time do you usually get up?",
+   "extra": [
+    "How",
+    "does"
+   ],
+   "hint": "I → you. And the underlined words are on the clock.",
+   "also": [
+    "When do you usually get up?"
+   ]
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 2,
+   "from": "**Grandpa** always tells the best jokes.",
+   "sentence": "Who always tells the best jokes?",
+   "extra": [
+    "does",
+    "tell"
+   ],
+   "hint": "You ask about the person. Then you don’t need a helper word."
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 2,
+   "from": "Pepper usually hides **under the bed**.",
+   "sentence": "Where does Pepper usually hide?",
+   "extra": [
+    "hides",
+    "do"
+   ],
+   "hint": "The underlined words are a place."
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 3,
+   "from": "Leo is late **once a month**.",
+   "sentence": "How often is Leo late?",
+   "extra": [
+    "does",
+    "are"
+   ],
+   "hint": "There is no action here, so be careful with the helper."
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 2,
+   "from": "The sailors usually eat **fish**.",
+   "sentence": "What do the sailors usually eat?",
+   "extra": [
+    "does",
+    "Who"
+   ],
+   "hint": "You ask about a thing, not about a person."
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 2,
+   "from": "We visit the science museum **three times a year**.",
+   "sentence": "How often do you visit the science museum?",
+   "extra": [
+    "does",
+    "are"
+   ],
+   "hint": "We → you. The answer is a number of times.",
+   "also": [
+    "How often do we visit the science museum?"
+   ]
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 3,
+   "from": "Mr. Kaya is always happy **because he loves his job**.",
+   "sentence": "Why is Mr. Kaya always happy?",
+   "extra": [
+    "does",
+    "What"
+   ],
+   "hint": "The underlined words give a reason. Which verb is in the sentence?"
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 1,
+   "from": "The night train stops here **twice a night**.",
+   "sentence": "How often does the night train stop here?",
+   "extra": [
+    "stops",
+    "do"
+   ],
+   "hint": "One train. The -s moves to the helper."
+  },
+  {
+   "bank": "often-ask",
+   "type": "change",
+   "level": 3,
+   "from": "My cousins usually travel **by plane**.",
+   "sentence": "How do your cousins usually travel?",
+   "extra": [
+    "does",
+    "often"
+   ],
+   "hint": "My → your. Is the answer a number of times, or a way to travel?"
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Leo trains on Monday and Friday. This Friday is a holiday, and there is no training. How often does he train this week?",
+   "options": [
+    "Once.",
+    "Twice.",
+    "Never."
+   ],
+   "hint": "Start with a normal week. Then take one day away.",
+   "explain": "Once. He trains on Monday, but not on Friday."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Ana swims twice a week. Sam swims once a day. Who swims more?",
+   "options": [
+    "Sam.",
+    "Ana.",
+    "They swim the same number of times."
+   ],
+   "hint": "Count the swims of each child for one whole week.",
+   "explain": "Sam. Once a day is seven times a week."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "February 29 comes only in a leap year: 2024, 2028, 2032 … How often does it come?",
+   "options": [
+    "Every four years.",
+    "Every year.",
+    "Four times a year."
+   ],
+   "hint": "2024 + ? = 2028",
+   "explain": "Every four years. 2024 + 4 = 2028."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "The lamp in the lighthouse turns every ten seconds. How many times does it turn in one minute?",
+   "options": [
+    "Six times.",
+    "Ten times.",
+    "Sixty times."
+   ],
+   "hint": "One minute has 60 seconds.",
+   "explain": "Six times. 60 seconds: 10, 20, 30, 40, 50, 60."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Leo feeds the class hamster on Monday, Ana on Tuesday, Leo on Wednesday, Ana on Thursday, and so on. How often does Leo feed it?",
+   "options": [
+    "Every two days.",
+    "Every day.",
+    "Twice a day."
+   ],
+   "hint": "How long does Leo wait from one turn to the next?",
+   "explain": "Every two days. One day it is Leo’s turn, the next day it is Ana’s turn."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Mia usually has eggs for breakfast. On Sundays she never has eggs: she has pancakes. Today is Sunday. What is on her plate?",
+   "options": [
+    "Pancakes.",
+    "Eggs.",
+    "Eggs and pancakes."
+   ],
+   "hint": "“Usually” is not every day. Which day is it today?",
+   "explain": "Pancakes. Today is Sunday, and she never has eggs on Sundays."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The red bus comes every 10 minutes, and the blue bus comes every 15 minutes. Both buses are here at 9:00. When are they here together again?",
+   "options": [
+    "At 9:30.",
+    "At 9:15.",
+    "At 9:20."
+   ],
+   "hint": "Write the times of each bus. Look for the same time in both lists.",
+   "explain": "At 9:30. Red: 9:10, 9:20, 9:30. Blue: 9:15, 9:30."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Zoe is never late. Ali is sometimes late. Emre is always late. The lesson starts now, and only one chair is empty. Whose chair is it?",
+   "options": [
+    "Emre’s.",
+    "Zoe’s.",
+    "Ali’s."
+   ],
+   "hint": "Only one person is late today. For whom is that 100% sure?",
+   "explain": "Emre’s. He is always late, and only one person is late today."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Grandma takes one pill three times a day for five days. How many pills does she need?",
+   "options": [
+    "Fifteen.",
+    "Eight.",
+    "Five."
+   ],
+   "hint": "How many pills are there on one day? And on five days?",
+   "explain": "Fifteen. Three pills a day, five days: 3 × 5 = 15."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "“I’m not always on time, but I’m never more than five minutes late.” This man has a meeting at 3:00. When does he NOT come?",
+   "options": [
+    "At 3:20.",
+    "At 3:00.",
+    "At 3:04."
+   ],
+   "hint": "What is the last possible time for him?",
+   "explain": "At 3:20. That is twenty minutes late, and he is never more than five minutes late."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "The lion eats every day. The crocodile eats once a week. The snake eats once a month. Which animal has about four meals a month?",
+   "options": [
+    "The crocodile.",
+    "The lion.",
+    "The snake."
+   ],
+   "hint": "How many weeks are there in a month?",
+   "explain": "The crocodile. A month has about four weeks, and it eats once a week."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Two sentences say the same. Which one is different?",
+   "options": [
+    "Ela runs every two days.",
+    "Ela runs twice a week.",
+    "Ela runs on two days of the week."
+   ],
+   "hint": "Count Ela’s runs from Monday to Sunday in each sentence.",
+   "explain": "Ela runs every two days. That is three or four times a week, not two."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "A baker says: “We are closed on Mondays. On Sundays we close at noon.” When do you find the shop open?",
+   "options": [
+    "On Sunday morning.",
+    "On Monday morning.",
+    "On Sunday at four in the afternoon."
+   ],
+   "hint": "Noon = 12:00. Is the door open before or after that?",
+   "explain": "On Sunday morning. The shop closes at noon on Sundays and is closed on Mondays."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Ana walks to school when the sun is out. When it rains, she takes the bus. This week it is sunny for four days and rainy for one day. Which sentence is true this week?",
+   "options": [
+    "She usually walks.",
+    "She always walks.",
+    "She usually takes the bus."
+   ],
+   "hint": "How many bus days are there? Is that most of the week?",
+   "explain": "She usually walks. Four days on foot, one day by bus."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Leo says, “I make breakfast for the family!” His sister laughs: “Yes, but only on Mother’s Day!” How often does Leo make breakfast?",
+   "options": [
+    "Once a year.",
+    "Once a week.",
+    "Every day."
+   ],
+   "hint": "How many times a year is it Mother’s Day?",
+   "explain": "Once a year. There is only one Mother’s Day in a year."
+  },
+  {
+   "bank": "often-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The music festival comes to our town every two years, in June. There is a festival this June. When is the next one?",
+   "options": [
+    "In two years.",
+    "Next year.",
+    "In two months."
+   ],
+   "hint": "Is there a festival in every June? Read “every” again.",
+   "explain": "In two years. There is no festival next June."
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "Our Team Rules",
+   "lines": [
+    "We always start on time.",
+    "We never shout at the other team.",
+    "We practice three times a week.",
+    "We always says thank you to the driver."
+   ],
+   "wrong": 4,
+   "explain": "“We” goes with “say”: We always say thank you to the driver.",
+   "hint": "Every line begins with “We”. Check the verb after it."
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "My Diary: Monday",
+   "lines": [
+    "I usually get up at seven.",
+    "My brother is always in the bathroom before me.",
+    "I eat never breakfast with him.",
+    "We sometimes run to the bus."
+   ],
+   "wrong": 3,
+   "explain": "“never” comes before the verb: I never eat breakfast with him.",
+   "hint": "Look at the place of always, usually, sometimes and never."
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "At the Zoo: Feeding Times",
+   "lines": [
+    "The penguins eat twice a day.",
+    "The lion eats once a day.",
+    "The snake eat once a month.",
+    "The monkeys are always hungry!",
+    "Please never feed the animals."
+   ],
+   "wrong": 3,
+   "explain": "The snake = it: The snake eats once a month.",
+   "hint": "One animal or many? Check the verb in each line."
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Questions for an Astronaut",
+   "lines": [
+    "How often do you see the sun?",
+    "Are you sometimes afraid?",
+    "How often you talk to your family?",
+    "Do you always sleep in a bag?",
+    "What do you usually eat?"
+   ],
+   "wrong": 3,
+   "explain": "The helper word is missing: How often do you talk to your family?",
+   "hint": "Every question needs a small word before “you”."
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Meet Robo the Robot",
+   "lines": [
+    "Robo never sleeps.",
+    "It needs new batteries two time a year.",
+    "It sometimes falls over.",
+    "It is never angry."
+   ],
+   "wrong": 2,
+   "explain": "2 × = twice (or two times): It needs new batteries twice a year.",
+   "hint": "Look at the verbs, then at the number of times."
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Night Owl Café",
+   "lines": [
+    "We are open from 8 p.m. to 3 a.m.",
+    "Our cook always works at night.",
+    "Our guests usually have breakfast here at ten in the morning.",
+    "There is live music once a week.",
+    "We never serve lunch."
+   ],
+   "wrong": 3,
+   "explain": "The café is closed in the morning. It opens at 8 p.m.",
+   "hint": "When is the café open? Now check the other lines with these times.",
+   "prompt": "One line does not make sense here. Which one?"
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "No Meat for Ana!",
+   "lines": [
+    "I never eat meat or fish.",
+    "I usually have soup for lunch.",
+    "I sometimes eat eggs.",
+    "On Fridays we have pizza with cheese.",
+    "I always have a chicken sandwich at school."
+   ],
+   "wrong": 5,
+   "explain": "Chicken is meat, and Ana never eats meat.",
+   "hint": "Read the title and the first line. Then look at all the food.",
+   "prompt": "One line does not make sense here. Which one?"
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Island Weather",
+   "lines": [
+    "It never snows here.",
+    "It is usually windy in the evening.",
+    "It rains once or twice a month.",
+    "The sea is warm always in summer.",
+    "The sky is sometimes pink in the morning."
+   ],
+   "wrong": 4,
+   "explain": "“always” comes after “is”: The sea is always warm in summer.",
+   "hint": "Where do the words for “how often” stand after “is”?"
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "Bike Shop: Open Every Day!",
+   "lines": [
+    "We fix bikes seven days a week.",
+    "We are always closed on Sundays.",
+    "We usually fix a flat tire in ten minutes.",
+    "We sometimes give free coffee to our customers."
+   ],
+   "wrong": 2,
+   "explain": "The shop is open every day, so it is open on Sundays, too.",
+   "hint": "Read the title again. Then read the days.",
+   "prompt": "One line does not make sense here. Which one?"
+  },
+  {
+   "bank": "often-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Our Class Jobs",
+   "lines": [
+    "Mia waters the plants twice a week.",
+    "Leo and Sam carry the balls to the gym.",
+    "Ms. Rosa usually opens the windows.",
+    "Ana don’t always remember her job.",
+    "Who cleans the board every day?"
+   ],
+   "wrong": 4,
+   "explain": "Ana = she: Ana doesn’t always remember her job.",
+   "hint": "Four lines are fine, and one of them is a question. Check the person and the verb."
+  },
+  {
+   "bank": "often-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "The Old Key",
+   "lines": [
+    [
+     "Mia",
+     "Dad, what is this old key for?"
+    ],
+    [
+     "Dad",
+     "It’s the key to the attic. We never use it."
+    ],
+    [
+     "Mia",
+     "Never? Why not?"
+    ],
+    [
+     "Dad",
+     "Because an owl lives up there!"
+    ],
+    [
+     "Mia",
+     "An owl? Is it there every day?"
+    ],
+    [
+     "Dad",
+     "Yes, it always sleeps there in the daytime."
+    ]
+   ],
+   "hint": "Begin with the thing in Mia’s hand. Then look for “Never?” and “An owl?”."
+  },
+  {
+   "bank": "often-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "At the Pool",
+   "lines": [
+    [
+     "Sam",
+     "Excuse me, is the pool open every day?"
+    ],
+    [
+     "Woman",
+     "No, it’s always closed on Mondays."
+    ],
+    [
+     "Sam",
+     "OK. And how often is there a class for kids?"
+    ],
+    [
+     "Woman",
+     "Twice a week, on Tuesday and Saturday."
+    ],
+    [
+     "Sam",
+     "Saturday is perfect for me. Thank you!"
+    ]
+   ],
+   "hint": "“Excuse me” is a good beginning. Which line answers which question?"
+  },
+  {
+   "bank": "often-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "A Strange Noise",
+   "lines": [
+    [
+     "Ana",
+     "Listen! What’s that noise?"
+    ],
+    [
+     "Leo",
+     "It’s only our fridge. It does that every night."
+    ],
+    [
+     "Ana",
+     "Every night? So how do you sleep?"
+    ],
+    [
+     "Leo",
+     "With a pillow on my head!"
+    ]
+   ],
+   "hint": "First they hear it, then they talk about it."
+  },
+  {
+   "bank": "often-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "Two Hundred Comics",
+   "lines": [
+    [
+     "Ana",
+     "How many comics do you have, Leo?"
+    ],
+    [
+     "Leo",
+     "About two hundred."
+    ],
+    [
+     "Ana",
+     "Two hundred! How often do you buy one?"
+    ],
+    [
+     "Leo",
+     "Once a week, with my pocket money."
+    ],
+    [
+     "Ana",
+     "And what do you do when you have no money?"
+    ],
+    [
+     "Leo",
+     "Then I read Sam’s comics!"
+    ]
+   ],
+   "hint": "People sometimes say an important word again: a number, or “money”."
+  },
+  {
+   "bank": "often-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "The New Neighbor",
+   "lines": [
+    [
+     "Ana",
+     "Hi! Are you new in this street?"
+    ],
+    [
+     "Deniz",
+     "Yes, I am. My name is Deniz."
+    ],
+    [
+     "Ana",
+     "Nice to meet you, Deniz! I’m Ana. Do you like basketball?"
+    ],
+    [
+     "Deniz",
+     "I love it! Do you play here?"
+    ],
+    [
+     "Ana",
+     "Yes, every evening, behind the school."
+    ],
+    [
+     "Deniz",
+     "Behind the school? Great, see you there!"
+    ]
+   ],
+   "hint": "When does Ana know the name of the new neighbor?"
+  },
+  {
+   "bank": "often-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "Grandpa’s E-mail",
+   "lines": [
+    [
+     "Mia",
+     "Grandpa, how often do you check your e-mail?"
+    ],
+    [
+     "Grandpa",
+     "Only once a month. Why?"
+    ],
+    [
+     "Mia",
+     "Because there are three letters from me in there!"
+    ],
+    [
+     "Grandpa",
+     "Three? Oh, sorry! What do they say?"
+    ],
+    [
+     "Mia",
+     "They all say: “Happy birthday, Grandpa!”"
+    ]
+   ],
+   "hint": "“Why?” needs “Because”. And who are “they”?"
+  },
+  {
+   "bank": "often-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "Bus Number 9",
+   "lines": [
+    [
+     "Sam",
+     "Excuse me, is this the stop for bus 9?"
+    ],
+    [
+     "Man",
+     "Yes, it is. But that bus is never on time."
+    ],
+    [
+     "Sam",
+     "Oh no! How late is it on most days?"
+    ],
+    [
+     "Man",
+     "About ten minutes."
+    ],
+    [
+     "Sam",
+     "Ten minutes? Then I have time for an ice cream!"
+    ]
+   ],
+   "hint": "“It” is the bus. When does Sam know that the bus is slow?"
+  },
+  {
+   "bank": "often-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "Red Fingers",
+   "lines": [
+    [
+     "Mia",
+     "Sam, why are your fingers so red?"
+    ],
+    [
+     "Sam",
+     "Because I play the guitar every day."
+    ],
+    [
+     "Mia",
+     "Every day? For how long?"
+    ],
+    [
+     "Sam",
+     "For two hours. Our concert is on Saturday."
+    ],
+    [
+     "Mia",
+     "On Saturday? Please keep a seat for me!"
+    ]
+   ],
+   "hint": "Find the question for “Because …”. Then look for words that come twice."
+  },
+  {
+   "bank": "often-write",
+   "type": "write",
+   "level": 1,
+   "title": "On the Farm",
+   "hint": "Who? + verb + what? + how many times. One person or animal: verb + s.",
+   "rows": [
+    [
+     "the cows / give milk / 2 × a day",
+     "The cows give milk twice a day.",
+     "The cows give milk two times a day.",
+     "Twice a day the cows give milk."
+    ],
+    [
+     "the farmer / drive to town / 1 × a week",
+     "The farmer drives to town once a week.",
+     "The farmer drives to town one time a week.",
+     "Once a week the farmer drives to town."
+    ],
+    [
+     "the dog / watch the sheep / every night",
+     "The dog watches the sheep every night.",
+     "Every night the dog watches the sheep."
+    ],
+    [
+     "the cat / catch a mouse / 3 × a week",
+     "The cat catches a mouse three times a week.",
+     "Three times a week the cat catches a mouse."
+    ]
+   ]
+  },
+  {
+   "bank": "often-write",
+   "type": "write",
+   "level": 1,
+   "title": "What Are They Like?",
+   "hint": "There is no action here, so you need am, is or are. Then comes the word for how often.",
+   "rows": [
+    [
+     "Leo / hungry / always",
+     "Leo is always hungry."
+    ],
+    [
+     "Ana and Sam / late / never",
+     "Ana and Sam are never late."
+    ],
+    [
+     "I / tired on Mondays / sometimes",
+     "I am sometimes tired on Mondays.",
+     "I’m sometimes tired on Mondays.",
+     "Sometimes I am tired on Mondays.",
+     "Sometimes I’m tired on Mondays.",
+     "I am tired on Mondays sometimes.",
+     "I’m tired on Mondays sometimes.",
+     "On Mondays I am sometimes tired.",
+     "On Mondays I’m sometimes tired."
+    ],
+    [
+     "our teacher / funny / usually",
+     "Our teacher is usually funny.",
+     "Usually our teacher is funny."
+    ]
+   ]
+  },
+  {
+   "bank": "often-write",
+   "type": "write",
+   "level": 2,
+   "title": "Questions for a Film Star",
+   "hint": "Every question needs a helper: do for “you”, does for one other person.",
+   "rows": [
+    [
+     "how often / you / make a film ?",
+     "How often do you make a film?"
+    ],
+    [
+     "how often / your mom / visit you ?",
+     "How often does your mom visit you?"
+    ],
+    [
+     "you / always / wear sunglasses ?",
+     "Do you always wear sunglasses?"
+    ],
+    [
+     "your dog / sometimes / play in your films ?",
+     "Does your dog sometimes play in your films?",
+     "Does your dog play in your films sometimes?"
+    ]
+   ]
+  },
+  {
+   "bank": "often-write",
+   "type": "write",
+   "level": 2,
+   "title": "The Weather in Our Town",
+   "hint": "Rain and snow are actions. Hot and windy are not.",
+   "rows": [
+    [
+     "it / rain / 2 × a week",
+     "It rains twice a week.",
+     "It rains two times a week.",
+     "Twice a week it rains."
+    ],
+    [
+     "it / never / snow",
+     "It never snows."
+    ],
+    [
+     "it / usually / windy / in March",
+     "It is usually windy in March.",
+     "It’s usually windy in March.",
+     "In March it is usually windy.",
+     "In March it’s usually windy.",
+     "Usually it is windy in March.",
+     "Usually it’s windy in March."
+    ],
+    [
+     "it / always / hot / in August",
+     "It is always hot in August.",
+     "It’s always hot in August.",
+     "In August it is always hot.",
+     "In August it’s always hot."
+    ]
+   ]
+  },
+  {
+   "bank": "often-write",
+   "type": "write",
+   "level": 2,
+   "title": "The Night Nurse",
+   "hint": "Nurse Elif = she. Be careful with “be” and with the ending of the other verbs.",
+   "rows": [
+    [
+     "Nurse Elif / always / work / at night",
+     "Nurse Elif always works at night.",
+     "At night Nurse Elif always works."
+    ],
+    [
+     "she / check / the patients / 3 × a night",
+     "She checks the patients three times a night.",
+     "Three times a night she checks the patients."
+    ],
+    [
+     "she / usually / have / tea at midnight",
+     "She usually has tea at midnight.",
+     "Usually she has tea at midnight.",
+     "At midnight she usually has tea."
+    ],
+    [
+     "she / never / angry",
+     "She is never angry.",
+     "She’s never angry."
+    ]
+   ]
+  },
+  {
+   "bank": "often-write",
+   "type": "write",
+   "level": 3,
+   "title": "Two Brothers",
+   "hint": "✗ means “no”: write a negative sentence with doesn’t or isn’t.",
+   "rows": [
+    [
+     "Tim / usually / tidy / his room",
+     "Tim usually tidies his room.",
+     "Usually Tim tidies his room."
+    ],
+    [
+     "Tom / usually / tidy / his room ✗",
+     "Tom doesn’t usually tidy his room.",
+     "Tom usually doesn’t tidy his room.",
+     "Usually Tom doesn’t tidy his room."
+    ],
+    [
+     "Tim / always / quiet",
+     "Tim is always quiet."
+    ],
+    [
+     "Tom / always / quiet ✗",
+     "Tom isn’t always quiet.",
+     "Tom is not always quiet."
+    ]
+   ]
+  },
+  {
+   "bank": "often-write",
+   "type": "write",
+   "level": 3,
+   "title": "Questions for the Class Survey",
+   "hint": "Is there an action in the note? Then you need do or does. If not, you need is or are.",
+   "rows": [
+    [
+     "how often / you / read / in bed ?",
+     "How often do you read in bed?"
+    ],
+    [
+     "how often / you / late ?",
+     "How often are you late?"
+    ],
+    [
+     "how often / your best friend / call you ?",
+     "How often does your best friend call you?"
+    ],
+    [
+     "how often / your room / messy ?",
+     "How often is your room messy?"
+    ]
+   ]
+  },
+  {
+   "bank": "often-write",
+   "type": "write",
+   "level": 3,
+   "title": "Captain Star’s Week",
+   "hint": "Count the days first. Then write once, twice or three times a week.",
+   "rows": [
+    [
+     "Captain Star / fly to the moon / Monday, Friday",
+     "Captain Star flies to the moon twice a week.",
+     "Captain Star flies to the moon two times a week.",
+     "Twice a week Captain Star flies to the moon.",
+     "Captain Star flies to the moon on Monday and Friday."
+    ],
+    [
+     "he / wash his cape / Sunday",
+     "He washes his cape once a week.",
+     "He washes his cape one time a week.",
+     "Once a week he washes his cape.",
+     "He washes his cape on Sunday."
+    ],
+    [
+     "he / carry old people home / Tuesday, Thursday, Saturday",
+     "He carries old people home three times a week.",
+     "Three times a week he carries old people home.",
+     "He carries old people home on Tuesday, Thursday and Saturday."
+    ]
+   ]
+  },
+  {
+   "bank": "often-text",
+   "type": "cloze",
+   "level": 2,
+   "title": "A Letter from a Ship",
+   "hint": "“My mom”, “I” and “the dolphins” need different verb forms. Is there an action in every sentence?",
+   "text": "Dear Ana,\n\nI’m writing to you from my mom’s ship! She is the captain, so she [is always|always / be] busy. She [checks|check] the map ten times a day. The sea [is usually|usually / be] quiet, but at night there are big waves, and I fall out of bed.\n\nDolphins [visit|visit] us every morning. They [never come|never / come] in the rain. How often [do you see|you / see] a dolphin?\n\nLove,\nDeniz",
+   "extra": [
+    "are always",
+    "does you see"
+   ]
+  },
+  {
+   "bank": "often-text",
+   "type": "cloze",
+   "level": 3,
+   "title": "Interview with a Beekeeper",
+   "hint": "Read the answer before you fill in the question. And count the bees: one or many?",
+   "talk": [
+    [
+     "Leo",
+     "How often [do you visit|you / visit] your bees?"
+    ],
+    [
+     "Mr. Hill",
+     "Twice a week in summer. In winter, I [never open|never / open] their house. It’s too cold."
+    ],
+    [
+     "Leo",
+     "[Are they always|they / always / be] so noisy?"
+    ],
+    [
+     "Mr. Hill",
+     "No, they [are usually|usually / be] quiet in the evening."
+    ],
+    [
+     "Leo",
+     "And how often [does a bee sting|a bee / sting] you?"
+    ],
+    [
+     "Mr. Hill",
+     "Once or twice a year. I [always wear|always / wear] a big white hat!"
+    ]
+   ],
+   "extra": [
+    "Do they always",
+    "does a bee stings"
+   ]
+  },
+  {
+   "bank": "often-text",
+   "type": "cloze",
+   "level": 1,
+   "title": "The Tigers This Year",
+   "card": "often-tigers",
+   "hint": "Read the card line by line. All, most, one or zero?",
+   "list": [
+    "At home, the Tigers [always] win.",
+    "In other cities, they [usually] lose.",
+    "The players [never] get a red card.",
+    "They practice [three times] a week."
+   ],
+   "extra": [
+    "once",
+    "twice"
+   ]
+  }
+ ],
+ "cards": {
+  "often-ferry": {
+   "title": "Ferry to Seagull Island",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "Monday to Friday: 8:00, 12:00 and 16:00"
+    },
+    {
+     "mark": "yes",
+     "text": "Saturday: 10:00"
+    },
+    {
+     "mark": "no",
+     "text": "Sunday: no ferry"
+    },
+    {
+     "mark": "yes",
+     "text": "Dogs: free"
+    }
+   ]
+  },
+  "often-station": {
+   "title": "Life on a space station",
+   "text": "The station goes around the Earth 16 times a day. The astronauts exercise for two hours every day. They never take a shower: they clean their bodies with a wet cloth. They sometimes grow salad. They talk to their families once or twice a week."
+  },
+  "often-tigers": {
+   "title": "The Tigers: 10 matches",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "at home: win 5, lose 0"
+    },
+    {
+     "mark": "no",
+     "text": "in other cities: win 1, lose 4"
+    },
+    {
+     "mark": "yes",
+     "text": "practice: Tuesday, Thursday and Friday"
+    },
+    {
+     "mark": "no",
+     "text": "red cards: 0"
+    }
+   ]
+  }
+ },
+ "passages": {
+  "rd-p4": {
+   "title": "The Lucky Green Shoes",
+   "image": "",
+   "text": "Leo plays football three times a week, and he always wears the same green shoes. He never washes them. “They’re lucky shoes!” he says.\n\nHis sister isn’t happy. The shoes are usually next to her bedroom door, and she sleeps with the window open, even in winter.\n\nToday there is a big match, but the shoes aren’t in their place. They are in the garden, clean and wet! So Leo plays in his old blue shoes. He scores three goals.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "How often does Leo play football?",
+     "options": [
+      "Three times a week.",
+      "Once a week.",
+      "Every day."
+     ],
+     "hint": "The answer is in the first sentence. Don’t mix it up with the goals."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Leo never wash his green shoes?",
+     "options": [
+      "He thinks that they bring him luck.",
+      "They are always in the garden.",
+      "His sister always washes them."
+     ],
+     "hint": "What does he call his shoes?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does his sister sleep with the window open?",
+     "options": [
+      "The shoes smell bad.",
+      "She is always too hot in winter.",
+      "She wants to watch the match."
+     ],
+     "hint": "What is next to her door? Leo never washes it!"
+    },
+    {
+     "level": 1,
+     "prompt": "“They are in the garden.” Who or what are “they”?",
+     "options": [
+      "The green shoes.",
+      "The blue shoes.",
+      "Leo and his sister."
+     ],
+     "hint": "They are clean and wet now."
+    },
+    {
+     "level": 3,
+     "prompt": "Who probably washes the shoes?",
+     "options": [
+      "His sister.",
+      "Leo.",
+      "A player from the other team."
+     ],
+     "hint": "Who doesn’t like the smell?"
+    },
+    {
+     "level": 3,
+     "prompt": "What does the match show?",
+     "options": [
+      "Leo plays well without his lucky shoes.",
+      "Leo plays well only in green shoes.",
+      "Blue shoes are always better than green shoes."
+     ],
+     "hint": "Which shoes does he wear today, and what happens?"
+    }
+   ]
+  },
+  "often-morning": {
+   "title": "An E-mail from Mia",
+   "image": "",
+   "text": "Hi Zoe,\n\nYou ask about my mornings. I always get up at seven, but my dad is always faster. At half past six he is in the kitchen, and he sings! Our neighbors know all his songs.\n\nI usually have eggs, but on Fridays Dad makes pancakes. Pepper sleeps on my school bag every night, so my books are sometimes full of cat hair.\n\nSam waits for me at the corner. We are never late, because he runs and I run after him! How often do you run to school?\n\nMia",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What does Mia have for breakfast on Fridays?",
+     "options": [
+      "Pancakes.",
+      "Eggs.",
+      "Only milk."
+     ],
+     "hint": "Friday is different from the other days."
+    },
+    {
+     "level": 2,
+     "prompt": "Why do the neighbors know Dad’s songs?",
+     "options": [
+      "He sings every morning, and they hear him.",
+      "He gives a concert once a week.",
+      "They sing with him in the kitchen."
+     ],
+     "hint": "What does Dad do at half past six? Is he quiet?"
+    },
+    {
+     "level": 1,
+     "prompt": "Why is there cat hair in Mia’s books?",
+     "options": [
+      "The cat sleeps on her bag.",
+      "The cat sleeps in her bed.",
+      "Mia reads to the cat."
+     ],
+     "hint": "Where is Pepper at night?"
+    },
+    {
+     "level": 3,
+     "prompt": "Who gets up first?",
+     "options": [
+      "Dad.",
+      "Mia.",
+      "Sam."
+     ],
+     "hint": "Mia gets up at seven. Who is in the kitchen before that?"
+    },
+    {
+     "level": 2,
+     "prompt": "How does Mia go to school?",
+     "options": [
+      "She runs with a friend.",
+      "She takes the bus with Zoe.",
+      "She walks slowly with her dad."
+     ],
+     "hint": "Read about the corner and Sam."
+    },
+    {
+     "level": 2,
+     "prompt": "What does Mia want to know about Zoe?",
+     "options": [
+      "How often she runs to school.",
+      "What she has for breakfast.",
+      "What time she gets up."
+     ],
+     "hint": "There is only one question in the e-mail."
+    }
+   ]
+  },
+  "often-grandpa": {
+   "title": "The Oldest Swimmer in Town",
+   "image": "",
+   "text": "Our school newspaper asks: What is your secret, Mr. Demir?\n\nMr. Demir is eighty. He swims in the sea twice a week, in January, too! “Young people stand on the beach in warm coats and look at me,” he laughs.\n\nHe usually eats fish and salad, and he is always in bed at ten. “Do you have a bad habit, too?” we ask.\n\nHe looks left and right. “I sometimes eat chocolate at night,” he says quietly. “But please don’t tell my wife. It’s her chocolate!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "How often does Mr. Demir swim in the sea?",
+     "options": [
+      "Twice a week.",
+      "Only in January.",
+      "Every day."
+     ],
+     "hint": "He swims in winter, too. But how many times?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why do the young people wear coats?",
+     "options": [
+      "It is cold on the beach.",
+      "They don’t like the sea.",
+      "They want to look nice."
+     ],
+     "hint": "Which month is in the text?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Mr. Demir look left and right?",
+     "options": [
+      "He doesn’t want his wife to hear him.",
+      "He wants to cross the road.",
+      "He is looking for his chocolate."
+     ],
+     "hint": "He speaks quietly after that. What is he telling the reporters?"
+    },
+    {
+     "level": 2,
+     "prompt": "Who writes this text?",
+     "options": [
+      "Pupils for their school newspaper.",
+      "Mr. Demir’s wife.",
+      "A doctor."
+     ],
+     "hint": "Find the word “our” in the first line."
+    },
+    {
+     "level": 3,
+     "prompt": "Which sentence is true?",
+     "options": [
+      "He eats healthy food, but not all the time.",
+      "He never eats healthy food.",
+      "He eats only fish, salad and fruit."
+     ],
+     "hint": "Think about his dinner and about his secret."
+    },
+    {
+     "level": 1,
+     "prompt": "“It’s her chocolate!” Who is “her”?",
+     "options": [
+      "His wife.",
+      "A young swimmer.",
+      "The reporter."
+     ],
+     "hint": "Mr. Demir talks about one woman only."
+    }
+   ]
+  },
+  "often-story-pepper": {
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What is strange on Saturday mornings?",
+     "options": [
+      "There is no fish in the fridge.",
+      "There is no fridge in the kitchen.",
+      "Mom doesn’t cook."
+     ],
+     "hint": "What does Mom put in the fridge on Friday?"
+    },
+    {
+     "level": 1,
+     "prompt": "How often does Mom cook fish?",
+     "options": [
+      "Once a week.",
+      "Twice a week.",
+      "Every day."
+     ],
+     "hint": "How many Fridays does a week have?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Mia ask questions?",
+     "options": [
+      "She wants to find the fish thief.",
+      "She wants to cook for Saturday.",
+      "She wants to know about sleep."
+     ],
+     "hint": "What is the mystery in this house?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why isn’t it Grandma?",
+     "options": [
+      "She sleeps all night.",
+      "She doesn’t like fish.",
+      "She lives in another house."
+     ],
+     "hint": "When does she go to bed, and how well does she sleep?"
+    },
+    {
+     "level": 1,
+     "prompt": "What does Mom do when she gets up at night?",
+     "options": [
+      "She drinks water.",
+      "She has an apple.",
+      "She eats some fish."
+     ],
+     "hint": "Don’t mix up Mom and Dad."
+    },
+    {
+     "level": 2,
+     "prompt": "What is different on Friday nights?",
+     "options": [
+      "Pepper isn’t on the blue cushion.",
+      "Dad sleeps in the kitchen.",
+      "Grandma goes to bed late."
+     ],
+     "hint": "What does “empty” mean here?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Mia wait in the dark?",
+     "options": [
+      "The thief comes only when it is quiet.",
+      "She is afraid of the light.",
+      "The lamp is broken."
+     ],
+     "hint": "What time is it when the paw opens the door?"
+    },
+    {
+     "level": 2,
+     "prompt": "“A gray paw opens the fridge door.” Who has a paw?",
+     "options": [
+      "An animal.",
+      "A child.",
+      "An old man."
+     ],
+     "hint": "You have a hand. Who has a paw?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Mia close the door with tape now?",
+     "options": [
+      "She wants to keep the fish safe.",
+      "The door of the fridge is broken.",
+      "She wants to keep Dad’s apples cold."
+     ],
+     "hint": "Who opens this door on Friday nights?"
+    },
+    {
+     "level": 3,
+     "prompt": "It is Saturday morning after the tape. What does Mia probably find in the fridge?",
+     "options": [
+      "The piece of fish.",
+      "A sleeping cat.",
+      "Nothing."
+     ],
+     "hint": "The door stays closed all night now."
+    }
+   ]
+  },
+  "often-story-habits": {
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What do the pupils write on their charts?",
+     "options": [
+      "What they do and how often they do it.",
+      "What they like and why they like it.",
+      "Their names and their birthdays."
+     ],
+     "hint": "Read the last sentence of the first part."
+    },
+    {
+     "level": 1,
+     "prompt": "What does Ana usually do?",
+     "options": [
+      "She goes to bed at nine.",
+      "She drinks six glasses of water.",
+      "She makes her bed."
+     ],
+     "hint": "Find the second part. What is on her chart?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does Ana sometimes forget?",
+     "options": [
+      "Water.",
+      "Soap.",
+      "Her chart."
+     ],
+     "hint": "Look for the word “problem”."
+    },
+    {
+     "level": 2,
+     "prompt": "What is right about Sam in the first week?",
+     "options": [
+      "He drinks a lot, but he never makes his bed.",
+      "He makes his bed, but he forgets his water.",
+      "He goes to bed at nine every day."
+     ],
+     "hint": "“Sam’s chart is different.” Read the next sentence, too."
+    },
+    {
+     "level": 2,
+     "prompt": "How many pupils have a perfect chart?",
+     "options": [
+      "Zero.",
+      "One.",
+      "All of them."
+     ],
+     "hint": "What does “nobody” mean?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Ms. Rosa say “That’s good”?",
+     "options": [
+      "Every pupil sees one thing to change.",
+      "Every pupil has a good mark in the test.",
+      "The charts look nice on the wall."
+     ],
+     "hint": "What does a chart show us? Read her words again."
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Ana put a bottle on her desk?",
+     "options": [
+      "It helps her to remember her water.",
+      "It is a present for her friend Sam.",
+      "She wants to clean her desk with it."
+     ],
+     "hint": "Think about the problem on her chart."
+    },
+    {
+     "level": 2,
+     "prompt": "How many times does Sam make his bed in the second week?",
+     "options": [
+      "Two times.",
+      "Six times.",
+      "Not one time."
+     ],
+     "hint": "Read the last line of the text."
+    },
+    {
+     "level": 3,
+     "prompt": "“It’s a start!” What does the writer mean?",
+     "options": [
+      "It isn’t perfect, but it is better than before.",
+      "Sam’s chart is perfect from now on.",
+      "The class starts a new project today."
+     ],
+     "hint": "Look at Sam in week one and in week two."
+    }
+   ]
+  },
+  "often-survey": {
+   "bank": "often-story",
+   "title": "Our Class Survey",
+   "text": "We are twenty pupils in Class 4B. Our question this month: How often do you read a book in your free time?\n\nEvery day: 5 pupils. Three times a week: 8 pupils. Once a week: 6 pupils. Never: 1 pupil.\n\nThe “never” is Emre. “I don’t like books,” he says. “I only read comics and football magazines.” How often does he read them? Every evening, for an hour!\n\nMs. Rosa gives Emre a gold star. “You are one of our best readers!” she says.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "How many pupils read a book only once a week?",
+     "options": [
+      "Six.",
+      "Eight.",
+      "Five."
+     ],
+     "hint": "Find the right line of numbers."
+    },
+    {
+     "level": 3,
+     "prompt": "How many pupils read a book more than once a week?",
+     "options": [
+      "Thirteen.",
+      "Eight.",
+      "Nineteen."
+     ],
+     "hint": "Two groups do this. Add them."
+    },
+    {
+     "level": 1,
+     "prompt": "“How often does he read them?” What are “them”?",
+     "options": [
+      "Comics and magazines.",
+      "Books.",
+      "The pupils in Class 4B."
+     ],
+     "hint": "Look at the sentence before the question."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Emre say “never”?",
+     "options": [
+      "He thinks that comics are not books.",
+      "He never reads anything.",
+      "He doesn’t like Ms. Rosa’s question."
+     ],
+     "hint": "What does he like, and what does he not like?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Emre get a gold star?",
+     "options": [
+      "He reads every day.",
+      "He reads the longest books.",
+      "He makes the survey."
+     ],
+     "hint": "How long does he read in the evening?"
+    },
+    {
+     "level": 3,
+     "prompt": "What does Ms. Rosa think?",
+     "options": [
+      "Comics are good for reading, too.",
+      "Only books are good for reading.",
+      "Emre needs more homework."
+     ],
+     "hint": "She gives him a star. So is she happy with his comics?"
+    }
+   ]
+  },
+  "often-lighthouse": {
+   "bank": "often-story",
+   "title": "The Man in the Lighthouse",
+   "text": "Reporter: Mr. Olsen, how often do you leave your island?\n\nMr. Olsen: Once a month. A boat comes with my food on the first Monday, and I go to town for a day.\n\nReporter: Are you sometimes lonely?\n\nMr. Olsen: Never! Seals visit me every morning, and I talk to my daughter on the radio twice a day.\n\nReporter: Do you sleep well?\n\nMr. Olsen: Well, yes, but never all night. I check the lamp every three hours.\n\nReporter: What do you miss?\n\nMr. Olsen: Ice cream! The boat is slow. In summer, it always arrives as soup.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "When does the boat come?",
+     "options": [
+      "On the first Monday of the month.",
+      "On every Monday of the month.",
+      "Every morning, with the seals."
+     ],
+     "hint": "Read about the food. How many times a month is it?"
+    },
+    {
+     "level": 1,
+     "prompt": "Who does Mr. Olsen talk to twice a day?",
+     "options": [
+      "His daughter.",
+      "The reporter.",
+      "The people on the boat."
+     ],
+     "hint": "He uses the radio for this."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does he never sleep all night?",
+     "options": [
+      "He works at night, too.",
+      "The seals are noisy.",
+      "He is lonely."
+     ],
+     "hint": "What does he do every three hours?"
+    },
+    {
+     "level": 2,
+     "prompt": "“It always arrives as soup.” What is “it”?",
+     "options": [
+      "The ice cream.",
+      "The boat.",
+      "His dinner."
+     ],
+     "hint": "What happens to this food on a slow boat in the sun?"
+    },
+    {
+     "level": 3,
+     "prompt": "It is ten at night, and he checks the lamp. When does he check it next?",
+     "options": [
+      "At one o’clock.",
+      "At eleven o’clock.",
+      "At three o’clock."
+     ],
+     "hint": "Look for “every … hours” and count from ten."
+    },
+    {
+     "level": 3,
+     "prompt": "Which sentence is true about Mr. Olsen?",
+     "options": [
+      "He is alone, but he is happy.",
+      "He is lonely and wants a new job.",
+      "He never sees other people."
+     ],
+     "hint": "Think about the seals, the radio and his day in town."
+    }
+   ]
+  },
+  "often-owl": {
+   "bank": "often-story",
+   "title": "Fact File: The Barn Owl",
+   "text": "Home: an old barn or a church tower.\n\nFood: mostly mice. A barn owl usually eats three or four every night. It doesn’t chew them: they go down in one piece! Once or twice a day, a small dark ball comes out of its mouth. It is full of hair and bones.\n\nSound: It never says “hoo-hoo”. It screams!\n\nEyes: They don’t move, so the owl turns its head.\n\nGood to know: Farmers are always happy when a barn owl moves in. Do you know why?",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "How many mice does a barn owl usually eat every night?",
+     "options": [
+      "Three or four.",
+      "One or two.",
+      "More than ten."
+     ],
+     "hint": "There are two pairs of numbers in the text. Which one is about food?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does “chew” mean?",
+     "options": [
+      "To make food small with your teeth.",
+      "To look for food at night.",
+      "To turn your head."
+     ],
+     "hint": "The mice go down in one piece, so the owl does NOT do this."
+    },
+    {
+     "level": 1,
+     "prompt": "What is in the small dark ball?",
+     "options": [
+      "Hair and bones.",
+      "Eggs.",
+      "Bread from the farm."
+     ],
+     "hint": "The owl eats a whole mouse. Which parts come back?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does the owl turn its head?",
+     "options": [
+      "Its eyes always look straight ahead.",
+      "It wants to scream at the mice.",
+      "Its food is always too big."
+     ],
+     "hint": "Read about its eyes."
+    },
+    {
+     "level": 3,
+     "prompt": "Why are farmers happy about a barn owl?",
+     "options": [
+      "It eats the mice on the farm.",
+      "It sings nicely at night.",
+      "It eats the farmer’s old bread."
+     ],
+     "hint": "Mice like the farmer’s corn. So who is the farmer’s helper?"
+    },
+    {
+     "level": 2,
+     "prompt": "You hear “hoo-hoo” at night. What do you know?",
+     "options": [
+      "It isn’t a barn owl.",
+      "It is a hungry barn owl.",
+      "There is a mouse in the barn."
+     ],
+     "hint": "What sound does a barn owl make?"
+    }
+   ]
+  },
+  "often-clock": {
+   "bank": "often-story",
+   "long": true,
+   "title": "Thirteen O’Clock",
+   "text": "The big clock in Elmwood is never late. It rings once at one o’clock, twice at two o’clock and twelve times at midnight. But there is a mystery. Once a week, it rings thirteen times!\n\nAna and Sam want to know why, so they ask Mr. Reed, the clock man. “I check the clock every morning,” he says. “It is always fine.” Then they ask the baker. “I hear thirteen every Thursday night,” she says. “I’m always awake then, because I make the bread for Friday.”\n\nOn Thursday, Ana, Sam and Sam’s dad wait in the dark tower. The clock starts to ring, and they count: ten, eleven, twelve … Then a small door opens. An old woman comes in with a broom. She hits the bell once, BONG!, and a hundred bats fly out of the window.\n\n“I clean the tower once a week,” she laughs. “The bats never listen to me, but they always listen to the bell!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "How often does the clock ring thirteen times?",
+     "options": [
+      "Once a week.",
+      "Every night.",
+      "Thirteen times a week."
+     ],
+     "hint": "Read the end of the first part."
+    },
+    {
+     "level": 2,
+     "prompt": "It is four o’clock in the afternoon. How many times does the clock ring?",
+     "options": [
+      "Four times.",
+      "Once.",
+      "Thirteen times."
+     ],
+     "hint": "Look at one o’clock and two o’clock. What is the rule?"
+    },
+    {
+     "level": 1,
+     "prompt": "Why is the baker awake on Thursday nights?",
+     "options": [
+      "She makes bread.",
+      "She counts the rings.",
+      "She cleans the tower."
+     ],
+     "hint": "What do people buy from her on Friday morning?"
+    },
+    {
+     "level": 2,
+     "prompt": "Mr. Reed says, “It is always fine.” What is “it”?",
+     "options": [
+      "The clock.",
+      "The bread.",
+      "The tower door."
+     ],
+     "hint": "What does he check every morning?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why doesn’t Mr. Reed know about the thirteenth ring?",
+     "options": [
+      "He is in the tower only in the morning.",
+      "He never listens to the baker.",
+      "He goes to the tower only on Fridays."
+     ],
+     "hint": "When does he work? And when does the clock ring thirteen times?"
+    },
+    {
+     "level": 2,
+     "prompt": "What happens first in the tower on Thursday night?",
+     "options": [
+      "The clock rings twelve times.",
+      "The small door opens.",
+      "The bats fly out."
+     ],
+     "hint": "What do the children count before they see the woman?"
+    },
+    {
+     "level": 1,
+     "prompt": "Who makes ring number thirteen?",
+     "options": [
+      "The old woman.",
+      "The clock man.",
+      "The bats."
+     ],
+     "hint": "Who hits the bell?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does the woman hit the bell?",
+     "options": [
+      "She wants the bats to leave.",
+      "She wants to say hello to the children.",
+      "She wants to wake up the town."
+     ],
+     "hint": "She has a broom. Who is in her way?"
+    },
+    {
+     "level": 3,
+     "prompt": "What probably happens at midnight next Thursday?",
+     "options": [
+      "The clock rings twelve times, and the woman rings once.",
+      "The clock rings only once, and the bats sleep.",
+      "The clock man closes the tower door."
+     ],
+     "hint": "How often does she clean the tower?"
+    },
+    {
+     "level": 3,
+     "prompt": "Which title is good for this story, too?",
+     "options": [
+      "The Bell and the Bats",
+      "The Baker’s Best Bread",
+      "The Clock That Is Always Late"
+     ],
+     "hint": "Which title gives you the answer to the mystery?"
+    }
+   ]
+  }
+ }
+}

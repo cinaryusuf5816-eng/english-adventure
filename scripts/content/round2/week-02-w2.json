@@ -1,0 +1,6127 @@
+{
+ "keep": [
+  "w2-clues-001",
+  "w2-clues-002",
+  "w2-clues-003",
+  "w2-clues-004",
+  "w2-clues-005",
+  "w2-clues-006",
+  "w2-clues-008",
+  "w2-clues-009",
+  "w2-clues-010",
+  "w2-clues-011",
+  "w2-clues-012",
+  "w2-clues-013",
+  "w2-clues-014",
+  "w2-clues-015",
+  "w2-clues-016",
+  "w2-clues-017",
+  "w2-clues-018",
+  "w2-clues-019",
+  "w2-clues-020",
+  "w2-text-001",
+  "w2-text-002",
+  "w2-text-003",
+  "w2-text-004",
+  "w2-text-005",
+  "w2-text-006",
+  "w2-talk-001",
+  "w2-talk-002",
+  "w2-talk-003",
+  "w2-talk-004",
+  "w2-talk-005",
+  "w2-chart-001",
+  "w2-chart-002",
+  "w2-chart-003",
+  "w2-chart-004",
+  "w2-halves-001",
+  "w2-halves-002",
+  "w2-halves-003",
+  "w2-halves-004",
+  "w2-who-001",
+  "w2-who-002",
+  "w2-who-003",
+  "w2-ld-016",
+  "w2-ld-018",
+  "w2-bk-021",
+  "w2-bk-022",
+  "w2-bk-023",
+  "w2-bk-024",
+  "w2-bk-028",
+  "w2-ac-012",
+  "w2-ac-014",
+  "w2-ac-016",
+  "w2-ac-021",
+  "w2-ac-022",
+  "w2-ac-023",
+  "w2-ac-024",
+  "w2-ac-028",
+  "w2-ac-029"
+ ],
+ "fixes": {
+  "w2-mc-001": {
+   "was": "He ___ playing football.",
+   "prompt": "“Where is Dad?” “In the garage. He ___ washing the car.”",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "hint": "One man. Which small word goes with “he”?",
+   "level": 1,
+   "image": "",
+   "explain": "“Where is Dad?” “In the garage. He is washing the car.”",
+   "target": "affirmative"
+  },
+  "w2-mc-002": {
+   "was": "The children are ___ football.",
+   "prompt": "The radio reporter says: “The players are ___ onto the field. The game starts in one minute!”",
+   "options": [
+    "running",
+    "run",
+    "runs"
+   ],
+   "hint": "“Are” is already there. How does the next verb end?",
+   "level": 1,
+   "image": "",
+   "explain": "The radio reporter says: “The players are running onto the field. The game starts in one minute!”",
+   "target": "affirmative"
+  },
+  "w2-mc-003": {
+   "was": "Look! He ___ TV now.",
+   "prompt": "Shh! Leo ___ to his grandma on the phone.",
+   "options": [
+    "is talking",
+    "talking",
+    "is talk"
+   ],
+   "hint": "You need two parts here: a small word and an ending.",
+   "level": 2,
+   "image": "",
+   "explain": "Shh! Leo is talking to his grandma on the phone.",
+   "target": "affirmative"
+  },
+  "w2-mc-004": {
+   "was": "They ___ playing chess.",
+   "prompt": "My cousins ___ building a treehouse, so the garden is full of wood.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "hint": "“My cousins”: is it one person or more?",
+   "level": 1,
+   "image": "",
+   "explain": "My cousins are building a treehouse, so the garden is full of wood.",
+   "target": "affirmative"
+  },
+  "w2-mc-005": {
+   "was": "Sam is ___ water.",
+   "prompt": "It is very hot today. Sam is ___ his third glass of water.",
+   "options": [
+    "drinking",
+    "drink",
+    "drinks"
+   ],
+   "hint": "What does the verb need after “is” when we talk about now?",
+   "level": 1,
+   "image": "drink-water",
+   "explain": "It is very hot today. Sam is drinking his third glass of water.",
+   "target": "affirmative"
+  },
+  "w2-mc-006": {
+   "was": "Look! We ___ English now.",
+   "prompt": "The lights are off because we ___ a film.",
+   "options": [
+    "are watching",
+    "watching",
+    "are watch"
+   ],
+   "hint": "One option has no helper word. One has no ending. Which one has both?",
+   "level": 2,
+   "image": "",
+   "explain": "The lights are off because we are watching a film.",
+   "target": "affirmative"
+  },
+  "w2-mc-007": {
+   "was": "He ___ doing his homework.",
+   "prompt": "“Hello, Mia? It's Ana. I ___ waiting for you at the bus stop!”",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "hint": "Ana talks about Ana. Only one of these words goes with “I”.",
+   "level": 1,
+   "image": "",
+   "explain": "“Hello, Mia? It's Ana. I am waiting for you at the bus stop!”",
+   "target": "affirmative"
+  },
+  "w2-mc-008": {
+   "was": "Leo and Ana are ___ volleyball.",
+   "prompt": "Leo and Ana are ___ the ball over the net, not under it!",
+   "options": [
+    "hitting",
+    "hiting",
+    "hit"
+   ],
+   "hint": "A short verb with one vowel and one last letter: what happens to that letter?",
+   "level": 2,
+   "image": "sp-net",
+   "explain": "Leo and Ana are hitting the ball over the net, not under it!",
+   "target": "affirmative"
+  },
+  "w2-mc-009": {
+   "was": "Look! It ___ water now.",
+   "prompt": "Pepper is thirsty. It ___ water from its blue bowl.",
+   "options": [
+    "is drinking",
+    "drinking",
+    "is drink"
+   ],
+   "hint": "Pepper = it. Check two things: the helper word and the ending.",
+   "level": 2,
+   "image": "pepper-drinks-water",
+   "explain": "Pepper is thirsty. It is drinking water from its blue bowl.",
+   "target": "affirmative"
+  },
+  "w2-mc-010": {
+   "was": "They ___ running on the field.",
+   "prompt": "Mia and Sam ___ running side by side. Who is faster?",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "hint": "Count the names before the gap.",
+   "level": 1,
+   "image": "sp-field",
+   "explain": "Mia and Sam are running side by side. Who is faster?",
+   "target": "affirmative"
+  },
+  "w2-mc-011": {
+   "was": "Ana is ___ a bike.",
+   "prompt": "The chef is ___ a pizza with six kinds of cheese.",
+   "options": [
+    "making",
+    "makeing",
+    "makes"
+   ],
+   "hint": "The base verb ends in -e. Does that letter stay?",
+   "level": 1,
+   "image": "",
+   "explain": "The chef is making a pizza with six kinds of cheese.",
+   "target": "affirmative"
+  },
+  "w2-mc-012": {
+   "was": "Look! They ___ tag now.",
+   "prompt": "The astronauts ___ outside the space station. They look like big white birds!",
+   "options": [
+    "are working",
+    "is working",
+    "are work"
+   ],
+   "hint": "Look at the word “they” in the second sentence.",
+   "level": 2,
+   "image": "",
+   "explain": "The astronauts are working outside the space station. They look like big white birds!",
+   "target": "affirmative"
+  },
+  "w2-mc-013": {
+   "was": "He ___ eating pizza.",
+   "prompt": "My right hand hurts, so today I ___ eating with my left hand.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "hint": "Say it with your own name in your head: “I …”.",
+   "level": 1,
+   "image": "",
+   "explain": "My right hand hurts, so today I am eating with my left hand.",
+   "target": "affirmative"
+  },
+  "w2-mc-014": {
+   "was": "Mia and Ana are ___ for the team.",
+   "prompt": "Mia and Ana are ___ their flags and shouting, “Go, team, go!”",
+   "options": [
+    "waving",
+    "wave",
+    "waveing"
+   ],
+   "hint": "Look at “shouting” in the same sentence. Then think about the letter e.",
+   "level": 1,
+   "image": "st-cheer",
+   "explain": "Mia and Ana are waving their flags and shouting, “Go, team, go!”",
+   "target": "affirmative"
+  },
+  "w2-mc-015": {
+   "was": "Look! She ___ with a rope now.",
+   "prompt": "“Forty-eight, forty-nine, fifty!” Ana ___ with her rope.",
+   "options": [
+    "is jumping",
+    "jumping",
+    "are jumping"
+   ],
+   "hint": "One girl, one rope. One option has no helper word at all.",
+   "level": 2,
+   "image": "v-jump",
+   "explain": "“Forty-eight, forty-nine, fifty!” Ana is jumping with her rope.",
+   "target": "affirmative"
+  },
+  "w2-mc-016": {
+   "was": "We ___ passing the ball.",
+   "prompt": "My friends and I ___ making a robot out of old boxes.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "hint": "“My friends and I”: which one short word means the same: they, we or I?",
+   "level": 2,
+   "image": "",
+   "explain": "My friends and I are making a robot out of old boxes.",
+   "target": "affirmative"
+  },
+  "w2-mc-017": {
+   "was": "Mia is ___ a song.",
+   "prompt": "Mia is ___ on a small stage. Everybody loves her voice!",
+   "options": [
+    "singing",
+    "sing",
+    "sings"
+   ],
+   "hint": "“Is” is already there. How does the next verb end?",
+   "level": 1,
+   "image": "v-sing",
+   "explain": "Mia is singing on a small stage. Everybody loves her voice!",
+   "target": "affirmative"
+  },
+  "w2-mc-018": {
+   "was": "Look! You ___ football now.",
+   "prompt": "Ouch! You ___ on my foot!",
+   "options": [
+    "are standing",
+    "is standing",
+    "are stand"
+   ],
+   "hint": "It hurts now! Which helper word goes with “you”?",
+   "level": 2,
+   "image": "",
+   "explain": "Ouch! You are standing on my foot!",
+   "target": "affirmative"
+  },
+  "w2-mc-019": {
+   "was": "Mia and Ana ___ swimming in the pool.",
+   "prompt": "The shop is closed today, so Mr. Kaya ___ working.",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "hint": "Mr. Kaya = he. And look at the ending of the next verb.",
+   "level": 1,
+   "image": "",
+   "explain": "The shop is closed today, so Mr. Kaya isn't working.",
+   "target": "negative"
+  },
+  "w2-mc-020": {
+   "was": "He isn't ___ TV.",
+   "prompt": "Ana isn't ___ with us today. Her leg hurts.",
+   "options": [
+    "running",
+    "run",
+    "runs"
+   ],
+   "hint": "The negative helper word is there. Which form comes after it?",
+   "level": 1,
+   "image": "",
+   "explain": "Ana isn't running with us today. Her leg hurts.",
+   "target": "negative"
+  },
+  "w2-mc-021": {
+   "was": "They are playing volleyball. Which is the negative?",
+   "prompt": "The sea is very cold. The children ___ today.",
+   "options": [
+    "aren't swimming",
+    "don't swimming",
+    "aren't swim"
+   ],
+   "hint": "One option mixes “every day” and “now”. One has no ending.",
+   "level": 2,
+   "image": "",
+   "explain": "The sea is very cold. The children aren't swimming today.",
+   "target": "negative"
+  },
+  "w2-mc-022": {
+   "was": "Pepper ___ jumping with a rope.",
+   "prompt": "Pepper ___ catching mice today. It is asleep on its cushion!",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "hint": "One cat. And the next verb ends in -ing.",
+   "level": 1,
+   "image": "v-sleep",
+   "explain": "Pepper isn't catching mice today. It is asleep on its cushion!",
+   "target": "negative"
+  },
+  "w2-mc-023": {
+   "was": "We aren't ___ pancakes.",
+   "prompt": "We aren't ___ the bus today. We have our bikes!",
+   "options": [
+    "taking",
+    "take",
+    "takeing"
+   ],
+   "hint": "What happens to the last letter of “take” before the ending?",
+   "level": 1,
+   "image": "",
+   "explain": "We aren't taking the bus today. We have our bikes!",
+   "target": "negative"
+  },
+  "w2-mc-024": {
+   "was": "She is riding a bike. Which is the negative?",
+   "prompt": "The radio is broken, so Grandpa ___ to the news.",
+   "options": [
+    "isn't listening",
+    "is listening",
+    "doesn't listening"
+   ],
+   "hint": "Think first: does the radio work? Then check the helper word.",
+   "level": 2,
+   "image": "",
+   "explain": "The radio is broken, so Grandpa isn't listening to the news.",
+   "target": "negative"
+  },
+  "w2-mc-025": {
+   "was": "The children ___ eating pizza.",
+   "prompt": "“Why is it so quiet?” “The twins ___ fighting. They are asleep!”",
+   "options": [
+    "aren't",
+    "isn't",
+    "don't"
+   ],
+   "hint": "How many children are twins? And the next verb ends in -ing.",
+   "level": 1,
+   "image": "",
+   "explain": "“Why is it so quiet?” “The twins aren't fighting. They are asleep!”",
+   "target": "negative"
+  },
+  "w2-mc-026": {
+   "was": "He isn't ___ a picture.",
+   "prompt": "Leo isn't ___ a jacket, and now he is cold.",
+   "options": [
+    "wearing",
+    "wears",
+    "wear"
+   ],
+   "hint": "“Isn't” is already there. Which form of the verb comes next?",
+   "level": 1,
+   "image": "",
+   "explain": "Leo isn't wearing a jacket, and now he is cold.",
+   "target": "negative"
+  },
+  "w2-mc-027": {
+   "was": "They are cheering for the team. Which is the negative?",
+   "prompt": "There is no wind today, so the kite ___.",
+   "options": [
+    "isn't flying",
+    "is flying",
+    "aren't flying"
+   ],
+   "hint": "What does a kite need? Then count: one kite or more?",
+   "level": 2,
+   "image": "",
+   "explain": "There is no wind today, so the kite isn't flying.",
+   "target": "negative"
+  },
+  "w2-mc-028": {
+   "was": "Ana ___ riding a bike.",
+   "prompt": "I ___ laughing at you, Sam. I'm laughing at the monkey behind you!",
+   "options": [
+    "am not",
+    "isn't",
+    "don't"
+   ],
+   "hint": "With “I”, the negative has a special form.",
+   "level": 1,
+   "image": "",
+   "explain": "I am not laughing at you, Sam. I'm laughing at the monkey behind you!",
+   "target": "negative"
+  },
+  "w2-mc-029": {
+   "was": "They aren't ___ a letter.",
+   "prompt": "The pen is empty, so Leo isn't ___. He is looking for a pencil.",
+   "options": [
+    "writing",
+    "writeing",
+    "writting"
+   ],
+   "hint": "One letter goes away, and no letter is double.",
+   "level": 2,
+   "image": "",
+   "explain": "The pen is empty, so Leo isn't writing. He is looking for a pencil.",
+   "target": "negative"
+  },
+  "w2-mc-030": {
+   "was": "She is singing a song. Which is the negative?",
+   "prompt": "Mom ___ now. The soup is ready, and she is sitting at the table with us.",
+   "options": [
+    "isn't cooking",
+    "is cooking",
+    "doesn't cooking"
+   ],
+   "hint": "Where is Mom now? Is she busy in the kitchen?",
+   "level": 2,
+   "image": "",
+   "explain": "Mom isn't cooking now. The soup is ready, and she is sitting at the table with us.",
+   "target": "negative"
+  },
+  "w2-mc-031": {
+   "was": "The children ___ sitting in class.",
+   "prompt": "The lions ___ eating. Their meat is in a box, and the box is closed.",
+   "options": [
+    "aren't",
+    "isn't",
+    "don't"
+   ],
+   "hint": "One lion or more? And do we use do / does before an -ing verb?",
+   "level": 1,
+   "image": "",
+   "explain": "The lions aren't eating. Their meat is in a box, and the box is closed.",
+   "target": "negative"
+  },
+  "w2-mc-032": {
+   "was": "It isn't ___ with a ball.",
+   "prompt": "The coach is angry: “The ball is over there, but you ___! Go, go, go!”",
+   "options": [
+    "aren't running",
+    "are running",
+    "isn't running"
+   ],
+   "hint": "Why is the coach angry? Then find the word that goes with “you”.",
+   "level": 2,
+   "image": "",
+   "explain": "The coach is angry: “The ball is over there, but you aren't running! Go, go, go!”",
+   "target": "negative"
+  },
+  "w2-mc-033": {
+   "was": "We are playing chess. Which is the negative?",
+   "prompt": "The computer is off. Which sentence goes with this?",
+   "options": [
+    "Sam isn't playing a computer game.",
+    "Sam is playing a computer game.",
+    "Sam doesn't playing a computer game."
+   ],
+   "hint": "One sentence does not fit the computer. One has a grammar mistake.",
+   "level": 2,
+   "image": "",
+   "explain": "Sam isn't playing a computer game.",
+   "target": "negative"
+  },
+  "w2-mc-034": {
+   "was": "Sam ___ sleeping on a cushion.",
+   "prompt": "The baby has her toy again, so she ___ crying now.",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "hint": "The baby = she. The next verb ends in -ing.",
+   "level": 1,
+   "image": "",
+   "explain": "The baby has her toy again, so she isn't crying now.",
+   "target": "negative"
+  },
+  "w2-mc-035": {
+   "was": "You aren't ___ on a cushion.",
+   "prompt": "You aren't ___ to me, Leo! What is my question?",
+   "options": [
+    "listening",
+    "listen",
+    "listens"
+   ],
+   "hint": "After “aren't”, the verb needs its “now” ending.",
+   "level": 1,
+   "image": "",
+   "explain": "You aren't listening to me, Leo! What is my question?",
+   "target": "negative"
+  },
+  "w2-mc-036": {
+   "was": "He is washing his hands. Which is the negative?",
+   "prompt": "It is the last minute of the match, and the score is 3–3. Which sentence is right?",
+   "options": [
+    "Nobody is winning at the moment.",
+    "The home team is winning.",
+    "Nobody isn't winning at the moment."
+   ],
+   "hint": "Compare the two numbers. And be careful: “nobody” is negative already.",
+   "level": 3,
+   "image": "",
+   "explain": "Nobody is winning at the moment.",
+   "target": "negative"
+  },
+  "w2-mc-037": {
+   "was": "___ he walking to school?",
+   "prompt": "“___ your brother learning the guitar?” “Yes. My poor ears!”",
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "One brother, and the verb ends in -ing.",
+   "level": 1,
+   "image": "",
+   "explain": "“Is your brother learning the guitar?” “Yes. My poor ears!”",
+   "target": "question"
+  },
+  "w2-mc-038": {
+   "was": "Are they running a race?",
+   "prompt": "Is Sam sleeping on the rug?",
+   "options": [
+    "No, he isn't. He is reading.",
+    "Yes, he is. He is dreaming.",
+    "No, he doesn't. He is reading."
+   ],
+   "hint": "What is Sam holding? Then answer with the first word of the question.",
+   "level": 1,
+   "image": "sam-reads",
+   "explain": "No, he isn't. He is reading.",
+   "target": "question"
+  },
+  "w2-mc-039": {
+   "was": "What ___ Leo doing?",
+   "prompt": "What ___ those men carrying? Is it a piano?",
+   "options": [
+    "are",
+    "is",
+    "do"
+   ],
+   "hint": "“Those men”: one or more? And check the ending of “carrying”.",
+   "level": 2,
+   "image": "",
+   "explain": "What are those men carrying? Is it a piano?",
+   "target": "question"
+  },
+  "w2-mc-040": {
+   "was": "___ we giving high fives?",
+   "prompt": "___ we going the right way? This street looks new to me.",
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "hint": "The verb ends in -ing. Which helper word goes with “we”?",
+   "level": 1,
+   "image": "",
+   "explain": "Are we going the right way? This street looks new to me.",
+   "target": "question"
+  },
+  "w2-mc-041": {
+   "was": "Is he swimming in the pool?",
+   "prompt": "Is Sam wearing swimming goggles?",
+   "options": [
+    "Yes, he is.",
+    "Yes, he does.",
+    "No, he isn't."
+   ],
+   "hint": "Look at his eyes. Then answer with the first word of the question.",
+   "level": 1,
+   "image": "v-swim",
+   "explain": "Yes, he is.",
+   "target": "question"
+  },
+  "w2-mc-042": {
+   "was": "What ___ Mia and Sam doing?",
+   "prompt": "“What ___ you looking at?” “A spider … on your hat!”",
+   "options": [
+    "are",
+    "is",
+    "do"
+   ],
+   "hint": "Not every day: just now! Which helper word goes with “you”?",
+   "level": 2,
+   "image": "",
+   "explain": "“What are you looking at?” “A spider … on your hat!”",
+   "target": "question"
+  },
+  "w2-mc-043": {
+   "was": "___ she drawing a picture?",
+   "prompt": "___ Ana using crayons for her picture?",
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "Ana = she. And the verb after the name ends in -ing.",
+   "level": 1,
+   "image": "v-draw",
+   "explain": "Is Ana using crayons for her picture?",
+   "target": "question"
+  },
+  "w2-mc-044": {
+   "was": "Are they reading books?",
+   "prompt": "Are Mia and Sam sitting on a cushion?",
+   "options": [
+    "Yes, they are.",
+    "Yes, they do.",
+    "No, they aren't."
+   ],
+   "hint": "Check the picture first. Then use the first word of the question again.",
+   "level": 1,
+   "image": "we-read",
+   "explain": "Yes, they are.",
+   "target": "question"
+  },
+  "w2-mc-045": {
+   "was": "What is Leo ___?",
+   "prompt": "“Who ___ at the door?” “It's the pizza man!”",
+   "options": [
+    "is knocking",
+    "are knocking",
+    "knocking"
+   ],
+   "hint": "After “who” we use the word for one person.",
+   "level": 2,
+   "image": "",
+   "explain": "“Who is knocking at the door?” “It's the pizza man!”",
+   "target": "question"
+  },
+  "w2-mc-046": {
+   "was": "___ they dancing in the hall?",
+   "prompt": "___ they painting the bridge blue? It looks great!",
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "hint": "More than one worker, and a verb with -ing.",
+   "level": 1,
+   "image": "",
+   "explain": "Are they painting the bridge blue? It looks great!",
+   "target": "question"
+  },
+  "w2-mc-047": {
+   "was": "Is she cleaning her room?",
+   "prompt": "Is Mia putting books in the box?",
+   "options": [
+    "No, she isn't. They are toys.",
+    "Yes, she is. They are books.",
+    "No, she doesn't. They are toys."
+   ],
+   "hint": "What is she holding: a book or a bear? Then check the short answer.",
+   "level": 1,
+   "image": "v-clean",
+   "explain": "No, she isn't. They are toys.",
+   "target": "question"
+  },
+  "w2-mc-048": {
+   "was": "What are Mia and Sam ___ in the basket?",
+   "prompt": "Where are Mia and Sam ___ all the balls?",
+   "options": [
+    "putting",
+    "puting",
+    "put"
+   ],
+   "hint": "A short verb: one vowel and one last letter. What happens to t?",
+   "level": 2,
+   "image": "sp-balls",
+   "explain": "Where are Mia and Sam putting all the balls?",
+   "target": "question"
+  },
+  "w2-mc-049": {
+   "was": "___ she climbing a tree?",
+   "prompt": "“___ I speaking too fast?” “No, I understand you.”",
+   "options": [
+    "Am",
+    "Is",
+    "Do"
+   ],
+   "hint": "The question is about “I”, and the verb ends in -ing.",
+   "level": 2,
+   "image": "",
+   "explain": "“Am I speaking too fast?” “No, I understand you.”",
+   "target": "question"
+  },
+  "w2-mc-050": {
+   "was": "Are we doing exercises in the gym?",
+   "prompt": "Are Mia and Ana exercising on mats?",
+   "options": [
+    "Yes, they are.",
+    "Yes, they do.",
+    "No, they aren't."
+   ],
+   "hint": "What is under their feet? Then answer with the same helper word.",
+   "level": 1,
+   "image": "sp-gym",
+   "explain": "Yes, they are.",
+   "target": "question"
+  },
+  "w2-mc-051": {
+   "was": "Leo is catching a ball. Which is the question?",
+   "prompt": "The detective asks: “I see a man with a big bag. ___”",
+   "options": [
+    "Where is he going?",
+    "Where he is going?",
+    "Where does he going?"
+   ],
+   "hint": "In a question the helper word stands before “he”. And check the ending.",
+   "level": 3,
+   "image": "",
+   "explain": "The detective asks: “I see a man with a big bag. Where is he going?”",
+   "target": "question"
+  },
+  "w2-mc-052": {
+   "was": "___ you playing basketball?",
+   "prompt": "“___ you coming with us, Grandpa?” “Of course! Where is my hat?”",
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "hint": "The verb ends in -ing. Which helper word goes with “you”?",
+   "level": 1,
+   "image": "",
+   "explain": "“Are you coming with us, Grandpa?” “Of course! Where is my hat?”",
+   "target": "question"
+  },
+  "w2-mc-053": {
+   "was": "Is she listening to music?",
+   "prompt": "Is Ana wearing headphones?",
+   "options": [
+    "Yes, she is.",
+    "Yes, she does.",
+    "No, she isn't."
+   ],
+   "hint": "Look at her ears. Then answer with the same helper word.",
+   "level": 1,
+   "image": "v-listen",
+   "explain": "Yes, she is.",
+   "target": "question"
+  },
+  "w2-mc-054": {
+   "was": "Where ___ Mia and Sam running?",
+   "prompt": "“Why ___ the dogs barking?” “The mailman is at the gate.”",
+   "options": [
+    "are",
+    "is",
+    "do"
+   ],
+   "hint": "Dogs: one or more? And look at “barking”.",
+   "level": 2,
+   "image": "",
+   "explain": "“Why are the dogs barking?” “The mailman is at the gate.”",
+   "target": "question"
+  },
+  "w2-mc-055": {
+   "was": "Look! Sam ___ football now.",
+   "prompt": "Sam ___ football every day, but look at him today: he is reading a book!",
+   "options": [
+    "plays",
+    "is playing",
+    "play"
+   ],
+   "hint": "The gap is about his normal days, not about today.",
+   "level": 3,
+   "image": "",
+   "explain": "Sam plays football every day, but look at him today: he is reading a book!",
+   "target": "mixed"
+  },
+  "w2-mc-056": {
+   "was": "Sam ___ football every Saturday.",
+   "prompt": "Every Sunday Grandma ___ a cake. This Sunday she is ill, so Leo is making it.",
+   "options": [
+    "bakes",
+    "is baking",
+    "bake"
+   ],
+   "hint": "Which time words stand in the sentence with the gap?",
+   "level": 3,
+   "image": "",
+   "explain": "Every Sunday Grandma bakes a cake. This Sunday she is ill, so Leo is making it.",
+   "target": "mixed"
+  },
+  "w2-mc-057": {
+   "was": "Shh! Mia ___ a book at the moment.",
+   "prompt": "The bus always comes at 8:00. It is 8:20 now, and we ___ at the bus stop in the rain.",
+   "options": [
+    "are waiting",
+    "wait",
+    "is waiting"
+   ],
+   "hint": "There are two times in the text. Which one is the gap about?",
+   "level": 3,
+   "image": "",
+   "explain": "The bus always comes at 8:00. It is 8:20 now, and we are waiting at the bus stop in the rain.",
+   "target": "mixed"
+  },
+  "w2-mc-058": {
+   "was": "Ana ___ in the pool on Mondays.",
+   "prompt": "Ana's swimming lesson is on Mondays. Today is Friday, so she ___ at the moment.",
+   "options": [
+    "isn't swimming",
+    "is swimming",
+    "doesn't swim"
+   ],
+   "hint": "Is there a lesson today? Then find the form for “at the moment”.",
+   "level": 3,
+   "image": "",
+   "explain": "Ana's swimming lesson is on Mondays. Today is Friday, so she isn't swimming at the moment.",
+   "target": "mixed"
+  },
+  "w2-mc-059": {
+   "was": "Mia and Ana are dancing. Which is the question?",
+   "prompt": "“What does your mom do?” “She's a doctor.” “And what ___ now?” “She's sleeping.”",
+   "options": [
+    "is she doing",
+    "does she do",
+    "she is doing"
+   ],
+   "hint": "The first question is about her job. The second one has “now”.",
+   "level": 3,
+   "image": "",
+   "explain": "“What does your mom do?” “She's a doctor.” “And what is she doing now?” “She's sleeping.”",
+   "target": "mixed"
+  },
+  "w2-mc-060": {
+   "was": "Leo is hitting the ball. Which is the negative?",
+   "prompt": "Which sentence is about a photo, not about every year?",
+   "options": [
+    "Here we are climbing a mountain.",
+    "We climb a mountain in June.",
+    "We usually climb with Dad."
+   ],
+   "hint": "A photo shows one moment. Which verb form is for one moment?",
+   "level": 3,
+   "image": "",
+   "explain": "Here we are climbing a mountain.",
+   "target": "mixed"
+  },
+  "w2-jb-001": {
+   "was": "She is eating an apple",
+   "sentence": "Mia is eating a red apple.",
+   "hint": "Who is it about? Then the helper word, the action and the fruit.",
+   "level": 1,
+   "image": "eat-apples",
+   "target": "affirmative"
+  },
+  "w2-jb-002": {
+   "was": "Mia and Ana are dancing in the hall",
+   "sentence": "The girls are practicing a new dance.",
+   "hint": "Begin with two people. The new thing comes at the end.",
+   "level": 1,
+   "image": "dance",
+   "target": "affirmative"
+  },
+  "w2-jb-003": {
+   "was": "She is having breakfast",
+   "sentence": "My mom is talking to a famous singer!",
+   "hint": "Find the card with the big letter. What is she doing, and to who?",
+   "level": 1,
+   "image": "",
+   "addAnswer": [
+    "A famous singer is talking to my mom"
+   ],
+   "target": "affirmative"
+  },
+  "w2-jb-004": {
+   "was": "They are putting the balls in the basket",
+   "sentence": "Somebody is playing the piano very badly.",
+   "hint": "Who? What? How? “Badly” tells us how.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w2-jb-005": {
+   "was": "Mia is brushing her teeth",
+   "sentence": "The firefighters are climbing up the ladder.",
+   "hint": "Which people go to a fire? What are they climbing?",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w2-jb-006": {
+   "was": "We are doing exercises in the gym",
+   "sentence": "We are looking for our little black dog.",
+   "hint": "“Look” needs a small word after it. Size comes before color.",
+   "level": 2,
+   "image": "",
+   "addAnswer": [
+    "We are looking for our black little dog"
+   ],
+   "target": "affirmative"
+  },
+  "w2-jb-007": {
+   "was": "It is playing with a ball",
+   "sentence": "Pepper is playing with a red ball.",
+   "hint": "Who is playing? Then: with what?",
+   "level": 1,
+   "image": "pepper-plays",
+   "target": "affirmative"
+  },
+  "w2-jb-008": {
+   "was": "Sam and Leo are playing basketball",
+   "sentence": "The penguins are jumping into the cold water.",
+   "hint": "Animals first. Then the action and the place.",
+   "level": 1,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w2-jb-009": {
+   "was": "He is walking to school",
+   "sentence": "I am wearing two hats because it is snowing.",
+   "hint": "First what I am doing, then the reason.",
+   "level": 2,
+   "image": "",
+   "addAnswer": [
+    "Because it is snowing I am wearing two hats"
+   ],
+   "target": "affirmative"
+  },
+  "w2-jb-010": {
+   "was": "They are running a race",
+   "sentence": "The runners are tired, but nobody is stopping.",
+   "hint": "The comma shows the end of the first part.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w2-jb-011": {
+   "was": "Leo is running in the park",
+   "sentence": "The train is late, so we are playing cards.",
+   "hint": "First the problem, then what we are doing.",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w2-jb-012": {
+   "was": "They are giving high fives",
+   "sentence": "The boys are happy because their team is winning.",
+   "hint": "How do they feel? Why?",
+   "level": 2,
+   "image": "",
+   "target": "affirmative"
+  },
+  "w2-jb-013": {
+   "was": "Leo and Ana aren't singing a song",
+   "sentence": "Leo isn't singing because his throat hurts.",
+   "hint": "First what is not happening. Then the reason.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-014": {
+   "was": "It isn't playing with a ball",
+   "sentence": "Pepper isn't playing because it is thirsty.",
+   "hint": "What is the cat not doing? Why?",
+   "level": 1,
+   "image": "pepper-drinks-water",
+   "target": "negative"
+  },
+  "w2-jb-015": {
+   "was": "They aren't playing chess",
+   "sentence": "The boys aren't wearing helmets, so Dad isn't happy.",
+   "hint": "There are two negative words. One is for more people, one is for Dad.",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-016": {
+   "was": "Ana isn't climbing a tree",
+   "sentence": "The printer isn't working, so I am writing by hand.",
+   "hint": "A machine has a problem. What is my answer to it?",
+   "level": 3,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-017": {
+   "was": "We aren't drawing a picture",
+   "sentence": "My parents aren't watching this boring film.",
+   "hint": "Who? Then the negative word. “Boring” stands before its noun.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-018": {
+   "was": "He isn't riding a bike",
+   "sentence": "The bees aren't coming out because it is cold.",
+   "hint": "What are the bees not doing? What is the reason?",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-019": {
+   "was": "Mia and Ana aren't riding a bike",
+   "sentence": "The children aren't talking because Ms. Rosa is reading.",
+   "hint": "Many people are quiet. One person is busy.",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-020": {
+   "was": "She isn't writing a letter",
+   "sentence": "The baby isn't sleeping, so play your guitar!",
+   "hint": "First the good news about the baby, then the idea.",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-021": {
+   "was": "They aren't dancing in the hall",
+   "sentence": "The robot isn't listening to my words.",
+   "hint": "A machine is the problem. “Listen” needs a small word after it.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-022": {
+   "was": "Mia isn't flying a kite",
+   "sentence": "The giraffe isn't eating because the leaves are too high.",
+   "hint": "An animal has a problem. Which part tells us why?",
+   "level": 3,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-023": {
+   "was": "They aren't watching TV",
+   "sentence": "Dad isn't using his phone at the table.",
+   "hint": "Who, the negative word, the action, the thing, the place.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-024": {
+   "was": "It isn't running in the park",
+   "sentence": "The cat isn't coming down, so Leo is bringing a ladder.",
+   "hint": "The cat is in a tree. First the problem, then the help.",
+   "level": 3,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-jb-025": {
+   "was": "Is he running in the park",
+   "sentence": "Is your team winning the game?",
+   "hint": "It is a question: which word moves to the front?",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-026": {
+   "was": "Are they giving high fives",
+   "sentence": "Are the boys hiding behind the door?",
+   "hint": "In a question the helper word comes before the people.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-027": {
+   "was": "Is Sam swimming in the pool",
+   "sentence": "Is the whale coming near our boat?",
+   "hint": "Helper word, animal, action, place.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-028": {
+   "was": "Are we watching TV",
+   "sentence": "Are you waiting for the doctor?",
+   "hint": "Begin with the helper word. “Wait” needs a small word after it.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-029": {
+   "was": "Is she drawing a picture",
+   "sentence": "Is somebody cooking fish in the kitchen?",
+   "hint": "The helper word first. The place comes at the end.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-030": {
+   "was": "Are Mia and Sam reading books",
+   "sentence": "Are those girls speaking English or French?",
+   "hint": "Which girls? “Those” stands before them.",
+   "level": 2,
+   "image": "",
+   "addAnswer": [
+    "Are those girls speaking French or English"
+   ],
+   "target": "question"
+  },
+  "w2-jb-031": {
+   "was": "Is he writing a letter",
+   "sentence": "Am I sitting in your chair?",
+   "hint": "The speaker asks about himself. Which helper word goes with that?",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-032": {
+   "was": "Are they dancing in the hall",
+   "sentence": "Why is the baby laughing at the dog?",
+   "hint": "Question word, helper word, person, action.",
+   "level": 2,
+   "image": "",
+   "addAnswer": [
+    "Why is the dog laughing at the baby"
+   ],
+   "target": "question"
+  },
+  "w2-jb-033": {
+   "was": "What is Leo writing",
+   "sentence": "What is that strange man doing here?",
+   "hint": "“Strange” stands before its noun. “Here” is the last card.",
+   "level": 3,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-034": {
+   "was": "What are you doing",
+   "sentence": "What are you two talking about?",
+   "hint": "Two friends are talking. The small word goes to the very end.",
+   "level": 3,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-035": {
+   "was": "Where are they playing basketball",
+   "sentence": "Where are all these people going?",
+   "hint": "It asks about a place. “All” comes before “these”.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w2-jb-036": {
+   "was": "Where is Ana swimming",
+   "sentence": "Who is driving the yellow school bus?",
+   "hint": "It asks about a person. The color comes before “school”.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w2-fb-001": {
+   "was": "We ___ football.",
+   "text": "Listen! The birds ___ in the trees.",
+   "pool": [
+    "are singing",
+    "is singing",
+    "are sing"
+   ],
+   "hint": "Birds: one or more? Then add the ending.",
+   "level": 1,
+   "cue": "sing",
+   "image": "",
+   "explain": "Listen! The birds are singing in the trees.",
+   "target": "affirmative"
+  },
+  "w2-fb-002": {
+   "was": "Pepper ___ on a cushion.",
+   "text": "The baby isn't hungry. She ___ with her spoon!",
+   "pool": [
+    "is playing",
+    "are playing",
+    "is play"
+   ],
+   "hint": "She + helper word + verb with its ending.",
+   "level": 1,
+   "cue": "play",
+   "image": "",
+   "explain": "The baby isn't hungry. She is playing with her spoon!",
+   "target": "affirmative"
+  },
+  "w2-fb-003": {
+   "was": "You ___ chess.",
+   "text": "Shh! You ___ too loudly. Grandma is asleep.",
+   "pool": [
+    "are talking",
+    "is talking",
+    "are talk"
+   ],
+   "hint": "Which helper word goes with “you”?",
+   "level": 1,
+   "cue": "talk",
+   "image": "",
+   "explain": "Shh! You are talking too loudly. Grandma is asleep.",
+   "target": "affirmative"
+  },
+  "w2-fb-004": {
+   "was": "I ___ pancakes.",
+   "text": "I ___ this message under the table. Don't tell Mom!",
+   "pool": [
+    "am writing",
+    "is writing",
+    "am writeing"
+   ],
+   "hint": "The special helper word for “I”. Then: does the letter e stay?",
+   "level": 1,
+   "cue": "write",
+   "image": "",
+   "explain": "I am writing this message under the table. Don't tell Mom!",
+   "target": "affirmative"
+  },
+  "w2-fb-005": {
+   "was": "Mia and Ana ___ English.",
+   "text": "Mia and Ana ___ for the bus, but it isn't coming.",
+   "pool": [
+    "are waiting",
+    "is waiting",
+    "are wait"
+   ],
+   "hint": "Two names make “they”.",
+   "level": 2,
+   "cue": "wait",
+   "image": "",
+   "explain": "Mia and Ana are waiting for the bus, but it isn't coming.",
+   "target": "affirmative"
+  },
+  "w2-fb-006": {
+   "was": "He ___ his hands.",
+   "text": "Leo ___ his hands because lunch is ready.",
+   "pool": [
+    "is washing",
+    "are washing",
+    "is wash"
+   ],
+   "hint": "Leo = he. Two words, please.",
+   "level": 1,
+   "cue": "wash",
+   "image": "v-wash",
+   "explain": "Leo is washing his hands because lunch is ready.",
+   "target": "affirmative"
+  },
+  "w2-fb-007": {
+   "was": "They ___ volleyball.",
+   "text": "A helicopter ___ over the stadium right now.",
+   "pool": [
+    "is flying",
+    "is fliing",
+    "are flying"
+   ],
+   "hint": "The y stays when we add this ending.",
+   "level": 1,
+   "cue": "fly",
+   "image": "",
+   "explain": "A helicopter is flying over the stadium right now.",
+   "target": "affirmative"
+  },
+  "w2-fb-008": {
+   "was": "Sam ___ a kite.",
+   "text": "Look out! That tree ___!",
+   "pool": [
+    "is falling",
+    "falling",
+    "are falling"
+   ],
+   "hint": "One tree. One of the cards has no helper word.",
+   "level": 2,
+   "cue": "fall",
+   "image": "",
+   "explain": "Look out! That tree is falling!",
+   "target": "affirmative"
+  },
+  "w2-fb-009": {
+   "was": "They ___ on the field.",
+   "text": "Hurry up, Sam! Your ice cream ___ in the sun.",
+   "pool": [
+    "is melting",
+    "are melting",
+    "is melt"
+   ],
+   "hint": "The ice cream = it. It is happening now.",
+   "level": 2,
+   "cue": "melt",
+   "image": "",
+   "explain": "Hurry up, Sam! Your ice cream is melting in the sun.",
+   "target": "affirmative"
+  },
+  "w2-fb-010": {
+   "was": "She ___ the window.",
+   "text": "Dad ___ on the sofa with his feet on the table.",
+   "pool": [
+    "is lying",
+    "is lieing",
+    "are lying"
+   ],
+   "hint": "This verb changes its letters: i and e go, another letter comes.",
+   "level": 3,
+   "cue": "lie",
+   "image": "",
+   "explain": "Dad is lying on the sofa with his feet on the table.",
+   "target": "affirmative"
+  },
+  "w2-fb-012": {
+   "was": "You ___ eating pizza.",
+   "text": "The sun ___ shining, so Mia is putting her sunglasses in her bag.",
+   "pool": [
+    "isn't",
+    "aren't",
+    "am not"
+   ],
+   "hint": "The sun = it.",
+   "level": 2,
+   "cue": "",
+   "image": "",
+   "explain": "The sun isn't shining, so Mia is putting her sunglasses in her bag.",
+   "target": "negative"
+  },
+  "w2-fb-011": {
+   "was": "Mia ___ climbing a tree.",
+   "text": "You ___ holding the racket correctly. Look at my hand.",
+   "pool": [
+    "aren't",
+    "isn't",
+    "am not"
+   ],
+   "hint": "Think of the question “How … you?” and make that word negative.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "You aren't holding the racket correctly. Look at my hand.",
+   "target": "negative"
+  },
+  "w2-fb-013": {
+   "was": "I ___ riding a bike.",
+   "text": "“Leo, come in!” “No, I ___ coming. The water is too cold!”",
+   "pool": [
+    "am not",
+    "isn't",
+    "aren't"
+   ],
+   "hint": "Leo speaks about himself.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "“Leo, come in!” “No, I am not coming. The water is too cold!”",
+   "target": "negative"
+  },
+  "w2-fb-015": {
+   "was": "He ___ writing a letter.",
+   "text": "My grandparents ___ answering the phone. Where are they?",
+   "pool": [
+    "aren't",
+    "isn't",
+    "am not"
+   ],
+   "hint": "Two people. Look at “they” in the question.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "My grandparents aren't answering the phone. Where are they?",
+   "target": "negative"
+  },
+  "w2-fb-014": {
+   "was": "Mia and Ana ___ riding a bike.",
+   "text": "The elevator ___ moving. Press the red button!",
+   "pool": [
+    "isn't",
+    "aren't",
+    "am not"
+   ],
+   "hint": "One thing = it.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "The elevator isn't moving. Press the red button!",
+   "target": "negative"
+  },
+  "w2-fb-017": {
+   "was": "Ana ___ playing tennis.",
+   "text": "It is 5–0 for us, so the players in the other team ___ smiling.",
+   "pool": [
+    "aren't",
+    "isn't",
+    "am not"
+   ],
+   "hint": "Be careful: is the gap about the team or about the players?",
+   "level": 2,
+   "cue": "",
+   "image": "",
+   "explain": "It is 5–0 for us, so the players in the other team aren't smiling.",
+   "target": "negative"
+  },
+  "w2-fb-016": {
+   "was": "They ___ flying a kite.",
+   "text": "“Is that your brother on the stage?” “No, my brother ___ acting today. That's my cousin.”",
+   "pool": [
+    "isn't",
+    "aren't",
+    "am not"
+   ],
+   "hint": "Which person is the gap about: one brother, or the brother and the cousin?",
+   "level": 3,
+   "cue": "",
+   "image": "",
+   "explain": "“Is that your brother on the stage?” “No, my brother isn't acting today. That's my cousin.”",
+   "target": "negative"
+  },
+  "w2-fb-018": {
+   "was": "They ___ sitting on a sofa.",
+   "text": "“Hey, that's my sandwich!” “Sorry! I ___ wearing my glasses.”",
+   "pool": [
+    "am not",
+    "isn't",
+    "aren't"
+   ],
+   "hint": "The speaker talks about himself.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "“Hey, that's my sandwich!” “Sorry! I am not wearing my glasses.”",
+   "target": "negative"
+  },
+  "w2-fb-020": {
+   "was": "Sam and Leo ___ watching TV.",
+   "text": "The horse ___ jumping. It is afraid of the water.",
+   "pool": [
+    "isn't",
+    "aren't",
+    "am not"
+   ],
+   "hint": "The second sentence calls the horse “it”.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "The horse isn't jumping. It is afraid of the water.",
+   "target": "negative"
+  },
+  "w2-fb-019": {
+   "was": "She ___ swimming in the pool.",
+   "text": "“Be careful with those plates!” “Don't worry, Dad. Sam and I ___ throwing them. We're washing them!”",
+   "pool": [
+    "aren't",
+    "isn't",
+    "am not"
+   ],
+   "hint": "“Sam and I” = which short word? The last sentence shows you.",
+   "level": 3,
+   "cue": "",
+   "image": "",
+   "explain": "“Be careful with those plates!” “Don't worry, Dad. Sam and I aren't throwing them. We're washing them!”",
+   "target": "negative"
+  },
+  "w2-fb-021": {
+   "was": "___ you running on the field?",
+   "text": "___ you recording this, Dad? I'm on the big slide!",
+   "pool": [
+    "Are",
+    "Is",
+    "Am"
+   ],
+   "hint": "A question to Dad. Which word goes with “you”?",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "Are you recording this, Dad? I'm on the big slide!",
+   "target": "question"
+  },
+  "w2-fb-022": {
+   "was": "___ I opening the right window?",
+   "text": "___ I standing in the right place for the photo?",
+   "pool": [
+    "Am",
+    "Is",
+    "Are"
+   ],
+   "hint": "One of these words is only for “I”.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "Am I standing in the right place for the photo?",
+   "target": "question"
+  },
+  "w2-fb-023": {
+   "was": "___ the children playing tag?",
+   "text": "___ your friends waiting outside? It's cold. Open the door!",
+   "pool": [
+    "Are",
+    "Is",
+    "Does"
+   ],
+   "hint": "How many friends? And look at the verb with -ing.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "Are your friends waiting outside? It's cold. Open the door!",
+   "target": "question"
+  },
+  "w2-fb-024": {
+   "was": "___ he feeding the cat?",
+   "text": "___ that dog smiling at me?",
+   "pool": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "One dog, and a verb with -ing.",
+   "level": 1,
+   "cue": "",
+   "image": "",
+   "explain": "Is that dog smiling at me?",
+   "target": "question"
+  },
+  "w2-fb-025": {
+   "was": "___ they cheering for the team?",
+   "text": "“___ anybody using this chair?” “No, sit down, please.”",
+   "pool": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "“Anybody” works like one person.",
+   "level": 2,
+   "cue": "",
+   "image": "",
+   "explain": "“Is anybody using this chair?” “No, sit down, please.”",
+   "target": "question"
+  },
+  "w2-fb-026": {
+   "was": "___ Sam getting up?",
+   "text": "___ Grandpa sleeping, or is he only resting his eyes?",
+   "pool": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "The second half of the question helps you.",
+   "level": 2,
+   "cue": "",
+   "image": "",
+   "explain": "Is Grandpa sleeping, or is he only resting his eyes?",
+   "target": "question"
+  },
+  "w2-fb-027": {
+   "was": "___ they passing the ball?",
+   "text": "“___ the eggs boiling?” “Yes. Give me a spoon, please.”",
+   "pool": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "hint": "More than one egg, and a verb with -ing.",
+   "level": 2,
+   "cue": "",
+   "image": "",
+   "explain": "“Are the eggs boiling?” “Yes. Give me a spoon, please.”",
+   "target": "question"
+  },
+  "w2-fb-028": {
+   "was": "___ she throwing the ball into the hoop?",
+   "text": "“___ it getting dark?” “Yes. Turn on the light, please.”",
+   "pool": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "Look at “it” and at the ending of “getting”.",
+   "level": 2,
+   "cue": "",
+   "image": "",
+   "explain": "“Is it getting dark?” “Yes. Turn on the light, please.”",
+   "target": "question"
+  },
+  "w2-fb-029": {
+   "was": "___ the children playing football?",
+   "text": "“What ___ the pilot saying?” “Fasten your seat belts!”",
+   "pool": [
+    "is",
+    "are",
+    "does"
+   ],
+   "hint": "One pilot. “Saying” ends in -ing.",
+   "level": 2,
+   "cue": "",
+   "image": "",
+   "explain": "“What is the pilot saying?” “Fasten your seat belts!”",
+   "target": "question"
+  },
+  "w2-fb-030": {
+   "was": "___ she playing tennis?",
+   "text": "“Where ___ Mom and Dad hiding the presents?” “Under the bed!”",
+   "pool": [
+    "are",
+    "is",
+    "do"
+   ],
+   "hint": "Two people, and a verb with -ing.",
+   "level": 2,
+   "cue": "",
+   "image": "",
+   "explain": "“Where are Mom and Dad hiding the presents?” “Under the bed!”",
+   "target": "question"
+  },
+  "w2-clues-007": {
+   "was": "I can’t open the door now. I ___ a shower.",
+   "text": "Please open the door, Sam! I ___ a shower.",
+   "pool": [
+    "am taking",
+    "is taking",
+    "am take"
+   ],
+   "cue": "take",
+   "hint": "Why does the speaker not open the door? Which helper word goes with “I”?",
+   "level": 1,
+   "explain": "Please open the door, Sam! I am taking a shower."
+  },
+  "w2-cs-001": {
+   "was": "We are cheering for the team.",
+   "from": "We are winning the game.",
+   "cue": "It is 6–0 for the other team! Make it negative (−).",
+   "sentence": "We aren't winning the game.",
+   "hint": "Only the helper word changes. The other words stay.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-cs-002": {
+   "was": "Sam is getting up.",
+   "from": "The cake is burning.",
+   "cue": "Don't worry, it is only brown. Make it negative (−).",
+   "sentence": "The cake isn't burning.",
+   "hint": "Which word is the helper word here? Change only that one.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-cs-003": {
+   "was": "You are passing the ball.",
+   "from": "You are holding the map the right way.",
+   "cue": "North is at the bottom! Make it negative (−).",
+   "sentence": "You aren't holding the map the right way.",
+   "hint": "“Holding” does not change. Which word does?",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-cs-004": {
+   "was": "I am throwing the ball into the hoop.",
+   "from": "I am hiding under the bed.",
+   "cue": "I'm only looking for my shoe! Make it negative (−).",
+   "sentence": "I am not hiding under the bed.",
+   "hint": "With “I” there is no short word like isn't. Where does “not” go?",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-cs-005": {
+   "was": "The children are playing football.",
+   "from": "The children are sleeping in the tent.",
+   "cue": "Listen, they are telling ghost stories! Make it negative (−).",
+   "sentence": "The children aren't sleeping in the tent.",
+   "hint": "More than one child. Change the helper word.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-cs-006": {
+   "was": "She is playing tennis.",
+   "from": "The moon is shining.",
+   "cue": "The night is very dark. Make it negative (−).",
+   "sentence": "The moon isn't shining.",
+   "hint": "One moon. Change the helper word.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-cs-007": {
+   "was": "They are playing chess.",
+   "from": "Those men are stealing the car.",
+   "cue": "It is their car, detective! Make it negative (−).",
+   "sentence": "Those men aren't stealing the car.",
+   "hint": "“Those men” = they.",
+   "level": 2,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-cs-008": {
+   "was": "Mia is doing gymnastics.",
+   "from": "Mia is standing on her feet.",
+   "cue": "Look, she is upside down! Make it negative (−).",
+   "sentence": "Mia isn't standing on her feet.",
+   "hint": "Mia = she. Only one word changes.",
+   "level": 1,
+   "image": "act-gymnastics",
+   "target": "negative"
+  },
+  "w2-cs-009": {
+   "was": "They are speaking English.",
+   "from": "My phone is working.",
+   "cue": "The screen is black. Make it negative (−).",
+   "sentence": "My phone isn't working.",
+   "hint": "The phone = it. Only one word changes.",
+   "level": 1,
+   "image": "",
+   "target": "negative"
+  },
+  "w2-cs-010": {
+   "was": "He is kicking the ball into the goal.",
+   "from": "He is talking to his plants.",
+   "cue": "You aren't sure. Make a question (?).",
+   "sentence": "Is he talking to his plants?",
+   "hint": "Two words change places. Which two?",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-cs-011": {
+   "was": "They are reading books.",
+   "from": "They are moving to a new house.",
+   "cue": "You see a big truck. Make a question (?).",
+   "sentence": "Are they moving to a new house?",
+   "hint": "Put the helper word before the people.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-cs-012": {
+   "was": "Ana is swimming in the pool.",
+   "from": "The doctor is coming.",
+   "cue": "You are waiting. Make a question (?).",
+   "sentence": "Is the doctor coming?",
+   "hint": "The helper word jumps over two words.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-cs-013": {
+   "was": "We are dancing in the hall.",
+   "from": "We are waiting for the wrong bus.",
+   "cue": "You aren't sure. Make a question (?).",
+   "sentence": "Are we waiting for the wrong bus?",
+   "hint": "Which word opens a question about “we”?",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w2-cs-014": {
+   "was": "He is playing baseball.",
+   "from": "Somebody is following us.",
+   "cue": "You hear feet behind you. Make a question (?).",
+   "sentence": "Is somebody following us?",
+   "hint": "“Somebody” works like one person.",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w2-cs-015": {
+   "was": "Mia and Sam are putting the balls in the basket.",
+   "from": "Mia and Sam are training for a race.",
+   "cue": "You want to know. Make a question (?).",
+   "sentence": "Are Mia and Sam training for a race?",
+   "hint": "The helper word goes before both names.",
+   "level": 1,
+   "image": "",
+   "target": "question"
+  },
+  "w2-cs-016": {
+   "was": "He is doing karate.",
+   "from": "That bird is building a nest on our car.",
+   "cue": "You don't believe it. Make a question (?).",
+   "sentence": "Is that bird building a nest on our car?",
+   "hint": "“That bird” stays together. What goes before it?",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w2-cs-017": {
+   "was": "They are doing exercises in the gym.",
+   "from": "The boys are pushing the car to the garage.",
+   "cue": "You want to know. Make a question (?).",
+   "sentence": "Are the boys pushing the car to the garage?",
+   "hint": "More than one boy. Which word opens the question?",
+   "level": 2,
+   "image": "",
+   "target": "question"
+  },
+  "w2-cs-018": {
+   "was": "Sam is skating in the park.",
+   "from": "I am pressing the right button.",
+   "cue": "You aren't sure. Ask about yourself (?).",
+   "sentence": "Am I pressing the right button?",
+   "hint": "You ask about yourself, so “I” stays in the question.",
+   "level": 3,
+   "image": "",
+   "target": "question"
+  },
+  "w2-fx-001": {
+   "was": "She are singing a song.",
+   "sentence": "The wolves are running down the hill.",
+   "wrongWord": "is",
+   "rightWord": "are",
+   "pool": [
+    "are",
+    "am",
+    "be"
+   ],
+   "hint": "“Wolves” is the plural of “wolf”. Which small word does not fit?",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-002": {
+   "was": "Leo is runing in the park.",
+   "sentence": "Grandpa is cutting the birthday cake.",
+   "wrongWord": "cuting",
+   "rightWord": "cutting",
+   "pool": [
+    "cutting",
+    "cuts",
+    "cuteing"
+   ],
+   "hint": "The grammar is fine, but one word has a spelling mistake.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-003": {
+   "was": "They is watching TV.",
+   "sentence": "My brother and I are washing the dog.",
+   "wrongWord": "am",
+   "rightWord": "are",
+   "pool": [
+    "are",
+    "is",
+    "be"
+   ],
+   "hint": "“My brother and I”: which short word means the same?",
+   "level": 2,
+   "image": ""
+  },
+  "w2-fx-004": {
+   "was": "Ana is rideing a bike.",
+   "sentence": "The students are writing a ghost story.",
+   "wrongWord": "writeing",
+   "rightWord": "writing",
+   "pool": [
+    "writing",
+    "writting",
+    "write"
+   ],
+   "hint": "One word has one letter too many.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-005": {
+   "was": "I is cooking pancakes.",
+   "sentence": "I am wearing my dad's shoes today.",
+   "wrongWord": "is",
+   "rightWord": "am",
+   "pool": [
+    "am",
+    "are",
+    "be"
+   ],
+   "hint": "Look at the first two words.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-006": {
+   "was": "Ana is swim in the pool.",
+   "sentence": "The plane is landing in Istanbul.",
+   "wrongWord": "land",
+   "rightWord": "landing",
+   "pool": [
+    "landing",
+    "lands",
+    "landding"
+   ],
+   "hint": "There is a helper word. Is the next verb ready for “now”?",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-007": {
+   "was": "He aren't watching TV.",
+   "sentence": "The heater isn't working, so I am cold.",
+   "wrongWord": "doesn't",
+   "rightWord": "isn't",
+   "pool": [
+    "isn't",
+    "aren't",
+    "don't"
+   ],
+   "hint": "One small word is for “every day”, but the verb is for “now”.",
+   "level": 2,
+   "image": ""
+  },
+  "w2-fx-008": {
+   "was": "They isn't swimming.",
+   "sentence": "The tigers aren't eating because they are full.",
+   "wrongWord": "isn't",
+   "rightWord": "aren't",
+   "pool": [
+    "aren't",
+    "doesn't",
+    "don't"
+   ],
+   "hint": "Look at “they” in the second half.",
+   "level": 2,
+   "image": ""
+  },
+  "w2-fx-009": {
+   "was": "Mia doesn't playing basketball now.",
+   "sentence": "Why is the baby crying?",
+   "wrongWord": "does",
+   "rightWord": "is",
+   "pool": [
+    "is",
+    "are",
+    "do"
+   ],
+   "hint": "“Crying” ends in -ing. Does the helper word fit?",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-010": {
+   "was": "I isn't sleeping.",
+   "sentence": "My uncle isn't driving because he is tired.",
+   "wrongWord": "drive",
+   "rightWord": "driving",
+   "pool": [
+    "driving",
+    "drives",
+    "driveing"
+   ],
+   "hint": "Look at the word after the negative helper word.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-011": {
+   "was": "Leo isn't read a book now.",
+   "sentence": "Leo isn't swimming today because he has a cold.",
+   "wrongWord": "swiming",
+   "rightWord": "swimming",
+   "pool": [
+    "swimming",
+    "swims",
+    "swimeing"
+   ],
+   "hint": "Look for a spelling mistake: one letter is missing.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-012": {
+   "was": "We isn't playing football.",
+   "sentence": "We aren't using the red paint today.",
+   "wrongWord": "useing",
+   "rightWord": "using",
+   "pool": [
+    "using",
+    "uses",
+    "use"
+   ],
+   "hint": "Look for a spelling mistake: one letter does not belong there.",
+   "level": 2,
+   "image": ""
+  },
+  "w2-fx-013": {
+   "was": "Are Mia reading?",
+   "sentence": "Is the robot dancing with Grandma?",
+   "wrongWord": "Are",
+   "rightWord": "Is",
+   "pool": [
+    "Is",
+    "Does",
+    "Do"
+   ],
+   "hint": "One robot! Read the first two words again.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-014": {
+   "was": "Is they playing basketball?",
+   "sentence": "Are your friends eating with us tonight?",
+   "wrongWord": "Do",
+   "rightWord": "Are",
+   "pool": [
+    "Are",
+    "Is",
+    "Does"
+   ],
+   "hint": "The verb ends in -ing. Does the first word fit?",
+   "level": 2,
+   "image": ""
+  },
+  "w2-fx-015": {
+   "was": "Does she swimming now?",
+   "sentence": "Where are the firefighters going so fast?",
+   "wrongWord": "go",
+   "rightWord": "going",
+   "pool": [
+    "going",
+    "goes",
+    "goeing"
+   ],
+   "hint": "The helper word is fine. What about the action?",
+   "level": 2,
+   "image": ""
+  },
+  "w2-fx-016": {
+   "was": "Look! Is Sam fly a kite now?",
+   "sentence": "What is that woman putting in her bag?",
+   "wrongWord": "puting",
+   "rightWord": "putting",
+   "pool": [
+    "putting",
+    "puts",
+    "put"
+   ],
+   "hint": "Say the verb slowly. How many times do you need the letter t?",
+   "level": 2,
+   "image": ""
+  },
+  "w2-fx-017": {
+   "was": "Is you listening?",
+   "sentence": "Are you feeling better now, Ana?",
+   "wrongWord": "feel",
+   "rightWord": "feeling",
+   "pool": [
+    "feeling",
+    "feels",
+    "to feel"
+   ],
+   "hint": "“Now” needs two parts. One part is missing.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-fx-018": {
+   "was": "What are Leo doing?",
+   "sentence": "The cat wants some fish, so it is crying.",
+   "wrongWord": "wanting",
+   "rightWord": "wants",
+   "pool": [
+    "wants",
+    "want",
+    "to want"
+   ],
+   "hint": "Some verbs, like “like” and “know”, do not take -ing.",
+   "level": 3,
+   "image": ""
+  },
+  "w2-ld-001": {
+   "was": "Mia and Sam are running.",
+   "statement": "One child is looking up, and two children are moving fast.",
+   "answer": true,
+   "explain": "True. Leo is flying a kite, and Mia and Sam are running.",
+   "hint": "Where is a kite: on the ground or in the sky?",
+   "level": 3
+  },
+  "w2-ld-005": {
+   "was": "Ana is swimming.",
+   "statement": "Ana is in the water now.",
+   "answer": false,
+   "explain": "False. She isn't in the pool today. She is exercising with Mia.",
+   "hint": "There are two lines about Ana. Which one has a ✓?",
+   "level": 2
+  },
+  "w2-ld-006": {
+   "was": "Mom is cooking.",
+   "statement": "The whole family is watching TV.",
+   "answer": false,
+   "explain": "False. Only Mia and Sam are watching TV.",
+   "hint": "“The whole family” = everybody. What are the others doing?",
+   "level": 1
+  },
+  "w2-ld-007": {
+   "was": "Dad is cooking.",
+   "statement": "Mom is making dinner without Dad's help.",
+   "answer": true,
+   "explain": "True. Mom is cooking, and Dad is reading.",
+   "hint": "Is Dad busy in the kitchen?",
+   "level": 2
+  },
+  "w2-ld-008": {
+   "was": "Ana is riding a bike.",
+   "statement": "Ana is moving on two wheels.",
+   "answer": false,
+   "explain": "False. She isn't riding a bike.",
+   "hint": "What has two wheels? Find it in the card and look at the sign.",
+   "level": 2
+  },
+  "w2-ld-009": {
+   "was": "Leo is playing tennis.",
+   "statement": "Leo is using a racket.",
+   "answer": false,
+   "explain": "False. He is using a bat.",
+   "hint": "What is in his hands? A racket is for another sport.",
+   "level": 1
+  },
+  "w2-ld-011": {
+   "was": "Mia is singing.",
+   "statement": "Mia is singing and playing tennis at the same time.",
+   "answer": false,
+   "explain": "False. She is playing tennis, but she isn't singing.",
+   "hint": "There are two actions in the sentence. Both must be right!",
+   "level": 2
+  },
+  "w2-ld-012": {
+   "was": "The teacher is asking a question.",
+   "statement": "Ms. Rosa is waiting for an answer.",
+   "answer": true,
+   "explain": "True. She is asking a question, and Mia and Sam are putting their hands up.",
+   "hint": "What do we wait for after a question?",
+   "level": 2
+  },
+  "w2-ld-013": {
+   "was": "Pepper isn't playing with a ball.",
+   "statement": "Pepper is thirsty and is drinking.",
+   "answer": false,
+   "explain": "False. Pepper is sleeping.",
+   "hint": "Find “water” in the card. Which sign is next to it?",
+   "level": 2
+  },
+  "w2-ld-014": {
+   "was": "Pepper isn't sleeping.",
+   "statement": "Pepper is having a rest.",
+   "answer": true,
+   "explain": "True. Pepper is sleeping on a cushion.",
+   "hint": "“Having a rest” is not running or playing. What is the cat doing?",
+   "level": 1
+  },
+  "w2-ld-015": {
+   "was": "Sam isn't watching TV.",
+   "statement": "Sam is using his feet, not his hands.",
+   "answer": true,
+   "explain": "True. Sam is kicking, and we kick with our feet.",
+   "hint": "Which part of your body do you use when you kick?",
+   "level": 2
+  },
+  "w2-ld-017": {
+   "was": "Ana isn't throwing the ball.",
+   "statement": "Ana is playing basketball.",
+   "answer": true,
+   "explain": "True. She is throwing the ball into the hoop.",
+   "hint": "Which sport has a hoop?",
+   "level": 2
+  },
+  "w2-cd-001": {
+   "was": "Are you cooking, Sam? / ___",
+   "lines": [
+    [
+     "Mia",
+     "Mmm, that smells good! Are you cooking, Sam?"
+    ],
+    [
+     "Sam",
+     "___ I'm making pancakes."
+    ]
+   ],
+   "options": [
+    "Yes, I am.",
+    "Yes, you are.",
+    "Yes, I do."
+   ],
+   "hint": "Sam answers about himself. The question begins with “Are”, not with “Do”.",
+   "level": 1,
+   "image": "v-cook"
+  },
+  "w2-cd-002": {
+   "was": "Are you sleeping, Sam? / No, ___. I'm reading.",
+   "lines": [
+    [
+     "Mia",
+     "You're very quiet, Sam. Are you sleeping?"
+    ],
+    [
+     "Sam",
+     "No, ___. This book is really good!"
+    ]
+   ],
+   "options": [
+    "I'm not",
+    "you aren't",
+    "I don't"
+   ],
+   "hint": "Sam speaks about himself. Is the question from “be” or from “do”?",
+   "level": 1,
+   "image": "sam-reads"
+  },
+  "w2-cd-003": {
+   "was": "___ Sam swimming? / Yes, he is.",
+   "lines": [
+    [
+     "Coach",
+     "___ your brother training with us today?"
+    ],
+    [
+     "Ana",
+     "No, he isn't. He has a cold."
+    ]
+   ],
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "Ana's short answer has the word that you need, but in the negative.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-cd-004": {
+   "was": "What are Sam and Leo doing? / ___",
+   "lines": [
+    [
+     "Ana",
+     "What are Sam and Leo doing?"
+    ],
+    [
+     "Mia",
+     "___"
+    ]
+   ],
+   "options": [
+    "They're training for Saturday's game.",
+    "They play a game every Saturday.",
+    "Yes, they are."
+   ],
+   "hint": "It isn't a yes/no question, and it isn't about every week.",
+   "level": 2,
+   "image": "sp-court"
+  },
+  "w2-cd-005": {
+   "was": "Are Mia and Ana singing? / No, ___. They're dancing.",
+   "lines": [
+    [
+     "Leo",
+     "Look! Are Mia and Ana fighting?"
+    ],
+    [
+     "Sam",
+     "No, ___. They're practicing a dance!"
+    ]
+   ],
+   "options": [
+    "they aren't",
+    "they isn't",
+    "they don't"
+   ],
+   "hint": "Two girls. Use the first word of the question again.",
+   "level": 1,
+   "image": "dance"
+  },
+  "w2-cd-006": {
+   "was": "___ you listening, children? / Yes, we are!",
+   "lines": [
+    [
+     "Dad",
+     "Hello? ___ you and Ana listening to me?"
+    ],
+    [
+     "Mia",
+     "Yes, we are, Dad, but the train is very loud."
+    ]
+   ],
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "hint": "Read Mia's short answer.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-cd-007": {
+   "was": "What are you doing, Mia? / I ___ tennis.",
+   "lines": [
+    [
+     "Sam",
+     "Hello, Mia! Why are you speaking so quietly?"
+    ],
+    [
+     "Mia",
+     "Because I ___ in the library."
+    ]
+   ],
+   "options": [
+    "am sitting",
+    "am sit",
+    "is sitting"
+   ],
+   "hint": "Mia talks about herself. You need a helper word and an ending.",
+   "level": 2,
+   "image": ""
+  },
+  "w2-cd-008": {
+   "was": "Where is Ana? / She ___ in the pool.",
+   "lines": [
+    [
+     "Leo",
+     "Where is Ana? Her food is getting cold."
+    ],
+    [
+     "Sam",
+     "She ___ to her cousin on the phone."
+    ]
+   ],
+   "options": [
+    "is talking",
+    "are talking",
+    "talking"
+   ],
+   "hint": "One girl. One option has no helper word.",
+   "level": 1,
+   "image": ""
+  },
+  "w2-cd-009": {
+   "was": "Is Pepper eating? / No, ___. It's sleeping.",
+   "lines": [
+    [
+     "Mia",
+     "Is the dog eating its dinner?"
+    ],
+    [
+     "Sam",
+     "No, ___. It's eating your dinner!"
+    ]
+   ],
+   "options": [
+    "it isn't",
+    "it doesn't",
+    "it aren't"
+   ],
+   "hint": "One dog. Use the first word of the question again.",
+   "level": 2,
+   "image": ""
+  },
+  "w2-cd-010": {
+   "was": "Is Leo playing tennis? / ___ He is hitting the ball with a bat.",
+   "lines": [
+    [
+     "Ana",
+     "Is Leo riding that red bike?"
+    ],
+    [
+     "Mia",
+     "___ Leo is walking next to it."
+    ]
+   ],
+   "options": [
+    "No, he isn't.",
+    "Yes, he is.",
+    "No, he doesn't."
+   ],
+   "hint": "What is Leo doing: riding or walking? Then check the helper word.",
+   "level": 3,
+   "image": ""
+  },
+  "w2-cd-011": {
+   "was": "Are you watching TV, Mia and Sam? / No, ___. We're reading.",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Mia and Sam, are you writing notes to your friends?"
+    ],
+    [
+     "Sam",
+     "No, ___. We're drawing a map!"
+    ]
+   ],
+   "options": [
+    "we aren't",
+    "they aren't",
+    "we don't"
+   ],
+   "hint": "Sam speaks for himself and Mia.",
+   "level": 2,
+   "image": ""
+  },
+  "w2-cd-012": {
+   "was": "___ are Mia and Ana doing? / They are doing exercises in the gym.",
+   "lines": [
+    [
+     "Sam",
+     "___ are those girls laughing at?"
+    ],
+    [
+     "Leo",
+     "Your hair. There's spaghetti in it!"
+    ]
+   ],
+   "options": [
+    "What",
+    "Where",
+    "Why"
+   ],
+   "hint": "Leo's answer is a thing. It is not a place, and it doesn't begin with “because”.",
+   "level": 3,
+   "image": ""
+  },
+  "w2-bk-001": {
+   "was": "Look. Mia and Sam are putting the ___ in the basket.",
+   "prompt": "The game is over. Mia and Sam are putting all the ___ in the basket.",
+   "options": [
+    "balls",
+    "bats",
+    "rackets"
+   ],
+   "hint": "They are round. Some are big and some are small.",
+   "level": 1,
+   "image": "sp-balls",
+   "explain": "The game is over. Mia and Sam are putting all the balls in the basket.",
+   "target": "vocabulary"
+  },
+  "w2-bk-002": {
+   "was": "Look. Leo is hitting the ball with a ___.",
+   "prompt": "This isn't tennis, so Leo isn't using a racket. He is hitting the ball with a ___.",
+   "options": [
+    "bat",
+    "net",
+    "hoop"
+   ],
+   "hint": "It is long, and it is made of wood.",
+   "level": 1,
+   "image": "sp-bat",
+   "explain": "This isn't tennis, so Leo isn't using a racket. He is hitting the ball with a bat.",
+   "target": "vocabulary"
+  },
+  "w2-bk-003": {
+   "was": "Look. Ana is throwing the ball into the ___.",
+   "prompt": "Ana is looking up and throwing the ball into the ___.",
+   "options": [
+    "hoop",
+    "goal",
+    "pool"
+   ],
+   "hint": "It is round and high, and basketball players need it.",
+   "level": 1,
+   "image": "sp-hoop",
+   "explain": "Ana is looking up and throwing the ball into the hoop.",
+   "target": "vocabulary"
+  },
+  "w2-bk-004": {
+   "was": "Look. Sam is kicking the ball into the ___.",
+   "prompt": "Sam is kicking the ball into the ___. It is 1–0!",
+   "options": [
+    "goal",
+    "hoop",
+    "gym"
+   ],
+   "hint": "A football team wants the ball in here.",
+   "level": 1,
+   "image": "sp-goal",
+   "explain": "Sam is kicking the ball into the goal. It is 1–0!",
+   "target": "vocabulary"
+  },
+  "w2-bk-005": {
+   "was": "Look. Mia is playing tennis with a ___.",
+   "prompt": "Mia is playing tennis. What is she holding?",
+   "options": [
+    "A racket",
+    "A bat",
+    "A hoop"
+   ],
+   "hint": "It has strings, and it is not made for baseball.",
+   "level": 1,
+   "image": "sp-racket",
+   "explain": "A racket",
+   "target": "vocabulary"
+  },
+  "w2-bk-006": {
+   "was": "Look. Leo and Ana are playing volleyball over the ___.",
+   "prompt": "The ball is flying from Ana to Leo over the ___.",
+   "options": [
+    "net",
+    "goal",
+    "court"
+   ],
+   "hint": "It stands between the two players.",
+   "level": 1,
+   "image": "sp-net",
+   "explain": "The ball is flying from Ana to Leo over the net.",
+   "target": "vocabulary"
+  },
+  "w2-bk-007": {
+   "was": "Look. Mia and Ana are doing exercises in the ___.",
+   "prompt": "It is cold outside, so Mia and Ana are exercising in the ___.",
+   "options": [
+    "gym",
+    "field",
+    "pool"
+   ],
+   "hint": "It is a big room for sports, and there are mats in it.",
+   "level": 1,
+   "image": "sp-gym",
+   "explain": "It is cold outside, so Mia and Ana are exercising in the gym.",
+   "target": "vocabulary"
+  },
+  "w2-bk-008": {
+   "was": "Look. Mia and Sam are running on the ___.",
+   "prompt": "Mia and Sam are running on the grass. They are on the ___.",
+   "options": [
+    "field",
+    "court",
+    "gym"
+   ],
+   "hint": "It is outside, big and green.",
+   "level": 1,
+   "image": "sp-field",
+   "explain": "Mia and Sam are running on the grass. They are on the field.",
+   "target": "vocabulary"
+  },
+  "w2-bk-009": {
+   "was": "Look. Sam and Leo are playing basketball on the ___.",
+   "prompt": "There is no grass here. Sam and Leo are playing on a basketball ___.",
+   "options": [
+    "court",
+    "field",
+    "pool"
+   ],
+   "hint": "Tennis players play on one of these, too.",
+   "level": 1,
+   "image": "sp-court",
+   "explain": "There is no grass here. Sam and Leo are playing on a basketball court.",
+   "target": "vocabulary"
+  },
+  "w2-bk-010": {
+   "was": "Look. Ana is swimming in the ___.",
+   "prompt": "Ana isn't swimming in a lake. She is swimming in a ___.",
+   "options": [
+    "pool",
+    "field",
+    "court"
+   ],
+   "hint": "It is made for swimmers, and the water is clean and blue.",
+   "level": 1,
+   "image": "sp-pool",
+   "explain": "Ana isn't swimming in a lake. She is swimming in a pool.",
+   "target": "vocabulary"
+  },
+  "w2-bk-011": {
+   "was": "Mia and Sam ___ the balls in the basket.",
+   "prompt": "Mia and Sam ___ up after the game.",
+   "options": [
+    "are cleaning",
+    "is cleaning",
+    "are clean"
+   ],
+   "hint": "Two helpers. Then check the ending of the verb.",
+   "level": 1,
+   "image": "sp-balls",
+   "explain": "Mia and Sam are cleaning up after the game.",
+   "target": "affirmative"
+  },
+  "w2-bk-012": {
+   "was": "Leo ___ the ball with a bat.",
+   "prompt": "“Where is the ball?” “In the air! Leo ___ it very hard.”",
+   "options": [
+    "is hitting",
+    "is hiting",
+    "are hitting"
+   ],
+   "hint": "One boy. And how many times do we write t?",
+   "level": 2,
+   "image": "sp-bat",
+   "explain": "“Where is the ball?” “In the air! Leo is hitting it very hard.”",
+   "target": "affirmative"
+  },
+  "w2-bk-013": {
+   "was": "Ana ___ the ball into the hoop.",
+   "prompt": "Be quiet, please! Ana ___ the ball now.",
+   "options": [
+    "is throwing",
+    "throwing",
+    "are throwing"
+   ],
+   "hint": "One girl. One option has no helper word.",
+   "level": 1,
+   "image": "sp-hoop",
+   "explain": "Be quiet, please! Ana is throwing the ball now.",
+   "target": "affirmative"
+  },
+  "w2-bk-014": {
+   "was": "Sam ___ the ball into the goal.",
+   "prompt": "The ball ___ into the goal. What a kick!",
+   "options": [
+    "is going",
+    "are going",
+    "going"
+   ],
+   "hint": "The gap is about the ball, not about the player.",
+   "level": 2,
+   "image": "sp-goal",
+   "explain": "The ball is going into the goal. What a kick!",
+   "target": "affirmative"
+  },
+  "w2-bk-015": {
+   "was": "Mia ___ tennis.",
+   "prompt": "Mia ___ at the ball, not at the camera.",
+   "options": [
+    "is looking",
+    "are looking",
+    "is look"
+   ],
+   "hint": "One girl. Then check the ending.",
+   "level": 2,
+   "image": "sp-racket",
+   "explain": "Mia is looking at the ball, not at the camera.",
+   "target": "affirmative"
+  },
+  "w2-bk-016": {
+   "was": "Leo and Ana ___ volleyball.",
+   "prompt": "Leo and Ana ___ volleyball outside today.",
+   "options": [
+    "are playing",
+    "is playing",
+    "are play"
+   ],
+   "hint": "Two names. Then check the ending.",
+   "level": 1,
+   "image": "sp-net",
+   "explain": "Leo and Ana are playing volleyball outside today.",
+   "target": "affirmative"
+  },
+  "w2-bk-017": {
+   "was": "Mia and Ana ___ exercises in the gym.",
+   "prompt": "The girls ___ on two blue mats.",
+   "options": [
+    "are exercising",
+    "is exercising",
+    "are exercise"
+   ],
+   "hint": "How many girls are there? Then look at the ending.",
+   "level": 1,
+   "image": "sp-gym",
+   "explain": "The girls are exercising on two blue mats.",
+   "target": "affirmative"
+  },
+  "w2-bk-018": {
+   "was": "Mia and Sam ___ on the field.",
+   "prompt": "Both runners are very fast. Nobody ___!",
+   "options": [
+    "is walking",
+    "are walking",
+    "is walk"
+   ],
+   "hint": "“Nobody” works like one person.",
+   "level": 2,
+   "image": "sp-field",
+   "explain": "Both runners are very fast. Nobody is walking!",
+   "target": "affirmative"
+  },
+  "w2-bk-019": {
+   "was": "Sam and Leo ___ basketball.",
+   "prompt": "Sam and Leo ___ for the big game on Saturday.",
+   "options": [
+    "are training",
+    "is training",
+    "are train"
+   ],
+   "hint": "Two boys. Then check the ending.",
+   "level": 1,
+   "image": "sp-court",
+   "explain": "Sam and Leo are training for the big game on Saturday.",
+   "target": "affirmative"
+  },
+  "w2-bk-020": {
+   "was": "Ana ___ in the pool.",
+   "prompt": "The water isn't cold, and Ana ___ with a smile.",
+   "options": [
+    "is swimming",
+    "is swiming",
+    "are swimming"
+   ],
+   "hint": "One girl. And think about the letter m.",
+   "level": 2,
+   "image": "sp-pool",
+   "explain": "The water isn't cold, and Ana is swimming with a smile.",
+   "target": "affirmative"
+  },
+  "w2-bk-025": {
+   "was": "___ Ana swimming in the pool?",
+   "prompt": "___ Ana wearing glasses in the water?",
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "“Wearing” ends in -ing. Is Ana one person or more?",
+   "level": 2,
+   "image": "sp-pool",
+   "explain": "Is Ana wearing glasses in the water?",
+   "target": "question"
+  },
+  "w2-bk-026": {
+   "was": "___ Sam and Leo playing basketball?",
+   "prompt": "___ the boys playing on grass? No, this is a court.",
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "hint": "More than one boy, and a verb with -ing.",
+   "level": 1,
+   "image": "sp-court",
+   "explain": "Are the boys playing on grass? No, this is a court.",
+   "target": "question"
+  },
+  "w2-bk-027": {
+   "was": "Is Sam kicking the ball into the goal?",
+   "prompt": "Is Sam throwing the ball into the goal?",
+   "options": [
+    "No, he isn't. He is kicking it.",
+    "Yes, he is. He is throwing it.",
+    "No, he doesn't. He is kicking it."
+   ],
+   "hint": "Is he using his hands or his foot? Then check the short answer.",
+   "level": 1,
+   "image": "sp-goal",
+   "explain": "No, he isn't. He is kicking it.",
+   "target": "question"
+  },
+  "w2-bk-029": {
+   "was": "What is Leo using?",
+   "prompt": "Which thing do you not need for Leo's sport?",
+   "options": [
+    "A hoop",
+    "A bat",
+    "A ball"
+   ],
+   "hint": "What is he holding? What is he hitting?",
+   "level": 2,
+   "image": "sp-bat",
+   "explain": "A hoop",
+   "target": "vocabulary"
+  },
+  "w2-bk-030": {
+   "was": "Where are Mia and Sam running?",
+   "prompt": "What are Mia and Sam running on?",
+   "options": [
+    "Grass.",
+    "Sand.",
+    "A blue mat."
+   ],
+   "hint": "What color is it? Are they inside or outside?",
+   "level": 1,
+   "image": "sp-field",
+   "explain": "Grass.",
+   "target": "vocabulary"
+  },
+  "w2-vb-001": {
+   "was": "Look. What is Leo doing?",
+   "prompt": "Leo isn't walking today. He is ___!",
+   "options": [
+    "running",
+    "climbing",
+    "sleeping"
+   ],
+   "hint": "He is moving fast on his two feet.",
+   "level": 1,
+   "image": "v-run",
+   "explain": "Leo isn't walking today. He is running!",
+   "target": "vocabulary"
+  },
+  "w2-vb-002": {
+   "was": "Look. What is Ana doing?",
+   "prompt": "Up and down, up and down! Ana is ___ with her rope.",
+   "options": [
+    "jumping",
+    "flying",
+    "climbing"
+   ],
+   "hint": "Her feet leave the ground for one second, again and again.",
+   "level": 1,
+   "image": "v-jump",
+   "explain": "Up and down, up and down! Ana is jumping with her rope.",
+   "target": "vocabulary"
+  },
+  "w2-vb-003": {
+   "was": "Look. What is Sam doing?",
+   "prompt": "Sam is ___. Look at his wet hair!",
+   "options": [
+    "swimming",
+    "skating",
+    "cooking"
+   ],
+   "hint": "He is wearing goggles. Where is he?",
+   "level": 1,
+   "image": "v-swim",
+   "explain": "Sam is swimming. Look at his wet hair!",
+   "target": "vocabulary"
+  },
+  "w2-vb-004": {
+   "was": "Look. What is Mia doing?",
+   "prompt": "Mia is standing at the microphone. What is she doing?",
+   "options": [
+    "She is singing.",
+    "She is sleeping.",
+    "She is drawing."
+   ],
+   "hint": "You hear music and her voice.",
+   "level": 1,
+   "image": "v-sing",
+   "explain": "She is singing.",
+   "target": "vocabulary"
+  },
+  "w2-vb-005": {
+   "was": "Look. What is Ana doing?",
+   "prompt": "There is a house and a sun on Ana's paper. What is she doing?",
+   "options": [
+    "She is drawing.",
+    "She is reading.",
+    "She is writing a letter."
+   ],
+   "hint": "Is there a picture on the paper, or are there words?",
+   "level": 1,
+   "image": "v-draw",
+   "explain": "She is drawing.",
+   "target": "vocabulary"
+  },
+  "w2-vb-006": {
+   "was": "Look. What is Pepper doing?",
+   "prompt": "Pepper isn't playing with us, because it is ___.",
+   "options": [
+    "sleeping",
+    "jumping",
+    "running"
+   ],
+   "hint": "The cat's eyes are closed.",
+   "level": 1,
+   "image": "v-sleep",
+   "explain": "Pepper isn't playing with us, because it is sleeping.",
+   "target": "vocabulary"
+  },
+  "w2-vb-007": {
+   "was": "Look. What is Leo doing?",
+   "prompt": "Leo has a pen and some paper. He is ___ to his grandpa.",
+   "options": [
+    "writing",
+    "listening",
+    "singing"
+   ],
+   "hint": "Think: what do we do with a pen and paper?",
+   "level": 1,
+   "image": "v-write",
+   "explain": "Leo has a pen and some paper. He is writing to his grandpa.",
+   "target": "vocabulary"
+  },
+  "w2-vb-008": {
+   "was": "Look. What is Sam doing?",
+   "prompt": "The pan is hot, and Sam is ___ pancakes.",
+   "options": [
+    "cooking",
+    "washing",
+    "catching"
+   ],
+   "hint": "He is making food.",
+   "level": 1,
+   "image": "v-cook",
+   "explain": "The pan is hot, and Sam is cooking pancakes.",
+   "target": "vocabulary"
+  },
+  "w2-vb-009": {
+   "was": "Mia is ___ her room.",
+   "prompt": "Mia ___ her teddy bear in the box.",
+   "options": [
+    "is putting",
+    "is puting",
+    "are putting"
+   ],
+   "hint": "One girl. And how many times do we write t?",
+   "level": 2,
+   "image": "v-clean",
+   "explain": "Mia is putting her teddy bear in the box.",
+   "target": "affirmative"
+  },
+  "w2-vb-010": {
+   "was": "Leo is ___ his hands.",
+   "prompt": "There is a lot of soap on Leo's hands. He ___ them.",
+   "options": [
+    "is washing",
+    "are washing",
+    "is wash"
+   ],
+   "hint": "The gap is about Leo, not about his hands.",
+   "level": 1,
+   "image": "v-wash",
+   "explain": "There is a lot of soap on Leo's hands. He is washing them.",
+   "target": "affirmative"
+  },
+  "w2-vb-011": {
+   "was": "Ana is ___ a tree.",
+   "prompt": "Hold on, Ana! She ___ up the big tree.",
+   "options": [
+    "is climbing",
+    "climbing",
+    "are climbing"
+   ],
+   "hint": "One girl. One option has no helper word.",
+   "level": 1,
+   "image": "v-climb",
+   "explain": "Hold on, Ana! She is climbing up the big tree.",
+   "target": "affirmative"
+  },
+  "w2-vb-012": {
+   "was": "Sam is ___ a kite.",
+   "prompt": "The wind is strong, and Sam's kite ___ very high.",
+   "options": [
+    "is flying",
+    "is fliing",
+    "are flying"
+   ],
+   "hint": "One kite. The y stays before this ending.",
+   "level": 2,
+   "image": "v-fly",
+   "explain": "The wind is strong, and Sam's kite is flying very high.",
+   "target": "affirmative"
+  },
+  "w2-vb-013": {
+   "was": "Leo is ___ a ball.",
+   "prompt": "“Catch!” says Mia. Look, Leo ___ the red ball!",
+   "options": [
+    "is catching",
+    "is catch",
+    "are catching"
+   ],
+   "hint": "One boy. Then check the ending.",
+   "level": 1,
+   "image": "v-catch",
+   "explain": "“Catch!” says Mia. Look, Leo is catching the red ball!",
+   "target": "affirmative"
+  },
+  "w2-vb-014": {
+   "was": "Mia is ___ the window.",
+   "prompt": "It is hot in here, so Mia ___ the window.",
+   "options": [
+    "is opening",
+    "is openning",
+    "are opening"
+   ],
+   "hint": "One girl. “Open” does not double its last letter.",
+   "level": 2,
+   "image": "v-open",
+   "explain": "It is hot in here, so Mia is opening the window.",
+   "target": "affirmative"
+  },
+  "w2-vb-015": {
+   "was": "Ana is ___ to music.",
+   "prompt": "Ana doesn't hear Mom, because she ___ to music.",
+   "options": [
+    "is listening",
+    "is listen",
+    "are listening"
+   ],
+   "hint": "The gap is about Ana. Then check the ending.",
+   "level": 1,
+   "image": "v-listen",
+   "explain": "Ana doesn't hear Mom, because she is listening to music.",
+   "target": "affirmative"
+  },
+  "w2-vb-016": {
+   "was": "Sam is ___ the cat.",
+   "prompt": "Pepper is hungry, so Sam ___ the cat.",
+   "options": [
+    "is feeding",
+    "are feeding",
+    "is feed"
+   ],
+   "hint": "He is giving food to Pepper. One boy, and an ending.",
+   "level": 1,
+   "image": "v-feed",
+   "explain": "Pepper is hungry, so Sam is feeding the cat.",
+   "target": "affirmative"
+  },
+  "w2-vb-017": {
+   "was": "Leo ___ writing. He is running.",
+   "prompt": "Leo ___ his bike today. He is running in the park.",
+   "options": [
+    "isn't riding",
+    "aren't riding",
+    "doesn't riding"
+   ],
+   "hint": "The second sentence tells you: yes or no? Then find the helper word for one boy.",
+   "level": 2,
+   "image": "v-run",
+   "explain": "Leo isn't riding his bike today. He is running in the park.",
+   "target": "negative"
+  },
+  "w2-vb-018": {
+   "was": "Ana ___ cooking. She is jumping.",
+   "prompt": "Ana's feet ___ standing on the ground. She is up in the tree!",
+   "options": [
+    "aren't",
+    "isn't",
+    "don't"
+   ],
+   "hint": "The gap is about her feet, not about Ana.",
+   "level": 2,
+   "image": "v-climb",
+   "explain": "Ana's feet aren't standing on the ground. She is up in the tree!",
+   "target": "negative"
+  },
+  "w2-vb-019": {
+   "was": "Sam ___ cleaning. He is swimming.",
+   "prompt": "Sam ___ wearing a coat. He is in the pool!",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "hint": "One boy, and the next verb ends in -ing.",
+   "level": 1,
+   "image": "v-swim",
+   "explain": "Sam isn't wearing a coat. He is in the pool!",
+   "target": "negative"
+  },
+  "w2-vb-020": {
+   "was": "Mia ___ washing. She is singing.",
+   "prompt": "Mia ___ dancing on the stage. She is singing.",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "hint": "One girl, and the next verb ends in -ing.",
+   "level": 1,
+   "image": "v-sing",
+   "explain": "Mia isn't dancing on the stage. She is singing.",
+   "target": "negative"
+  },
+  "w2-vb-021": {
+   "was": "Is Ana drawing a picture?",
+   "prompt": "Is Ana painting with a brush?",
+   "options": [
+    "No, she isn't. She has crayons.",
+    "Yes, she is. She has a brush.",
+    "No, she doesn't. She has crayons."
+   ],
+   "hint": "What is on her desk? Then answer with the word from the question.",
+   "level": 1,
+   "image": "v-draw",
+   "explain": "No, she isn't. She has crayons.",
+   "target": "question"
+  },
+  "w2-vb-022": {
+   "was": "Is Pepper sleeping on a cushion?",
+   "prompt": "Is Pepper lying on the hard floor?",
+   "options": [
+    "No, it isn't. It has a cushion.",
+    "Yes, it is. It has no cushion.",
+    "No, it doesn't. It has a cushion."
+   ],
+   "hint": "What is under the cat? Then check the short answer.",
+   "level": 1,
+   "image": "v-sleep",
+   "explain": "No, it isn't. It has a cushion.",
+   "target": "question"
+  },
+  "w2-vb-023": {
+   "was": "Is Leo writing a letter?",
+   "prompt": "Is Leo sitting at a desk?",
+   "options": [
+    "Yes, he is.",
+    "Yes, he does.",
+    "No, he isn't."
+   ],
+   "hint": "Is he standing? Then answer with the first word of the question.",
+   "level": 1,
+   "image": "v-write",
+   "explain": "Yes, he is.",
+   "target": "question"
+  },
+  "w2-vb-024": {
+   "was": "Is Sam cooking pancakes?",
+   "prompt": "Is Sam wearing something white over his clothes?",
+   "options": [
+    "Yes, he is.",
+    "Yes, he does.",
+    "No, he isn't."
+   ],
+   "hint": "What do cooks wear? Then answer with the first word of the question.",
+   "level": 1,
+   "image": "v-cook",
+   "explain": "Yes, he is.",
+   "target": "question"
+  },
+  "w2-ac-001": {
+   "was": "Look. What is Mia doing?",
+   "prompt": "Mia's hands are on the mat, and her feet are in the air. What is she doing?",
+   "options": [
+    "doing gymnastics",
+    "doing karate",
+    "jumping rope"
+   ],
+   "hint": "It is not a fight, and there is no rope.",
+   "level": 1,
+   "image": "act-gymnastics",
+   "explain": "doing gymnastics",
+   "target": "vocabulary"
+  },
+  "w2-ac-002": {
+   "was": "Look. What is Leo doing?",
+   "prompt": "Leo is wearing a helmet and holding a bat. What is he doing?",
+   "options": [
+    "playing baseball",
+    "playing tag",
+    "riding a bike"
+   ],
+   "hint": "The bat tells you more than the helmet.",
+   "level": 1,
+   "image": "sp-bat",
+   "explain": "playing baseball",
+   "target": "vocabulary"
+  },
+  "w2-ac-003": {
+   "was": "Look. What is Ana doing?",
+   "prompt": "The ball is going down and up, down and up. What is Ana doing?",
+   "options": [
+    "bouncing a ball",
+    "kicking a ball",
+    "catching a ball"
+   ],
+   "hint": "Is she using her foot? Where does the ball go: to the ground or to a friend?",
+   "level": 1,
+   "image": "act-bounce",
+   "explain": "bouncing a ball",
+   "target": "vocabulary"
+  },
+  "w2-ac-004": {
+   "was": "Look. What is Leo doing?",
+   "prompt": "Leo is wearing white clothes and a yellow belt. What is he doing?",
+   "options": [
+    "doing karate",
+    "doing gymnastics",
+    "playing tennis"
+   ],
+   "hint": "In this sport, the color of the belt is important.",
+   "level": 1,
+   "image": "act-karate",
+   "explain": "doing karate",
+   "target": "vocabulary"
+  },
+  "w2-ac-005": {
+   "was": "Look. What is Ana doing?",
+   "prompt": "For this activity you only need a rope. What is Ana doing?",
+   "options": [
+    "jumping rope",
+    "playing baseball",
+    "going swimming"
+   ],
+   "hint": "Look at the thing in her hands.",
+   "level": 1,
+   "image": "v-jump",
+   "explain": "jumping rope",
+   "target": "vocabulary"
+  },
+  "w2-ac-006": {
+   "was": "Look. What is Sam doing?",
+   "prompt": "There are small wheels under Sam's shoes. What is he doing?",
+   "options": [
+    "skating",
+    "swimming",
+    "running a race"
+   ],
+   "hint": "His shoes are special. Is he walking?",
+   "level": 1,
+   "image": "act-skating",
+   "explain": "skating",
+   "target": "vocabulary"
+  },
+  "w2-ac-007": {
+   "was": "Look. What is Ana doing?",
+   "prompt": "Ana's feet are going round and round, but she isn't running. What is she doing?",
+   "options": [
+    "riding a bike",
+    "doing karate",
+    "bouncing a ball"
+   ],
+   "hint": "She is sitting, and there are two big wheels.",
+   "level": 1,
+   "image": "ride-a-bike",
+   "explain": "riding a bike",
+   "target": "vocabulary"
+  },
+  "w2-ac-008": {
+   "was": "Look. What is Ana doing?",
+   "prompt": "There is water all around Ana. What is she doing?",
+   "options": [
+    "swimming",
+    "skating",
+    "jumping rope"
+   ],
+   "hint": "She is using her arms and legs, and she is wet.",
+   "level": 1,
+   "image": "sp-pool",
+   "explain": "swimming",
+   "target": "vocabulary"
+  },
+  "w2-ac-009": {
+   "was": "Look. What are the children doing?",
+   "prompt": "There is no ball in this game. The children are running after each other. What are they playing?",
+   "options": [
+    "tag",
+    "baseball",
+    "volleyball"
+   ],
+   "hint": "One child touches another child and says, “You're it!”",
+   "level": 1,
+   "image": "act-tag",
+   "explain": "tag",
+   "target": "vocabulary"
+  },
+  "w2-ac-010": {
+   "was": "Look. What are Mia and Sam doing?",
+   "prompt": "Mia and Sam both want to be first! What are they doing?",
+   "options": [
+    "running a race",
+    "bouncing a ball",
+    "riding bikes"
+   ],
+   "hint": "They are using only their legs, and they are fast.",
+   "level": 1,
+   "image": "sp-field",
+   "explain": "running a race",
+   "target": "vocabulary"
+  },
+  "w2-ac-011": {
+   "was": "Mia ___ gymnastics.",
+   "prompt": "Mia is upside down! She ___ a cartwheel.",
+   "options": [
+    "is doing",
+    "are doing",
+    "is do"
+   ],
+   "hint": "One girl. Then check the ending.",
+   "level": 1,
+   "image": "act-gymnastics",
+   "explain": "Mia is upside down! She is doing a cartwheel.",
+   "target": "affirmative"
+  },
+  "w2-ac-013": {
+   "was": "Ana ___ a ball.",
+   "prompt": "Boom, boom, boom! Ana ___ a ball in the playground.",
+   "options": [
+    "is bouncing",
+    "is bounceing",
+    "are bouncing"
+   ],
+   "hint": "One girl. Does the last letter of “bounce” stay?",
+   "level": 2,
+   "image": "act-bounce",
+   "explain": "Boom, boom, boom! Ana is bouncing a ball in the playground.",
+   "target": "affirmative"
+  },
+  "w2-ac-015": {
+   "was": "Ana ___ rope.",
+   "prompt": "Ana is very good at this. She is jumping ___.",
+   "options": [
+    "rope",
+    "ball",
+    "race"
+   ],
+   "hint": "Which thing goes over her head and under her feet?",
+   "level": 2,
+   "image": "v-jump",
+   "explain": "Ana is very good at this. She is jumping rope.",
+   "target": "affirmative"
+  },
+  "w2-ac-017": {
+   "was": "Ana ___ a bike.",
+   "prompt": "The road is quiet, and Ana ___ her purple bike.",
+   "options": [
+    "is riding",
+    "is rideing",
+    "are riding"
+   ],
+   "hint": "One girl. What happens to the last letter of “ride”?",
+   "level": 2,
+   "image": "ride-a-bike",
+   "explain": "The road is quiet, and Ana is riding her purple bike.",
+   "target": "affirmative"
+  },
+  "w2-ac-018": {
+   "was": "Ana says: “Bye, Dad! I am ___ swimming!”",
+   "prompt": "Ana has a towel and a swimsuit in her bag. “Bye, Mom! I'm ___ swimming!”",
+   "options": [
+    "going",
+    "doing",
+    "playing"
+   ],
+   "hint": "Think of the word for “skating”, “shopping” and “fishing”.",
+   "level": 2,
+   "image": "",
+   "explain": "Ana has a towel and a swimsuit in her bag. “Bye, Mom! I'm going swimming!”",
+   "target": "affirmative"
+  },
+  "w2-ac-019": {
+   "was": "The children ___ tag.",
+   "prompt": "Don't stop, Mia! The other children ___ after you!",
+   "options": [
+    "are running",
+    "is running",
+    "are runing"
+   ],
+   "hint": "More than one child. And think about the letter n.",
+   "level": 2,
+   "image": "act-tag",
+   "explain": "Don't stop, Mia! The other children are running after you!",
+   "target": "affirmative"
+  },
+  "w2-ac-020": {
+   "was": "Mia and Sam ___ a race.",
+   "prompt": "Mia and Sam ___ a race, and nobody is stopping.",
+   "options": [
+    "are running",
+    "is running",
+    "are run"
+   ],
+   "hint": "Two runners. Then check the ending.",
+   "level": 1,
+   "image": "sp-field",
+   "explain": "Mia and Sam are running a race, and nobody is stopping.",
+   "target": "affirmative"
+  },
+  "w2-ac-025": {
+   "was": "___ Ana bouncing a ball?",
+   "prompt": "___ Ana using a tennis ball? No, it is a basketball.",
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "hint": "One girl, and “using” ends in -ing.",
+   "level": 1,
+   "image": "act-bounce",
+   "explain": "Is Ana using a tennis ball? No, it is a basketball.",
+   "target": "question"
+  },
+  "w2-ac-026": {
+   "was": "___ the children playing tag?",
+   "prompt": "___ all four children moving?",
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "hint": "Four children, and a verb with -ing.",
+   "level": 1,
+   "image": "act-tag",
+   "explain": "Are all four children moving?",
+   "target": "question"
+  },
+  "w2-ac-027": {
+   "was": "Is Mia doing gymnastics?",
+   "prompt": "Is Mia looking at the world upside down?",
+   "options": [
+    "Yes, she is.",
+    "Yes, she does.",
+    "No, she isn't."
+   ],
+   "hint": "Where is her head? Then answer with the same helper word.",
+   "level": 1,
+   "image": "act-gymnastics",
+   "explain": "Yes, she is.",
+   "target": "question"
+  },
+  "w2-ac-030": {
+   "was": "What is Leo playing?",
+   "prompt": "Is Leo dancing in his white clothes?",
+   "options": [
+    "No, he isn't. He is doing karate.",
+    "Yes, he is. He is dancing.",
+    "No, he doesn't. He is doing karate."
+   ],
+   "hint": "Look at his belt and his leg. Then check the short answer.",
+   "level": 2,
+   "image": "act-karate",
+   "explain": "No, he isn't. He is doing karate.",
+   "target": "question"
+  },
+  "w2-ld-002": {
+   "was": "Mia and Sam are swimming.",
+   "delete": true
+  },
+  "w2-ld-003": {
+   "was": "Leo is flying a kite.",
+   "delete": true
+  },
+  "w2-ld-004": {
+   "was": "Sam and Leo are playing basketball.",
+   "delete": true
+  },
+  "w2-ld-010": {
+   "was": "Mia is playing tennis.",
+   "delete": true
+  }
+ },
+ "add": [
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 1,
+   "hint": "Find the time words. Is it a habit?",
+   "prompt": "Grandpa ___ the newspaper every morning before breakfast.",
+   "options": [
+    "reads",
+    "is reading",
+    "read"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 1,
+   "hint": "Why is it a bad time to call?",
+   "prompt": "Don't call Dad now. He ___ a big truck on a small road!",
+   "options": [
+    "is driving",
+    "drives",
+    "drive"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "One moment or a habit? And is it one penguin or more?",
+   "prompt": "Penguins ___ fish every day. It is their normal food.",
+   "options": [
+    "eat",
+    "are eating",
+    "eats"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 1,
+   "hint": "Mia is busy at this moment.",
+   "prompt": "“Where's Mia?” “In the bathroom. She ___ her hair.”",
+   "options": [
+    "is washing",
+    "washes",
+    "washing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Is the gap about her job or about today?",
+   "prompt": "My aunt is a pilot. She ___ planes, but today she is at home with us.",
+   "options": [
+    "flies",
+    "is flying",
+    "fly"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "“But today …”: is this day like the other days?",
+   "prompt": "Leo always walks to school, but today he is late, so he ___ a taxi.",
+   "options": [
+    "is taking",
+    "takes",
+    "take"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Be careful: some verbs do not take -ing, even with “now”.",
+   "prompt": "I ___ a new bike now. Look, this one is too small!",
+   "options": [
+    "want",
+    "am wanting",
+    "wants"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 1,
+   "hint": "This verb is about a feeling, not about an action.",
+   "prompt": "“Do you like this song?” “Yes! I ___ it.”",
+   "options": [
+    "love",
+    "am loving",
+    "loves"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 1,
+   "hint": "“Look!” tells you when it happens.",
+   "prompt": "Quick, look at the dog! It ___ your shoe!",
+   "options": [
+    "is eating",
+    "eats",
+    "eat"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Knowing is in your head. It is not an action like running.",
+   "prompt": "We are asking Ms. Rosa for help, because she ___ the answer.",
+   "options": [
+    "knows",
+    "is knowing",
+    "know"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 1,
+   "hint": "One Saturday or many Saturdays? Look at the last letter.",
+   "prompt": "On Saturdays my cousins ___ on their grandparents' farm.",
+   "options": [
+    "work",
+    "are working",
+    "works"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 3,
+   "hint": "“At the moment” is a trap here. Is this verb an action?",
+   "prompt": "Sam ___ some help at the moment, so Mom is sitting next to him.",
+   "options": [
+    "needs",
+    "is needing",
+    "need"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Look at “are crossing” and “are waiting”. When is it?",
+   "prompt": "The ducks are crossing the road ___, so all the cars are waiting.",
+   "options": [
+    "at the moment",
+    "every morning",
+    "on Mondays"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Look at the verb: “gets up”, not “is getting up”.",
+   "prompt": "The baker gets up at three o'clock ___.",
+   "options": [
+    "every day",
+    "at the moment",
+    "right now"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "There is no -ing in the question. Is it a habit?",
+   "prompt": "“What ___ Leo do after school?” “He goes to the chess club.”",
+   "options": [
+    "does",
+    "is",
+    "do"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Read the answer: is it about one day or about every year? And there is no -ing.",
+   "prompt": "“___ it snow in your city?” “Yes, every winter.”",
+   "options": [
+    "Does",
+    "Is",
+    "Do"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "The text is about one moment in two cities.",
+   "prompt": "It is three in the afternoon in Istanbul. In Sydney it is late at night, and the children there ___.",
+   "options": [
+    "are sleeping",
+    "sleep",
+    "is sleeping"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "time",
+   "type": "mcq",
+   "level": 2,
+   "hint": "The first sentence is about every evening. And the second one?",
+   "prompt": "The clown makes people laugh every evening. But look at him now: he ___! His dog has his red nose.",
+   "options": [
+    "is crying",
+    "cries",
+    "cry"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "One vowel + one last letter: write that letter two times.",
+   "prompt": "get → “It is ___ cold. Close the window!”",
+   "options": [
+    "getting",
+    "geting",
+    "geteing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "Short verb, short vowel. Think about the letter t.",
+   "prompt": "sit → “Who is ___ in my chair?”",
+   "options": [
+    "sitting",
+    "siting",
+    "siteing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "The letter e at the end is quiet. Does it stay?",
+   "prompt": "make → “The bees are ___ honey.”",
+   "options": [
+    "making",
+    "makeing",
+    "makking"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "What happens to a quiet e at the end?",
+   "prompt": "dance → “Two robots are ___ on the stage.”",
+   "options": [
+    "dancing",
+    "danceing",
+    "danccing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Verbs in -ie are special: two letters change into one.",
+   "prompt": "lie → “The crocodile is ___ in the sun.”",
+   "options": [
+    "lying",
+    "lieing",
+    "liing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "In “studies” the y changes. Is it the same with this ending?",
+   "prompt": "study → “The students are ___ the stars.”",
+   "options": [
+    "studying",
+    "studing",
+    "studiing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "This verb only gets the ending. Nothing goes away.",
+   "prompt": "play → “Grandma is ___ a video game!”",
+   "options": [
+    "playing",
+    "plaing",
+    "playying"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "One vowel + one last letter. Think about n.",
+   "prompt": "run → “A mouse is ___ across the kitchen.”",
+   "options": [
+    "running",
+    "runing",
+    "runeing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 1,
+   "hint": "Think about the letter m.",
+   "prompt": "swim → “A turtle is ___ next to our boat.”",
+   "options": [
+    "swimming",
+    "swiming",
+    "swimeing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "The e goes. Does the t change?",
+   "prompt": "write → “Leo is ___ his name on his ball.”",
+   "options": [
+    "writing",
+    "writting",
+    "writeing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Before the n there are two vowels: a and i.",
+   "prompt": "rain → “It is ___, so the game is in the gym.”",
+   "options": [
+    "raining",
+    "rainning",
+    "raineing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Look at the last letter of “stop” in “stopping”. Do the same.",
+   "prompt": "stop → stopping, shop → shopping, plan → ?",
+   "options": [
+    "planning",
+    "planing",
+    "planeing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Say the three -ing words. One verb is very short: one vowel, one last letter.",
+   "prompt": "Which verb needs a double letter before -ing?",
+   "options": [
+    "cut",
+    "eat",
+    "open"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Two verbs keep all their letters. One loses a quiet e.",
+   "prompt": "Which verb loses its last letter before -ing?",
+   "options": [
+    "smile",
+    "see",
+    "play"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spell",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Go back to the base verb of every word: what happens to its last letter?",
+   "prompt": "Two words are right and one is wrong. Find the wrong one.",
+   "options": [
+    "comeing",
+    "winning",
+    "flying"
+   ],
+   "explain": "“Comeing” is wrong. The right word is “coming”.",
+   "target": "mixed"
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "Is it a person, a thing or a place?",
+   "from": "Leo is making **a paper plane**.",
+   "sentence": "What is Leo making?",
+   "task": "question",
+   "extra": [
+    "Who",
+    "does"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The answer is a person. The rest of the sentence stays.",
+   "from": "**My uncle** is singing on the balcony.",
+   "sentence": "Who is singing on the balcony?",
+   "task": "question",
+   "extra": [
+    "What",
+    "does"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The answer is a place.",
+   "from": "The ducks are going **to the lake**.",
+   "sentence": "Where are the ducks going?",
+   "task": "question",
+   "extra": [
+    "What",
+    "is"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "“Because” gives a reason. Which question word asks for it?",
+   "from": "Ana is laughing **because the parrot is talking to her**.",
+   "sentence": "Why is Ana laughing?",
+   "task": "question",
+   "extra": [
+    "What",
+    "because"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The answer is a thing.",
+   "from": "The astronaut is fixing **the window**.",
+   "sentence": "What is the astronaut fixing?",
+   "task": "question",
+   "extra": [
+    "Where",
+    "does"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The answer is two people, but the question word works like one person.",
+   "from": "**The twins** are carrying the cake.",
+   "sentence": "Who is carrying the cake?",
+   "task": "question",
+   "extra": [
+    "are",
+    "twins"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The answer is a room.",
+   "from": "Mom and Dad are dancing **in the kitchen**.",
+   "sentence": "Where are Mom and Dad dancing?",
+   "task": "question",
+   "extra": [
+    "Who",
+    "is"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Ask for the reason. Then helper word + people + action.",
+   "from": "The children are running **because a bee is following them**.",
+   "sentence": "Why are the children running?",
+   "task": "question",
+   "extra": [
+    "Where",
+    "do"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "The answer is a whole action, so you need a new verb in the question.",
+   "from": "Sam is **cleaning his football shoes**.",
+   "sentence": "What is Sam doing?",
+   "task": "question",
+   "extra": [
+    "cleaning",
+    "does"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The small word after “looking” stays at the end.",
+   "from": "The girls are looking at **an old map**.",
+   "sentence": "What are the girls looking at?",
+   "task": "question",
+   "extra": [
+    "Who",
+    "map"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "Ask the writer: “I” becomes “you”. The small word goes to the end.",
+   "from": "I am writing to **my friend in Brazil**.",
+   "sentence": "Who are you writing to?",
+   "task": "question",
+   "extra": [
+    "am",
+    "What"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "Ask about a person. Keep the small word at the end.",
+   "from": "The reporter is talking to **the winner**.",
+   "sentence": "Who is the reporter talking to?",
+   "task": "question",
+   "extra": [
+    "Where",
+    "does"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "The answer begins with “because”.",
+   "from": "The fans are leaving **because their team is losing**.",
+   "sentence": "Why are the fans leaving?",
+   "task": "question",
+   "extra": [
+    "Where",
+    "is"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Ask the speaker: “I” becomes “you”.",
+   "from": "I am hiding **under the stairs**.",
+   "sentence": "Where are you hiding?",
+   "task": "question",
+   "extra": [
+    "am",
+    "I"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "Is a box a person, a place or a thing?",
+   "from": "The detective is opening **an old red box**.",
+   "sentence": "What is the detective opening?",
+   "task": "question",
+   "extra": [
+    "Who",
+    "are"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "One sentence is about every week, two are about today. What does the closed pool change?",
+   "prompt": "Mia swims every Monday. Today is Monday, but the pool is closed. What is true?",
+   "options": [
+    "Mia isn't swimming today.",
+    "Mia is swimming now.",
+    "Mia doesn't swim on Mondays."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Where do we use flour? And is the question about now?",
+   "prompt": "Dad is wearing an apron, and there is flour on his nose. What is he doing?",
+   "options": [
+    "He is baking bread.",
+    "He is washing the car.",
+    "He bakes on Sundays."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Two clues: the first word of the answer and the umbrella.",
+   "prompt": "“___” “No, it isn't. Leave your umbrella at home.”",
+   "options": [
+    "Is it raining?",
+    "Does it rain a lot?",
+    "Is your umbrella new?"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Three clues: the noise, the time of day and the colors.",
+   "prompt": "It is dark. There is a loud BOOM, and everybody is looking up at red and green lights. What are they watching?",
+   "options": [
+    "Fireworks.",
+    "A sunrise.",
+    "A traffic light."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "What is changing: the wall or Sam?",
+   "prompt": "Sam is holding a big brush. One half of the wall is white, and the other half is blue. What is he doing?",
+   "options": [
+    "He is painting the wall.",
+    "He is brushing his hair.",
+    "He is cleaning the window."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Cross out the actions that need water or sand.",
+   "prompt": "Four friends are at the beach. Two are swimming and one is building a sandcastle. Ana isn't wet, and there is no sand on her hands. Which sentence is about Ana?",
+   "options": [
+    "She is reading under an umbrella.",
+    "She is swimming with a friend.",
+    "She is building a big castle."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "“Empty” = no people. And what does “on” mean?",
+   "prompt": "It is 8 p.m. The TV is on, but the house is empty. What is true?",
+   "options": [
+    "Nobody is watching TV.",
+    "Everybody is watching TV.",
+    "The TV isn't working."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "All three questions are good English. Which one goes with the first word of the answer?",
+   "prompt": "“___” “Because her glasses are down there.”",
+   "options": [
+    "Why is Ana looking under the sofa?",
+    "Where is Ana looking?",
+    "What is Ana looking for?"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Is eating cookies a big help? Who is the question about?",
+   "prompt": "“Is Leo helping you?” “Well … I'm washing the dishes, and he is eating the cookies.” What is the short answer?",
+   "options": [
+    "No, he isn't.",
+    "Yes, he is.",
+    "No, I'm not."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "All three are about food. Which verb form shows this moment?",
+   "prompt": "Mia is in Italy this week. Which line in her postcard is about now?",
+   "options": [
+    "We are eating pizza by the sea.",
+    "We eat pizza on Fridays at home.",
+    "Italians eat a lot of pasta."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "How do people feel when their team is winning?",
+   "prompt": "The reporter says: “The fans in red are singing and dancing. The fans in blue are sitting very quietly.” Who is probably winning?",
+   "options": [
+    "The red team.",
+    "The blue team.",
+    "Nobody. It is 0–0."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Do sleeping kittens move a box? Then count them.",
+   "prompt": "The kittens are in a box. The box is moving, and I hear “Meow!” So the kittens ___.",
+   "options": [
+    "aren't sleeping",
+    "are sleeping",
+    "isn't sleeping"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "“Nobody” works like one person. Then check the ending.",
+   "prompt": "Which sentence has no mistake?",
+   "options": [
+    "Nobody is listening to me.",
+    "Nobody are listening to me.",
+    "Nobody is listen to me."
+   ],
+   "explain": "Nobody is listening to me.",
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Which of the two times is right for Ken?",
+   "prompt": "It is 3 p.m. in Ankara and 9 p.m. in Tokyo. Ken lives in Tokyo. He has school tomorrow. What is he probably doing?",
+   "options": [
+    "He is putting on his pajamas.",
+    "He is having lunch at school.",
+    "He is getting up."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "What do your eyes say when you look at another person's food?",
+   "prompt": "Ana's plate is empty. She is looking at Leo's pizza, and she isn't saying a word. What does Mom think?",
+   "options": [
+    "Ana wants more food.",
+    "Ana doesn't like pizza.",
+    "Ana isn't hungry now."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Sam speaks for himself and Leo. And the two parts of the answer must fit.",
+   "prompt": "“Are you and Leo fighting?” What is the best answer for Sam?",
+   "options": [
+    "No, we aren't. We're practicing karate.",
+    "No, they aren't. They're practicing karate.",
+    "Yes, we are. We're playing chess."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Is there any music at this moment?",
+   "prompt": "The guitar is in its bag, the drums are quiet, and the singer is drinking water. What is true?",
+   "options": [
+    "The band is taking a break.",
+    "The band is playing a slow song.",
+    "The singer is learning a new song."
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Two questions look nearly the same. One is about a job.",
+   "prompt": "“He is looking for his keys.” Which question goes with this answer?",
+   "options": [
+    "What is Dad doing?",
+    "What does Dad do?",
+    "Where is Dad?"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Look for the verb without -ing.",
+   "prompt": "Two sentences are about this moment. Which one is about every day?",
+   "options": [
+    "The shop opens at nine.",
+    "The seller is opening the door.",
+    "The seller is cleaning the window."
+   ],
+   "explain": "The shop opens at nine.",
+   "target": "mixed"
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "When is it dangerous to stand up on a plane? Then count the planes.",
+   "prompt": "“The plane ___, so please don't stand up,” says the pilot.",
+   "options": [
+    "is landing",
+    "isn't moving",
+    "are landing"
+   ],
+   "target": "mixed"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Find the person in every line. Does the helper word fit?",
+   "title": "A Postcard from the Mountains",
+   "lines": [
+    "We are staying in a small wooden house.",
+    "It is snowing, and everything is white.",
+    "Dad are making a big snowman.",
+    "Mom is drinking hot chocolate.",
+    "I am wearing two sweaters!"
+   ],
+   "wrong": 3,
+   "explain": "Dad = he. Right: Dad is making a big snowman."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "The helper words are fine. Read the -ing words letter by letter.",
+   "title": "Photos of Grandpa's Birthday",
+   "lines": [
+    "Here Grandpa is opening his presents.",
+    "In this one, Mia and Ana are singing.",
+    "Leo is cutting the cake.",
+    "Look, Pepper is siting on Grandpa's hat!",
+    "We are all laughing in the last photo."
+   ],
+   "wrong": 4,
+   "explain": "sit → sitting, with a double t. Right: Pepper is sitting on Grandpa's hat!"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Put your finger on the helper word. What comes after it?",
+   "title": "Live from the Stadium",
+   "lines": [
+    "The players are walking onto the field.",
+    "The fans are waving their flags.",
+    "Number 9 is running to the ball.",
+    "The goalkeeper is jump very high!",
+    "The ball is flying over the goal."
+   ],
+   "wrong": 4,
+   "explain": "After “is” the verb needs -ing. Right: The goalkeeper is jumping very high!"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Two lines are negative. Compare them.",
+   "title": "Space Diary, Day 12",
+   "lines": [
+    "It is very quiet up here.",
+    "I am looking at the Earth from my window.",
+    "Commander Lee isn't working. She is asleep.",
+    "The robot doesn't cleaning the kitchen.",
+    "It is playing with my socks!"
+   ],
+   "wrong": 4,
+   "explain": "With -ing we use isn't, not doesn't. Right: The robot isn't cleaning the kitchen."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 3,
+   "hint": "Is this list about now or about every week?",
+   "title": "My Normal Saturday",
+   "lines": [
+    "I get up at ten o'clock.",
+    "I have a long breakfast.",
+    "I am playing chess with my dad every Saturday.",
+    "In the evening, we watch a film."
+   ],
+   "wrong": 3,
+   "explain": "“Every Saturday” is a habit. Right: I play chess with my dad every Saturday."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "The grammar is right in every line. Imagine the place!",
+   "title": "In the Library",
+   "lines": [
+    "Everybody is reading or writing.",
+    "Nobody is talking.",
+    "Two girls are looking at a map.",
+    "A boy is playing the drums at the next table.",
+    "The librarian is putting books on a shelf."
+   ],
+   "wrong": 4,
+   "explain": "A library is a quiet place, and nobody plays the drums there.",
+   "prompt": "One line does not fit this place. Which one?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Two lines are questions. Look at their first words.",
+   "title": "Mom's Message from the Train",
+   "lines": [
+    "Hello, kids! I'm sitting on the train.",
+    "It isn't moving. There is a cow in front of it!",
+    "Are Dad making dinner?",
+    "Is Sam doing his homework?",
+    "I'm thinking of you. Kisses!"
+   ],
+   "wrong": 3,
+   "explain": "Dad = he. Right: Is Dad making dinner?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 3,
+   "hint": "Some verbs are not actions. They do not take -ing.",
+   "title": "The Detective's Notes, 10 p.m.",
+   "lines": [
+    "The street is dark.",
+    "A man is standing under the lamp.",
+    "He is wanting something from the bank.",
+    "He is looking at his watch again.",
+    "A car is coming. Its lights are off."
+   ],
+   "wrong": 3,
+   "explain": "“Want” does not take -ing. Right: He wants something from the bank."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Think of the weather in the title.",
+   "title": "A Hot Day at the Beach",
+   "lines": [
+    "The sun is shining.",
+    "Everybody is putting on gloves and a warm coat.",
+    "Children are eating ice cream.",
+    "People are swimming in the sea.",
+    "A boy is selling cold lemonade."
+   ],
+   "wrong": 2,
+   "explain": "It is a hot day, so nobody needs gloves and a warm coat.",
+   "prompt": "One line does not fit the title. Which one?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Count the animals and people in every line.",
+   "title": "At the Animal Hospital",
+   "lines": [
+    "Dr. Kim is looking at a parrot's wing.",
+    "Two dogs is waiting by the door.",
+    "A boy is holding a sleepy rabbit.",
+    "The rabbit isn't eating its carrots.",
+    "A woman is asking for help."
+   ],
+   "wrong": 2,
+   "explain": "Two dogs = they. Right: Two dogs are waiting by the door."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 3,
+   "hint": "Look at the order of the words in every question.",
+   "title": "Questions for My Friend at Camp",
+   "lines": [
+    "What you are eating there?",
+    "Are you sleeping in a tent?",
+    "Is it raining a lot?",
+    "Who is cooking for you?",
+    "Why aren't you answering my messages?"
+   ],
+   "wrong": 1,
+   "explain": "In a question the helper word comes first. Right: What are you eating there?"
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "A talk begins with “Hello”. Then look for words that come back in the next line.",
+   "title": "Lunch for Mom",
+   "lines": [
+    [
+     "Mom",
+     "Hello, Sam! What are you doing?"
+    ],
+    [
+     "Sam",
+     "Hi, Mom! I'm making lunch for you."
+    ],
+    [
+     "Mom",
+     "For me? How nice! What are you making?"
+    ],
+    [
+     "Sam",
+     "Soup … but it is black now."
+    ],
+    [
+     "Mom",
+     "Black? Turn off the stove, please!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "Every question has its answer in the next line. Which thing does Ana repeat?",
+   "title": "The Man and the Car",
+   "lines": [
+    [
+     "Ana",
+     "Look at that man over there. What is he doing?"
+    ],
+    [
+     "Leo",
+     "He is looking into our car!"
+    ],
+    [
+     "Ana",
+     "Oh no! Is he stealing it?"
+    ],
+    [
+     "Leo",
+     "No, he isn't. Look, he is putting a paper on the window."
+    ],
+    [
+     "Ana",
+     "A paper? So he is a police officer!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "What are “they” in Mia's answer?",
+   "title": "Mia's Painting",
+   "lines": [
+    [
+     "Mr. Kaya",
+     "What are you painting, Mia?"
+    ],
+    [
+     "Mia",
+     "I'm painting a horse, Mr. Kaya."
+    ],
+    [
+     "Mr. Kaya",
+     "A horse? But where are its legs?"
+    ],
+    [
+     "Mia",
+     "It's swimming, so they are under the water."
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "“Is it …?” – “it isn't”. “Are you …?” – “we aren't”. Match the answers first.",
+   "title": "Grandma Is on the Phone",
+   "lines": [
+    [
+     "Grandma",
+     "Is it sunny there, Mia?"
+    ],
+    [
+     "Mia",
+     "No, it isn't, Grandma. It's raining again."
+    ],
+    [
+     "Grandma",
+     "Again! So are you sitting at home?"
+    ],
+    [
+     "Mia",
+     "No, we aren't. We're watching the sharks at the aquarium."
+    ],
+    [
+     "Grandma",
+     "Sharks? Are they eating?"
+    ],
+    [
+     "Mia",
+     "Yes, they are. A man is giving them fish!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "Find the question “why …?” and its answer. Who is angry about that answer?",
+   "title": "Smoke in the Science Room",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "What is happening in here, Leo? The room is full of smoke!"
+    ],
+    [
+     "Leo",
+     "Don't worry, Ms. Rosa. Our volcano is working!"
+    ],
+    [
+     "Ms. Rosa",
+     "A volcano? And why is Sam sitting under the table?"
+    ],
+    [
+     "Leo",
+     "Because he is afraid of it."
+    ],
+    [
+     "Sam",
+     "I'm not afraid! I'm only looking for my pen."
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "First Dad asks about the match, then about a player.",
+   "title": "Dad Is Late for the Match",
+   "lines": [
+    [
+     "Dad",
+     "Hi, Ana! I'm in the car. Are they playing now?"
+    ],
+    [
+     "Ana",
+     "Yes, they are, Dad. And we're winning!"
+    ],
+    [
+     "Dad",
+     "Great! Who is playing in goal?"
+    ],
+    [
+     "Ana",
+     "Leo is. He's catching every ball."
+    ],
+    [
+     "Dad",
+     "Leo? But he doesn't like football!"
+    ],
+    [
+     "Ana",
+     "Well, he likes it today! Everybody is shouting his name."
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "“Speedy” is a new name for Sam. When does he hear it first?",
+   "title": "What Is in the Box?",
+   "lines": [
+    [
+     "Sam",
+     "Why are you walking so slowly with that box?"
+    ],
+    [
+     "Ana",
+     "Because Speedy is sleeping in it."
+    ],
+    [
+     "Sam",
+     "Speedy? Is that your new rabbit?"
+    ],
+    [
+     "Ana",
+     "No, it isn't. Speedy is a snail."
+    ],
+    [
+     "Sam",
+     "A snail! So you are walking faster than him!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "“It” is the soup in one line and the robot in another line.",
+   "title": "A Call to the Space Station",
+   "lines": [
+    [
+     "Control",
+     "Hello, Captain Nova! What are you doing up there?"
+    ],
+    [
+     "Nova",
+     "I'm having dinner. My soup is flying around the room!"
+    ],
+    [
+     "Control",
+     "Flying soup? Are you catching it?"
+    ],
+    [
+     "Nova",
+     "Yes, I am, with a spoon. But the robot isn't helping me."
+    ],
+    [
+     "Control",
+     "Why not? What is it doing?"
+    ],
+    [
+     "Nova",
+     "It's laughing at me!"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 1,
+   "hint": "✓ = yes, ✗ = no. Every sentence needs a helper word and -ing.",
+   "title": "At the Zoo",
+   "rows": [
+    [
+     "the monkeys / jump ✓",
+     "The monkeys are jumping."
+    ],
+    [
+     "the lion / sleep ✗",
+     "The lion isn't sleeping."
+    ],
+    [
+     "Leo / take a photo ✓",
+     "Leo is taking a photo.",
+     "Leo's taking a photo."
+    ],
+    [
+     "we / eat ice cream ✓",
+     "We are eating ice cream."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 1,
+   "hint": "Who is it: I, one person or more people? ✗ makes the sentence negative.",
+   "title": "The School Band",
+   "rows": [
+    [
+     "Sam / play the drums ✓",
+     "Sam is playing the drums.",
+     "Sam's playing the drums."
+    ],
+    [
+     "Ana / sing ✓",
+     "Ana is singing.",
+     "Ana's singing."
+    ],
+    [
+     "the twins / dance ✗",
+     "The twins aren't dancing."
+    ],
+    [
+     "I / hold the microphone ✓",
+     "I am holding the microphone."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 1,
+   "hint": "A photo shows one moment. Be careful with the spelling of “smile”.",
+   "title": "My Family in This Photo",
+   "rows": [
+    [
+     "Dad / hold the baby ✓",
+     "Dad is holding the baby.",
+     "Dad's holding the baby."
+    ],
+    [
+     "my sisters / look at the camera ✗",
+     "My sisters aren't looking at the camera."
+    ],
+    [
+     "Grandma / smile ✓",
+     "Grandma is smiling.",
+     "Grandma's smiling."
+    ],
+    [
+     "I / stand on a chair ✓",
+     "I am standing on a chair."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "The helper word comes before the person. End with a question mark.",
+   "title": "Questions for a Phone Call",
+   "rows": [
+    [
+     "what / you / do ?",
+     "What are you doing?"
+    ],
+    [
+     "it / rain ?",
+     "Is it raining?"
+    ],
+    [
+     "where / your parents / sit ?",
+     "Where are your parents sitting?"
+    ],
+    [
+     "who / cook dinner ?",
+     "Who is cooking dinner?"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "Count the people. Then check two spellings: make and swim.",
+   "title": "On the Ship",
+   "rows": [
+    [
+     "the captain / look at a map ✓",
+     "The captain is looking at a map.",
+     "The captain's looking at a map."
+    ],
+    [
+     "the cook / make soup ✗",
+     "The cook isn't making soup."
+    ],
+    [
+     "two sailors / clean the floor ✓",
+     "Two sailors are cleaning the floor."
+    ],
+    [
+     "a dolphin / swim next to us ✓",
+     "A dolphin is swimming next to us.",
+     "A dolphin's swimming next to us."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "One horse, but more cameras. What happens to the e in “ride”?",
+   "title": "Making a Film",
+   "rows": [
+    [
+     "the actor / ride a white horse ✓",
+     "The actor is riding a white horse.",
+     "The actor's riding a white horse."
+    ],
+    [
+     "the horse / listen to him ✗",
+     "The horse isn't listening to him."
+    ],
+    [
+     "the cameras / work ✗",
+     "The cameras aren't working."
+    ],
+    [
+     "the director / shout ✓",
+     "The director is shouting.",
+     "The director's shouting."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 3,
+   "hint": "Read the last words of every note first. They choose the verb form.",
+   "title": "Every Day or Now?",
+   "rows": [
+    [
+     "Mom / drive to work / every day",
+     "Mom drives to work every day.",
+     "Every day Mom drives to work."
+    ],
+    [
+     "Mom / walk to work / now",
+     "Mom is walking to work now.",
+     "Now Mom is walking to work.",
+     "Mom is now walking to work.",
+     "Mom's walking to work now."
+    ],
+    [
+     "the boys / play tennis / on Mondays",
+     "The boys play tennis on Mondays.",
+     "On Mondays the boys play tennis."
+    ],
+    [
+     "the boys / play chess / now",
+     "The boys are playing chess now.",
+     "Now the boys are playing chess.",
+     "The boys are now playing chess."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 3,
+   "hint": "Put “because” before the reason: … because …",
+   "title": "Say Why",
+   "rows": [
+    [
+     "Ana / run ✗ / her foot hurts",
+     "Ana isn't running because her foot hurts."
+    ],
+    [
+     "the baby / cry ✓ / she is hungry",
+     "The baby is crying because she is hungry.",
+     "The baby's crying because she is hungry."
+    ],
+    [
+     "the birds / sing ✗ / a cat is watching them",
+     "The birds aren't singing because a cat is watching them.",
+     "The birds aren't singing because a cat's watching them."
+    ],
+    [
+     "I / whisper ✓ / Dad is sleeping",
+     "I am whispering because Dad is sleeping."
+    ]
+   ]
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 2,
+   "hint": "Not a habit now, but this moment: helper word + -ing.",
+   "from": "Grandma drinks tea every morning.",
+   "cue": "It is morning now. What is she doing?",
+   "sentence": "Grandma is drinking tea.",
+   "extra": [
+    "drinks",
+    "are"
+   ],
+   "also": [
+    "Grandma is drinking tea now."
+   ],
+   "target": "affirmative"
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 2,
+   "hint": "More than one bird. The time words “every year” go away.",
+   "from": "The birds fly south every year.",
+   "cue": "It is October. Look up! What are they doing?",
+   "sentence": "The birds are flying south.",
+   "extra": [
+    "fly",
+    "is"
+   ],
+   "also": [
+    "The birds are flying south now."
+   ],
+   "target": "affirmative"
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 2,
+   "hint": "Three changes: the time words, the helper word and the spelling.",
+   "from": "I write in my diary every night.",
+   "cue": "It is night now. What are you doing?",
+   "sentence": "I am writing in my diary.",
+   "extra": [
+    "write",
+    "writeing"
+   ],
+   "also": [
+    "I am writing in my diary now."
+   ],
+   "target": "affirmative"
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 3,
+   "hint": "The negative for “now” does not use do or does.",
+   "from": "We don't play outside in the rain.",
+   "cue": "It is raining now. Write the sentence about today.",
+   "sentence": "We aren't playing outside.",
+   "extra": [
+    "don't",
+    "play"
+   ],
+   "also": [
+    "We aren't playing outside now."
+   ],
+   "target": "negative"
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 3,
+   "hint": "A new helper word opens the question, and the verb gets an ending.",
+   "from": "Does Sam practice the drums every day?",
+   "cue": "You hear a loud noise. Ask about now.",
+   "sentence": "Is Sam practicing the drums?",
+   "extra": [
+    "Does",
+    "practice"
+   ],
+   "also": [
+    "Is Sam practicing the drums now?"
+   ]
+  },
+  {
+   "bank": "change",
+   "type": "change",
+   "level": 3,
+   "hint": "The question word stays. The helper word and the verb change.",
+   "from": "What do you eat for lunch?",
+   "cue": "Your friend has a strange sandwich. Ask about now.",
+   "sentence": "What are you eating?",
+   "extra": [
+    "do",
+    "eat"
+   ],
+   "also": [
+    "What are you eating now?",
+    "What are you eating for lunch?"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Why is it a bad time? Read Leo's last line, too.",
+   "lines": [
+    [
+     "Leo",
+     "Hi, Ana! Is this a good time to talk?"
+    ],
+    [
+     "Ana",
+     "Not really. ___"
+    ],
+    [
+     "Leo",
+     "OK. Call me after dinner!"
+    ]
+   ],
+   "options": [
+    "We're eating.",
+    "We eat at seven.",
+    "We aren't eating."
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Mom's last line tells you who is in there and what he is doing.",
+   "lines": [
+    [
+     "Mom",
+     "Why is the bathroom door closed?"
+    ],
+    [
+     "Sam",
+     "___"
+    ],
+    [
+     "Mom",
+     "Again? That's his third bath today!"
+    ]
+   ],
+   "options": [
+    "Because Leo is taking a bath.",
+    "Because Leo takes a bath on Sundays.",
+    "Because Leo is playing in the garden."
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "hint": "Does a tired person want one more race?",
+   "lines": [
+    [
+     "Reporter",
+     "Are you feeling tired, Mia?"
+    ],
+    [
+     "Mia",
+     "___ I'm ready for one more race!"
+    ]
+   ],
+   "options": [
+    "No, I'm not.",
+    "Yes, I am.",
+    "No, I don't."
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "hint": "Ana answers with “-ing”. And it is a question, so mind the order.",
+   "lines": [
+    [
+     "Sam",
+     "Look at Grandpa! What ___?"
+    ],
+    [
+     "Ana",
+     "He's teaching the parrot a song."
+    ]
+   ],
+   "options": [
+    "is he doing",
+    "does he do",
+    "he is doing"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "hint": "“Wearing” asks about clothes.",
+   "lines": [
+    [
+     "Police officer",
+     "What is the man in the photo wearing?"
+    ],
+    [
+     "Leo",
+     "___"
+    ]
+   ],
+   "options": [
+    "A green hat and sunglasses.",
+    "He is running away.",
+    "Yes, he is."
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Read Leo's last answer: “I'm not”. Which question goes with it?",
+   "lines": [
+    [
+     "Mia",
+     "Do you play the violin, Leo?"
+    ],
+    [
+     "Leo",
+     "Yes, every evening."
+    ],
+    [
+     "Mia",
+     "___ I hear a terrible noise."
+    ],
+    [
+     "Leo",
+     "No, I'm not. That's our cat!"
+    ]
+   ],
+   "options": [
+    "Are you playing now?",
+    "Do you play well?",
+    "Is that your violin?"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "hint": "“Those people” = they, and “waiting” ends in -ing.",
+   "lines": [
+    [
+     "Ana",
+     "___ those people waiting for?"
+    ],
+    [
+     "Sam",
+     "For the ice cream truck!"
+    ]
+   ],
+   "options": [
+    "What are",
+    "What do",
+    "What is"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Mia's answer has the same helper word as Dad's question.",
+   "lines": [
+    [
+     "Dad",
+     "Who ___ my slippers?"
+    ],
+    [
+     "Mia",
+     "Grandpa is. His feet are cold."
+    ]
+   ],
+   "options": [
+    "is wearing",
+    "are wearing",
+    "wears"
+   ]
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 1,
+   "hint": "Is it a question, a short answer or a sentence? Then find the right helper word.",
+   "title": "The Wet Phone Call",
+   "extra": [
+    "are washing",
+    "Is he help"
+   ],
+   "talk": [
+    [
+     "Leo",
+     "Hello, Ana! [Are you studying]?"
+    ],
+    [
+     "Ana",
+     "No, [I'm not]. I [am washing] the dog. He [is running] around the bathroom with my towel!"
+    ],
+    [
+     "Leo",
+     "And your brother? [Is he helping] you?"
+    ],
+    [
+     "Ana",
+     "No, he isn't. He [is taking] photos of me. I'm very wet!"
+    ]
+   ]
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 1,
+   "hint": "Who is doing it: one person or more? Read to the end of the sentence.",
+   "title": "From My Window",
+   "extra": [
+    "is throwing",
+    "is looking"
+   ],
+   "text": "It is Sunday morning, and I [am looking|look] out of my window. Mr. Kaya [is washing|wash] his car. Oh no! Two boys on a balcony [are throwing|throw] water balloons at him! He is all wet, and he [isn't laughing|not / laugh].\n\nNow a cat [is walking|walk] over the clean car with its dirty feet. Poor Mr. Kaya! He [is starting|start] again."
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 2,
+   "hint": "Find the people or things before every gap. Are they “it”, “they” or “I”?",
+   "title": "Good Morning from Space",
+   "extra": [
+    "are coming",
+    "is work"
+   ],
+   "text": "Hello, Earth! I [am floating|float] in the kitchen of our space station. The sun [is coming|come] up behind the Earth, and it is beautiful. Two astronauts [are working|work] outside. They [aren't wearing|not / wear] coats. They [are wearing|wear] big white suits.\n\nOur robot [is making|make] breakfast for the team. Oh no! Where is my orange juice? It [is flying|fly] out of the glass!"
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 3,
+   "hint": "Two kinds of sentences: what Grandpa does every day, and what is happening today. One verb never takes -ing.",
+   "title": "The Baker's Birthday",
+   "extra": [
+    "is making",
+    "is getting up"
+   ],
+   "text": "My grandpa is a baker. He [gets up|get up] at three every morning and [makes|make] bread for the whole village.\n\nBut look at him today! It is ten o'clock, and Grandpa [is sleeping|sleep]. It's his birthday, so my brother and I [are working|work] in his bakery. My brother [is putting|put] salt in the cakes! “Stop!” I say. “We [need|need] sugar, not salt!” Ten people [are waiting|wait] at the door."
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 2,
+   "hint": "Read the card, room by room. One guest → is. Two guests → are.",
+   "title": "Quiet, Please!",
+   "extra": [
+    "is fighting",
+    "are practicing"
+   ],
+   "card": "w2-hotel",
+   "list": [
+    "The guest in Room 1 [is sleeping].",
+    "Two brothers in Room 2 [are fighting] with their pillows.",
+    "Room 3 is empty, so nobody [is using] it.",
+    "Ms. Bell in Room 4 [is practicing] the violin.",
+    "“[Are the brothers sleeping]?” “No, [they aren't].”"
+   ]
+  },
+  {
+   "bank": "halves",
+   "type": "cloze",
+   "level": 2,
+   "hint": "Which words in the line belong to a job or a sport?",
+   "title": "Who Is Speaking?",
+   "extra": [
+    "a swimmer"
+   ],
+   "list": [
+    "“We are flying over the sea, and the passengers are having lunch.” It is [a pilot].",
+    "“The water is boiling, and I'm putting the pasta in.” It is [a cook].",
+    "“I'm standing in front of the board, and nobody is listening to me!” It is [a teacher].",
+    "“The ball is coming! I'm jumping … and I have it in my gloves!” It is [a goalkeeper].",
+    "“I'm going up the ladder. The roof is burning!” It is [a firefighter]."
+   ]
+  },
+  {
+   "bank": "halves",
+   "type": "cloze",
+   "level": 3,
+   "hint": "The first half is about every day, the second half about today. Look for it, she, they and we.",
+   "title": "Usually …, but Today …",
+   "extra": [
+    "they isn't singing"
+   ],
+   "list": [
+    "The bus usually comes at eight, but today [it isn't coming].",
+    "My sister usually drinks milk, but now [she is trying coffee].",
+    "The birds usually sing in the morning, but today [they aren't singing].",
+    "I usually walk the dog, but today [the dog is walking me]!",
+    "We usually play in the garden, but it is raining, so [we are playing in my room]."
+   ]
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 1,
+   "hint": "Who is there at 8:05? Who comes later?",
+   "card": "w2-street",
+   "statement": "At 8:05, the man is waiting alone.",
+   "answer": true,
+   "explain": "The woman comes at 8:07."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "What is she doing at 8:07? Are her hands free?",
+   "card": "w2-street",
+   "statement": "The woman is driving the taxi.",
+   "answer": false,
+   "explain": "She is getting out of it with flowers."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "The card doesn't say it with these words. Read the last line.",
+   "card": "w2-street",
+   "statement": "The man and the woman know each other.",
+   "answer": true,
+   "explain": "He is waving to her, and they are both smiling."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Two people, one bunch of flowers. Who has it?",
+   "card": "w2-street",
+   "statement": "The detective is watching a man with flowers.",
+   "answer": false,
+   "explain": "The woman is carrying the flowers."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 1,
+   "hint": "Are the brothers asleep?",
+   "card": "w2-hotel",
+   "statement": "It is quiet in Room 2.",
+   "answer": false,
+   "explain": "Two brothers are having a pillow fight."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "Which thing on the card makes music?",
+   "card": "w2-hotel",
+   "statement": "Somebody is making music at the moment.",
+   "answer": true,
+   "explain": "Ms. Bell is playing her violin in Room 4."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Count the people who are busy.",
+   "card": "w2-hotel",
+   "statement": "Three people aren't sleeping.",
+   "answer": true,
+   "explain": "The two brothers and Ms. Bell are awake."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "Look at every name. Is one of them resting?",
+   "card": "w2-camp",
+   "statement": "Everybody is working at the moment.",
+   "answer": false,
+   "explain": "Coach Bill is sleeping."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 1,
+   "hint": "Which line has two names?",
+   "card": "w2-camp",
+   "statement": "Two boys are bringing wood.",
+   "answer": true,
+   "explain": "Sam and Leo are carrying wood for the fire."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 1,
+   "hint": "Ana has two lines. Look at the signs.",
+   "card": "w2-camp",
+   "statement": "Ana is putting up the tent.",
+   "answer": false,
+   "explain": "She is making soup."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "What do you need for photos?",
+   "card": "w2-camp",
+   "statement": "Mia is using a camera.",
+   "answer": true,
+   "explain": "She is taking photos."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Compare every Friday with this Friday.",
+   "card": "w2-week",
+   "statement": "It is Friday, but Leo isn't swimming.",
+   "answer": true,
+   "explain": "He is lying in bed today."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "The guitar is on the card, but when?",
+   "card": "w2-week",
+   "statement": "Leo is playing the guitar now.",
+   "answer": false,
+   "explain": "He plays the guitar on Mondays."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "Why do people stay in bed with hot tea in the afternoon?",
+   "card": "w2-week",
+   "statement": "Leo is probably ill today.",
+   "answer": true,
+   "explain": "He is in bed with hot tea, and he isn't swimming."
+  }
+ ],
+ "cards": {
+  "w2-street": {
+   "title": "The detective's notes",
+   "text": "8:05 – A man in a gray coat is standing by the bank. He is looking at his watch. 8:07 – A taxi is stopping. A woman is getting out. She is carrying flowers. 8:08 – The man is waving to her. They are both smiling."
+  },
+  "w2-hotel": {
+   "title": "The hotel at 9 p.m.",
+   "text": "Room 1: “Do not disturb!” One guest, in bed, eyes closed. Room 2: two brothers, a pillow fight. Room 3: empty. Room 4: Ms. Bell and her violin."
+  },
+  "w2-camp": {
+   "title": "At camp now",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "Sam and Leo: carry wood for the fire"
+    },
+    {
+     "mark": "yes",
+     "text": "Ana: make soup"
+    },
+    {
+     "mark": "no",
+     "text": "Ana: put up the tent"
+    },
+    {
+     "mark": "yes",
+     "text": "Mia: take photos"
+    },
+    {
+     "mark": "yes",
+     "text": "Coach Bill: sleep under a tree"
+    }
+   ]
+  },
+  "w2-week": {
+   "title": "Leo's week",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "Every Monday: play the guitar"
+    },
+    {
+     "mark": "yes",
+     "text": "Every Friday: swim"
+    },
+    {
+     "mark": "yes",
+     "text": "Now (Friday, 5 p.m.): lie in bed, drink hot tea"
+    },
+    {
+     "mark": "no",
+     "text": "Now: swim"
+    }
+   ]
+  }
+ },
+ "passages": {
+  "rd-p1": {
+   "title": "Where Are You?",
+   "image": "sp-gym",
+   "text": "Dad: I'm in the car, in front of the sports center. Where are you?\n\nMia: Ana and I are in the gym. We're doing exercises on the blue mats.\n\nDad: And Sam?\n\nMia: He isn't with us. He's playing basketball on the court with Leo.\n\nDad: Is he wearing his sneakers? They're here, in the car!\n\nMia: Wait, I'm looking … No, he isn't, Dad. He's playing in his socks! Everybody is laughing.\n\nDad: OK. I'm coming!",
+   "questions": [
+    {
+     "prompt": "Where is Dad?",
+     "options": [
+      "In front of the sports center.",
+      "In the gym.",
+      "On the basketball court."
+     ],
+     "hint": "Read Dad's first message.",
+     "level": 1
+    },
+    {
+     "prompt": "What are Mia and Ana doing?",
+     "options": [
+      "They are doing exercises.",
+      "They are playing basketball.",
+      "They are waiting in the car."
+     ],
+     "hint": "The blue mats help you.",
+     "level": 1
+    },
+    {
+     "prompt": "Mia writes: “He isn't with us.” Who is “he”?",
+     "options": [
+      "Sam",
+      "Leo",
+      "Dad"
+     ],
+     "hint": "Which name is in the question before this line?",
+     "level": 2
+    },
+    {
+     "prompt": "Dad writes: “They're here, in the car!” What are “they”?",
+     "options": [
+      "Sam's sneakers",
+      "The blue mats",
+      "Leo and Ana"
+     ],
+     "hint": "Read the question before it. What is Sam not wearing?",
+     "level": 2
+    },
+    {
+     "prompt": "Why is everybody laughing?",
+     "options": [
+      "Sam is playing without shoes.",
+      "Leo is playing very badly.",
+      "Dad is wearing blue socks."
+     ],
+     "hint": "Look at the sentence before “Everybody”.",
+     "level": 2
+    },
+    {
+     "prompt": "Why is Dad coming into the sports center?",
+     "options": [
+      "He is bringing something for Sam.",
+      "He wants to do exercises.",
+      "He is taking Ana home."
+     ],
+     "hint": "What is in Dad's car? Who needs it?",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p2": {
+   "title": "A Race in the Park",
+   "image": "sp-field",
+   "text": "Look! Mia and Sam are running across the big field. It is a race, and Sam is in front. Ana isn't running today. She is sitting under a tree and drawing the race. The finish line is Leo's red scarf. He is holding it.\n\nWait … who is that? A small brown dog is running behind Mia. Now it is next to her. Now it is in front of Sam!\n\nThe dog isn't stopping at the finish line. It is jumping up, and now it has the scarf in its mouth. Run, Leo, run!",
+   "questions": [
+    {
+     "prompt": "What is Ana doing?",
+     "options": [
+      "She is drawing the race.",
+      "She is running with Mia.",
+      "She is holding a scarf."
+     ],
+     "hint": "She is sitting under a tree. What is she busy with?",
+     "level": 1
+    },
+    {
+     "prompt": "What is the finish line?",
+     "options": [
+      "A scarf",
+      "A tree",
+      "A dog"
+     ],
+     "hint": "Leo is holding it.",
+     "level": 1
+    },
+    {
+     "prompt": "“Now it is next to her.” Who is “her”?",
+     "options": [
+      "Mia",
+      "Ana",
+      "The dog"
+     ],
+     "hint": "Read the sentence before it. Who is the dog behind?",
+     "level": 2
+    },
+    {
+     "prompt": "Who is the winner of the race?",
+     "options": [
+      "The dog",
+      "Mia",
+      "Sam"
+     ],
+     "hint": "Who is in front at the finish line?",
+     "level": 2
+    },
+    {
+     "prompt": "Why does the writer say, “Run, Leo, run!”?",
+     "options": [
+      "The dog is taking his scarf away.",
+      "Leo is the last one in the race.",
+      "The dog is hungry and angry."
+     ],
+     "hint": "What is in the dog's mouth? Whose is it?",
+     "level": 3
+    },
+    {
+     "prompt": "Which is another good title for this text?",
+     "options": [
+      "A Surprise Winner",
+      "Ana's First Race",
+      "Leo's Little Dog"
+     ],
+     "hint": "Think of the end of the race. Who does nobody know?",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p3": {
+   "title": "Pepper's Diary",
+   "image": "v-sleep",
+   "text": "It is eight o'clock in the evening, and my people are very busy. Sam is doing his homework. Well … he is holding a pencil and looking out of the window. Mia is listening to music and singing. Oh, my poor ears! Mom is cooking fish. Mmm!\n\nAnd me? I'm lying on my cushion, and my eyes are closed. “Shh! Pepper is sleeping,” they say. But I'm not sleeping. I'm waiting.\n\nNow Mom is leaving the kitchen. The fish is on the table, and the door is open …",
+   "questions": [
+    {
+     "prompt": "Who is writing this diary?",
+     "options": [
+      "The cat",
+      "Mom",
+      "Mia"
+     ],
+     "hint": "Who is lying on a cushion?",
+     "level": 1
+    },
+    {
+     "prompt": "What is Sam really doing?",
+     "options": [
+      "He is looking out of the window.",
+      "He is writing his homework.",
+      "He is singing with Mia."
+     ],
+     "hint": "Read the sentence that begins with “Well …”.",
+     "level": 2
+    },
+    {
+     "prompt": "Does Pepper like Mia's song?",
+     "options": [
+      "No, it doesn't.",
+      "Yes, it does.",
+      "The text doesn't tell us."
+     ],
+     "hint": "Read the words after Mia's name. What does Pepper say about its ears?",
+     "level": 2
+    },
+    {
+     "prompt": "Which sentence is true?",
+     "options": [
+      "Pepper's eyes are closed, but it is awake.",
+      "Pepper is sleeping in the kitchen.",
+      "Pepper is eating fish on its cushion."
+     ],
+     "hint": "The people are wrong about one thing.",
+     "level": 2
+    },
+    {
+     "prompt": "What is Pepper waiting for?",
+     "options": [
+      "The fish",
+      "A new cushion",
+      "The end of the homework"
+     ],
+     "hint": "What makes Pepper say “Mmm!”? What is on the table?",
+     "level": 3
+    },
+    {
+     "prompt": "Which is the best next sentence for the diary?",
+     "options": [
+      "“I'm walking very quietly to the table.”",
+      "“I'm helping Sam with his homework.”",
+      "“I'm closing the kitchen door for Mom.”"
+     ],
+     "hint": "Mom isn't there, and the door is open. Think like a cat!",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p4": {
+   "title": "School News: A Good Game",
+   "image": "st-highfive",
+   "text": "This photo is from our Saturday game. Sam and Leo are giving each other a high five. Why are they so happy? Look at the score: Blue School 1, Green School 5. Our boys play for Blue School!\n\nBut they aren't thinking about the score. The “1” is Leo's first goal this year, and Sam is telling him, “You're a star!”\n\nBehind the camera, the fans are singing, and Grandpa is dancing on his seat. “We never win,” he says, “but we always have fun.” The next game is on Friday. Come and watch!",
+   "questions": [
+    {
+     "prompt": "When is the next game?",
+     "options": [
+      "On Friday",
+      "On Saturday",
+      "The text doesn't tell us."
+     ],
+     "hint": "Read the end of the text.",
+     "level": 1
+    },
+    {
+     "prompt": "Who is saying, “You're a star!”?",
+     "options": [
+      "Sam",
+      "Leo",
+      "Grandpa"
+     ],
+     "hint": "Who is talking to who? Find “him” in the sentence.",
+     "level": 1
+    },
+    {
+     "prompt": "Which team is the winner?",
+     "options": [
+      "Green School",
+      "Blue School",
+      "Nobody. The score is the same."
+     ],
+     "hint": "Compare the two numbers.",
+     "level": 2
+    },
+    {
+     "prompt": "Why are the boys so happy?",
+     "options": [
+      "Leo has a goal.",
+      "They are the winners.",
+      "Grandpa is dancing with them."
+     ],
+     "hint": "What is special about the “1”?",
+     "level": 2
+    },
+    {
+     "prompt": "Why isn't Grandpa in the photo?",
+     "options": [
+      "He is behind the camera.",
+      "He is at home.",
+      "He is playing for Green School."
+     ],
+     "hint": "Where are the fans singing?",
+     "level": 2
+    },
+    {
+     "prompt": "What does Grandpa think?",
+     "options": [
+      "You don't need to win to have fun.",
+      "The team needs a new player.",
+      "The game on Friday is too difficult."
+     ],
+     "hint": "Read his words: never …, but always …",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p5": {
+   "bank": "reading",
+   "title": "Live from the Snail Race",
+   "text": "Good afternoon, sports fans! I'm standing next to the smallest race track in the world. It is only one meter long, and three snails are racing today. The fans are very quiet, because snails don't like noise.\n\nNumber 1, Rocket, is in front. Number 2, Flash, isn't moving. He is eating his number! Number 3, Tina, is going the wrong way.\n\nWait! Rocket is stopping. He is closing his eyes … He is sleeping! But look, Tina is turning around! Only ninety centimeters to go! Get a sandwich and stay with us!",
+   "questions": [
+    {
+     "prompt": "Who is speaking?",
+     "options": [
+      "A reporter",
+      "A snail",
+      "A sandwich seller"
+     ],
+     "hint": "Who says “Good afternoon, sports fans”?",
+     "level": 1
+    },
+    {
+     "prompt": "Why are the fans quiet?",
+     "options": [
+      "Snails don't like noise.",
+      "They are all asleep.",
+      "They are eating sandwiches."
+     ],
+     "hint": "Find the word “because”.",
+     "level": 1
+    },
+    {
+     "prompt": "What is Flash doing?",
+     "options": [
+      "He is eating.",
+      "He is sleeping.",
+      "He is going the wrong way."
+     ],
+     "hint": "Flash is number 2.",
+     "level": 2
+    },
+    {
+     "prompt": "Which sentence is not true?",
+     "options": [
+      "Rocket is winning now because he is very fast.",
+      "The race track is one meter long.",
+      "Tina is going to the finish line now."
+     ],
+     "hint": "Read about all three snails again. What is Rocket doing at the end?",
+     "level": 2
+    },
+    {
+     "prompt": "Why does the reporter say, “Get a sandwich”?",
+     "options": [
+      "The race is very slow.",
+      "The race is over.",
+      "The snails are hungry."
+     ],
+     "hint": "How long do three snails need for ninety centimeters?",
+     "level": 3
+    },
+    {
+     "prompt": "Who is probably the winner in the end?",
+     "options": [
+      "Tina",
+      "Rocket",
+      "Flash"
+     ],
+     "hint": "One is eating and one is sleeping …",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p6": {
+   "bank": "reading",
+   "title": "An E-mail from Camp",
+   "text": "Hi Mom!\n\nIt is raining again, so we aren't swimming in the lake today. I'm writing to you from the big kitchen tent. Ten children are standing around one table, and they are making pizza. Ana is cutting the onions, and she is crying. Mia is putting tomatoes on the pizzas. Sam isn't helping. He is “testing” the cheese!\n\nI'm very happy here, but I need new sneakers. Please send them soon. Why? Well, I'm looking out of the tent, and a goat is eating my old ones!\n\nLove,\nLeo",
+   "questions": [
+    {
+     "prompt": "Where is Leo writing the e-mail?",
+     "options": [
+      "In the kitchen tent",
+      "Next to the lake",
+      "In his warm bed"
+     ],
+     "hint": "Read the second sentence of the e-mail.",
+     "level": 1
+    },
+    {
+     "prompt": "Why aren't they swimming today?",
+     "options": [
+      "Because of the rain",
+      "Because of the goat",
+      "Because they don't like the lake"
+     ],
+     "hint": "Look at the word “so” in the first sentence.",
+     "level": 1
+    },
+    {
+     "prompt": "Why is Ana crying?",
+     "options": [
+      "Because of the onions",
+      "Because she is sad",
+      "Because her pizza is burning"
+     ],
+     "hint": "What is in her hands?",
+     "level": 2
+    },
+    {
+     "prompt": "What is Sam really doing?",
+     "options": [
+      "He is eating the cheese.",
+      "He is cooking for everybody.",
+      "He is cutting the tomatoes."
+     ],
+     "hint": "Look at the word “testing”. Is he helping?",
+     "level": 2
+    },
+    {
+     "prompt": "“A goat is eating my old ones!” What are the “old ones”?",
+     "options": [
+      "Leo's sneakers",
+      "The pizzas",
+      "The tomatoes"
+     ],
+     "hint": "What does Leo need from Mom?",
+     "level": 3
+    },
+    {
+     "prompt": "How does Leo feel at camp?",
+     "options": [
+      "He is happy.",
+      "He is bored.",
+      "He is afraid of the animals."
+     ],
+     "hint": "Read the first line of the second part.",
+     "level": 2
+    }
+   ]
+  },
+  "rd-p7": {
+   "bank": "reading",
+   "title": "Night Notes from the Zoo",
+   "text": "10:00 – I'm starting my first walk. The monkeys are sleeping, and the elephants are sleeping, too.\n\n11:30 – The owls are flying around. That's normal. Owls sleep in the day and look for food at night.\n\n1:00 – Somebody is laughing near the lake! I'm going there with my flashlight.\n\n1:10 – It isn't a person. It's only the hyenas. They often make a noise like a laugh.\n\n2:00 – I'm in my office, and I'm making tea. But where is my banana cake?\n\n2:05 – One of the monkeys isn't sleeping!",
+   "questions": [
+    {
+     "prompt": "Who is writing these notes?",
+     "options": [
+      "A night worker at the zoo",
+      "A child on a school trip",
+      "A hyena near the lake"
+     ],
+     "hint": "Who walks around with a flashlight and has an office?",
+     "level": 1
+    },
+    {
+     "prompt": "What are the monkeys doing at ten o'clock?",
+     "options": [
+      "They are sleeping.",
+      "They are flying around.",
+      "They are looking for food."
+     ],
+     "hint": "Read the first note.",
+     "level": 1
+    },
+    {
+     "prompt": "When do owls sleep?",
+     "options": [
+      "In the day",
+      "At night",
+      "At 11:30 p.m."
+     ],
+     "hint": "It says what is normal for owls. Is that about one night?",
+     "level": 2
+    },
+    {
+     "prompt": "Who is making the noise near the lake?",
+     "options": [
+      "The hyenas",
+      "A person",
+      "The elephants"
+     ],
+     "hint": "Read the note from 1:10.",
+     "level": 2
+    },
+    {
+     "prompt": "What is probably happening at 2:05?",
+     "options": [
+      "A monkey is eating the cake.",
+      "A monkey is drinking the tea.",
+      "The owls are sleeping in the office."
+     ],
+     "hint": "What is the writer looking for? What do monkeys like?",
+     "level": 3
+    },
+    {
+     "prompt": "Which note is about every day, not only about this night?",
+     "options": [
+      "“Owls sleep in the day.”",
+      "“I'm making tea.”",
+      "“I'm starting my first walk.”"
+     ],
+     "hint": "Look at the verb forms.",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p8": {
+   "bank": "reading",
+   "title": "The House Across the Street",
+   "long": true,
+   "text": "Mia has a cold, so she isn't at school. She is sitting at her bedroom window and watching the street.\n\n“Mom, come here!” she says. “A strange woman is climbing into Mr. Kaya's kitchen window! She is wearing black gloves. And a man in a big hat is standing in the garden. He is holding a bag.”\n\nMom looks across the street. The woman is inside now, and she is opening all the cupboards.\n\n“This isn't normal,” says Mom. She takes her phone and calls Mr. Kaya.\n\n“Hello, Mr. Kaya! Are you at home?”\n\n“No, I'm not,” says a tired voice. “I'm standing in my garden, and it's raining on my hat. My key is somewhere in the kitchen, and my sister is looking for it.”\n\n“And what are you holding?” asks Mia.\n\n“Our dinner,” says Mr. Kaya, “and it's getting cold!”",
+   "questions": [
+    {
+     "prompt": "Why isn't Mia at school?",
+     "options": [
+      "She is ill.",
+      "It is Sunday.",
+      "It is raining."
+     ],
+     "hint": "Read the first sentence. What does Mia have?",
+     "level": 1
+    },
+    {
+     "prompt": "What is the woman wearing?",
+     "options": [
+      "Black gloves",
+      "A big hat",
+      "A black bag"
+     ],
+     "hint": "Read Mia's words about the woman, not about the man.",
+     "level": 1
+    },
+    {
+     "prompt": "Mom says, “This isn't normal.” What does she think at this moment?",
+     "options": [
+      "Something bad is happening.",
+      "Mr. Kaya is cooking.",
+      "The weather is strange."
+     ],
+     "hint": "A strange person is in the house and is opening all the cupboards!",
+     "level": 2
+    },
+    {
+     "prompt": "Who is the man in the garden?",
+     "options": [
+      "Mr. Kaya",
+      "Mia's dad",
+      "A police officer"
+     ],
+     "hint": "Who says, “I'm standing in my garden”?",
+     "level": 2
+    },
+    {
+     "prompt": "Who is the woman in the kitchen?",
+     "options": [
+      "Mr. Kaya's sister",
+      "A thief",
+      "Mia's mom"
+     ],
+     "hint": "Read what Mr. Kaya says about the key.",
+     "level": 2
+    },
+    {
+     "prompt": "Why is the woman opening the cupboards?",
+     "options": [
+      "She is looking for a key.",
+      "She is looking for food.",
+      "She is cleaning the kitchen."
+     ],
+     "hint": "What is “somewhere in the kitchen”?",
+     "level": 2
+    },
+    {
+     "prompt": "What is in the bag?",
+     "options": [
+      "Food",
+      "Keys",
+      "Gloves"
+     ],
+     "hint": "Read the last line of the story.",
+     "level": 3
+    },
+    {
+     "prompt": "What comes last in the story?",
+     "options": [
+      "Mr. Kaya tells Mia about the dinner.",
+      "Mom calls Mr. Kaya.",
+      "The woman goes in through the window."
+     ],
+     "hint": "Put the three things in order.",
+     "level": 3
+    }
+   ]
+  }
+ }
+}

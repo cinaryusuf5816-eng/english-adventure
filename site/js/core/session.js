@@ -146,22 +146,15 @@ export function pruneSession(session, questionsById) {
 export function pickQuestions(all, { bank, target = 'all', count = 10, rng }) {
   let pool = all.filter((q) => bank === 'all-types' || (q.bank || q.type) === bank);
   if (target !== 'all') pool = pool.filter((q) => q.target === target);
-  // reading: a different text can come first, but its questions stay together and in order
+  // reading: count = how many texts. Another text can come first, but every text keeps all its questions in order.
   if (pool.length && pool.every((q) => q.type === 'reading')) {
     const texts = [...new Set(pool.map((q) => q.passage))];
     for (let i = texts.length - 1; i > 0; i--) {
       const j = Math.floor(rng() * (i + 1));
       [texts[i], texts[j]] = [texts[j], texts[i]];
     }
-    const max = count === 'all' ? pool.length : Number(count);
-    const out = [];
-    for (const id of texts) {
-      const room = max - out.length;
-      // never start another text just for one or two questions
-      if (room <= 0 || (out.length && room < 4)) break;
-      out.push(...pool.filter((q) => q.passage === id).slice(0, room));
-    }
-    return out;
+    const chosen = count === 'all' ? texts : texts.slice(0, Math.max(1, Number(count) || 1));
+    return chosen.flatMap((id) => pool.filter((q) => q.passage === id));
   }
   const order = pool.slice();
   for (let i = order.length - 1; i > 0; i--) {

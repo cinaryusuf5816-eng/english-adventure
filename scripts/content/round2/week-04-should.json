@@ -1,0 +1,6289 @@
+{
+ "keep": [
+  "w4-should-text-002",
+  "w4-should-text-003",
+  "w4-should-text-004",
+  "w4-should-text-005",
+  "w4-should-talk-001",
+  "w4-should-talk-002",
+  "w4-should-talk-003",
+  "w4-should-chart-001",
+  "w4-should-chart-002",
+  "w4-should-chart-003",
+  "w4-should-halves-002",
+  "w4-should-situation-010",
+  "w4-should-situation-012",
+  "w4-should-situation-002",
+  "w4-should-situation-007",
+  "w4-should-finish-007",
+  "w4-should-finish-014",
+  "w4-should-finish-015",
+  "w4-should-finish-016",
+  "w4-should-same-002",
+  "w4-should-same-012",
+  "w4-should-story-001",
+  "w4-should-story-002",
+  "w4-should-story-003",
+  "w4-should-story-004",
+  "w4-should-story-005",
+  "w4-should-story-007",
+  "w4-should-story-009",
+  "w4-should-story-012",
+  "w4-should-story-013"
+ ],
+ "fixes": {
+  "w4-mc-001": {
+   "was": "Ana is sick. She ___ in bed.",
+   "level": 1,
+   "prompt": "Ana is sick, but she is bored. She ___ in bed and read a book.",
+   "options": [
+    "should stay",
+    "shouldn't stay",
+    "should stays"
+   ],
+   "hint": "She isn’t well yet. What is best for her?"
+  },
+  "w4-mc-002": {
+   "was": "Sam ___ lots of water.",
+   "level": 2,
+   "image": "",
+   "prompt": "Sam’s cold is gone. He ___ in bed all day.",
+   "options": [
+    "shouldn't stay",
+    "should stay",
+    "shouldn't stays"
+   ],
+   "hint": "Is Sam still sick?"
+  },
+  "w4-mc-003": {
+   "was": "Leo ___ to the doctor.",
+   "level": 1,
+   "image": "c-heavy",
+   "prompt": "This bottle is too heavy for one boy. He ___ a friend for help.",
+   "options": [
+    "should ask",
+    "shouldn't ask",
+    "should asks"
+   ],
+   "hint": "Can he lift it alone?"
+  },
+  "w4-mc-004": {
+   "was": "Leo ___ to the dentist.",
+   "level": 1,
+   "prompt": "The dentist is looking at Leo’s teeth. Leo ___ his mouth now.",
+   "options": [
+    "shouldn't close",
+    "should close",
+    "shouldn't closes"
+   ],
+   "hint": "What does the dentist need to see?"
+  },
+  "w4-mc-005": {
+   "was": "Mia ___ to the school nurse.",
+   "level": 2,
+   "image": "",
+   "prompt": "Mia’s little brother is asleep in the next room. She ___ her trumpet now.",
+   "options": [
+    "shouldn't play",
+    "should play",
+    "doesn't should play"
+   ],
+   "hint": "Think about the boy in the next room."
+  },
+  "w4-mc-006": {
+   "was": "Ana has a bad cough. She ___ some medicine.",
+   "level": 1,
+   "image": "",
+   "prompt": "This medicine is for Ana, not for Leo. Leo ___ it.",
+   "options": [
+    "shouldn't take",
+    "should take",
+    "shouldn't takes"
+   ],
+   "hint": "Whose medicine is it?"
+  },
+  "w4-mc-007": {
+   "was": "Mia ___ a tissue.",
+   "level": 1,
+   "image": "",
+   "prompt": "Leo’s pen is in Ana’s bag by mistake. Ana ___ it back.",
+   "options": [
+    "should give",
+    "shouldn't give",
+    "should to give"
+   ],
+   "hint": "Whose pen is it?"
+  },
+  "w4-mc-008": {
+   "was": "Ana ___ her mouth.",
+   "level": 1,
+   "image": "v-sleep",
+   "prompt": "Pepper is sleeping on the blue cushion. We ___ the cat up.",
+   "options": [
+    "shouldn't wake",
+    "should wake",
+    "shouldn't to wake"
+   ],
+   "hint": "Look at the cat. Does it need us now?"
+  },
+  "w4-mc-009": {
+   "was": "Sam feels hot. Dad ___ Sam’s temperature.",
+   "level": 2,
+   "image": "",
+   "prompt": "A strange e-mail says, “You are the winner! Click here!” You ___ on it.",
+   "options": [
+    "shouldn't click",
+    "should click",
+    "shouldn't clicks"
+   ],
+   "hint": "Is this e-mail really from a friend?"
+  },
+  "w4-mc-010": {
+   "was": "Leo ___ on a bandage.",
+   "level": 1,
+   "prompt": "The nurse is putting a bandage on Leo’s knee. He ___ his leg now.",
+   "options": [
+    "shouldn't move",
+    "should move",
+    "shouldn't moves"
+   ],
+   "hint": "What makes the nurse’s work easy?"
+  },
+  "w4-mc-011": {
+   "was": "Mia has a fever. She ___ at home.",
+   "level": 2,
+   "prompt": "Mia isn’t at school today, so she can’t see the lesson. Leo ___ his notes with her.",
+   "options": [
+    "should share",
+    "shouldn't share",
+    "should sharing"
+   ],
+   "hint": "What does Mia need from the lesson?"
+  },
+  "w4-mc-012": {
+   "was": "Ana ___ her hands.",
+   "level": 1,
+   "image": "",
+   "prompt": "The cake is for Grandma’s party tonight. We ___ it now.",
+   "options": [
+    "shouldn't eat",
+    "should eat",
+    "don't should eat"
+   ],
+   "hint": "Read the time word: when is the party?"
+  },
+  "w4-mc-013": {
+   "was": "Mia ___ her teeth.",
+   "level": 1,
+   "image": "",
+   "prompt": "Leo’s bike has a flat tire. He ___ it before the trip.",
+   "options": [
+    "should fix",
+    "shouldn't fix",
+    "should fixes"
+   ],
+   "hint": "Can he ride like this?"
+  },
+  "w4-mc-014": {
+   "was": "Sam ___ his hair.",
+   "level": 1,
+   "image": "",
+   "prompt": "A bee is sitting quietly on Ana’s arm. Ana ___ it.",
+   "options": [
+    "shouldn't hit",
+    "should hit",
+    "shouldn't hits"
+   ],
+   "hint": "What does an angry bee do?"
+  },
+  "w4-mc-015": {
+   "was": "Leo ___ his face.",
+   "level": 1,
+   "image": "v-responsible",
+   "prompt": "Ana is washing all the dishes alone. Her brother ___ her.",
+   "options": [
+    "should help",
+    "shouldn't help",
+    "should helps"
+   ],
+   "hint": "Is it fair when one person does all the work?"
+  },
+  "w4-mc-016": {
+   "was": "Ana ___ hand gel.",
+   "level": 1,
+   "image": "",
+   "prompt": "The paint on the bench is still wet. You ___ on it.",
+   "options": [
+    "shouldn't sit",
+    "should sit",
+    "shouldn't to sit"
+   ],
+   "hint": "Think about your clothes."
+  },
+  "w4-mc-017": {
+   "was": "Leo's nails are very long. He ___ them.",
+   "level": 1,
+   "prompt": "Leo plays the guitar, but his nails are too long. He ___ them.",
+   "options": [
+    "should cut",
+    "shouldn't cut",
+    "should cuts"
+   ],
+   "hint": "What is the problem with his nails?"
+  },
+  "w4-mc-018": {
+   "was": "Sam ___ a shower.",
+   "level": 3,
+   "image": "",
+   "prompt": "The desert is hot, and the next village is six hours away. The travelers ___ all their water in the first hour.",
+   "options": [
+    "shouldn't drink",
+    "should drink",
+    "shouldn't to drink"
+   ],
+   "hint": "How many hours are left after the first one?"
+  },
+  "w4-mc-019": {
+   "was": "Mia ___ her mouth.",
+   "level": 1,
+   "image": "",
+   "prompt": "Dad’s birthday present is under Mia’s bed. It’s a surprise! Mia ___ him about it.",
+   "options": [
+    "shouldn't tell",
+    "should tell",
+    "shouldn't tells"
+   ],
+   "hint": "What is a surprise?"
+  },
+  "w4-mc-020": {
+   "was": "Ana ___ used tissues away.",
+   "level": 1,
+   "image": "",
+   "prompt": "One bin is for paper, and one is for glass. You ___ a bottle into the paper bin.",
+   "options": [
+    "shouldn't throw",
+    "should throw",
+    "shouldn't to throw"
+   ],
+   "hint": "What is a bottle made of?"
+  },
+  "w4-mc-021": {
+   "was": "Leo ___ a drink.",
+   "level": 1,
+   "image": "s-share",
+   "prompt": "Ana has no crayons today, and Leo has twelve. He ___ them with her.",
+   "options": [
+    "should share",
+    "shouldn't share",
+    "should shares"
+   ],
+   "hint": "Does Leo need all twelve?"
+  },
+  "w4-mc-022": {
+   "was": "Ana ___ to school with a fever.",
+   "level": 1,
+   "image": "",
+   "prompt": "A new girl is on the team, and she doesn’t know anybody. The other players ___ hello first.",
+   "options": [
+    "should say",
+    "shouldn't say",
+    "should to say"
+   ],
+   "hint": "How does the new girl feel?"
+  },
+  "w4-mc-023": {
+   "was": "Sam ___ football today.",
+   "level": 2,
+   "prompt": "Sam’s leg hurts, and his house is far away. He ___ home on his bike.",
+   "options": [
+    "shouldn't ride",
+    "should ride",
+    "shouldn't rides"
+   ],
+   "hint": "Which part of the body works hard on a bike?"
+  },
+  "w4-mc-024": {
+   "was": "Leo ___ lots of candy.",
+   "level": 2,
+   "image": "",
+   "prompt": "There is only one cookie, and Ana’s cousin wants some, too. Ana ___ it in two.",
+   "options": [
+    "should break",
+    "shouldn't break",
+    "should breaks"
+   ],
+   "hint": "One cookie, two children: what is fair?"
+  },
+  "w4-mc-025": {
+   "was": "Ana ___ on people.",
+   "level": 1,
+   "image": "",
+   "prompt": "Your password is like your house key. You ___ it to other people.",
+   "options": [
+    "shouldn't give",
+    "should give",
+    "shouldn't to give"
+   ],
+   "hint": "Who gets the key to your house?"
+  },
+  "w4-mc-026": {
+   "was": "Sam ___ with dirty hands.",
+   "level": 1,
+   "prompt": "Look at Sam’s hands! He ___ his white shirt now.",
+   "options": [
+    "shouldn't touch",
+    "should touch",
+    "shouldn't touches"
+   ],
+   "hint": "What color is the shirt after that?"
+  },
+  "w4-mc-027": {
+   "was": "Ana ___ used tissues.",
+   "level": 2,
+   "image": "",
+   "prompt": "A bird is sitting on its eggs in our tree. We ___ too close, because it can get scared.",
+   "options": [
+    "shouldn't go",
+    "should go",
+    "shouldn't goes"
+   ],
+   "hint": "Read the reason after because."
+  },
+  "w4-mc-028": {
+   "was": "Leo ___ his nails.",
+   "level": 1,
+   "image": "d-sorry",
+   "prompt": "Leo looks very sad. His friends ___ him, “What’s wrong?”",
+   "options": [
+    "should ask",
+    "shouldn't ask",
+    "should to ask"
+   ],
+   "hint": "What does a kind friend do?"
+  },
+  "w4-should-gap-001": {
+   "was": "I am thirsty. I ___ some water.",
+   "level": 2,
+   "prompt": "I have two big tests on Friday morning. I ___ for both of them on Thursday night.",
+   "options": [
+    "shouldn't study",
+    "should study",
+    "shouldn't studies"
+   ],
+   "hint": "Is one evening enough?"
+  },
+  "w4-should-gap-002": {
+   "was": "Leo’s tooth hurts. He ___ to the dentist.",
+   "level": 1,
+   "prompt": "It is a baby fish, and it is very small. We ___ it back into the sea.",
+   "options": [
+    "should put",
+    "shouldn't put",
+    "should puts"
+   ],
+   "hint": "What does the baby fish need?"
+  },
+  "w4-should-gap-003": {
+   "was": "Mia has a fever. She ___ in bed.",
+   "level": 3,
+   "prompt": "Mia’s plant looks bad because there is too much water in the pot. She ___ it today.",
+   "options": [
+    "shouldn't water",
+    "should water",
+    "shouldn't waters"
+   ],
+   "hint": "What is the plant’s problem: too little or too much?"
+  },
+  "w4-should-gap-004": {
+   "was": "We are going to eat lunch. We ___ our hands.",
+   "level": 3,
+   "prompt": "Grandpa can’t hear the TV, and nobody is sleeping. He ___ it up.",
+   "options": [
+    "should turn",
+    "shouldn't turn",
+    "should turns"
+   ],
+   "hint": "Two facts: he can’t hear it, and who can it wake?"
+  },
+  "w4-should-gap-005": {
+   "was": "Ana’s nose is running. She ___ a tissue.",
+   "level": 1,
+   "prompt": "Ana’s answer is right. She ___ it.",
+   "options": [
+    "shouldn't change",
+    "should change",
+    "doesn't should change"
+   ],
+   "hint": "Is there a mistake in her answer?"
+  },
+  "w4-should-gap-006": {
+   "was": "There is a cut on Sam’s finger. He ___ on a bandage.",
+   "level": 1,
+   "prompt": "Sam’s shoes are full of snow. He ___ them before school.",
+   "options": [
+    "should dry",
+    "shouldn't dry",
+    "should dries"
+   ],
+   "hint": "How do wet shoes feel?"
+  },
+  "w4-should-gap-007": {
+   "was": "You are sneezing. You ___ a tissue.",
+   "level": 1,
+   "prompt": "You are in the cinema, and the film is starting. You ___ to your friends now.",
+   "options": [
+    "shouldn't talk",
+    "should talk",
+    "shouldn't to talk"
+   ],
+   "hint": "Think about the other people there."
+  },
+  "w4-should-gap-008": {
+   "was": "It is very cold outside. They ___ warm clothes.",
+   "level": 2,
+   "prompt": "Our camp is high in the mountains, and the nights are cold. We ___ only T-shirts.",
+   "options": [
+    "shouldn't pack",
+    "should pack",
+    "don't should pack"
+   ],
+   "hint": "Look at the word only. What about the nights?"
+  },
+  "w4-should-gap-009": {
+   "was": "My brother is always tired. He ___ to bed early.",
+   "level": 2,
+   "prompt": "My brother has one dollar, and the toy costs ten. He ___ his money for a few weeks.",
+   "options": [
+    "should save",
+    "shouldn't save",
+    "should saves"
+   ],
+   "hint": "How can one dollar become ten?"
+  },
+  "w4-should-gap-010": {
+   "was": "My sister only eats candy. She ___ more fruit.",
+   "level": 2,
+   "prompt": "My sister is shy, but she has a great idea for the class play. She ___ her hand.",
+   "options": [
+    "should raise",
+    "shouldn't raise",
+    "should raising"
+   ],
+   "hint": "Can the class hear an idea in her head?"
+  },
+  "w4-should-gap-011": {
+   "was": "Dad’s back hurts a lot. He ___ a doctor.",
+   "level": 2,
+   "prompt": "Dad is cooking with hot oil, and his phone is ringing. He ___ the pan alone.",
+   "options": [
+    "shouldn't leave",
+    "should leave",
+    "doesn't should leave"
+   ],
+   "hint": "What can hot oil do when nobody is there?"
+  },
+  "w4-should-gap-012": {
+   "was": "You are coughing. You ___ your mouth.",
+   "level": 1,
+   "prompt": "You are the last person in the classroom, and it is sunny. You ___ off the lights.",
+   "options": [
+    "should turn",
+    "shouldn't turn",
+    "should to turn"
+   ],
+   "hint": "Does anybody need the lights?"
+  },
+  "w4-should-gap-013": {
+   "was": "The sun is very hot. The children ___ hats.",
+   "level": 2,
+   "prompt": "It is March, and the ice on the lake is thin. The children ___ on it.",
+   "options": [
+    "shouldn't walk",
+    "should walk",
+    "shouldn't walks"
+   ],
+   "hint": "Thin or thick: which ice is safe?"
+  },
+  "w4-should-gap-014": {
+   "was": "It is bedtime. I ___ my teeth.",
+   "level": 1,
+   "prompt": "Our neighbor is eighty, and she has three heavy bags. I ___ one for her.",
+   "options": [
+    "should carry",
+    "shouldn't carry",
+    "should carries"
+   ],
+   "hint": "What can you do for her?"
+  },
+  "w4-should-gap-015": {
+   "was": "Leo’s tooth hurts. He ___ more candy.",
+   "level": 1,
+   "prompt": "The dog is eating its dinner. Leo ___ it now.",
+   "options": [
+    "shouldn't pet",
+    "should pet",
+    "shouldn't peting"
+   ],
+   "hint": "How do dogs feel when somebody is near their food?"
+  },
+  "w4-should-gap-016": {
+   "was": "Ana has a fever. She ___ to school today.",
+   "level": 3,
+   "prompt": "The story contest ends today, and there are five spelling mistakes in Ana’s story. She ___ it like this.",
+   "options": [
+    "shouldn't send",
+    "should send",
+    "shouldn't sends"
+   ],
+   "hint": "Is her story ready?"
+  },
+  "w4-should-gap-017": {
+   "was": "Our hands are full of mud. We ___ with dirty hands.",
+   "level": 2,
+   "prompt": "We want to see a lot of stars tonight. We ___ a dark place far from the city.",
+   "options": [
+    "should find",
+    "shouldn't find",
+    "should to find"
+   ],
+   "hint": "Where can you see stars better?"
+  },
+  "w4-should-gap-018": {
+   "was": "Sneezing sends germs everywhere. You ___ on people.",
+   "level": 1,
+   "prompt": "Your friend is telling you about her problem. You ___ at your phone.",
+   "options": [
+    "shouldn't look",
+    "should look",
+    "shouldn't to look"
+   ],
+   "hint": "Your friend needs your eyes and ears."
+  },
+  "w4-should-gap-019": {
+   "was": "Sam’s leg hurts. He ___ today.",
+   "level": 3,
+   "prompt": "The doctor says, “Sam’s arm is fine again.” Sam ___ home during football practice today.",
+   "options": [
+    "shouldn't stay",
+    "should stay",
+    "shouldn't stays"
+   ],
+   "hint": "Is his arm still a problem?"
+  },
+  "w4-should-gap-020": {
+   "was": "Mia has a sore throat. She ___.",
+   "level": 3,
+   "prompt": "Mia is singing in a concert tonight. She ___ at the football match this afternoon.",
+   "options": [
+    "shouldn't shout",
+    "should shout",
+    "shouldn't shouts"
+   ],
+   "hint": "What does a singer need in the evening?"
+  },
+  "w4-should-gap-021": {
+   "was": "One of them has a cold. They ___ a bottle.",
+   "level": 2,
+   "prompt": "The twins both want the front seat. They ___ turns.",
+   "options": [
+    "should take",
+    "shouldn't take",
+    "should takes"
+   ],
+   "hint": "One seat, two children: today you, tomorrow me."
+  },
+  "w4-should-gap-022": {
+   "was": "I have school in the morning. I ___ TV all night.",
+   "level": 1,
+   "prompt": "It is my first day at the new school. I ___ late.",
+   "options": [
+    "shouldn't be",
+    "should be",
+    "shouldn't is"
+   ],
+   "hint": "What do you want the new teacher to think?"
+  },
+  "w4-should-gap-023": {
+   "was": "My brother can’t sleep. He ___ cola at night.",
+   "level": 2,
+   "prompt": "My brother collects shells, but a small animal lives in this one. He ___ it home.",
+   "options": [
+    "shouldn't take",
+    "should take",
+    "shouldn't to take"
+   ],
+   "hint": "Whose house is this shell?"
+  },
+  "w4-should-gap-024": {
+   "was": "The pan is very hot! My sister ___ the pan.",
+   "level": 1,
+   "prompt": "The box says, “Open only with an adult.” My little sister ___ it alone.",
+   "options": [
+    "shouldn't open",
+    "should open",
+    "doesn't should open"
+   ],
+   "hint": "Read the words on the box again."
+  },
+  "w4-should-gap-025": {
+   "was": "There are lots of cars. The children ___ in the road.",
+   "level": 1,
+   "prompt": "The boat is small, and the waves are big. The children ___ up.",
+   "options": [
+    "shouldn't stand",
+    "should stand",
+    "shouldn't stands"
+   ],
+   "hint": "What can happen in a small boat?"
+  },
+  "w4-should-gap-026": {
+   "was": "Dad’s back hurts. He ___ heavy boxes.",
+   "level": 2,
+   "prompt": "Dad’s car is making a strange noise. He ___ it to the garage before our long trip.",
+   "options": [
+    "should take",
+    "shouldn't take",
+    "should taking"
+   ],
+   "hint": "First the noise, then the trip."
+  },
+  "w4-should-gap-027": {
+   "was": "There are germs under your nails. You ___ your nails.",
+   "level": 1,
+   "prompt": "You like Ana’s drawing very much. You ___ her that!",
+   "options": [
+    "should tell",
+    "shouldn't tell",
+    "should to tell"
+   ],
+   "hint": "How does Ana feel when she hears it?"
+  },
+  "w4-should-gap-028": {
+   "was": "Clean water is important. We ___ the tap on.",
+   "level": 2,
+   "prompt": "The shop gives us a plastic bag for every apple. We ___ our own bag from home.",
+   "options": [
+    "should bring",
+    "shouldn't bring",
+    "should brings"
+   ],
+   "hint": "How can we use less plastic?"
+  },
+  "w4-mc-043": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "image": "",
+   "prompt": "Leo’s bag is open, and the market is full of people. Which sentence is right?",
+   "options": [
+    "He should close it.",
+    "He should closes it.",
+    "He shoulds close it."
+   ],
+   "hint": "Look at both words: should and the verb. Which ending is too much?"
+  },
+  "w4-mc-044": {
+   "was": "Which sentence is right?",
+   "level": 1,
+   "image": "",
+   "prompt": "Ana is afraid of the dark at camp. Which sentence is right?",
+   "options": [
+    "She should take a flashlight.",
+    "She should to take a flashlight.",
+    "She should taking a flashlight."
+   ],
+   "hint": "What comes right after should?"
+  },
+  "w4-mc-045": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "image": "",
+   "prompt": "You don’t know the person in the chat. Which sentence is right?",
+   "options": [
+    "You shouldn’t send your photo.",
+    "You don’t should send your photo.",
+    "You shouldn’t sends your photo."
+   ],
+   "hint": "Should makes its own negative. It doesn’t need do."
+  },
+  "w4-mc-046": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "image": "",
+   "prompt": "Tomorrow is Mia’s first day at school. She asks her sister for advice. Which question is right?",
+   "options": [
+    "What should I bring?",
+    "What I should bring?",
+    "What do I should bring?"
+   ],
+   "hint": "Question word first. And then?"
+  },
+  "w4-mc-047": {
+   "was": "Which sentence is right?",
+   "level": 2,
+   "image": "",
+   "prompt": "Two friends are waiting for Sam in two different places. Which question is right?",
+   "options": [
+    "Where should he go first?",
+    "Where he should go first?",
+    "Where should he goes first?"
+   ],
+   "hint": "Check two things: the word order and the verb ending."
+  },
+  "w4-should-sentence-001": {
+   "was": "The sun is very hot. Which sentence is right?",
+   "level": 1,
+   "prompt": "There is a thunderstorm, and the children are in the pool. Which sentence is right?",
+   "options": [
+    "They should get out of the water.",
+    "They should gets out of the water.",
+    "They should to get out of the water."
+   ],
+   "hint": "The verb after should is in its simplest form."
+  },
+  "w4-should-sentence-002": {
+   "was": "It is bedtime. Which sentence is right?",
+   "level": 1,
+   "prompt": "Grandpa can’t open his new app. Which sentence is right?",
+   "options": [
+    "I should show him the button.",
+    "I should to show him the button.",
+    "I shoulds show him the button."
+   ],
+   "hint": "One small word or one small letter is too much."
+  },
+  "w4-should-sentence-003": {
+   "was": "Leo feels sick. Which sentence is right?",
+   "level": 1,
+   "prompt": "Pepper’s water bowl is empty. Which sentence is right?",
+   "options": [
+    "Sam should fill it.",
+    "Sam should fills it.",
+    "Sam shoulds fill it."
+   ],
+   "hint": "Sam = he. Does should care about that?"
+  },
+  "w4-should-sentence-004": {
+   "was": "Mia feels sick in class. Which sentence is right?",
+   "level": 2,
+   "prompt": "Two of Mia’s friends aren’t talking to each other. Which sentence is right?",
+   "options": [
+    "Mia should listen to both of them.",
+    "Mia should listens to both of them.",
+    "Mia should listening to both of them."
+   ],
+   "hint": "Three verb forms. Only one can follow should."
+  },
+  "w4-should-sentence-005": {
+   "was": "The air in this room is bad. Which sentence is right?",
+   "level": 1,
+   "prompt": "The museum closes in five minutes. Which sentence is right?",
+   "options": [
+    "We should go to the exit now.",
+    "We should going to the exit now.",
+    "We should to go to the exit now."
+   ],
+   "hint": "No extra word, no extra ending."
+  },
+  "w4-should-sentence-006": {
+   "was": "My friends sit on the sofa all day. Which sentence is right?",
+   "level": 2,
+   "prompt": "My cousins don’t know our city. Which sentence is right?",
+   "options": [
+    "They should take a map with them.",
+    "They should takes a map with them.",
+    "They shoulds take a map with them."
+   ],
+   "hint": "Are there any endings after they or should?"
+  },
+  "w4-should-sentence-007": {
+   "was": "Ana’s throat hurts. Which sentence is right?",
+   "level": 2,
+   "prompt": "Ana is slow on the piano, and the concert is next month. Which sentence is right?",
+   "options": [
+    "She should practice a little every day.",
+    "She should practices a little every day.",
+    "She should to practice a little every day."
+   ],
+   "hint": "She practices … but what happens after should?"
+  },
+  "w4-should-sentence-008": {
+   "was": "Sam is very dirty after football. Which sentence is right?",
+   "level": 1,
+   "prompt": "Sam’s sweater is wet after the rain. Which sentence is right?",
+   "options": [
+    "He should hang it up.",
+    "He should hangs it up.",
+    "He should hanging it up."
+   ],
+   "hint": "Which verb form is in the dictionary?"
+  },
+  "w4-should-sentence-009": {
+   "was": "Mom has a headache. Which sentence is right?",
+   "level": 3,
+   "prompt": "Mom likes the blue scarf and the red scarf. The blue scarf is cheaper. Which advice is right?",
+   "options": [
+    "She should buy the blue scarf.",
+    "She should buys the blue scarf.",
+    "She shouldn’t buy the cheaper scarf."
+   ],
+   "hint": "Read the prices, and then check the verb."
+  },
+  "w4-should-sentence-010": {
+   "was": "You are always hungry at school. Which sentence is right?",
+   "level": 2,
+   "prompt": "You are the captain of the team. Which sentence is right?",
+   "options": [
+    "You should be fair to everyone.",
+    "You should are fair to everyone.",
+    "You should to be fair to everyone."
+   ],
+   "hint": "You are … What is the base form of are?"
+  },
+  "w4-should-sentence-011": {
+   "was": "The doctor says walking is good for Grandpa. Which sentence is right?",
+   "level": 2,
+   "prompt": "A guest is sleeping in our cold living room. Which sentence is right?",
+   "options": [
+    "Someone should bring a blanket.",
+    "Someone should brings a blanket.",
+    "Someone shoulds bring a blanket."
+   ],
+   "hint": "Someone is one person. Does that change the verb here?"
+  },
+  "w4-should-sentence-012": {
+   "was": "There is mud in the cut on my knee. Which sentence is right?",
+   "level": 1,
+   "prompt": "The soup has no taste. Which sentence is right?",
+   "options": [
+    "The cook should add some salt.",
+    "The cook should adds some salt.",
+    "The cook should to add some salt."
+   ],
+   "hint": "Say it aloud: should + the short verb."
+  },
+  "w4-should-sentence-013": {
+   "was": "There are germs under your nails. Which sentence is right?",
+   "level": 1,
+   "prompt": "The sign says, “Wet floor!” Which sentence is right?",
+   "options": [
+    "You shouldn’t run here.",
+    "You shouldn’t to run here.",
+    "You don’t should run here."
+   ],
+   "hint": "One helper word is enough."
+  },
+  "w4-should-sentence-014": {
+   "was": "Clean water is important. Which sentence is right?",
+   "level": 3,
+   "prompt": "There is a present on the table, but it has another girl’s name on it. Which advice is right?",
+   "options": [
+    "We shouldn’t open it.",
+    "We should open it.",
+    "We shouldn’t opens it."
+   ],
+   "hint": "Whose present is it? Then check the verb."
+  },
+  "w4-should-sentence-015": {
+   "was": "Too many chips are bad for you. Which sentence is right?",
+   "level": 2,
+   "prompt": "Some boys are laughing because a new girl speaks with an accent. Which sentence is right?",
+   "options": [
+    "They shouldn’t laugh at her.",
+    "They don’t should laugh at her.",
+    "They shouldn’t laughing at her."
+   ],
+   "hint": "How do we make should negative? What comes next?"
+  },
+  "w4-should-sentence-016": {
+   "was": "Ana has an earache. Which sentence is right?",
+   "level": 1,
+   "prompt": "Leo’s cake is still very hot. Which sentence is right?",
+   "options": [
+    "Ana shouldn’t cut it now.",
+    "Ana doesn’t should cut it now.",
+    "Ana shouldn’t cuts it now."
+   ],
+   "hint": "Can does and should work together?"
+  },
+  "w4-should-sentence-017": {
+   "was": "Sam feels hot and his head hurts. Which sentence is right?",
+   "level": 2,
+   "prompt": "Sam is standing on a high ladder. Which sentence is right?",
+   "options": [
+    "He shouldn’t use his phone now.",
+    "He shouldn’t uses his phone now.",
+    "He shouldn’t using his phone now."
+   ],
+   "hint": "The same rule for should and its negative."
+  },
+  "w4-should-sentence-018": {
+   "was": "Mia has a bad cold. Which sentence is right?",
+   "level": 3,
+   "prompt": "Mia’s drawing isn’t perfect, but it is good. Which advice is right?",
+   "options": [
+    "She shouldn’t throw it away.",
+    "She should throw it away.",
+    "She shouldn’t throws it away."
+   ],
+   "hint": "Is it a bad drawing? Then look at the ending."
+  },
+  "w4-should-sentence-019": {
+   "was": "This medicine is for me, not for you. Which sentence is right?",
+   "level": 1,
+   "prompt": "This is a library book. It isn’t mine. Which sentence is right?",
+   "options": [
+    "I shouldn’t write in it.",
+    "I shouldn’t to write in it.",
+    "I don’t should write in it."
+   ],
+   "hint": "Count the little words between I and write."
+  },
+  "w4-should-sentence-020": {
+   "was": "I need energy for school. Which sentence is right?",
+   "level": 2,
+   "prompt": "I am angry, and the words in my message aren’t nice. Which sentence is right?",
+   "options": [
+    "I shouldn’t send it now.",
+    "I shouldn’t sending it now.",
+    "I don’t should send it now."
+   ],
+   "hint": "Find the sentence with one helper word and a simple verb."
+  },
+  "w4-should-sentence-021": {
+   "was": "Leo’s feet are cold. Which sentence is right?",
+   "level": 1,
+   "prompt": "Leo is looking straight at the sun. Which sentence is right?",
+   "options": [
+    "He shouldn’t do that.",
+    "He shouldn’t does that.",
+    "He doesn’t should do that."
+   ],
+   "hint": "He does … What is the base form of does?"
+  },
+  "w4-should-sentence-022": {
+   "was": "The river is dirty. Which sentence is right?",
+   "level": 2,
+   "prompt": "The monkeys at the zoo have their own food. Which sentence is right?",
+   "options": [
+    "Visitors shouldn’t feed them.",
+    "Visitors shouldn’t feeds them.",
+    "Visitors shouldn’t to feed them."
+   ],
+   "hint": "No ending and no extra word after the helper word."
+  },
+  "w4-should-sentence-023": {
+   "was": "It is snowing. Which sentence is right?",
+   "level": 3,
+   "prompt": "The train is coming in very fast. Which advice is right?",
+   "options": [
+    "People shouldn’t stand near the edge.",
+    "People should stand near the edge.",
+    "People shouldn’t stands near the edge."
+   ],
+   "hint": "First: is it safe? Then: is the verb right?"
+  },
+  "w4-should-sentence-025": {
+   "was": "My ear hurts a lot. Which question is right?",
+   "level": 2,
+   "prompt": "There are three buses, and we want to go to the beach. Which question is right?",
+   "options": [
+    "Which bus should we take?",
+    "Which bus we should take?",
+    "Which bus should we takes?"
+   ],
+   "hint": "Which bus + helper word + who …"
+  },
+  "w4-should-sentence-026": {
+   "was": "Leo has a toothache. Which question is right?",
+   "level": 1,
+   "prompt": "Leo’s shoes are full of mud, and he is at Ana’s door. Which question is right?",
+   "options": [
+    "Should he take them off?",
+    "Does he should take them off?",
+    "Should he takes them off?"
+   ],
+   "hint": "Should can open the question alone."
+  },
+  "w4-should-sentence-027": {
+   "was": "The apples are dirty. Which question is right?",
+   "level": 2,
+   "prompt": "My kite is in a tall tree. Which question is right?",
+   "options": [
+    "Who should I ask for help?",
+    "Who I should ask for help?",
+    "Who should I to ask for help?"
+   ],
+   "hint": "Who + helper word + I + verb"
+  },
+  "w4-should-sentence-028": {
+   "was": "Ana has a fever. Which question is right?",
+   "level": 2,
+   "prompt": "Ana forgets the new girl’s name every day. Which question is right?",
+   "options": [
+    "Should she ask her again?",
+    "Should she asks her again?",
+    "Does she should ask her again?"
+   ],
+   "hint": "Where does the question start, and what happens to the verb?"
+  },
+  "w4-should-sentence-029": {
+   "was": "My nose is running. Which question is right?",
+   "level": 1,
+   "prompt": "My hair is wet, and it is cold and windy. Which question is right?",
+   "options": [
+    "Should I go out now?",
+    "Do I should go out now?",
+    "Should I going out now?"
+   ],
+   "hint": "Which two words open the question?"
+  },
+  "w4-should-sentence-030": {
+   "was": "They have colds. Which question is right?",
+   "level": 3,
+   "prompt": "The plane leaves at eight, and the airport is an hour away. Which question is right?",
+   "options": [
+    "When should they leave home?",
+    "When they should leave home?",
+    "When do they should leave home?"
+   ],
+   "hint": "The helper word stands before the person."
+  },
+  "w4-should-sentence-031": {
+   "was": "Sam is very tired. Which question is right?",
+   "level": 2,
+   "prompt": "Sam has five dollars for his mom’s present. Which question is right?",
+   "options": [
+    "What should he buy her?",
+    "What he should buy her?",
+    "What should he buys her?"
+   ],
+   "hint": "Look at the place of he and at the end of the verb."
+  },
+  "w4-should-sentence-032": {
+   "was": "Mia’s knee hurts. Which question is right?",
+   "level": 2,
+   "prompt": "We can’t hear the museum guide. Which question is right?",
+   "options": [
+    "Should we move closer?",
+    "Should we to move closer?",
+    "Do we should move closer?"
+   ],
+   "hint": "Take away every word that you don’t need."
+  },
+  "w4-should-sentence-033": {
+   "was": "The water is dirty. Which question is right?",
+   "level": 2,
+   "prompt": "The fish shop is closed, and dinner is at seven. Which question is right?",
+   "options": [
+    "What should Dad cook?",
+    "What does Dad should cook?",
+    "What should Dad cooks?"
+   ],
+   "hint": "Does the question need does when should is there?"
+  },
+  "w4-should-sentence-034": {
+   "was": "It is hot, and Dad is thirsty. Which question is right?",
+   "level": 2,
+   "prompt": "There is a strange dog in the garden. Which question is right?",
+   "options": [
+    "Should the children stay inside?",
+    "Should the children stays inside?",
+    "Do the children should stay inside?"
+   ],
+   "hint": "Should + the children + base verb?"
+  },
+  "w4-should-sentence-024": {
+   "was": "The baby puts everything in her mouth. Which sentence is right?",
+   "level": 1,
+   "hint": "Which sentence has only one helper word and no extra ending?"
+  },
+  "w4-fb-001": {
+   "was": "Mia has a cold. She ___.",
+   "level": 1,
+   "text": "Mia can’t get up yet. Someone ___ her some soup.",
+   "pool": [
+    "should bring",
+    "shouldn't bring",
+    "should brings"
+   ],
+   "cue": "bring",
+   "hint": "Who can’t go to the kitchen?"
+  },
+  "w4-fb-002": {
+   "was": "Ana has a fever. She ___ to school.",
+   "level": 1,
+   "image": "",
+   "text": "The park is dark, and it is late. Ana ___ home alone.",
+   "pool": [
+    "shouldn't walk",
+    "should walk",
+    "shouldn't walks"
+   ],
+   "cue": "walk",
+   "hint": "Is it safe in the dark?"
+  },
+  "w4-fb-003": {
+   "was": "Leo has a toothache. He ___ to the dentist.",
+   "level": 1,
+   "image": "",
+   "text": "The school bus comes in ten minutes, and Leo is in bed. He ___ back to sleep.",
+   "pool": [
+    "shouldn't go",
+    "should go",
+    "shouldn't goes"
+   ],
+   "cue": "go",
+   "hint": "How much time does he have?"
+  },
+  "w4-fb-004": {
+   "was": "Leo has a toothache. He ___ candy.",
+   "level": 1,
+   "text": "Leo has all this candy, and his little sister has none. He ___ her some.",
+   "pool": [
+    "should give",
+    "shouldn't give",
+    "should to give"
+   ],
+   "cue": "give",
+   "hint": "What makes his sister happy?"
+  },
+  "w4-fb-005": {
+   "was": "You ___ your mouth when you cough.",
+   "level": 1,
+   "image": "",
+   "text": "A man with a big box is standing at the door. You ___ it for him.",
+   "pool": [
+    "should open",
+    "shouldn't open",
+    "should opens"
+   ],
+   "cue": "open",
+   "hint": "His hands are full."
+  },
+  "w4-fb-006": {
+   "was": "You ___ a drink when you are sick.",
+   "level": 2,
+   "image": "",
+   "text": "Your friend wants to watch the film tonight. You ___ him the end.",
+   "pool": [
+    "shouldn't tell",
+    "should tell",
+    "shouldn't tells"
+   ],
+   "cue": "tell",
+   "hint": "What makes a film exciting?"
+  },
+  "w4-fb-007": {
+   "was": "You ___ a tissue when you sneeze.",
+   "level": 2,
+   "image": "",
+   "text": "A computer game asks for your home address. You ___ it.",
+   "pool": [
+    "shouldn't type",
+    "should type",
+    "shouldn't to type"
+   ],
+   "cue": "type",
+   "hint": "Does a game need to know your street?"
+  },
+  "w4-fb-008": {
+   "was": "You ___ on your friends.",
+   "level": 2,
+   "image": "",
+   "text": "You are a guest, and you don’t like the food. You ___, “This is terrible!”",
+   "pool": [
+    "shouldn't say",
+    "should say",
+    "shouldn't to say"
+   ],
+   "cue": "say",
+   "hint": "How does the cook feel?"
+  },
+  "w4-fb-009": {
+   "was": "We ___ with dirty hands.",
+   "level": 2,
+   "image": "",
+   "text": "We are on the wrong train! We ___ off at the next station.",
+   "pool": [
+    "should get",
+    "shouldn't get",
+    "should gets"
+   ],
+   "cue": "get",
+   "hint": "Do we want to go farther on this train?"
+  },
+  "w4-fb-010": {
+   "was": "You ___ lots of water.",
+   "level": 1,
+   "image": "",
+   "text": "There is a long line at the ice cream shop. You ___ in front of other people.",
+   "pool": [
+    "shouldn't push",
+    "should push",
+    "shouldn't pushes"
+   ],
+   "cue": "push",
+   "hint": "Everybody is waiting."
+  },
+  "w4-should-fill-001": {
+   "was": "You are sneezing. You ___ a tissue.",
+   "level": 1,
+   "text": "The sea is wild today. The fishermen ___ in their little boat.",
+   "pool": [
+    "shouldn't sail",
+    "should sail",
+    "shouldn't sails"
+   ],
+   "cue": "sail",
+   "hint": "Little boat, big waves …"
+  },
+  "w4-should-fill-002": {
+   "was": "It is very cold outside. They ___ warm clothes.",
+   "level": 1,
+   "text": "My hamster’s cage smells bad. I ___ it today.",
+   "pool": [
+    "should clean",
+    "shouldn't clean",
+    "should cleans"
+   ],
+   "cue": "clean",
+   "hint": "What does the hamster need?"
+  },
+  "w4-should-fill-003": {
+   "was": "My brother is always tired. He ___ to bed early.",
+   "level": 2,
+   "text": "My brother loses at chess because he moves too fast. He ___ before every move.",
+   "pool": [
+    "should think",
+    "shouldn't think",
+    "should to think"
+   ],
+   "cue": "think",
+   "hint": "Read the reason after because."
+  },
+  "w4-should-fill-004": {
+   "was": "My sister only eats candy. She ___ more fruit.",
+   "level": 3,
+   "text": "Nuts are dangerous for my sister. She ___ the label before she opens a snack.",
+   "pool": [
+    "should read",
+    "shouldn't read",
+    "should reads"
+   ],
+   "cue": "read",
+   "hint": "Where can she see what is in the snack?"
+  },
+  "w4-should-fill-005": {
+   "was": "Dad’s back hurts a lot. He ___ a doctor.",
+   "level": 2,
+   "text": "The waiter is alone, and the restaurant is full. Dad ___ at him.",
+   "pool": [
+    "shouldn't shout",
+    "should shout",
+    "shouldn't shouts"
+   ],
+   "cue": "shout",
+   "hint": "Is it the waiter’s fault?"
+  },
+  "w4-should-fill-006": {
+   "was": "You are coughing. You ___ your mouth.",
+   "level": 2,
+   "text": "You want to be a great swimmer. You ___ your training.",
+   "pool": [
+    "shouldn't miss",
+    "should miss",
+    "shouldn't to miss"
+   ],
+   "cue": "miss",
+   "hint": "How do people get better at a sport?"
+  },
+  "w4-should-fill-007": {
+   "was": "The sun is very hot. The children ___ hats.",
+   "level": 1,
+   "text": "There is a snake in that hole! The children ___ a hand into it.",
+   "pool": [
+    "shouldn't put",
+    "should put",
+    "shouldn't puts"
+   ],
+   "cue": "put",
+   "hint": "Who lives in the hole?"
+  },
+  "w4-should-fill-008": {
+   "was": "It is bedtime. I ___ my teeth.",
+   "level": 2,
+   "text": "My pen friend in Japan asks about my country. I ___ her a long e-mail.",
+   "pool": [
+    "should write",
+    "shouldn't write",
+    "should writes"
+   ],
+   "cue": "write",
+   "hint": "She has questions. What does she want?"
+  },
+  "w4-should-fill-009": {
+   "was": "Leo feels sick. He ___ for an hour.",
+   "level": 3,
+   "text": "Leo’s robot doesn’t move, but it only needs a new battery. He ___ a new robot.",
+   "pool": [
+    "shouldn't buy",
+    "should buy",
+    "shouldn't buys"
+   ],
+   "cue": "buy",
+   "hint": "What does the robot really need?"
+  },
+  "w4-should-fill-010": {
+   "was": "Mia feels sick in class. She ___ the teacher.",
+   "level": 3,
+   "text": "Mia has the best voice in class, but the others want a song, too. She ___ all the songs alone.",
+   "pool": [
+    "shouldn't sing",
+    "should sing",
+    "shouldn't sings"
+   ],
+   "cue": "sing",
+   "hint": "Is the best voice the only voice?"
+  },
+  "w4-should-fill-011": {
+   "was": "The air in this room is bad. We ___ the window.",
+   "level": 1,
+   "text": "The pizza is in the oven, and it is already brown. We ___ it out.",
+   "pool": [
+    "should take",
+    "shouldn't take",
+    "should to take"
+   ],
+   "cue": "take",
+   "hint": "What color comes after brown?"
+  },
+  "w4-should-fill-012": {
+   "was": "My friends sit on the sofa all day. They ___ outside.",
+   "level": 3,
+   "text": "My friends want to go up the mountain, but they only have sandals. They ___ in those shoes.",
+   "pool": [
+    "shouldn't climb",
+    "should climb",
+    "shouldn't climbs"
+   ],
+   "cue": "climb",
+   "hint": "Look at their feet."
+  },
+  "w4-should-fill-013": {
+   "was": "One of them has a cold. They ___ a bottle.",
+   "level": 1,
+   "text": "The bus is full, and an old man is standing. The boys ___ him their seat.",
+   "pool": [
+    "should give",
+    "shouldn't give",
+    "should gives"
+   ],
+   "cue": "give",
+   "hint": "Who needs the seat more?"
+  },
+  "w4-should-fill-014": {
+   "was": "I have school in the morning. I ___ TV all night.",
+   "level": 2,
+   "text": "I know the answer, but it is Sam’s turn. I ___ for him.",
+   "pool": [
+    "shouldn't answer",
+    "should answer",
+    "shouldn't answers"
+   ],
+   "cue": "answer",
+   "hint": "Whose turn is it?"
+  },
+  "w4-should-fill-015": {
+   "was": "My brother can’t sleep. He ___ cola at night.",
+   "level": 3,
+   "text": "My brother doesn’t know one word in the story, but the next sentence often helps. He ___ at the first hard word.",
+   "pool": [
+    "shouldn't stop",
+    "should stop",
+    "shouldn't stops"
+   ],
+   "cue": "stop",
+   "hint": "Where is the help: before the word or after it?"
+  },
+  "w4-should-fill-016": {
+   "was": "The pan is very hot! My sister ___ the pan.",
+   "level": 2,
+   "text": "The iron is still very hot. My sister ___ it on the carpet.",
+   "pool": [
+    "shouldn't leave",
+    "should leave",
+    "shouldn't leaves"
+   ],
+   "cue": "leave",
+   "hint": "Think about the carpet."
+  },
+  "w4-should-fill-017": {
+   "was": "There are lots of cars. The children ___ in the road.",
+   "level": 1,
+   "text": "The children are in the forest, and it is getting dark. They ___ back to the camp.",
+   "pool": [
+    "should go",
+    "shouldn't go",
+    "should goes"
+   ],
+   "cue": "go",
+   "hint": "Where is it safe at night?"
+  },
+  "w4-should-fill-018": {
+   "was": "Dad’s back hurts. He ___ heavy boxes.",
+   "level": 2,
+   "text": "Mom’s flowers love the sun. She ___ them in that dark corner.",
+   "pool": [
+    "shouldn't keep",
+    "should keep",
+    "shouldn't keeps"
+   ],
+   "cue": "keep",
+   "hint": "What do these flowers love?"
+  },
+  "w4-should-fill-019": {
+   "was": "There are germs under your nails. You ___ your nails.",
+   "level": 3,
+   "text": "Leo wants to post a photo of you. You look funny in it, and you don’t like that. You ___ him.",
+   "pool": [
+    "should tell",
+    "shouldn't tell",
+    "should to tell"
+   ],
+   "cue": "tell",
+   "hint": "Can Leo read your thoughts?"
+  },
+  "w4-should-fill-020": {
+   "was": "Clean water is important. We ___ the tap on.",
+   "level": 2,
+   "text": "There is no shop on the island. We ___ our water bottles at home.",
+   "pool": [
+    "shouldn't forget",
+    "should forget",
+    "shouldn't forgets"
+   ],
+   "cue": "forget",
+   "hint": "Can we buy a drink there?"
+  },
+  "w4-should-fill-021": {
+   "was": "Too many chips are bad for you. My friends ___ chips every day.",
+   "level": 2,
+   "text": "The road is narrow, and cars are coming. The cyclists ___ next to each other.",
+   "pool": [
+    "shouldn't ride",
+    "should ride",
+    "shouldn't to ride"
+   ],
+   "cue": "ride",
+   "hint": "How much space is there?"
+  },
+  "w4-should-fill-022": {
+   "was": "Ana has an earache. She ___ to loud music.",
+   "level": 3,
+   "text": "The library wants the book back tomorrow, but Ana is only on page ten. She ___ for more time.",
+   "pool": [
+    "should ask",
+    "shouldn't ask",
+    "should asks"
+   ],
+   "cue": "ask",
+   "hint": "Can she read the whole book tonight?"
+  },
+  "w4-should-fill-023": {
+   "was": "Sam feels hot and his head hurts. He ___ in the hot sun.",
+   "level": 1,
+   "text": "Sam is making a salad, and the tomatoes are from the garden. He ___ them first.",
+   "pool": [
+    "should wash",
+    "shouldn't wash",
+    "should washes"
+   ],
+   "cue": "wash",
+   "hint": "What can be on a garden tomato?"
+  },
+  "w4-should-fill-024": {
+   "was": "Mia has a bad cold. She ___ today.",
+   "level": 2,
+   "text": "Mia can’t swim well, and the water is deep after the red rope. She ___ on this side of the rope.",
+   "pool": [
+    "should stay",
+    "shouldn't stay",
+    "should to stay"
+   ],
+   "cue": "stay",
+   "hint": "Which side is safe for her?"
+  },
+  "w4-fb-023": {
+   "was": "___ I go to the doctor?",
+   "level": 2,
+   "image": "",
+   "text": "___ I bring a present, or is a card OK?",
+   "pool": [
+    "Should",
+    "Does",
+    "Am"
+   ],
+   "hint": "You want advice. And the person is I."
+  },
+  "w4-fb-024": {
+   "was": "___ Ana go to school with a fever?",
+   "level": 2,
+   "image": "",
+   "text": "Grandma’s computer doesn’t start. What ___ she do now?",
+   "pool": [
+    "should",
+    "do",
+    "is"
+   ],
+   "hint": "She needs advice. Which helper word fits she and do?"
+  },
+  "w4-should-text-001": {
+   "was": "Mia Has a Cold",
+   "level": 1,
+   "image": "",
+   "cloze": {
+    "title": "The New Kitten",
+    "text": "There is a new kitten in the house, and Pepper isn’t happy. “What [should we do|we / do]?” asks Sam. Grandpa knows a lot about cats. “You [should give|give] them two bowls,” he says. “They [shouldn’t eat|eat] from the same one.”\n\nSam wants to carry the kitten to Pepper. “No, you [shouldn’t carry|carry] it,” says Grandpa. “Pepper is scared. We [should wait|wait]. Pepper can come to the kitten.” In the evening, two cats are sleeping on one cushion!",
+    "extra": [
+     "we should do",
+     "should waits"
+    ]
+   },
+   "hint": "Read the whole text first. Who says it, and what is good for the person or the animal?"
+  },
+  "w4-should-talk-004": {
+   "was": "A Lost Dog",
+   "level": 3,
+   "cloze": {
+    "title": "A Lost Dog",
+    "talk": [
+     [
+      "Ana",
+      "Look, a dog without an owner! What [should we do|we / do]?"
+     ],
+     [
+      "Leo",
+      "[Should we take|we / take] it home?"
+     ],
+     [
+      "Ana",
+      "No, [we shouldn’t|✗]. The owner is looking for it."
+     ],
+     [
+      "Leo",
+      "You’re right. We [should read|read] the name tag first. Look, there’s a phone number!"
+     ],
+     [
+      "Ana",
+      "Great! You [should call|call] the number, and I can give the dog some water."
+     ]
+    ],
+    "extra": [
+     "we should do",
+     "should calls"
+    ]
+   },
+   "hint": "Question: helper word + who + verb. A short answer needs a person and a helper word."
+  },
+  "w4-should-halves-001": {
+   "was": "so …",
+   "level": 1,
+   "cloze": {
+    "title": "so …",
+    "list": [
+     "The milk smells bad, so [you shouldn’t drink it].",
+     "The soup is very hot, so [you should wait a few minutes].",
+     "These shoes hurt my feet, so [I shouldn’t buy them].",
+     "The guide is speaking quietly, so [we should listen carefully].",
+     "It’s a secret, so [you shouldn’t tell anyone]."
+    ],
+    "extra": [
+     "you should drink it"
+    ]
+   },
+   "hint": "Read both halves together. Look for words that belong together: drink – milk …"
+  },
+  "w4-should-halves-003": {
+   "was": "Before, after, when",
+   "level": 3,
+   "cloze": {
+    "title": "Before, after, when",
+    "list": [
+     "Before you take a photo of people, [you should ask them].",
+     "After a picnic, [you should take your trash home].",
+     "When you are lost in a big city, [you shouldn’t follow a stranger].",
+     "Before you buy a pet, [you should think about its food and its walks].",
+     "When a friend is telling a sad story, [you shouldn’t laugh]."
+    ],
+    "extra": [
+     "you should buy one now"
+    ]
+   },
+   "hint": "Which card belongs to the first half? Think about people, pets, trash …"
+  },
+  "w4-jb-001": {
+   "was": "Ana should rest in bed",
+   "level": 1,
+   "image": "",
+   "sentence": "You should write your name on your bag.",
+   "hint": "A good idea for a trip: person, helper word, action."
+  },
+  "w4-jb-002": {
+   "was": "Sam should drink lots of water",
+   "level": 1,
+   "image": "",
+   "sentence": "We shouldn’t feed the animals at the zoo.",
+   "hint": "Who? What not? Where?"
+  },
+  "w4-jb-003": {
+   "was": "Leo should go to the dentist",
+   "level": 1,
+   "sentence": "Leo should tell the dentist about his tooth.",
+   "hint": "Who talks to whom? About what?"
+  },
+  "w4-jb-004": {
+   "was": "Mia should go to the school nurse",
+   "level": 1,
+   "image": "",
+   "sentence": "Mia should ask her neighbor for the key.",
+   "hint": "ask somebody for something"
+  },
+  "w4-jb-005": {
+   "was": "Ana should take some medicine",
+   "level": 1,
+   "image": "",
+   "sentence": "The explorers should take a long rope.",
+   "hint": "The person has two words. The thing has three."
+  },
+  "w4-jb-006": {
+   "was": "Mia should use a tissue",
+   "level": 1,
+   "image": "",
+   "sentence": "Visitors shouldn’t touch the old paintings.",
+   "hint": "You are in a museum. Who? What not?"
+  },
+  "w4-jb-007": {
+   "was": "Ana should cover her mouth",
+   "level": 1,
+   "image": "",
+   "sentence": "Ana should give the ball back.",
+   "hint": "It isn’t her ball. What is good advice?",
+   "addAnswer": [
+    "Ana should give back the ball"
+   ]
+  },
+  "w4-jb-008": {
+   "was": "Leo should put on a bandage",
+   "level": 1,
+   "image": "d-sorry",
+   "sentence": "Ana should listen to her sad friend.",
+   "hint": "listen + a small word + a person"
+  },
+  "w4-jb-009": {
+   "was": "Mia should stay at home",
+   "level": 2,
+   "sentence": "We should take the homework to Mia.",
+   "hint": "First the thing, then the person."
+  },
+  "w4-jb-010": {
+   "was": "Ana should wash her hands",
+   "level": 2,
+   "image": "",
+   "sentence": "You should keep your passport in a safe place.",
+   "hint": "What? And where? The place comes last."
+  },
+  "w4-jb-011": {
+   "was": "Leo shouldn't share a drink",
+   "level": 1,
+   "image": "",
+   "sentence": "You shouldn’t open the oven too early.",
+   "hint": "The time words stand at the end."
+  },
+  "w4-jb-012": {
+   "was": "Ana shouldn't go to school with a fever",
+   "level": 2,
+   "image": "",
+   "sentence": "The campers shouldn’t leave food outside their tent.",
+   "hint": "Bears like snacks! Who? What not? Where?"
+  },
+  "w4-jb-013": {
+   "was": "Leo shouldn't eat lots of candy",
+   "level": 3,
+   "sentence": "Leo shouldn’t hide the candy from his sister.",
+   "hint": "hide something from somebody"
+  },
+  "w4-jb-014": {
+   "was": "Ana shouldn't sneeze on people",
+   "level": 2,
+   "image": "",
+   "sentence": "You shouldn’t believe everything on the internet.",
+   "hint": "What shouldn’t you believe? The place comes last."
+  },
+  "w4-jb-015": {
+   "was": "Sam shouldn't eat with dirty hands",
+   "level": 2,
+   "image": "",
+   "sentence": "Sam shouldn’t wear his new shoes on the beach.",
+   "hint": "A small word goes before new."
+  },
+  "w4-jb-016": {
+   "was": "Ana shouldn't touch used tissues",
+   "level": 1,
+   "image": "",
+   "sentence": "We shouldn’t pick flowers in the national park.",
+   "hint": "What? Then where?"
+  },
+  "w4-jb-017": {
+   "was": "Should I go to the doctor",
+   "level": 1,
+   "image": "",
+   "sentence": "Should I answer this strange message?",
+   "hint": "The helper word opens the question."
+  },
+  "w4-jb-018": {
+   "was": "Should I go to school with a fever",
+   "level": 2,
+   "image": "",
+   "sentence": "What should I say on the phone?",
+   "hint": "Question word, helper word, person …"
+  },
+  "w4-jb-019": {
+   "was": "Should Leo go to the dentist",
+   "level": 2,
+   "image": "",
+   "sentence": "Where should Leo put the wet umbrella?",
+   "hint": "Which word asks for a place? wet describes a thing."
+  },
+  "w4-jb-020": {
+   "was": "Should Ana take some medicine",
+   "level": 2,
+   "image": "",
+   "sentence": "Who should we invite to the party?",
+   "hint": "You ask about the guests."
+  },
+  "w4-jb-021": {
+   "was": "Should we share a drink",
+   "level": 2,
+   "image": "",
+   "sentence": "When should we feed the baby turtles?",
+   "hint": "You ask about the time. The animals come last."
+  },
+  "w4-jb-022": {
+   "was": "Should Ana rest in bed",
+   "level": 2,
+   "image": "",
+   "sentence": "Should Ana tell her friend the truth?",
+   "hint": "tell somebody something"
+  },
+  "w4-jb-023": {
+   "was": "Should Leo put on a bandage",
+   "level": 3,
+   "image": "",
+   "sentence": "Which shirt should I wear to the wedding?",
+   "hint": "Which + thing stay together at the start."
+  },
+  "w4-should-order-001": {
+   "was": "The children should wear hats",
+   "level": 1,
+   "sentence": "The children should help in the garden.",
+   "hint": "Who? What? Where?"
+  },
+  "w4-should-order-002": {
+   "was": "I should brush my teeth",
+   "level": 1,
+   "sentence": "I should save some money for the trip.",
+   "hint": "Save what? What for?"
+  },
+  "w4-should-order-003": {
+   "was": "Leo should rest for an hour",
+   "level": 3,
+   "sentence": "Leo should count to ten before he answers.",
+   "hint": "Two parts with a time word between them.",
+   "addAnswer": [
+    "Before he answers Leo should count to ten"
+   ]
+  },
+  "w4-should-order-004": {
+   "was": "Mia should tell the teacher",
+   "level": 1,
+   "sentence": "Mia should write a thank-you letter.",
+   "hint": "She has a nice present from her uncle."
+  },
+  "w4-should-order-005": {
+   "was": "We should open the window",
+   "level": 1,
+   "sentence": "We should buy the tickets before the trip.",
+   "hint": "What first? The word before starts the last part."
+  },
+  "w4-should-order-006": {
+   "was": "My friends should play outside",
+   "level": 2,
+   "sentence": "My friends shouldn’t shout at the referee.",
+   "hint": "shout + a small word + person"
+  },
+  "w4-should-order-007": {
+   "was": "Ana should drink warm tea",
+   "level": 1,
+   "sentence": "Ana should practice the song with her sister.",
+   "hint": "What does she practice? Who with?"
+  },
+  "w4-should-order-008": {
+   "was": "Sam should take a shower",
+   "level": 1,
+   "sentence": "Sam should check his bike before the race.",
+   "hint": "First the action, then the time."
+  },
+  "w4-should-order-009": {
+   "was": "Leo shouldn’t eat more candy",
+   "level": 2,
+   "sentence": "Leo shouldn’t stay up late before the exam.",
+   "hint": "stay up is one action. Then two time words."
+  },
+  "w4-should-order-010": {
+   "was": "Ana shouldn’t go to school today",
+   "level": 2,
+   "sentence": "Ana shouldn’t believe the man on the phone.",
+   "hint": "Which man? The last three words tell you."
+  },
+  "w4-should-order-012": {
+   "was": "You shouldn’t run in the classroom",
+   "level": 1,
+   "sentence": "You shouldn’t copy your friend’s homework.",
+   "hint": "Whose homework is it?"
+  },
+  "w4-should-order-013": {
+   "was": "Sam shouldn’t run today",
+   "level": 1,
+   "sentence": "Sam shouldn’t play loud music on the bus.",
+   "hint": "What kind of music? Where?"
+  },
+  "w4-should-order-014": {
+   "was": "Mia shouldn’t shout",
+   "level": 2,
+   "sentence": "Mia shouldn’t worry about one small mistake.",
+   "hint": "worry + a small word …"
+  },
+  "w4-should-order-015": {
+   "was": "They shouldn’t share a bottle",
+   "level": 1,
+   "sentence": "They shouldn’t swim near the big rocks.",
+   "hint": "The dangerous place comes last."
+  },
+  "w4-should-order-016": {
+   "was": "I shouldn’t watch TV all night",
+   "level": 3,
+   "sentence": "I shouldn’t spend all my money today.",
+   "hint": "all my … stay together.",
+   "addAnswer": [
+    "Today I shouldn’t spend all my money"
+   ]
+  },
+  "w4-should-order-017": {
+   "was": "Should we swim in this river",
+   "level": 1,
+   "sentence": "Should we wait for the next bus?",
+   "hint": "wait + a small word + thing"
+  },
+  "w4-should-order-018": {
+   "was": "Should Dad drink more water",
+   "level": 1,
+   "sentence": "Should Dad turn left at the bank?",
+   "hint": "First the direction, then the place."
+  },
+  "w4-should-order-019": {
+   "was": "Should I wear a coat",
+   "level": 1,
+   "sentence": "Should I bring my own sleeping bag?",
+   "hint": "my own … What do you need at camp?"
+  },
+  "w4-should-order-020": {
+   "was": "Should my brother stay up late",
+   "level": 3,
+   "sentence": "Should my brother learn the drums or the piano?",
+   "hint": "Two instruments with or between them.",
+   "addAnswer": [
+    "Should my brother learn the piano or the drums"
+   ]
+  },
+  "w4-should-order-021": {
+   "was": "Should the children cover their mouths",
+   "level": 1,
+   "sentence": "Should the children wait outside the door?",
+   "hint": "Helper word, who, action, place."
+  },
+  "w4-should-order-022": {
+   "was": "Should Ana take her temperature",
+   "level": 1,
+   "sentence": "Should Ana move to the front row?",
+   "hint": "She can’t see the board. Ask about it!"
+  },
+  "w4-should-order-023": {
+   "was": "Should Leo run today",
+   "level": 2,
+   "sentence": "Should Leo say something to the teacher?",
+   "hint": "say something + a small word + person"
+  },
+  "w4-should-order-024": {
+   "was": "Should we throw the tissue away",
+   "level": 1,
+   "sentence": "Should we put the milk in the fridge?",
+   "hint": "Put what? Where?"
+  },
+  "w4-should-order-025": {
+   "was": "Should my sister touch the oven",
+   "level": 2,
+   "sentence": "Should the baby bird go back to its nest?",
+   "hint": "The animal has three words."
+  },
+  "w4-should-order-026": {
+   "was": "Should I say sorry",
+   "level": 2,
+   "sentence": "Should I say sorry to both friends?",
+   "hint": "both comes before friends."
+  },
+  "w4-should-order-027": {
+   "was": "Should Sam open the window",
+   "level": 3,
+   "sentence": "How should we clean this old coin?",
+   "hint": "A question word opens it. this + old + …"
+  },
+  "w4-should-order-028": {
+   "was": "Should they eat with dirty hands",
+   "level": 3,
+   "sentence": "Why should they pay for the broken window?",
+   "hint": "A question word, the helper word, the people …"
+  },
+  "w4-should-order-011": {
+   "was": "We shouldn’t shout in the library",
+   "level": 1,
+   "hint": "Who? What not? The place comes last."
+  },
+  "w4-cs-001": {
+   "was": "Ana rests in bed.",
+   "level": 1,
+   "image": "",
+   "from": "Be careful with the glass!",
+   "cue": "Give the same advice. Start with You.",
+   "sentence": "You should be careful with the glass.",
+   "hint": "Put the person and the helper word before be."
+  },
+  "w4-cs-002": {
+   "was": "Sam drinks lots of water.",
+   "level": 1,
+   "image": "",
+   "from": "Leo closes the gate behind him.",
+   "cue": "There are cows in the field! Give advice with should.",
+   "sentence": "Leo should close the gate behind him.",
+   "hint": "What happens to the ending of closes?"
+  },
+  "w4-cs-003": {
+   "was": "Leo goes to the dentist.",
+   "level": 1,
+   "image": "",
+   "from": "Mia writes the new words on small cards.",
+   "cue": "A good way to learn! Give advice with should.",
+   "sentence": "Mia should write the new words on small cards.",
+   "hint": "One new word comes in, and one letter goes out."
+  },
+  "w4-cs-004": {
+   "was": "Mia uses a tissue.",
+   "level": 1,
+   "image": "",
+   "from": "Ana asks the price first.",
+   "cue": "Good advice for the market. Use should.",
+   "sentence": "Ana should ask the price first.",
+   "hint": "The verb after the helper word has no ending."
+  },
+  "w4-cs-005": {
+   "was": "Ana covers her mouth.",
+   "level": 2,
+   "image": "",
+   "from": "Ana tries the shoes on before she buys them.",
+   "cue": "A good idea! Give advice with should.",
+   "sentence": "Ana should try the shoes on before she buys them.",
+   "hint": "Only the first verb changes. What is the base form of tries?",
+   "addAnswer": [
+    "Ana should try on the shoes before she buys them."
+   ]
+  },
+  "w4-cs-006": {
+   "was": "Leo puts on a bandage.",
+   "level": 1,
+   "image": "",
+   "from": "Leo puts a note on the door.",
+   "cue": "A good idea! Give advice with should.",
+   "sentence": "Leo should put a note on the door.",
+   "hint": "Which word goes before the verb?"
+  },
+  "w4-cs-007": {
+   "was": "Leo shares a drink.",
+   "level": 1,
+   "image": "",
+   "from": "Leo writes his password on the board.",
+   "cue": "A bad idea! Give advice with shouldn’t.",
+   "sentence": "Leo shouldn’t write his password on the board.",
+   "hint": "Two changes: a new helper word and no ending."
+  },
+  "w4-cs-008": {
+   "was": "Ana goes to school with a fever.",
+   "level": 1,
+   "image": "",
+   "from": "Ana feeds the dog chocolate.",
+   "cue": "Chocolate is bad for dogs! Give advice with shouldn’t.",
+   "sentence": "Ana shouldn’t feed the dog chocolate.",
+   "hint": "What happens to the ending of feeds?"
+  },
+  "w4-cs-009": {
+   "was": "Leo eats lots of candy.",
+   "level": 1,
+   "image": "",
+   "from": "Leo leaves his bag on the stairs.",
+   "cue": "Somebody can fall! Give advice with shouldn’t.",
+   "sentence": "Leo shouldn’t leave his bag on the stairs.",
+   "hint": "Look at the verb: which letter goes away?"
+  },
+  "w4-cs-010": {
+   "was": "Ana sneezes on people.",
+   "level": 2,
+   "image": "",
+   "from": "Ana goes into the cave alone.",
+   "cue": "That is dangerous! Give advice with shouldn’t.",
+   "sentence": "Ana shouldn’t go into the cave alone.",
+   "hint": "The base form of goes has only two letters."
+  },
+  "w4-cs-011": {
+   "was": "Sam eats with dirty hands.",
+   "level": 2,
+   "image": "",
+   "from": "Sam does his homework in front of the TV.",
+   "cue": "A bad idea! Give advice with shouldn’t.",
+   "sentence": "Sam shouldn’t do his homework in front of the TV.",
+   "hint": "What is the base form of does?"
+  },
+  "w4-cs-012": {
+   "was": "Ana should rest in bed.",
+   "level": 1,
+   "image": "",
+   "from": "Ana should join the drama club.",
+   "cue": "Ask for advice (?).",
+   "sentence": "Should Ana join the drama club?",
+   "hint": "Two words change places."
+  },
+  "w4-cs-013": {
+   "was": "Leo should go to the doctor.",
+   "level": 1,
+   "image": "",
+   "from": "Leo should tell his parents about the letter.",
+   "cue": "Ask for advice (?).",
+   "sentence": "Should Leo tell his parents about the letter?",
+   "hint": "Which word comes to the front?"
+  },
+  "w4-cs-014": {
+   "was": "Ana should take some medicine.",
+   "level": 2,
+   "image": "",
+   "from": "My cousins should bring warm clothes.",
+   "cue": "Ask for advice (?).",
+   "sentence": "Should my cousins bring warm clothes?",
+   "hint": "The helper word goes before two words, not one."
+  },
+  "w4-cs-015": {
+   "was": "Sam shouldn't play football today.",
+   "level": 3,
+   "image": "",
+   "from": "We shouldn’t take the elevator.",
+   "cue": "Ask for advice. Start with Should.",
+   "sentence": "Should we take the elevator?",
+   "hint": "The question doesn’t need n’t."
+  },
+  "w4-should-change-001": {
+   "was": "The children wear hats.",
+   "level": 1,
+   "from": "Write the address on the postcard!",
+   "cue": "Give the same advice. Start with You.",
+   "sentence": "You should write the address on the postcard.",
+   "hint": "An order becomes friendly advice."
+  },
+  "w4-should-change-002": {
+   "was": "I brush my teeth.",
+   "level": 1,
+   "from": "Smile at the camera!",
+   "cue": "Give the same advice. Start with You.",
+   "sentence": "You should smile at the camera.",
+   "hint": "Which two words come before smile?"
+  },
+  "w4-should-change-003": {
+   "was": "Leo rests for an hour.",
+   "level": 2,
+   "from": "Why don’t we paint the old chairs?",
+   "cue": "Say the same idea with should. Start with We.",
+   "sentence": "We should paint the old chairs.",
+   "hint": "“Why don’t we …?” is a friendly idea, not a real question."
+  },
+  "w4-should-change-011": {
+   "was": "You bite your nails.",
+   "level": 1,
+   "from": "Don’t swim when the flag is red!",
+   "cue": "Give the same advice. Start with You.",
+   "sentence": "You shouldn’t swim when the flag is red.",
+   "hint": "Don’t … is the same idea as a negative helper word."
+  },
+  "w4-should-change-012": {
+   "was": "We leave the tap on.",
+   "level": 1,
+   "from": "Don’t put metal in the microwave!",
+   "cue": "Give the same advice. Start with You.",
+   "sentence": "You shouldn’t put metal in the microwave.",
+   "hint": "What is Don’t in a piece of advice?"
+  },
+  "w4-should-change-013": {
+   "was": "My friends eat chips every day.",
+   "level": 1,
+   "from": "Don’t pull the cat’s tail!",
+   "cue": "Give the same advice. Start with You.",
+   "sentence": "You shouldn’t pull the cat’s tail.",
+   "hint": "Give kind advice, not an order."
+  },
+  "w4-should-change-021": {
+   "was": "Leo should go to the dentist.",
+   "level": 3,
+   "from": "You should try the blue door first.",
+   "cue": "Ask for this advice. Start with Should I.",
+   "sentence": "Should I try the blue door first?",
+   "hint": "The other person says you. What do you say about yourself?"
+  },
+  "w4-should-change-022": {
+   "was": "Mia should stay in bed.",
+   "level": 3,
+   "from": "You should show your parents this message.",
+   "cue": "Ask for this advice. Start with Should I.",
+   "sentence": "Should I show my parents this message?",
+   "hint": "Two words change: you and your."
+  },
+  "w4-should-change-024": {
+   "was": "Sam should put on a bandage.",
+   "level": 2,
+   "from": "The twins shouldn’t share one sleeping bag.",
+   "cue": "Ask for advice. Start with Should.",
+   "sentence": "Should the twins share one sleeping bag?",
+   "hint": "The twins stay together after the helper word."
+  },
+  "w4-should-change-025": {
+   "was": "My brother should go to bed early.",
+   "level": 1,
+   "from": "My brother should sell his old bike.",
+   "cue": "Ask for advice (?).",
+   "sentence": "Should my brother sell his old bike?",
+   "hint": "What is the first word of the question?"
+  },
+  "w4-should-change-026": {
+   "was": "My sister should eat more fruit.",
+   "level": 2,
+   "from": "This plant should stand near the window.",
+   "cue": "Ask for advice (?).",
+   "sentence": "Should this plant stand near the window?",
+   "hint": "What comes after the helper word: the plant or stand?"
+  },
+  "w4-should-change-027": {
+   "was": "Dad should see a doctor.",
+   "level": 2,
+   "from": "Dad should park behind the bakery.",
+   "cue": "Ask for advice (?).",
+   "sentence": "Should Dad park behind the bakery?",
+   "hint": "Only the first two words change places."
+  },
+  "w4-should-change-004": {
+   "was": "Mia tells the teacher.",
+   "delete": true
+  },
+  "w4-should-change-005": {
+   "was": "We open the window.",
+   "delete": true
+  },
+  "w4-should-change-006": {
+   "was": "My friends play outside.",
+   "delete": true
+  },
+  "w4-should-change-007": {
+   "was": "Ana drinks warm tea.",
+   "delete": true
+  },
+  "w4-should-change-008": {
+   "was": "Sam takes a shower.",
+   "delete": true
+  },
+  "w4-should-change-009": {
+   "was": "Mom rests on the sofa.",
+   "delete": true
+  },
+  "w4-should-change-010": {
+   "was": "You eat breakfast.",
+   "delete": true
+  },
+  "w4-should-change-014": {
+   "was": "Ana listens to loud music.",
+   "delete": true
+  },
+  "w4-should-change-015": {
+   "was": "Sam sits in the hot sun.",
+   "delete": true
+  },
+  "w4-should-change-016": {
+   "was": "Mia swims with a fever.",
+   "delete": true
+  },
+  "w4-should-change-017": {
+   "was": "You take my medicine.",
+   "delete": true
+  },
+  "w4-should-change-018": {
+   "was": "I skip breakfast.",
+   "delete": true
+  },
+  "w4-should-change-019": {
+   "was": "Leo wears wet socks.",
+   "delete": true
+  },
+  "w4-should-change-020": {
+   "was": "They drink river water.",
+   "delete": true
+  },
+  "w4-fx-001": {
+   "was": "Mia should rests in bed.",
+   "level": 1,
+   "image": "",
+   "sentence": "You should wait for the green light.",
+   "wrongWord": "waits",
+   "rightWord": "wait",
+   "pool": [
+    "wait",
+    "waiting",
+    "to wait"
+   ],
+   "hint": "Read the verb slowly. Is there a letter too many?"
+  },
+  "w4-fx-002": {
+   "was": "Leo should goes to the doctor.",
+   "level": 1,
+   "image": "",
+   "sentence": "Leo should say thank you to the driver.",
+   "wrongWord": "says",
+   "rightWord": "say",
+   "pool": [
+    "say",
+    "saying",
+    "to say"
+   ],
+   "hint": "Leo says … But what happens after a helper word?"
+  },
+  "w4-fx-003": {
+   "was": "Ana should takes some medicine.",
+   "level": 1,
+   "image": "",
+   "sentence": "Ana should ride slowly on this road.",
+   "wrongWord": "riding",
+   "rightWord": "ride",
+   "pool": [
+    "ride",
+    "rides",
+    "to ride"
+   ],
+   "hint": "There is no am, is or are here."
+  },
+  "w4-fx-004": {
+   "was": "You shouldn’t use a tissue.",
+   "level": 1,
+   "image": "",
+   "sentence": "This snake is dangerous. You shouldn’t touch it.",
+   "wrongWord": "should",
+   "rightWord": "shouldn’t",
+   "pool": [
+    "shouldn’t",
+    "doesn’t",
+    "aren’t"
+   ],
+   "hint": "The grammar is fine, but the advice isn’t safe."
+  },
+  "w4-fx-005": {
+   "was": "You should share a drink.",
+   "level": 1,
+   "image": "",
+   "sentence": "It’s Mom’s birthday. We should make her a card.",
+   "wrongWord": "shouldn’t",
+   "rightWord": "should",
+   "pool": [
+    "should",
+    "are",
+    "does"
+   ],
+   "hint": "What makes Mom happy today?"
+  },
+  "w4-fx-006": {
+   "was": "Ana should go to school with a fever.",
+   "level": 2,
+   "image": "",
+   "sentence": "The little dog is afraid of us. We shouldn’t run to it.",
+   "wrongWord": "should",
+   "rightWord": "shouldn’t",
+   "pool": [
+    "shouldn’t",
+    "doesn’t",
+    "aren’t"
+   ],
+   "hint": "What does a scared dog need?"
+  },
+  "w4-fx-007": {
+   "was": "Leo shouldn't eats candy.",
+   "level": 1,
+   "image": "",
+   "sentence": "Leo shouldn’t play ball near the window.",
+   "wrongWord": "plays",
+   "rightWord": "play",
+   "pool": [
+    "play",
+    "playing",
+    "to play"
+   ],
+   "hint": "Leo is one person, but the helper word is already there."
+  },
+  "w4-fx-008": {
+   "was": "We should sneeze on people.",
+   "level": 2,
+   "image": "",
+   "sentence": "There is no bin here. We should take our trash home.",
+   "wrongWord": "shouldn’t",
+   "rightWord": "should",
+   "pool": [
+    "should",
+    "are",
+    "does"
+   ],
+   "hint": "No bin … So where does the trash go?"
+  },
+  "w4-fx-009": {
+   "was": "Should Leo goes to the dentist?",
+   "level": 1,
+   "image": "",
+   "sentence": "Should Leo bring his guitar to camp?",
+   "wrongWord": "brings",
+   "rightWord": "bring",
+   "pool": [
+    "bring",
+    "bringing",
+    "to bring"
+   ],
+   "hint": "In a question, the verb after the person stays simple."
+  },
+  "w4-fx-010": {
+   "was": "Should I going to the doctor?",
+   "level": 1,
+   "image": "",
+   "sentence": "Should I press the red button?",
+   "wrongWord": "pressing",
+   "rightWord": "press",
+   "pool": [
+    "press",
+    "presses",
+    "to press"
+   ],
+   "hint": "Look at the word after I."
+  },
+  "w4-should-fix-001": {
+   "was": "I should drinks some water.",
+   "level": 2,
+   "sentence": "I should finish my project first.",
+   "wrongWord": "to finish",
+   "rightWord": "finish",
+   "pool": [
+    "finish",
+    "finishes",
+    "finishing"
+   ],
+   "hint": "One card has a small word that isn’t needed."
+  },
+  "w4-should-fix-002": {
+   "was": "We shoulds wash our hands.",
+   "level": 1,
+   "sentence": "We should plant a tree in the yard.",
+   "wrongWord": "shoulds",
+   "rightWord": "should",
+   "pool": [
+    "should",
+    "should to",
+    "are should"
+   ],
+   "hint": "One word has an ending that it never takes."
+  },
+  "w4-should-fix-003": {
+   "was": "You should uses a tissue.",
+   "level": 1,
+   "sentence": "You should hold the rope with two hands.",
+   "wrongWord": "holds",
+   "rightWord": "hold",
+   "pool": [
+    "hold",
+    "holding",
+    "to hold"
+   ],
+   "hint": "Find the verb. Is it the dictionary form?"
+  },
+  "w4-should-fix-004": {
+   "was": "My sister shoulds eat more fruit.",
+   "level": 2,
+   "sentence": "My sister should try again.",
+   "wrongWord": "shoulds",
+   "rightWord": "should",
+   "pool": [
+    "should",
+    "should to",
+    "is should"
+   ],
+   "hint": "My sister is one person. Which word doesn’t care?"
+  },
+  "w4-should-fix-005": {
+   "was": "The children should wears hats.",
+   "level": 2,
+   "sentence": "The children should be back before dark.",
+   "wrongWord": "are",
+   "rightWord": "be",
+   "pool": [
+    "be",
+    "is",
+    "being"
+   ],
+   "hint": "am, is, are: what is the base form?"
+  },
+  "w4-should-fix-006": {
+   "was": "Mia shoulds tell the teacher.",
+   "level": 2,
+   "sentence": "Mia should be proud of her work.",
+   "wrongWord": "is",
+   "rightWord": "be",
+   "pool": [
+    "be",
+    "are",
+    "to be"
+   ],
+   "hint": "A helper word is there. Which form of is comes after it?"
+  },
+  "w4-should-fix-007": {
+   "was": "Ana should drinks warm tea.",
+   "level": 3,
+   "sentence": "Where should I put the wet towels?",
+   "wrongWord": "Who",
+   "rightWord": "Where",
+   "pool": [
+    "Where",
+    "What",
+    "Which"
+   ],
+   "hint": "The question asks about a place."
+  },
+  "w4-should-fix-008": {
+   "was": "You shoulds eat breakfast.",
+   "level": 2,
+   "sentence": "What should we do in an emergency?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "doing",
+    "to do"
+   ],
+   "hint": "Check the last verb, not the helper word."
+  },
+  "w4-should-fix-009": {
+   "was": "Leo shouldn’t eats more candy.",
+   "level": 1,
+   "sentence": "Leo shouldn’t leave his bike in the rain.",
+   "wrongWord": "leaving",
+   "rightWord": "leave",
+   "pool": [
+    "leave",
+    "leaves",
+    "to leave"
+   ],
+   "hint": "Is he doing it now, or is it advice?"
+  },
+  "w4-should-fix-010": {
+   "was": "You shouldn’t sneezes on people.",
+   "level": 2,
+   "sentence": "You shouldn’t lie to your best friend.",
+   "wrongWord": "don’t should",
+   "rightWord": "shouldn’t",
+   "pool": [
+    "shouldn’t",
+    "doesn’t should",
+    "not should"
+   ],
+   "hint": "Two helper words are fighting. One is enough."
+  },
+  "w4-should-fix-011": {
+   "was": "They shouldn’t shares a bottle.",
+   "level": 2,
+   "sentence": "They shouldn’t go into the old house.",
+   "wrongWord": "to go",
+   "rightWord": "go",
+   "pool": [
+    "go",
+    "goes",
+    "going"
+   ],
+   "hint": "What stands between the helper word and the verb?"
+  },
+  "w4-should-fix-012": {
+   "was": "My sister shouldn’t touches the pan.",
+   "level": 2,
+   "sentence": "My sister shouldn’t have ice cream before lunch.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "to have"
+   ],
+   "hint": "She has … What is the base form?"
+  },
+  "w4-should-fix-013": {
+   "was": "You shouldn’t bites your nails.",
+   "level": 3,
+   "sentence": "When it’s foggy, drivers should go slowly.",
+   "wrongWord": "shouldn’t",
+   "rightWord": "should",
+   "pool": [
+    "should",
+    "are",
+    "does"
+   ],
+   "hint": "Can drivers see well in the fog?"
+  },
+  "w4-should-fix-014": {
+   "was": "Ana shouldn’t listens to loud music.",
+   "level": 2,
+   "sentence": "Ana shouldn’t use Dad’s computer without asking.",
+   "wrongWord": "uses",
+   "rightWord": "use",
+   "pool": [
+    "use",
+    "using",
+    "to use"
+   ],
+   "hint": "Look at the word after the negative helper word."
+  },
+  "w4-should-fix-015": {
+   "was": "You shouldn’t takes my medicine.",
+   "level": 3,
+   "sentence": "Who should I call when I’m lost?",
+   "wrongWord": "Which",
+   "rightWord": "Who",
+   "pool": [
+    "Who",
+    "Whose",
+    "How"
+   ],
+   "hint": "The answer is “Your parents.” Which question word asks about people?"
+  },
+  "w4-should-fix-016": {
+   "was": "They shouldn’t drinks river water.",
+   "level": 2,
+   "sentence": "When should we turn the pancake?",
+   "wrongWord": "turning",
+   "rightWord": "turn",
+   "pool": [
+    "turn",
+    "turns",
+    "to turn"
+   ],
+   "hint": "The question has a helper word. The verb needs no ending."
+  },
+  "w4-should-fix-017": {
+   "was": "Should I sees a doctor?",
+   "level": 1,
+   "sentence": "Should the dog sleep in the kitchen?",
+   "wrongWord": "sleeps",
+   "rightWord": "sleep",
+   "pool": [
+    "sleep",
+    "sleeping",
+    "to sleep"
+   ],
+   "hint": "The dog sleeps … but this is a question for advice."
+  },
+  "w4-should-fix-018": {
+   "was": "Should Leo eats candy now?",
+   "level": 2,
+   "sentence": "Should Leo do his homework before dinner?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "doing",
+    "to do"
+   ],
+   "hint": "The helper word is at the front. Check the other verb."
+  },
+  "w4-should-fix-019": {
+   "was": "Should we washes the apples?",
+   "level": 1,
+   "sentence": "Should we cut the cake now?",
+   "wrongWord": "cutting",
+   "rightWord": "cut",
+   "pool": [
+    "cut",
+    "cuts",
+    "to cut"
+   ],
+   "hint": "We ask about a good idea, not about an action now."
+  },
+  "w4-should-fix-020": {
+   "was": "Should Ana goes to school?",
+   "level": 3,
+   "sentence": "What should Ana do about her noisy neighbor?",
+   "wrongWord": "is",
+   "rightWord": "should",
+   "pool": [
+    "should",
+    "has",
+    "are"
+   ],
+   "hint": "She wants advice. Which small word can’t do that?"
+  },
+  "w4-should-fix-021": {
+   "was": "Should I uses a tissue?",
+   "level": 2,
+   "sentence": "Why shouldn’t we keep wild animals?",
+   "wrongWord": "keeps",
+   "rightWord": "keep",
+   "pool": [
+    "keep",
+    "keeping",
+    "to keep"
+   ],
+   "hint": "Look between we and wild."
+  },
+  "w4-should-fix-022": {
+   "was": "Should they shares a cup?",
+   "level": 3,
+   "sentence": "Should they share the last sandwich?",
+   "wrongWord": "to share",
+   "rightWord": "share",
+   "pool": [
+    "share",
+    "shares",
+    "sharing"
+   ],
+   "hint": "They want advice. Is every little word needed?"
+  },
+  "w4-should-fix-023": {
+   "was": "Should Sam rests now?",
+   "level": 3,
+   "sentence": "The sun is going down, so we should put up the tent now.",
+   "wrongWord": "shouldn’t",
+   "rightWord": "should",
+   "pool": [
+    "should",
+    "are",
+    "is"
+   ],
+   "hint": "Is it easy to put up a tent in the dark?"
+  },
+  "w4-should-fix-024": {
+   "was": "Should Mia plays football?",
+   "level": 3,
+   "sentence": "The play is tomorrow, so Mia shouldn’t miss the last practice.",
+   "wrongWord": "should",
+   "rightWord": "shouldn’t",
+   "pool": [
+    "shouldn’t",
+    "doesn’t",
+    "isn’t"
+   ],
+   "hint": "What does an actor need the day before a play?"
+  },
+  "w4-mc-029": {
+   "was": "Leo has a toothache. What is the best advice?",
+   "level": 2,
+   "image": "",
+   "prompt": "Mia is planning a surprise party for Ana. Suddenly Ana comes into the room. What should Mia do?",
+   "options": [
+    "She should talk about something else.",
+    "She should read the guest list aloud.",
+    "She should ask Ana about the cake."
+   ],
+   "hint": "What is important for a surprise?"
+  },
+  "w4-mc-030": {
+   "was": "Ana has a fever. What is the best advice?",
+   "level": 2,
+   "image": "",
+   "prompt": "Leo is on a school trip in a big city. He looks up, and his class isn’t there. What should he do first?",
+   "options": [
+    "He should stay there and call his teacher.",
+    "He should take the next bus home.",
+    "He should look for them in every street."
+   ],
+   "hint": "How can the teacher find him easily?"
+  },
+  "w4-mc-031": {
+   "was": "Ana is sneezing. What is the best advice?",
+   "level": 3,
+   "image": "",
+   "prompt": "A ball costs five dollars. Sam gives the man ten dollars and gets eight dollars back. What should Sam do?",
+   "options": [
+    "He should give three dollars back.",
+    "He should give five dollars back.",
+    "He should ask for two more dollars."
+   ],
+   "hint": "Do the math: ten minus five …"
+  },
+  "w4-mc-032": {
+   "was": "Sam is coughing. What is the best advice?",
+   "level": 2,
+   "image": "",
+   "prompt": "Someone in an online game writes to Mia, “Let’s meet in the park! Don’t tell your parents.” What should she do?",
+   "options": [
+    "She should show the message to her parents.",
+    "She should meet the person with a friend.",
+    "She should ask for another time."
+   ],
+   "hint": "Why does this person want a secret?"
+  },
+  "w4-mc-033": {
+   "was": "Sam's knee hurts. What is the best advice?",
+   "level": 3,
+   "image": "",
+   "prompt": "Ana’s two best friends are angry with each other. Each of them wants to hear, “You are right!” What is the best advice?",
+   "options": [
+    "She should help them talk to each other.",
+    "She should say “You are right” to both.",
+    "She should choose one friend and forget the other."
+   ],
+   "hint": "Which idea is honest and good for all three?"
+  },
+  "w4-mc-034": {
+   "was": "Mia has a cold. What is the best advice?",
+   "level": 1,
+   "image": "",
+   "prompt": "Leo doesn’t like his present from Grandma. What should he say to her?",
+   "options": [
+    "“Thank you, Grandma!”",
+    "“Do you have another one?”",
+    "“Can I give it to Sam?”"
+   ],
+   "hint": "Think about Grandma’s feelings."
+  },
+  "w4-mc-035": {
+   "was": "Mia has a sore throat. What is the best advice?",
+   "level": 2,
+   "image": "",
+   "prompt": "Mia has long hair, and she wants to cook soup with Dad. What should she do before she stands at the stove?",
+   "options": [
+    "She should tie her hair back.",
+    "She should wash her hair.",
+    "She should put the hot pan on the table."
+   ],
+   "hint": "Hair and fire are not friends."
+  },
+  "w4-mc-036": {
+   "was": "Sam has a headache at school. What is the best advice?",
+   "level": 1,
+   "image": "",
+   "prompt": "A little cat is up in a very tall tree, and it can’t come down. What should the children do?",
+   "options": [
+    "They should ask an adult for help.",
+    "They should climb up after it.",
+    "They should shake the tree."
+   ],
+   "hint": "Which idea is safe for the cat and for the children?"
+  },
+  "w4-mc-037": {
+   "was": "Leo has a stomachache. What is the best advice?",
+   "level": 3,
+   "image": "",
+   "prompt": "It is 35 degrees, and a dog is alone in a closed car. What should Sam do?",
+   "options": [
+    "He should look for the owner quickly.",
+    "He should come back in an hour.",
+    "He should let the dog sleep."
+   ],
+   "hint": "How hot is it in the car?"
+  },
+  "w4-mc-038": {
+   "was": "Mia has an earache. What is the best advice?",
+   "level": 3,
+   "image": "",
+   "prompt": "Ana’s party is on Saturday, and you say yes to her. Then Leo writes, “Let’s go to the cinema on Saturday!” What should you write to Leo?",
+   "options": [
+    "“Sorry, I’m busy on Saturday. How about Sunday?”",
+    "“Yes, great! See you on Saturday!”",
+    "“Sorry, I’m sick on Saturday.”"
+   ],
+   "hint": "You have a plan with Ana. And be honest!"
+  },
+  "w4-mc-039": {
+   "was": "Sam has dirty hands. What is the best advice?",
+   "level": 1,
+   "image": "",
+   "prompt": "The class plant has brown leaves, and the soil is very dry. What should the children do?",
+   "options": [
+    "They should give it some water.",
+    "They should put it in a dark room.",
+    "They should cut off all the leaves."
+   ],
+   "hint": "Read the last words about the soil."
+  },
+  "w4-mc-040": {
+   "was": "Sam is very thirsty. What is the best advice?",
+   "level": 2,
+   "image": "",
+   "prompt": "Ana has ten dollars. She needs a school book for nine dollars, and she wants a game for eight. What is good advice?",
+   "options": [
+    "She should buy the book first.",
+    "She should buy both of them today.",
+    "She should buy the game first."
+   ],
+   "hint": "needs or wants: which is stronger?"
+  },
+  "w4-mc-041": {
+   "was": "Ana feels very hot. What is the best advice?",
+   "level": 2,
+   "image": "",
+   "prompt": "Leo’s little sister drops his robot by accident and starts to cry. What should Leo do?",
+   "options": [
+    "He should stay calm and fix it with her.",
+    "He should break one of her toys.",
+    "He should hide the robot from Mom."
+   ],
+   "hint": "by accident = she doesn’t want to do it"
+  },
+  "w4-mc-042": {
+   "was": "Ana has a used tissue. What is the best advice?",
+   "level": 2,
+   "image": "",
+   "prompt": "It is night at the camp, and Sam hears a strange noise outside the tent. What should he do?",
+   "options": [
+    "He should wake the camp leader.",
+    "He should go out alone and look.",
+    "He should shout at the noise."
+   ],
+   "hint": "Who knows the forest best?"
+  },
+  "w4-should-situation-001": {
+   "was": "Leo wants to help a friend who fell down and is crying. What should he do first?",
+   "level": 1,
+   "prompt": "A boy is on the ground next to his bike, and he is crying. What should Leo do first?",
+   "options": [
+    "He should ask, “Are you OK?”",
+    "He should take a photo of the bike.",
+    "He should ride the bike home."
+   ],
+   "hint": "First the person, then the bike."
+  },
+  "w4-should-situation-005": {
+   "was": "The soup is boiling hot, and Leo’s little brother wants to eat it now.",
+   "level": 2,
+   "prompt": "Leo wants a cheese pizza, but the waiter brings him a fish pizza. What should Leo do?",
+   "options": [
+    "He should tell the waiter politely.",
+    "He should eat it and be angry.",
+    "He should leave without a word."
+   ],
+   "hint": "The waiter can’t read his thoughts."
+  },
+  "w4-should-situation-006": {
+   "was": "Mia has a cold, but her best friend’s party is today.",
+   "level": 2,
+   "prompt": "Mia and Sam have a project together. Mia is doing everything, and Sam is only watching videos. What should Mia do first?",
+   "options": [
+    "She should talk to Sam about it.",
+    "She should do his part, too.",
+    "She should stop working on it."
+   ],
+   "hint": "Which idea can change the problem?"
+  },
+  "w4-should-situation-011": {
+   "was": "There is a lot of snow, and Ana wants to walk to school in sandals.",
+   "level": 2,
+   "prompt": "It is hot in Ana’s city, but she is flying to a snowy country today. What should she do?",
+   "options": [
+    "She should carry a warm coat with her.",
+    "She should wear her beach clothes all week.",
+    "She should leave her coat at home."
+   ],
+   "hint": "Which place is important for her clothes: here or there?"
+  },
+  "w4-should-situation-013": {
+   "was": "Leo cuts his finger on some paper. There is a little blood.",
+   "level": 3,
+   "prompt": "There is broken glass on the kitchen floor, and Sam has no shoes on. What should he do?",
+   "options": [
+    "He should stand still and call Dad.",
+    "He should pick up the glass with his hands.",
+    "He should run to his room for his shoes."
+   ],
+   "hint": "What is under his feet when he moves?"
+  },
+  "w4-should-situation-016": {
+   "was": "Ana is angry with her brother and wants to shout.",
+   "level": 2,
+   "prompt": "Ana is very angry with her brother. What should she do before she talks to him?",
+   "options": [
+    "She should stop and breathe slowly.",
+    "She should think of some bad words.",
+    "She should tell all her friends about it."
+   ],
+   "hint": "Can people talk well when they are very angry?"
+  },
+  "w4-should-situation-019": {
+   "was": "Your nose is running, and there is no tissue in your bag.",
+   "level": 1,
+   "prompt": "You are on the bus. You have a cold, but there is no tissue in your bag. What is the best idea?",
+   "options": [
+    "You should ask someone for a tissue.",
+    "You should use your sleeve.",
+    "You should use a friend’s scarf."
+   ],
+   "hint": "Be clean and polite."
+  },
+  "w4-should-finish-001": {
+   "was": "You should take an umbrella because ___.",
+   "level": 1,
+   "prompt": "You should take an umbrella because ___.",
+   "options": [
+    "the sky is very dark",
+    "the sun is shining",
+    "it is a nice present"
+   ],
+   "hint": "When do we use an umbrella?"
+  },
+  "w4-should-finish-005": {
+   "was": "When you have a fever, ___.",
+   "level": 1,
+   "prompt": "When a friend is telling you something important, ___.",
+   "options": [
+    "you should look at him and listen",
+    "you should talk about yourself",
+    "you shouldn’t say or ask anything"
+   ],
+   "hint": "How do you feel when nobody listens to you?"
+  },
+  "w4-should-finish-010": {
+   "was": "Before you cross the road, ___.",
+   "level": 2,
+   "prompt": "Before you jump into a lake, ___.",
+   "options": [
+    "you should check how deep it is",
+    "you should close your eyes",
+    "you should eat a big meal"
+   ],
+   "hint": "You can’t see the ground under the water."
+  },
+  "w4-should-finish-012": {
+   "was": "Grandma lives alone. We ___.",
+   "level": 3,
+   "prompt": "Grandma lives alone, and she loves long talks. We ___.",
+   "options": [
+    "should call her more often",
+    "should calls her more often",
+    "shouldn’t visit her at all"
+   ],
+   "hint": "A kind idea in the right form."
+  },
+  "w4-should-finish-011": {
+   "was": "Sam should practise more, but he ___.",
+   "level": 3,
+   "prompt": "Sam should practice more for the match, but he ___.",
+   "options": [
+    "shouldn’t play when his arm hurts",
+    "should practice more",
+    "shouldn’t plays when his arm hurts"
+   ],
+   "hint": "After but comes a different idea. Then check the verb."
+  },
+  "w4-should-finish-004": {
+   "was": "I want to say sorry, but I don’t know how. What ___?",
+   "level": 2,
+   "prompt": "I want to say sorry to Ana, but I don’t know how. What ___?",
+   "options": [
+    "should I say",
+    "I should say",
+    "do I should say"
+   ],
+   "hint": "It is a question. Where does I stand?"
+  },
+  "w4-should-finish-006": {
+   "was": "Ana should eat something before school. If she doesn’t, ___.",
+   "level": 2,
+   "prompt": "Ana should eat something before the long walk. If she doesn’t, ___.",
+   "options": [
+    "she can get tired and hungry",
+    "she has more energy",
+    "she can walk faster"
+   ],
+   "hint": "Food gives energy."
+  },
+  "w4-should-same-001": {
+   "was": "It’s a good idea to rest.",
+   "level": 1,
+   "prompt": "It’s a good idea to arrive early.",
+   "options": [
+    "You should arrive early.",
+    "You shouldn’t arrive early.",
+    "You are arriving early."
+   ],
+   "hint": "Which sentence gives the same advice?"
+  },
+  "w4-should-same-007": {
+   "was": "Go to the dentist, Sam!",
+   "level": 2,
+   "prompt": "Take an extra battery, Sam!",
+   "options": [
+    "Sam should take an extra battery.",
+    "Sam takes an extra battery every day.",
+    "Sam shouldn’t take an extra battery."
+   ],
+   "hint": "Is it about every day, or is it advice for now?"
+  },
+  "w4-should-same-009": {
+   "was": "Wash your hands, and then eat.",
+   "level": 2,
+   "prompt": "Read the rules, and then play.",
+   "options": [
+    "You should read the rules before you play.",
+    "You should play before you read the rules.",
+    "You shouldn’t read the rules."
+   ],
+   "hint": "Which action is first?"
+  },
+  "w4-should-same-010": {
+   "was": "Ana needs a warm coat today.",
+   "level": 2,
+   "prompt": "Ana’s coat is too thin for this weather.",
+   "options": [
+    "Ana should wear a warmer coat.",
+    "Ana should wear a thinner coat.",
+    "Ana shouldn’t wear a coat."
+   ],
+   "hint": "Is she warm or cold in this coat?"
+  },
+  "w4-should-same-004": {
+   "was": "Don’t drink that. It’s dirty.",
+   "level": 1,
+   "prompt": "Don’t drink that. It’s dirty.",
+   "options": [
+    "You shouldn’t drink that.",
+    "You should drink that.",
+    "You don’t drink that every day."
+   ],
+   "hint": "Is Don’t … good news or a warning?"
+  },
+  "w4-ld-001": {
+   "was": "Mia should rest in bed.",
+   "level": 1,
+   "statement": "Mia should stay at home today.",
+   "answer": true,
+   "explain": "True. The doctor says no to school.",
+   "hint": "What does the doctor think about school?"
+  },
+  "w4-ld-002": {
+   "was": "Mia should go to school.",
+   "level": 2,
+   "statement": "Mia should sit in her classroom today.",
+   "answer": false,
+   "explain": "False. She shouldn’t go to school. She should rest in bed.",
+   "hint": "Where is a classroom?"
+  },
+  "w4-ld-003": {
+   "was": "Mia should drink lots of water.",
+   "level": 2,
+   "statement": "Mia’s mom should put a glass of water next to the bed.",
+   "answer": true,
+   "explain": "True. Mia should rest in bed and drink lots of water.",
+   "hint": "Put two lines of the card together."
+  },
+  "w4-ld-004": {
+   "was": "Leo shouldn't eat candy.",
+   "level": 1,
+   "statement": "Leo should open a bag of candy now.",
+   "answer": false,
+   "explain": "False. He shouldn’t eat candy.",
+   "hint": "Look at the line with ✗."
+  },
+  "w4-ld-005": {
+   "was": "Leo shouldn't go to the dentist.",
+   "level": 2,
+   "statement": "Somebody should look into Leo’s mouth.",
+   "answer": true,
+   "explain": "True. He should go to the dentist.",
+   "hint": "What does a dentist do?"
+  },
+  "w4-should-decide-001": {
+   "was": "Sam should stay warm.",
+   "level": 1,
+   "statement": "Sam should put on a thick sweater.",
+   "answer": true,
+   "explain": "True. He should stay warm.",
+   "hint": "What does a thick sweater do?"
+  },
+  "w4-should-decide-002": {
+   "was": "Sam should go swimming.",
+   "level": 2,
+   "statement": "Mia should finish Sam’s drink.",
+   "answer": false,
+   "explain": "False. Sam shouldn’t share his cup.",
+   "hint": "One line is about cups."
+  },
+  "w4-should-decide-003": {
+   "was": "Sam shouldn’t share his cup.",
+   "level": 3,
+   "statement": "Sam should say no to a pool party today.",
+   "answer": true,
+   "explain": "True. He shouldn’t go swimming.",
+   "hint": "What do people do at a pool party?"
+  },
+  "w4-should-decide-004": {
+   "was": "Sam shouldn’t drink warm soup.",
+   "level": 1,
+   "statement": "Soup is a bad idea for Sam.",
+   "answer": false,
+   "explain": "False. He should drink warm soup.",
+   "hint": "Is soup next to ✓ or ✗?"
+  },
+  "w4-should-decide-005": {
+   "was": "You shouldn’t stay up until eleven.",
+   "level": 1,
+   "statement": "Ten o’clock is the best bedtime.",
+   "answer": false,
+   "explain": "False. You should go to bed at nine.",
+   "hint": "Find the time in the text."
+  },
+  "w4-should-decide-006": {
+   "was": "You should drink cola in the evening.",
+   "level": 2,
+   "statement": "At eight in the evening, water is better than cola.",
+   "answer": true,
+   "explain": "True. You shouldn’t drink cola in the evening.",
+   "hint": "Is eight o’clock in the evening or in the morning?"
+  },
+  "w4-should-decide-007": {
+   "was": "You shouldn’t use a tablet in bed.",
+   "level": 2,
+   "statement": "Your tablet should stay out of your bed.",
+   "answer": true,
+   "explain": "True. You shouldn’t take your tablet to bed.",
+   "hint": "Read the last sentence."
+  },
+  "w4-should-decide-008": {
+   "was": "You shouldn’t read a book.",
+   "level": 3,
+   "statement": "The last hour before bed is a good time for a loud action film.",
+   "answer": false,
+   "explain": "False. You should read a quiet book.",
+   "hint": "Which word describes the book?"
+  },
+  "w4-should-decide-009": {
+   "was": "Children shouldn’t go out without a hat.",
+   "level": 2,
+   "statement": "A playground without trees is the best place for the children today.",
+   "answer": false,
+   "explain": "False. They should play under the trees.",
+   "hint": "Where should they play?"
+  },
+  "w4-should-decide-010": {
+   "was": "Children should sit in the sun at noon.",
+   "level": 2,
+   "statement": "At noon, the children should look for a place without sun.",
+   "answer": true,
+   "explain": "True. They shouldn’t sit in the sun at noon.",
+   "hint": "noon = twelve o’clock"
+  },
+  "w4-should-decide-011": {
+   "was": "Dogs shouldn’t go out today.",
+   "level": 1,
+   "statement": "Leo should take his dog to the park today.",
+   "answer": false,
+   "explain": "False. Dogs should stay at home.",
+   "hint": "The last sentence is about animals."
+  },
+  "w4-should-decide-012": {
+   "was": "Children shouldn’t drink water.",
+   "level": 1,
+   "statement": "The children need something for their heads.",
+   "answer": true,
+   "explain": "True. They should wear a hat.",
+   "hint": "What do people wear on their heads?"
+  },
+  "w4-should-decide-013": {
+   "was": "You should brush your teeth in the morning and in the evening.",
+   "delete": true
+  },
+  "w4-should-decide-014": {
+   "was": "You should eat candy before bed.",
+   "delete": true
+  },
+  "w4-should-decide-015": {
+   "was": "You shouldn’t eat carrots.",
+   "delete": true
+  },
+  "w4-should-decide-016": {
+   "was": "You shouldn’t open bottles with your teeth.",
+   "delete": true
+  },
+  "w4-should-short-001": {
+   "was": "My ear hurts a lot. Should I see a doctor?",
+   "level": 1,
+   "prompt": "This fish smells bad. Should we eat it?",
+   "options": [
+    "No, we shouldn’t.",
+    "Yes, we should.",
+    "No, we don’t."
+   ],
+   "hint": "The answer uses the same helper word as the question."
+  },
+  "w4-should-short-002": {
+   "was": "Leo has a toothache. Should Leo eat candy now?",
+   "level": 1,
+   "prompt": "Leo is late, and the film is starting. Should he hurry?",
+   "options": [
+    "Yes, he should.",
+    "No, he shouldn’t.",
+    "Yes, he does."
+   ],
+   "hint": "Read the first sentence again. Is there a lot of time?"
+  },
+  "w4-should-short-003": {
+   "was": "The apples are dirty. Should we wash the apples?",
+   "level": 2,
+   "prompt": "The guide is telling us about the castle. Should we put on our headphones and listen to music?",
+   "options": [
+    "No, we shouldn’t.",
+    "Yes, we should.",
+    "No, we aren’t."
+   ],
+   "hint": "Who are we listening to?"
+  },
+  "w4-should-short-004": {
+   "was": "Ana has a fever. Should Ana go to school?",
+   "level": 2,
+   "prompt": "My parents are very tired tonight, and we can make sandwiches. Should they cook a big dinner?",
+   "options": [
+    "No, they shouldn’t.",
+    "Yes, they should.",
+    "No, we shouldn’t."
+   ],
+   "hint": "my parents = which short word?"
+  },
+  "w4-should-short-005": {
+   "was": "My nose is running. Should I use a tissue?",
+   "level": 1,
+   "prompt": "Sam asks, “Should I bring a towel to the pool?” What do you say to him?",
+   "options": [
+    "Yes, you should.",
+    "Yes, I should.",
+    "Yes, you do."
+   ],
+   "hint": "Sam says I. What do you say to Sam?"
+  },
+  "w4-should-short-006": {
+   "was": "They have colds. Should they share a cup?",
+   "level": 3,
+   "prompt": "Ana and Leo ask, “Should we wait outside?” It is raining, and the door is open. What do you say?",
+   "options": [
+    "No, you shouldn’t. Come in!",
+    "Yes, you should. Come in!",
+    "No, we shouldn’t. Go home!"
+   ],
+   "hint": "Two clues: the weather, and who you are talking to."
+  },
+  "w4-should-short-007": {
+   "was": "Sam is very tired. Should Sam rest?",
+   "level": 1,
+   "prompt": "The baby is hungry. Should Mom warm the milk?",
+   "options": [
+    "Yes, she should.",
+    "No, she shouldn’t.",
+    "Yes, she is."
+   ],
+   "hint": "What does a hungry baby want?"
+  },
+  "w4-should-short-008": {
+   "was": "Mia’s knee hurts. Should Mia play football?",
+   "level": 2,
+   "prompt": "Sam’s kite is on the electric lines above the street. Should he climb up and get it?",
+   "options": [
+    "No, he shouldn’t.",
+    "Yes, he should.",
+    "No, he isn’t."
+   ],
+   "hint": "Is a kite as important as Sam?"
+  },
+  "w4-should-short-009": {
+   "was": "The water is dirty. Should we swim in this river?",
+   "level": 1,
+   "prompt": "The river is deep, but there is a good bridge. Should we use the bridge?",
+   "options": [
+    "Yes, we should.",
+    "No, we shouldn’t.",
+    "Yes, we are."
+   ],
+   "hint": "Do you want to walk through deep water?"
+  },
+  "w4-should-short-010": {
+   "was": "It is hot, and Dad is thirsty. Should Dad drink more water?",
+   "level": 1,
+   "prompt": "The first restaurant is full, and we are very hungry. Should Dad try the restaurant next door?",
+   "options": [
+    "Yes, he should.",
+    "No, he shouldn’t.",
+    "Yes, we do."
+   ],
+   "hint": "Dad = which short word? Is there a free table here?"
+  },
+  "w4-should-short-011": {
+   "was": "It is snowing. Should I wear a coat?",
+   "level": 1,
+   "prompt": "It is 30 degrees today. Should I wear my ski jacket?",
+   "options": [
+    "No, you shouldn’t.",
+    "Yes, you should.",
+    "No, you don’t."
+   ],
+   "hint": "Where do people wear ski jackets?"
+  },
+  "w4-should-short-012": {
+   "was": "My brother has school tomorrow. Should my brother stay up late?",
+   "level": 2,
+   "prompt": "My brother can’t answer question five in the test. Should he look at his friend’s paper?",
+   "options": [
+    "No, he shouldn’t.",
+    "Yes, he should.",
+    "No, he can’t."
+   ],
+   "hint": "Is that honest? Use the helper word of the question."
+  },
+  "w4-should-short-013": {
+   "was": "The children are coughing. Should the children cover their mouths?",
+   "level": 1,
+   "prompt": "The twins are only four. Should they cross the busy road alone?",
+   "options": [
+    "No, they shouldn’t.",
+    "Yes, they should.",
+    "No, they aren’t."
+   ],
+   "hint": "How old are they?"
+  },
+  "w4-should-short-014": {
+   "was": "Ana feels very hot. Should Ana take her temperature?",
+   "level": 2,
+   "prompt": "Ana doesn’t understand the exercise, but she is shy. Should she raise her hand and ask?",
+   "options": [
+    "Yes, she should.",
+    "No, she shouldn’t.",
+    "Yes, she does."
+   ],
+   "hint": "The teacher can only help when she knows the problem."
+  },
+  "w4-should-short-015": {
+   "was": "Leo’s foot hurts. Should Leo run today?",
+   "level": 3,
+   "prompt": "Leo’s plane leaves at nine. Big airports are slow. Should he be there at five to nine?",
+   "options": [
+    "No, he shouldn’t.",
+    "Yes, he should.",
+    "No, it shouldn’t."
+   ],
+   "hint": "Five to nine: how many minutes before the plane leaves?"
+  },
+  "w4-should-short-016": {
+   "was": "It is a used tissue. Should we throw the tissue away?",
+   "level": 1,
+   "prompt": "This bottle is empty, and there is a recycling bin over there. Should we use the bin?",
+   "options": [
+    "Yes, we should.",
+    "No, we shouldn’t.",
+    "Yes, we do."
+   ],
+   "hint": "What is a recycling bin for?"
+  },
+  "w4-should-short-017": {
+   "was": "The oven is hot. Should my sister touch the oven?",
+   "level": 3,
+   "prompt": "The cake needs thirty minutes in the oven, but the kitchen clock only shows five minutes. Should my sister take it out now?",
+   "options": [
+    "No, she shouldn’t.",
+    "Yes, she should.",
+    "No, it shouldn’t."
+   ],
+   "hint": "Do the math. Then: my sister = which short word?"
+  },
+  "w4-should-short-018": {
+   "was": "I broke my friend’s pencil. Should I say sorry?",
+   "level": 1,
+   "prompt": "I have two concert tickets, and my cousin loves music. Should I invite her?",
+   "options": [
+    "Yes, you should.",
+    "No, you shouldn’t.",
+    "Yes, she does."
+   ],
+   "hint": "You have one ticket too many. And I → …"
+  },
+  "w4-should-short-019": {
+   "was": "The room is very hot. Should Sam open the window?",
+   "level": 3,
+   "prompt": "The house is full of guests, and the cat is hiding under the sofa. Should the children pull it out?",
+   "options": [
+    "No, they shouldn’t.",
+    "Yes, they should.",
+    "No, it shouldn’t."
+   ],
+   "hint": "Why is the cat hiding? And who is the question about?"
+  },
+  "w4-should-short-020": {
+   "was": "They were in the garden. Should they eat with dirty hands?",
+   "level": 2,
+   "prompt": "Pepper isn’t eating or drinking today. Should it see the vet?",
+   "options": [
+    "Yes, it should.",
+    "No, it shouldn’t.",
+    "Yes, it is."
+   ],
+   "hint": "Is this normal for a cat?"
+  },
+  "w4-cd-003": {
+   "was": "___ I go to the dentist? / Yes, you should.",
+   "level": 1,
+   "image": "",
+   "lines": [
+    [
+     "Leo",
+     "___ should I sit?"
+    ],
+    [
+     "Ms. Rosa",
+     "Next to Ana. That chair is free."
+    ]
+   ],
+   "options": [
+    "Where",
+    "When",
+    "Who"
+   ],
+   "hint": "Look at the answer: is it a time, a place or a person?"
+  },
+  "w4-cd-004": {
+   "was": "Should I go to school today? / ___ You have a fever.",
+   "level": 2,
+   "image": "",
+   "lines": [
+    [
+     "Ana",
+     "Should I throw away this old phone?"
+    ],
+    [
+     "Dad",
+     "___ Mr. Kaya can fix it."
+    ]
+   ],
+   "options": [
+    "No, you shouldn’t.",
+    "Yes, you should.",
+    "No, I shouldn’t."
+   ],
+   "hint": "What can Mr. Kaya do with the phone?"
+  },
+  "w4-cd-006": {
+   "was": "My leg hurts. / That's too ___. You should go to the nurse.",
+   "level": 1,
+   "lines": [
+    [
+     "Sam",
+     "My leg hurts. Should I ride home?"
+    ],
+    [
+     "Mia",
+     "No! You ___ here. I can call your dad."
+    ]
+   ],
+   "options": [
+    "should wait",
+    "shouldn’t wait",
+    "should waits"
+   ],
+   "hint": "Mia says no to the bike. So what is her advice?"
+  },
+  "w4-cd-010": {
+   "was": "Can I have some of your juice? / Sorry, I have a cold. We ___ share drinks.",
+   "level": 3,
+   "image": "",
+   "lines": [
+    [
+     "Ana",
+     "This photo of you is so funny! It’s online now."
+    ],
+    [
+     "Leo",
+     "Oh no! You ___ me before you post a photo."
+    ]
+   ],
+   "options": [
+    "should ask",
+    "shouldn’t ask",
+    "should asking"
+   ],
+   "hint": "Is Leo happy about it?"
+  },
+  "w4-should-dialogue-001": {
+   "was": "My tooth hurts. / You ___ go to the dentist.",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "My story is only three lines long."
+    ],
+    [
+     "Ms. Rosa",
+     "Then you ___ more about the dragon."
+    ]
+   ],
+   "options": [
+    "should write",
+    "shouldn’t write",
+    "should writes"
+   ],
+   "hint": "Three lines: long or short?"
+  },
+  "w4-should-dialogue-002": {
+   "was": "I’m so tired today. / You ___ go to bed late.",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "I don’t know anybody at my new school."
+    ],
+    [
+     "Dad",
+     "You ___ afraid. It’s the first day for everyone."
+    ]
+   ],
+   "options": [
+    "shouldn’t be",
+    "should be",
+    "shouldn’t are"
+   ],
+   "hint": "Dad wants to help Mia. What is the base form of are?"
+  },
+  "w4-should-dialogue-003": {
+   "was": "___ I wear my boots? / Yes, you should. It’s raining.",
+   "level": 1,
+   "lines": [
+    [
+     "Ana",
+     "___ I pack my boots?"
+    ],
+    [
+     "Mom",
+     "Yes, you should. There is snow in the mountains."
+    ]
+   ],
+   "options": [
+    "Should",
+    "Do",
+    "Am"
+   ],
+   "hint": "Read Mom’s answer. The question starts with the same word."
+  },
+  "w4-should-dialogue-004": {
+   "was": "Should I drink this water? / ___ It’s dirty!",
+   "level": 1,
+   "lines": [
+    [
+     "Sam",
+     "What a nice dog! Should I pet it?"
+    ],
+    [
+     "Leo",
+     "___ The sign says, “It bites!”"
+    ]
+   ],
+   "options": [
+    "No, you shouldn’t.",
+    "Yes, you should.",
+    "No, it shouldn’t."
+   ],
+   "hint": "Read the sign. Then: Sam says I, Leo says …"
+  },
+  "w4-should-dialogue-005": {
+   "was": "Mia has a fever. What ___ she do? / She should rest.",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "Mia’s guitar is broken. What ___ she do?"
+    ],
+    [
+     "Grandpa",
+     "She should bring it to me. I can fix it."
+    ]
+   ],
+   "options": [
+    "should",
+    "does",
+    "is"
+   ],
+   "hint": "Read Grandpa’s answer. Is it about every day, or is it advice?"
+  },
+  "w4-should-dialogue-006": {
+   "was": "There is a test tomorrow. / Then we ___ study today.",
+   "level": 3,
+   "lines": [
+    [
+     "Ana",
+     "Look! The museum is closed on Mondays."
+    ],
+    [
+     "Sam",
+     "Then we ___ there today. It’s Monday!"
+    ]
+   ],
+   "options": [
+    "shouldn’t go",
+    "should go",
+    "shouldn’t goes"
+   ],
+   "hint": "Closed or open today?"
+  },
+  "w4-should-dialogue-009": {
+   "was": "I broke Mia’s pencil. / You should ___ sorry.",
+   "level": 1,
+   "lines": [
+    [
+     "Ana",
+     "Mia’s pencil is in two pieces, and it’s my fault."
+    ],
+    [
+     "Dad",
+     "You should ___ her a new one."
+    ]
+   ],
+   "options": [
+    "buy",
+    "buys",
+    "buying"
+   ],
+   "hint": "After the helper word, use the dictionary form."
+  },
+  "w4-should-dialogue-010": {
+   "was": "It’s very cold. / You should ___ a coat.",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "I don’t know this English word."
+    ],
+    [
+     "Ana",
+     "You should ___ it up in the dictionary."
+    ]
+   ],
+   "options": [
+    "look",
+    "looks",
+    "to look"
+   ],
+   "hint": "Which form comes after the helper word?"
+  },
+  "w4-should-story-006": {
+   "was": "What was Leo’s biggest mistake at night?",
+   "level": 2,
+   "prompt": "What is Leo’s biggest mistake on Friday night?",
+   "options": [
+    "He goes to bed without brushing his teeth.",
+    "He comes home from a party.",
+    "He talks to his sister in the kitchen."
+   ],
+   "hint": "Which thing does the dentist say “never” about?"
+  },
+  "w4-should-story-008": {
+   "was": "Which sentence is true about Leo at the end?",
+   "level": 3,
+   "prompt": "How does Leo change in this story?",
+   "options": [
+    "First he wants all the candy, and then he shares it.",
+    "First he likes his sister, and then he is angry with her.",
+    "First he is afraid of the dentist, and then he laughs."
+   ],
+   "hint": "Compare Friday night with the last lines."
+  },
+  "w4-should-story-011": {
+   "was": "What does Ana think Sam should do?",
+   "level": 2,
+   "prompt": "What does Ana think Sam should do?",
+   "options": [
+    "Tell the coach about his leg",
+    "Play only for ten minutes",
+    "Keep it a secret until tomorrow"
+   ],
+   "hint": "What does an honest person do?"
+  },
+  "w4-should-story-014": {
+   "was": "Why should Sam come to the match?",
+   "level": 3,
+   "prompt": "Why does the coach want Sam at the match?",
+   "options": [
+    "Sam can help his friends in other ways.",
+    "Sam can run a little at the end.",
+    "The doctor is at the match, too."
+   ],
+   "hint": "Look at what Sam does the next day."
+  },
+  "w4-should-story-015": {
+   "was": "What does Sam do at the match?",
+   "level": 2,
+   "prompt": "What does Sam do at the match?",
+   "options": [
+    "He cheers and gives out water.",
+    "He plays for the last ten minutes.",
+    "He stands at the gate and counts people."
+   ],
+   "hint": "Read the last part."
+  },
+  "w4-should-story-016": {
+   "was": "What can we learn from this story?",
+   "level": 3,
+   "prompt": "What can we learn from this story?",
+   "options": [
+    "We should be honest when we are hurt.",
+    "We should play when our friends need us.",
+    "We shouldn’t tell the coach about our problems."
+   ],
+   "hint": "Is Sam happy at the end? Why?"
+  },
+  "w4-should-finish-003": {
+   "was": "We should be quiet because ___.",
+   "level": 1,
+   "prompt": "We should sit down now because ___.",
+   "options": [
+    "the show is starting",
+    "the show is over",
+    "all the chairs are broken"
+   ],
+   "hint": "When do people in a theater sit down?"
+  },
+  "w4-should-situation-008": {
+   "was": "A new boy in class doesn’t speak much, and he sits alone at lunch.",
+   "level": 1,
+   "options": [
+    "You should invite him to your table.",
+    "You should wait until he talks to you.",
+    "You should talk about him with your friends."
+   ],
+   "hint": "Which idea helps him today?"
+  },
+  "w4-should-situation-014": {
+   "was": "Mia wants to pet a big dog she doesn’t know.",
+   "level": 1,
+   "options": [
+    "She should ask the owner first.",
+    "She should touch it when it isn’t looking.",
+    "She should give it her sandwich."
+   ],
+   "hint": "Who knows the dog best?"
+  },
+  "w4-should-situation-017": {
+   "was": "The team is losing 3–0, and one player wants to go home.",
+   "level": 1,
+   "hint": "What does the rest of the team need?"
+  },
+  "w4-should-situation-018": {
+   "was": "Leo spills juice on Mia’s drawing. She doesn’t see it.",
+   "level": 1,
+   "hint": "Which idea is honest?"
+  },
+  "w4-should-situation-003": {
+   "was": "Sam finds a phone on a bench in the park.",
+   "level": 1,
+   "hint": "Somebody is looking for this phone now.",
+   "options": [
+    "He should give it to an adult.",
+    "He should take it home.",
+    "He should play a game on it."
+   ]
+  },
+  "w4-should-situation-020": {
+   "was": "Mom has a headache, and Sam wants to practise the drums.",
+   "level": 1,
+   "hint": "Are drums good for a headache?"
+  },
+  "w4-should-finish-002": {
+   "was": "Leo’s back hurts, so ___.",
+   "level": 1,
+   "hint": "What makes a bad back worse?"
+  },
+  "w4-should-finish-008": {
+   "was": "Mia’s shoes are too small. She should ___.",
+   "level": 1,
+   "hint": "Small shoes hurt. What does she need?"
+  },
+  "w4-should-finish-009": {
+   "was": "We shouldn’t feed the ducks bread because ___.",
+   "hint": "Which half is a real reason: what the ducks like, their color or their health?"
+  },
+  "w4-should-finish-013": {
+   "was": "You should put the milk in the fridge, or ___.",
+   "level": 2,
+   "hint": "or = if you don’t. What does warm milk do?"
+  },
+  "w4-should-same-003": {
+   "was": "My advice for Leo: more sleep!",
+   "level": 1,
+   "hint": "Does Leo sleep enough now?"
+  },
+  "w4-should-same-006": {
+   "was": "What is your advice for me?",
+   "level": 1,
+   "hint": "You want help. Which question asks for a good idea?"
+  },
+  "w4-should-same-008": {
+   "was": "Too much candy is bad for Mia.",
+   "level": 2,
+   "hint": "too much = more than is good"
+  },
+  "w4-should-same-005": {
+   "was": "Is it a good idea for me to call her?",
+   "level": 2,
+   "hint": "You aren’t sure. You want to hear yes or no."
+  },
+  "w4-should-dialogue-007": {
+   "was": "Look, a baby bird! Can I touch it? / No, you ___ touch it. It’s scared.",
+   "hint": "How does the little bird feel?"
+  },
+  "w4-should-dialogue-008": {
+   "was": "Should Leo play today? / ___ His foot is fine now.",
+   "hint": "Does his foot still hurt?"
+  },
+  "w4-cd-002": {
+   "was": "What should I do? / ___",
+   "hint": "Which idea is kind to a throat that hurts?",
+   "options": [
+    "You should rest and drink warm water.",
+    "You should talk loudly all day.",
+    "Yes, I do."
+   ]
+  },
+  "w4-should-situation-004": {
+   "was": "Ana’s eyes hurt. She is on her tablet for four hours every day.",
+   "level": 1,
+   "hint": "What makes her eyes tired?"
+  },
+  "w4-should-same-011": {
+   "was": "It isn’t kind to laugh at people.",
+   "level": 1
+  },
+  "w4-should-situation-015": {
+   "was": "It is hot, and the class is on a long walk. Sam’s bottle is empty.",
+   "level": 3
+  },
+  "w4-should-story-010": {
+   "was": "What does Sam want at first?",
+   "level": 3
+  },
+  "w4-should-situation-009": {
+   "was": "Grandpa can’t find his glasses, and he wants to take his medicine.",
+   "level": 3
+  }
+ },
+ "add": [
+  {
+   "bank": "should-text",
+   "type": "cloze",
+   "level": 2,
+   "title": "Robo-Chef: Read This First!",
+   "text": "Hello! I am your new kitchen robot. You [should put|put] me on a flat table. You [shouldn’t wash|wash] me under the tap, because I have a computer inside. A soft, dry cloth is fine.\n\nYour little brother [shouldn’t play|play] with my buttons when the oven is on. You [should tell|tell] me what you like, and I can cook it. One more thing: we [should be|be] friends. I love jokes!",
+   "extra": [
+    "should tells",
+    "should are"
+   ],
+   "hint": "Look at the small words in brackets. Is it advice to do it or not to do it?"
+  },
+  {
+   "bank": "should-text",
+   "type": "cloze",
+   "level": 3,
+   "title": "The Night Train",
+   "talk": [
+    [
+     "Sam",
+     "Our train leaves at nine. When [should we be|we / be] at the station?"
+    ],
+    [
+     "Mom",
+     "At half past eight. We [shouldn’t run|run] with these big bags."
+    ],
+    [
+     "Sam",
+     "Where [should I put|I / put] my passport?"
+    ],
+    [
+     "Mom",
+     "In your jacket. You [shouldn’t leave|leave] it on the seat."
+    ],
+    [
+     "Sam",
+     "And [should Pepper come|Pepper / come] with us?"
+    ],
+    [
+     "Mom",
+     "On a train, all night? Poor cat! Grandpa [should look|look] after it."
+    ]
+   ],
+   "extra": [
+    "I should put",
+    "should looks"
+   ],
+   "hint": "First find the questions: helper word + who + verb. Then read the reasons."
+  },
+  {
+   "bank": "should-text",
+   "type": "cloze",
+   "level": 2,
+   "title": "Messages from Camp",
+   "text": "Dear Dad, It’s raining, and our tent is near the river. [Should we move|we / move] it? Leo says we [should wait|wait] until the morning. Sam\n\nDear Sam, No! You [shouldn’t wait|wait]. You [should put|put] the tent on the hill now. And your shoes [shouldn’t stay|stay] outside tonight! Love, Dad\n\nDear Dad, We are on the hill, and it’s dry here. What [should we do|we / do] with the frog in Leo’s shoe? Sam",
+   "extra": [
+    "We should move",
+    "shouldn’t stays"
+   ],
+   "hint": "Who asks for advice, and who gives it? Read what Dad thinks about Leo’s idea."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 1,
+   "from": "Sam wears a life jacket on the boat.",
+   "sentence": "Sam should wear a life jacket on the boat.",
+   "extra": [
+    "shouldn’t",
+    "wears"
+   ],
+   "hint": "What helps you when you fall into the water?",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 1,
+   "from": "Mia puts her ice cream in her pocket.",
+   "sentence": "Mia shouldn’t put her ice cream in her pocket.",
+   "extra": [
+    "should",
+    "puts"
+   ],
+   "hint": "Think about her pocket in five minutes.",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 2,
+   "from": "Leo reads messages while he is crossing the street.",
+   "sentence": "Leo shouldn’t read messages while he is crossing the street.",
+   "extra": [
+    "should",
+    "reads"
+   ],
+   "hint": "Where are his eyes, and where are the cars?",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 1,
+   "from": "Ana knocks before she opens the door.",
+   "sentence": "Ana should knock before she opens the door.",
+   "extra": [
+    "shouldn’t",
+    "knocks"
+   ],
+   "hint": "Is it polite or not? Change only the first verb.",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 1,
+   "from": "My friends sing loudly in the hospital.",
+   "sentence": "My friends shouldn’t sing loudly in the hospital.",
+   "extra": [
+    "should",
+    "don’t"
+   ],
+   "hint": "What do the people there need?",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 1,
+   "from": "The goalkeeper watches the ball.",
+   "sentence": "The goalkeeper should watch the ball.",
+   "extra": [
+    "shouldn’t",
+    "watches"
+   ],
+   "hint": "What is a goalkeeper’s job? Then look at the ending.",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 2,
+   "from": "The guests take off their wet shoes at the door.",
+   "sentence": "The guests should take off their wet shoes at the door.",
+   "extra": [
+    "shouldn’t",
+    "don’t"
+   ],
+   "hint": "Think about the clean floor.",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t.",
+   "also": [
+    "The guests should take their wet shoes off at the door."
+   ]
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 1,
+   "from": "Sam leaves the fridge door open.",
+   "sentence": "Sam shouldn’t leave the fridge door open.",
+   "extra": [
+    "should",
+    "leaves"
+   ],
+   "hint": "What happens to the cold food?",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 1,
+   "from": "Grandpa climbs the tall tree in his slippers.",
+   "sentence": "Grandpa shouldn’t climb the tall tree in his slippers.",
+   "extra": [
+    "should",
+    "climbs"
+   ],
+   "hint": "Look at the shoes and at the tree.",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 2,
+   "from": "Mia saves her work before she turns off the computer.",
+   "sentence": "Mia should save her work before she turns off the computer.",
+   "extra": [
+    "shouldn’t",
+    "saves"
+   ],
+   "hint": "What happens to work that isn’t saved?",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 2,
+   "from": "We build our sandcastle far from the waves.",
+   "sentence": "We should build our sandcastle far from the waves.",
+   "extra": [
+    "shouldn’t",
+    "don’t"
+   ],
+   "hint": "What can waves do to sand?",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 2,
+   "from": "Leo goes near the baby bear.",
+   "sentence": "Leo shouldn’t go near the baby bear.",
+   "extra": [
+    "should",
+    "goes"
+   ],
+   "hint": "Where is its mother?",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 3,
+   "from": "It’s a good idea for Ana to start with the easy questions.",
+   "sentence": "Ana should start with the easy questions.",
+   "extra": [
+    "to",
+    "starts"
+   ],
+   "hint": "“It’s a good idea for … to …” is long. Make it short.",
+   "cue": "Say the same with should. Start with Ana."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 3,
+   "from": "It isn’t a good idea for us to shop without a list.",
+   "sentence": "We shouldn’t shop without a list.",
+   "extra": [
+    "us",
+    "to"
+   ],
+   "hint": "us → which word at the start of a sentence?",
+   "cue": "Give the same advice. Start with We."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 3,
+   "from": "It isn’t polite to point at people.",
+   "sentence": "You shouldn’t point at people.",
+   "extra": [
+    "to",
+    "isn’t"
+   ],
+   "hint": "not polite = good advice or bad advice?",
+   "cue": "Give the same advice. Start with You."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 3,
+   "from": "My advice for Leo: less talking and more listening!",
+   "sentence": "Leo should talk less and listen more.",
+   "extra": [
+    "talking",
+    "listening"
+   ],
+   "hint": "Two verbs, one helper word. No endings!",
+   "cue": "Make one sentence. Start with Leo."
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 1,
+   "from": "The bus driver should stop **at the museum**.",
+   "sentence": "Where should the bus driver stop?",
+   "extra": [
+    "What",
+    "stops"
+   ],
+   "hint": "The underlined words are a place."
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 1,
+   "from": "Ana should wear **a blue dress** to the wedding.",
+   "sentence": "What should Ana wear to the wedding?",
+   "extra": [
+    "Who",
+    "wears"
+   ],
+   "hint": "Is it a person, a place or a thing?"
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 1,
+   "from": "They should leave **at six o’clock**.",
+   "sentence": "When should they leave?",
+   "extra": [
+    "Where",
+    "do"
+   ],
+   "hint": "The underlined words are a time.",
+   "also": [
+    "What time should they leave?"
+   ]
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 2,
+   "from": "Sam should call **his coach**.",
+   "sentence": "Who should Sam call?",
+   "extra": [
+    "What",
+    "calls"
+   ],
+   "hint": "You want to know the person."
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 2,
+   "from": "**Leo** should open the door.",
+   "sentence": "Who should open the door?",
+   "extra": [
+    "What",
+    "opens"
+   ],
+   "hint": "The question word takes Leo’s place. Nothing else moves."
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 2,
+   "from": "We should take the early train **because the museum is full at noon**.",
+   "sentence": "Why should we take the early train?",
+   "extra": [
+    "What",
+    "do"
+   ],
+   "hint": "You want to know the reason."
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 2,
+   "from": "Dad should put the tent **under the big tree**.",
+   "sentence": "Where should Dad put the tent?",
+   "extra": [
+    "Who",
+    "puts"
+   ],
+   "hint": "under … tells you the place."
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 2,
+   "from": "The players should drink **water** after the match.",
+   "sentence": "What should the players drink after the match?",
+   "extra": [
+    "Who",
+    "do"
+   ],
+   "hint": "Keep the time words at the end."
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 2,
+   "from": "We should ask **Ms. Rosa** about the trip.",
+   "sentence": "Who should we ask about the trip?",
+   "extra": [
+    "What",
+    "do"
+   ],
+   "hint": "Ms. Rosa is a person. Which question word?"
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 3,
+   "from": "You should water the cactus **on Sunday**.",
+   "sentence": "When should I water the cactus?",
+   "extra": [
+    "Where",
+    "do"
+   ],
+   "hint": "You are asking for yourself: you → I.",
+   "also": [
+    "When should you water the cactus?"
+   ]
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 3,
+   "from": "Mia shouldn’t eat the cake **because it’s for the party**.",
+   "sentence": "Why shouldn’t Mia eat the cake?",
+   "extra": [
+    "should",
+    "doesn’t"
+   ],
+   "hint": "The question keeps the negative word."
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 3,
+   "from": "You should clean your glasses **with a soft cloth**.",
+   "sentence": "How should I clean my glasses?",
+   "extra": [
+    "What",
+    "do"
+   ],
+   "hint": "with a cloth = the way you do it. Then: your → my.",
+   "also": [
+    "How should you clean your glasses?"
+   ]
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-camp",
+   "level": 2,
+   "statement": "The best place for a tent is down by the river.",
+   "answer": false,
+   "explain": "You should put your tent on high ground.",
+   "hint": "Is a river in a high place or in a low place?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-camp",
+   "level": 1,
+   "statement": "You should take a friend with you into the forest.",
+   "answer": true,
+   "explain": "You shouldn’t walk into the forest alone.",
+   "hint": "What is the opposite of alone?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-camp",
+   "level": 3,
+   "statement": "A sandwich under your pillow is a good idea at camp.",
+   "answer": false,
+   "explain": "You shouldn’t keep food in your tent.",
+   "hint": "Where is your pillow at camp?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-camp",
+   "level": 3,
+   "statement": "The nights at this camp can be dark and cold.",
+   "answer": true,
+   "explain": "You should take a flashlight and warm socks.",
+   "hint": "Why do you need the two things in the first line?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-net",
+   "level": 3,
+   "statement": "Mia’s birthday is on May 12, so “May12” is a good password for her.",
+   "answer": false,
+   "explain": "A password should be long, and it shouldn’t have your birthday in it.",
+   "hint": "Check two rules, not one."
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-net",
+   "level": 1,
+   "statement": "Sam finds a new game. He should talk to Mom before he downloads it.",
+   "answer": true,
+   "explain": "You should ask your parents before you download a game.",
+   "hint": "Look for the word download."
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-net",
+   "level": 2,
+   "statement": "You don’t know Tom123. He writes “Hi!”, so you should write “Hello!”",
+   "answer": false,
+   "explain": "You shouldn’t answer a message from a stranger.",
+   "hint": "What do we call a person we don’t know?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-net",
+   "level": 2,
+   "statement": "A password with twelve letters is better than a password with four.",
+   "answer": true,
+   "explain": "You should use a long password.",
+   "hint": "Is four letters long or short?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-guest",
+   "level": 1,
+   "statement": "The party starts at three, so you should ring the bell at four.",
+   "answer": false,
+   "explain": "You should come on time.",
+   "hint": "Is four o’clock on time?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-guest",
+   "level": 2,
+   "statement": "You are thirsty. You should ask before you take juice from the fridge.",
+   "answer": true,
+   "explain": "You shouldn’t open the fridge without asking.",
+   "hint": "Find the line about the fridge. Look at its mark."
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-guest",
+   "level": 2,
+   "statement": "After dinner, a good guest sits on the sofa and watches the others work.",
+   "answer": false,
+   "explain": "You should help with the dishes.",
+   "hint": "What work is there after dinner?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-guest",
+   "level": 2,
+   "statement": "It is half past eleven at night. A good guest is at home now or says goodbye.",
+   "answer": true,
+   "explain": "You shouldn’t stay until midnight.",
+   "hint": "How many minutes are there until midnight?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-cactus",
+   "level": 1,
+   "statement": "A cactus should live in a dark corner.",
+   "answer": false,
+   "explain": "It should stand near a sunny window.",
+   "hint": "What is the weather like in a desert?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-cactus",
+   "level": 2,
+   "statement": "A cactus needs a lot of sun and a little water.",
+   "answer": true,
+   "explain": "It should stand near a sunny window, and you shouldn’t give it a lot of water.",
+   "hint": "Check both halves of the sentence."
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-cactus",
+   "level": 2,
+   "statement": "In January, the cactus should stand next to a hot heater.",
+   "answer": false,
+   "explain": "In winter, it should be in a cool room.",
+   "hint": "Which season is January in the text?"
+  },
+  {
+   "bank": "should-decide",
+   "type": "decide",
+   "card": "should-cactus",
+   "level": 3,
+   "statement": "The cactus can hurt your fingers.",
+   "answer": true,
+   "explain": "You shouldn’t touch it without gloves.",
+   "hint": "Why do you need gloves?"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "You should count your money again."
+    ],
+    [
+     "Leo",
+     "___ Now I see it: I have twelve dollars, not ten!"
+    ]
+   ],
+   "options": [
+    "Good idea!",
+    "No, thank you.",
+    "You’re welcome."
+   ],
+   "hint": "Does Leo follow the advice?"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Dad",
+     "You should wear the yellow raincoat, Sam."
+    ],
+    [
+     "Sam",
+     "___ It’s too small. Look at my arms!"
+    ]
+   ],
+   "options": [
+    "I can’t.",
+    "Thanks, it’s perfect.",
+    "Yes, I should."
+   ],
+   "hint": "Read what Sam says after the gap. Does it fit him?"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Ana",
+     "I forget my words in every school play."
+    ],
+    [
+     "Sam",
+     "___"
+    ],
+    [
+     "Ana",
+     "That’s a great idea! I can put it in my pocket."
+    ]
+   ],
+   "options": [
+    "You should write them on a small card.",
+    "You should say them very quickly.",
+    "You shouldn’t be in the play."
+   ],
+   "hint": "What can Ana put in her pocket?"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Leo",
+     "___ should I write to?"
+    ],
+    [
+     "Mom",
+     "To your grandma. She loves letters."
+    ]
+   ],
+   "options": [
+    "Who",
+    "What",
+    "When"
+   ],
+   "hint": "What does Mom tell him: a person, a thing or a time?"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Sam",
+     "When should we turn the pancake?"
+    ],
+    [
+     "Dad",
+     "___"
+    ]
+   ],
+   "options": [
+    "When it’s brown on one side.",
+    "On the big plate.",
+    "With a wooden spoon."
+   ],
+   "hint": "The question asks about the time, not the place."
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "lines": [
+    [
+     "Ana",
+     "Why shouldn’t we tell Sam?"
+    ],
+    [
+     "Mia",
+     "___"
+    ]
+   ],
+   "options": [
+    "Because it’s a surprise.",
+    "Yes, we should.",
+    "In his room."
+   ],
+   "hint": "Why …? → a reason"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "Should we go by bus or by bike?"
+    ],
+    [
+     "Leo",
+     "___ There is no place on the bus with our big bags."
+    ]
+   ],
+   "options": [
+    "By bike.",
+    "By bus.",
+    "Yes, we should."
+   ],
+   "hint": "It is an or-question. What is the problem with the bus?"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Ana",
+     "Leo wants my help again, but I’m so busy. How should I say no?"
+    ],
+    [
+     "Dad",
+     "___"
+    ]
+   ],
+   "options": [
+    "With a smile and a reason.",
+    "Yes, you should.",
+    "Because he is your friend."
+   ],
+   "hint": "How …? → the way you do it"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "lines": [
+    [
+     "Sam",
+     "You shouldn’t eat those red berries."
+    ],
+    [
+     "Ana",
+     "___"
+    ],
+    [
+     "Sam",
+     "Because we don’t know them. They can be dangerous."
+    ]
+   ],
+   "options": [
+    "Why not?",
+    "How many?",
+    "Where are they?"
+   ],
+   "hint": "Look at the first word of Sam’s last line."
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "lines": [
+    [
+     "Leo",
+     "My brother ___ in the race today."
+    ],
+    [
+     "Mom",
+     "Why not? He’s so fast!"
+    ],
+    [
+     "Leo",
+     "His shoes are broken, and the ground is full of stones."
+    ]
+   ],
+   "options": [
+    "shouldn’t run",
+    "should run",
+    "shouldn’t runs"
+   ],
+   "hint": "Mom asks “Why not?” What does that tell you?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Sandals are too open for this path, and boots are too warm today. Leo ___.",
+   "options": [
+    "should wear his sneakers",
+    "should wear his sandals",
+    "should wear his boots"
+   ],
+   "hint": "Cross out two pairs of shoes."
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Mia’s train leaves at 10:00. The way to the station takes 30 minutes, and she needs 10 minutes for the ticket. When should she leave home?",
+   "options": [
+    "At 9:15.",
+    "At 9:30.",
+    "At 9:45."
+   ],
+   "hint": "30 minutes + 10 minutes = …"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Sam wants a pet. His sister gets sick near animals with hair. Which pet should the family choose?",
+   "options": [
+    "A fish.",
+    "A small dog.",
+    "A white cat."
+   ],
+   "hint": "Think about Sam and about his sister."
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "It is noon here. You shouldn’t call your aunt now, because ___.",
+   "options": [
+    "it’s the middle of the night in her country",
+    "she is waiting for your call",
+    "it’s lunchtime in her country, and she is free"
+   ],
+   "hint": "Which reason is a reason NOT to call?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "“You should turn it down a little. The neighbors are at home.” What is this person talking about?",
+   "options": [
+    "Loud music.",
+    "A dirty window.",
+    "A cold pizza."
+   ],
+   "hint": "What can neighbors hear?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "“You shouldn’t move now. I’m drawing your nose!” Who is speaking?",
+   "options": [
+    "An artist.",
+    "A doctor.",
+    "A football coach."
+   ],
+   "hint": "Which word in the text shows the job?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "We are having a picnic. Ana has the drinks, and Leo has the plates and cups. What should Sam bring?",
+   "options": [
+    "Sandwiches.",
+    "Lemonade.",
+    "Glasses."
+   ],
+   "hint": "What is missing?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The blue path is short, but its bridge is broken. The red path is long and safe. The green path ends at the river. The village is behind the river. Which path should we take?",
+   "options": [
+    "The red path.",
+    "The blue path.",
+    "The green path."
+   ],
+   "hint": "Where do we want to go, and how do we get over the water?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Dad says, “We shouldn’t drive in the rain, but we should be at Grandma’s at five.” It’s three o’clock and raining now. The trip takes one hour. What should the family do?",
+   "options": [
+    "Wait a little.",
+    "Leave now.",
+    "Leave at five."
+   ],
+   "hint": "The trip takes one hour. Is there some free time?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Which advice does NOT help a shy child?",
+   "options": [
+    "“You should wait until everybody speaks to you.”",
+    "“You should start with a small hello.”",
+    "“You should ask the others about their hobbies.”"
+   ],
+   "hint": "Two of them help the child to talk. One doesn’t."
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "“I shouldn’t eat this ice cream. There are nuts in it.” What do we know about Leo?",
+   "options": [
+    "Nuts are bad for him.",
+    "He doesn’t like cold food.",
+    "He wants more nuts."
+   ],
+   "hint": "Is the problem the ice cream or something in it?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "The lamp should be near the bed, but it shouldn’t stand on the floor. Where should Ana put it?",
+   "options": [
+    "On the small table by the bed.",
+    "Under the bed.",
+    "On the desk near the door."
+   ],
+   "hint": "Check both rules for every place."
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "The invitation says, “Please don’t bring presents. Bring a funny hat!” What should Ana do?",
+   "options": [
+    "She should look for a crazy hat.",
+    "She should buy a small present.",
+    "She should bring a present in a hat."
+   ],
+   "hint": "Read the first sentence of the invitation again."
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Sam is great at math, but he is bad at spelling. There is a test in both tomorrow, and he only has one hour today. He ___.",
+   "options": [
+    "should spend most of the hour on spelling",
+    "should spend the hour on math",
+    "shouldn’t study at all"
+   ],
+   "hint": "Where does he need more help?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "“Should I go left or right?” “You shouldn’t go left, and you shouldn’t go right.” What should the person do?",
+   "options": [
+    "Go straight on.",
+    "Turn left first.",
+    "Turn right first."
+   ],
+   "hint": "Two ways are wrong. Which way is still there?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Mia needs help with her project. Ana is at the dentist until seven. Sam’s phone is off until six. It is 5:55 now. What should Mia do?",
+   "options": [
+    "She should call Sam in five minutes.",
+    "She should call Ana now.",
+    "She should call Sam now."
+   ],
+   "hint": "Who is free first?"
+  },
+  {
+   "bank": "should-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The sign says, “Dogs should wait outside. Dogs that help blind people are welcome.” Which dog should wait outside?",
+   "options": [
+    "Leo’s dog with its new red ball.",
+    "The dog that shows a blind man the way.",
+    "The dog that helps a blind woman in the shop."
+   ],
+   "hint": "The rule has one exception. Find the dog without a job."
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "At the Swimming Pool",
+   "lines": [
+    "You should take a shower first.",
+    "You shouldn’t run near the water.",
+    "You should to listen to the lifeguard.",
+    "You shouldn’t push your friends.",
+    "You should wear a swimming cap."
+   ],
+   "wrong": 3,
+   "explain": "After should there is no “to”: You should listen to the lifeguard.",
+   "hint": "Look at the two words after the helper word in every line."
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "How to Make New Friends",
+   "lines": [
+    "You should smile.",
+    "You shoulds ask questions.",
+    "You should listen to the answers.",
+    "You shouldn’t talk only about yourself.",
+    "You shouldn’t be too shy."
+   ],
+   "wrong": 2,
+   "explain": "should never gets an -s: You should ask questions.",
+   "hint": "One word has an ending that it never takes."
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "Before a Long Bike Trip",
+   "lines": [
+    "You should check your tires.",
+    "You should pack some water.",
+    "You should look at the map.",
+    "You should leave your helmet at home.",
+    "You should tell someone where you are going."
+   ],
+   "wrong": 4,
+   "explain": "This is bad advice. You should wear your helmet: You shouldn’t leave your helmet at home.",
+   "hint": "The grammar is fine in every line. Which advice is dangerous?",
+   "prompt": "One line does not fit the list. Which one?"
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Tips for Your First Day at School",
+   "lines": [
+    "You should find your classroom early.",
+    "You shouldn’t runs in the halls.",
+    "You should write down new names.",
+    "You should ask a teacher when you are lost."
+   ],
+   "wrong": 2,
+   "explain": "After shouldn’t, the verb has no -s: You shouldn’t run in the halls.",
+   "hint": "Read only the verbs. Which one has an ending?"
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "A Note for the Cat Sitter",
+   "lines": [
+    "Pepper should eat at eight and at six.",
+    "You should give it fresh water, too.",
+    "Pepper shouldn’t go out at night.",
+    "You should play with it for ten minutes.",
+    "You don’t should open the windows."
+   ],
+   "wrong": 5,
+   "explain": "The negative of should is shouldn’t: You shouldn’t open the windows.",
+   "hint": "How do we make a negative sentence with this helper word?"
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Little Cook’s Rules",
+   "lines": [
+    "You should put the ice cream in the oven.",
+    "You should read the recipe first.",
+    "You should wash the vegetables.",
+    "You shouldn’t leave hot oil alone.",
+    "You should use clean bowls."
+   ],
+   "wrong": 1,
+   "explain": "Ice cream is cold food. You should put it in the freezer, not in the oven.",
+   "hint": "What happens to each food in its place?",
+   "prompt": "One line does not fit the list. Which one?"
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Questions for the Museum Guide",
+   "lines": [
+    "Where should we leave our bags?",
+    "What should we see first?",
+    "Should we stay together?",
+    "When we should be back at the bus?",
+    "Who should we ask for help?"
+   ],
+   "wrong": 4,
+   "explain": "In a question, should stands before the person: When should we be back at the bus?",
+   "hint": "Find the person in every question. What stands before it?"
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Mia’s Diary: Grandma Is Coming!",
+   "lines": [
+    "I should clean my room today.",
+    "Dad should buy some flowers.",
+    "My brother should helping me.",
+    "We shouldn’t be late at the station.",
+    "Grandma shouldn’t carry her bags."
+   ],
+   "wrong": 3,
+   "explain": "After should, use the base verb, not -ing: My brother should help me.",
+   "hint": "Look at the verb after every person."
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Save the Planet!",
+   "lines": [
+    "You should turn off the lights.",
+    "You should walk to places near your home.",
+    "You should fix old things.",
+    "You should take short showers.",
+    "You should use a new plastic bag every day."
+   ],
+   "wrong": 5,
+   "explain": "A new plastic bag every day makes a lot of trash. You should use the same bag many times.",
+   "hint": "Which idea makes more trash?",
+   "prompt": "One line does not fit the list. Which one?"
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "After the Match",
+   "lines": [
+    "You should shake hands with the other team.",
+    "The losers shouldn’t be angry.",
+    "The winners shouldn’t laugh at them.",
+    "Everybody should thanks the referee.",
+    "You should drink some water."
+   ],
+   "wrong": 4,
+   "explain": "After should, use the base verb: Everybody should thank the referee.",
+   "hint": "Is every verb in its dictionary form?"
+  },
+  {
+   "bank": "should-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Rules on the Spaceship",
+   "lines": [
+    "You should close the door behind you.",
+    "The captain shouldn’t sleep at work.",
+    "You should walk outside without a space suit.",
+    "You should hold on to something when we start.",
+    "Robots should be polite to people."
+   ],
+   "wrong": 3,
+   "explain": "There is no air in space. You shouldn’t walk outside without a space suit.",
+   "hint": "What is outside a spaceship? What isn’t there?",
+   "prompt": "One line does not fit the list. Which one?"
+  },
+  {
+   "bank": "should-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "The Phone Under the Bench",
+   "lines": [
+    [
+     "Sam",
+     "Look, there’s a phone under this bench!"
+    ],
+    [
+     "Ana",
+     "Oh! Is there a name on it?"
+    ],
+    [
+     "Sam",
+     "No, there isn’t. What should we do with it?"
+    ],
+    [
+     "Ana",
+     "We should take it to the park office."
+    ],
+    [
+     "Sam",
+     "Good idea. Where is the office?"
+    ],
+    [
+     "Ana",
+     "It’s next to the gate. Come on!"
+    ]
+   ],
+   "hint": "Every answer follows its question. Who sees the phone first?"
+  },
+  {
+   "bank": "should-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "What Should I Be?",
+   "lines": [
+    [
+     "Leo",
+     "There’s a costume party on Saturday, and I have no costume!"
+    ],
+    [
+     "Mia",
+     "You should be a pirate."
+    ],
+    [
+     "Leo",
+     "A pirate? Every boy in my class is a pirate!"
+    ],
+    [
+     "Mia",
+     "OK, then you should go as a banana."
+    ],
+    [
+     "Leo",
+     "Ha ha, a banana! But where can I find a yellow suit?"
+    ],
+    [
+     "Mia",
+     "My brother has one. I can ask him."
+    ]
+   ],
+   "hint": "First idea, then second idea. Look for words that come again."
+  },
+  {
+   "bank": "should-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "A Strange Message",
+   "lines": [
+    [
+     "Ana",
+     "Dad, look! This message says, “You have a free phone!”"
+    ],
+    [
+     "Dad",
+     "Hmm. Who is it from?"
+    ],
+    [
+     "Ana",
+     "I don’t know. There is no name, only a link."
+    ],
+    [
+     "Dad",
+     "Then you shouldn’t open the link."
+    ],
+    [
+     "Ana",
+     "OK. Should I delete the message?"
+    ],
+    [
+     "Dad",
+     "Yes, you should. Well done, Ana!"
+    ]
+   ],
+   "hint": "What does Dad ask first? What does he know after that?"
+  },
+  {
+   "bank": "should-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "At the Vet",
+   "lines": [
+    [
+     "Sam",
+     "My cat isn’t eating. What should I do?"
+    ],
+    [
+     "Vet",
+     "Is it drinking water?"
+    ],
+    [
+     "Sam",
+     "Yes, but only a little."
+    ],
+    [
+     "Vet",
+     "Let me look into its mouth. Ah, there’s a small bone!"
+    ],
+    [
+     "Sam",
+     "Oh no! Should I take it out?"
+    ],
+    [
+     "Vet",
+     "No, you shouldn’t. That’s my job!"
+    ]
+   ],
+   "hint": "The word it is important: first the cat, then the bone."
+  },
+  {
+   "bank": "should-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "Pancake Problems",
+   "lines": [
+    [
+     "Sam",
+     "Should I turn the pancake now?"
+    ],
+    [
+     "Grandpa",
+     "No, not yet. It should be brown first."
+    ],
+    [
+     "Sam",
+     "It’s brown now, Grandpa!"
+    ],
+    [
+     "Grandpa",
+     "Great! Then turn it, but slowly."
+    ],
+    [
+     "Sam",
+     "Oops! It’s on the floor."
+    ],
+    [
+     "Grandpa",
+     "Well, Pepper is happy. It loves pancakes!"
+    ]
+   ],
+   "hint": "Follow the pancake: pan, brown, floor."
+  },
+  {
+   "bank": "should-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "The Way to the Castle",
+   "lines": [
+    [
+     "Tourist",
+     "Excuse me, where is the castle?"
+    ],
+    [
+     "Leo",
+     "It’s on that high hill over there."
+    ],
+    [
+     "Tourist",
+     "Oh, that’s far! Should I walk or take a bus?"
+    ],
+    [
+     "Leo",
+     "You should take a bus."
+    ],
+    [
+     "Tourist",
+     "Which bus goes there?"
+    ],
+    [
+     "Leo",
+     "Number 7. The stop is behind you."
+    ]
+   ],
+   "hint": "A tourist asks three questions. Which one comes first?"
+  },
+  {
+   "bank": "should-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "Before the Show",
+   "lines": [
+    [
+     "Leo",
+     "My hands are shaking. I can’t go on the stage!"
+    ],
+    [
+     "Ms. Rosa",
+     "You should close your eyes and count to three."
+    ],
+    [
+     "Leo",
+     "One … two … three. OK. But what should I do when I forget a word?"
+    ],
+    [
+     "Ms. Rosa",
+     "You should look at me. I have the text here."
+    ],
+    [
+     "Leo",
+     "Thank you! That helps. Is it my turn now?"
+    ],
+    [
+     "Ms. Rosa",
+     "Yes, it is. Good luck!"
+    ]
+   ],
+   "hint": "Two problems and two pieces of advice. Which advice goes with which problem?"
+  },
+  {
+   "bank": "should-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "Three Dollars",
+   "lines": [
+    [
+     "Sam",
+     "It’s Mom’s birthday tomorrow, and I only have three dollars."
+    ],
+    [
+     "Ana",
+     "You shouldn’t buy a present. You should make something!"
+    ],
+    [
+     "Sam",
+     "But what? I can’t draw."
+    ],
+    [
+     "Ana",
+     "Can you cook?"
+    ],
+    [
+     "Sam",
+     "Yes, I can make eggs and toast."
+    ],
+    [
+     "Ana",
+     "Perfect! Then you should bring her breakfast in bed."
+    ]
+   ],
+   "hint": "What can’t Sam do? What can he do? Ana’s last idea comes from that."
+  },
+  {
+   "bank": "should-write",
+   "type": "write",
+   "level": 1,
+   "title": "Advice for a New Student",
+   "rows": [
+    [
+     "you / come early ✓",
+     "You should come early."
+    ],
+    [
+     "you / be shy ✗",
+     "You shouldn’t be shy."
+    ],
+    [
+     "you / ask questions ✓",
+     "You should ask questions."
+    ],
+    [
+     "you / forget your books ✗",
+     "You shouldn’t forget your books."
+    ]
+   ],
+   "hint": "✓ = good advice, ✗ = bad idea. Write whole sentences with a capital letter and a period."
+  },
+  {
+   "bank": "should-write",
+   "type": "write",
+   "level": 1,
+   "title": "Sam’s Robot",
+   "rows": [
+    [
+     "the robot / get wet ✗",
+     "The robot shouldn’t get wet."
+    ],
+    [
+     "Sam / read the manual ✓",
+     "Sam should read the manual."
+    ],
+    [
+     "his sister / press the red button ✗",
+     "His sister shouldn’t press the red button."
+    ],
+    [
+     "the robot / help in the kitchen ✓",
+     "The robot should help in the kitchen."
+    ]
+   ],
+   "hint": "Who is it about? The verb has no ending, also after the robot or Sam."
+  },
+  {
+   "bank": "should-write",
+   "type": "write",
+   "level": 2,
+   "title": "Good Neighbors",
+   "rows": [
+    [
+     "we / say hello ✓",
+     "We should say hello."
+    ],
+    [
+     "we / play loud music at night ✗",
+     "We shouldn’t play loud music at night.",
+     "At night we shouldn’t play loud music."
+    ],
+    [
+     "they / leave trash on the stairs ✗",
+     "They shouldn’t leave trash on the stairs."
+    ],
+    [
+     "Mr. Kaya / share his cherries ✓",
+     "Mr. Kaya should share his cherries."
+    ]
+   ],
+   "hint": "✓ and ✗ show you the helper word. Keep the other words in the same order."
+  },
+  {
+   "bank": "should-write",
+   "type": "write",
+   "level": 2,
+   "title": "Questions for the Coach",
+   "rows": [
+    [
+     "when / we / train ?",
+     "When should we train?"
+    ],
+    [
+     "what / I / wear ?",
+     "What should I wear?"
+    ],
+    [
+     "who / be / the captain ?",
+     "Who should be the captain?"
+    ],
+    [
+     "we / bring / water ?",
+     "Should we bring water?",
+     "Should we bring some water?"
+    ]
+   ],
+   "hint": "Ask for advice in every line. The helper word stands before the person. End with a question mark."
+  },
+  {
+   "bank": "should-write",
+   "type": "write",
+   "level": 2,
+   "title": "Ana Is Going to the Mountains",
+   "rows": [
+    [
+     "Ana / take a warm hat ✓",
+     "Ana should take a warm hat."
+    ],
+    [
+     "she / walk alone ✗",
+     "She shouldn’t walk alone."
+    ],
+    [
+     "she / look at the weather first ✓",
+     "She should look at the weather first."
+    ],
+    [
+     "she / follow the bears ✗",
+     "She shouldn’t follow the bears."
+    ]
+   ],
+   "hint": "Read the mark at the end of each note first."
+  },
+  {
+   "bank": "should-write",
+   "type": "write",
+   "level": 3,
+   "title": "One Problem, One Answer",
+   "rows": [
+    [
+     "Should I tell Mom? / yes",
+     "Yes, you should."
+    ],
+    [
+     "Should Leo open the letter? / no",
+     "No, he shouldn’t."
+    ],
+    [
+     "Should Ana and I wait? / yes",
+     "Yes, you should.",
+     "Yes, we should."
+    ],
+    [
+     "Should the dogs come in? / no",
+     "No, they shouldn’t."
+    ]
+   ],
+   "hint": "Write short answers. Who is the question about? Use he, they …"
+  },
+  {
+   "bank": "should-write",
+   "type": "write",
+   "level": 3,
+   "title": "From Order to Advice",
+   "rows": [
+    [
+     "Don’t run on the stairs!",
+     "You shouldn’t run on the stairs."
+    ],
+    [
+     "Open the window!",
+     "You should open the window."
+    ],
+    [
+     "Be on time!",
+     "You should be on time."
+    ],
+    [
+     "Don’t forget your ticket!",
+     "You shouldn’t forget your ticket."
+    ]
+   ],
+   "hint": "Make friendly advice from every order. Start with You."
+  },
+  {
+   "bank": "should-write",
+   "type": "write",
+   "level": 3,
+   "title": "Leo Plans a Party",
+   "rows": [
+    [
+     "where / we / dance ?",
+     "Where should we dance?"
+    ],
+    [
+     "Leo / invite his neighbors ✓",
+     "Leo should invite his neighbors."
+    ],
+    [
+     "the guests / bring presents ✗",
+     "The guests shouldn’t bring presents."
+    ],
+    [
+     "what time / the party / start ?",
+     "What time should the party start?"
+    ]
+   ],
+   "hint": "Look at the end of each note: ✓, ✗ or a question mark?"
+  },
+  {
+   "bank": "should-dialogue",
+   "type": "dialogue",
+   "level": 1,
+   "image": "g-touch",
+   "lines": [
+    [
+     "Ana",
+     "I can clean the table."
+    ],
+    [
+     "Mia",
+     "Stop! You ___ those tissues with your hands."
+    ]
+   ],
+   "options": [
+    "shouldn’t touch",
+    "should touch",
+    "shouldn’t touches"
+   ],
+   "hint": "What is on the tissues?"
+  },
+  {
+   "bank": "should-gap",
+   "type": "mcq",
+   "level": 1,
+   "image": "s-remote",
+   "prompt": "It is a sunny day, and Sam’s friends are waiting outside with a ball. He ___ on the sofa all day.",
+   "options": [
+    "shouldn’t sit",
+    "should sit",
+    "shouldn’t sits"
+   ],
+   "hint": "Where are his friends?"
+  },
+  {
+   "bank": "should-gap",
+   "type": "mcq",
+   "level": 1,
+   "image": "d-terrible",
+   "prompt": "Ana has a broken leg, so she can’t go out. Her friends ___ her at home.",
+   "options": [
+    "should visit",
+    "shouldn’t visit",
+    "should visits"
+   ],
+   "hint": "What makes a long day at home better?"
+  },
+  {
+   "bank": "should-situation",
+   "type": "mcq",
+   "level": 2,
+   "image": "y-bite",
+   "prompt": "Leo bites his nails when he is nervous. What is good advice?",
+   "options": [
+    "He should hold a small ball in his hands.",
+    "He should bite only one nail.",
+    "He should do it when nobody is looking."
+   ],
+   "hint": "Which idea gives his fingers another job?"
+  },
+  {
+   "bank": "should-situation",
+   "type": "mcq",
+   "level": 2,
+   "image": "s-drink",
+   "prompt": "Leo is sick, and he wants to give Ana his drink. What should Ana say?",
+   "options": [
+    "“No, thank you. You should drink it.”",
+    "“Yes, please. I’m thirsty.”",
+    "“Yes, but only a little.”"
+   ],
+   "hint": "Is one little sip safe when a friend is sick?"
+  },
+  {
+   "bank": "should-situation",
+   "type": "mcq",
+   "level": 1,
+   "image": "h-sick",
+   "prompt": "It is seven in the morning, and Sam feels sick. Who should he tell first?",
+   "options": [
+    "His mom or dad.",
+    "His football coach.",
+    "His friends in the class chat."
+   ],
+   "hint": "Who is at home and can help him now?"
+  },
+  {
+   "bank": "should-situation",
+   "type": "mcq",
+   "level": 1,
+   "image": "v-grateful",
+   "prompt": "Leo is on the ground, and Mia is helping him up. What should Leo say to her?",
+   "options": [
+    "“Thanks, Mia!”",
+    "“You’re welcome!”",
+    "“It’s your fault!”"
+   ],
+   "hint": "Mia is doing something nice for him."
+  },
+  {
+   "bank": "should-situation",
+   "type": "mcq",
+   "level": 3,
+   "image": "c-river",
+   "prompt": "The river water looks clean, but there are tiny germs in it. What should the children do before they drink it?",
+   "options": [
+    "They should boil it.",
+    "They should put it in a clean bottle.",
+    "They should look at it again."
+   ],
+   "hint": "Germs can’t live in very hot water."
+  },
+  {
+   "bank": "should-fill",
+   "type": "fill",
+   "level": 1,
+   "image": "c-carry",
+   "text": "This bottle is very heavy, and the way home is long. The girl ___ and rest for a minute.",
+   "pool": [
+    "should stop",
+    "shouldn’t stop",
+    "should stops"
+   ],
+   "cue": "stop",
+   "hint": "How do her arms feel?"
+  },
+  {
+   "bank": "should-order",
+   "type": "jumbled",
+   "level": 1,
+   "image": "h-headache",
+   "sentence": "Sam should tell the teacher about his headache.",
+   "hint": "Who tells whom? About what?"
+  },
+  {
+   "bank": "should-fix",
+   "type": "fix",
+   "level": 1,
+   "image": "g-spread",
+   "sentence": "Ana should turn away from Leo.",
+   "wrongWord": "turns",
+   "rightWord": "turn",
+   "pool": [
+    "turn",
+    "turning",
+    "to turn"
+   ],
+   "hint": "Check the word after the helper word."
+  },
+  {
+   "bank": "should-change",
+   "type": "change",
+   "level": 1,
+   "image": "s-card",
+   "from": "Leo and Ana make a card for their sick friend.",
+   "cue": "Good idea or bad idea? Give advice with should or shouldn’t.",
+   "sentence": "Leo and Ana should make a card for their sick friend.",
+   "extra": [
+    "shouldn’t",
+    "don’t"
+   ],
+   "hint": "How does the friend feel when the card comes?",
+   "also": [
+    "Ana and Leo should make a card for their sick friend."
+   ]
+  },
+  {
+   "bank": "should-ask",
+   "type": "change",
+   "level": 1,
+   "image": "d-get-well",
+   "from": "Ana should bring Leo **flowers**.",
+   "sentence": "What should Ana bring Leo?",
+   "also": [
+    "What should Ana bring to Leo?"
+   ],
+   "extra": [
+    "Who",
+    "brings"
+   ],
+   "hint": "Flowers are things. Which question word?"
+  }
+ ],
+ "cards": {
+  "should-camp": {
+   "title": "Camp tips",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "take a flashlight and warm socks"
+    },
+    {
+     "mark": "yes",
+     "text": "put your tent on high ground"
+    },
+    {
+     "mark": "no",
+     "text": "keep food in your tent"
+    },
+    {
+     "mark": "no",
+     "text": "walk into the forest alone"
+    }
+   ]
+  },
+  "should-net": {
+   "title": "Safe on the internet",
+   "text": "You should use a long password. You shouldn’t use your birthday in it. You should ask your parents before you download a game. You shouldn’t answer a message from a stranger."
+  },
+  "should-guest": {
+   "title": "How to be a good guest",
+   "lines": [
+    {
+     "mark": "yes",
+     "text": "come on time"
+    },
+    {
+     "mark": "yes",
+     "text": "help with the dishes"
+    },
+    {
+     "mark": "no",
+     "text": "open the fridge without asking"
+    },
+    {
+     "mark": "no",
+     "text": "stay until midnight"
+    }
+   ]
+  },
+  "should-cactus": {
+   "title": "Take care of your cactus",
+   "text": "Your cactus comes from the desert. It should stand near a sunny window. You shouldn’t give it a lot of water. In winter, it should be in a cool room. And you shouldn’t touch it without gloves!"
+  }
+ },
+ "passages": {
+  "rd-p1": {
+   "title": "Mia’s Cold",
+   "image": "h-cold",
+   "text": "Mia has a bad cold, but today is Ana’s birthday. “I should go! She’s my best friend,” says Mia. Dad looks at all the tissues on the sofa. “Ana has ten guests,” he says. “Should they all go home with a cold?”\n\nMia thinks for a minute. “No, they shouldn’t.” Then she has an idea. She puts on her party hat and calls Ana on the tablet. At the party, Ana puts the tablet on a chair next to the cake. Now Mia can sing with everyone!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Why is today a special day for Ana?",
+     "options": [
+      "It’s her birthday.",
+      "She has a new tablet.",
+      "She is well again."
+     ],
+     "hint": "Read the first sentence to the end."
+    },
+    {
+     "level": 2,
+     "prompt": "What is Dad worried about?",
+     "options": [
+      "The guests can catch Mia’s cold.",
+      "Mia has no present for Ana.",
+      "Ana’s home is too small for ten guests."
+     ],
+     "hint": "Read Dad’s question again."
+    },
+    {
+     "level": 2,
+     "prompt": "“Should they all go home with a cold?” Who are “they”?",
+     "options": [
+      "Ana’s guests",
+      "Mia and Dad",
+      "Mia and Ana"
+     ],
+     "hint": "Look at the sentence before it."
+    },
+    {
+     "level": 2,
+     "prompt": "What does Mia do after she gets her idea?",
+     "options": [
+      "She puts on a hat and calls Ana.",
+      "She takes a chair to the party.",
+      "She makes a cake for Ana."
+     ],
+     "hint": "Find the word idea and read on."
+    },
+    {
+     "level": 3,
+     "prompt": "Where is Mia when the children are singing?",
+     "options": [
+      "At home",
+      "On a chair at the party",
+      "In Ana’s kitchen"
+     ],
+     "hint": "What is on the chair: Mia or something else?"
+    },
+    {
+     "level": 3,
+     "prompt": "Which title also fits the story?",
+     "options": [
+      "A Guest on the Tablet",
+      "A Party Without a Cake",
+      "Ten Children with a Cold"
+     ],
+     "hint": "What is special about this party?"
+    }
+   ]
+  },
+  "rd-p3": {
+   "title": "Tiny Germs",
+   "image": "g-germs",
+   "text": "You can’t see them, but they are on doors, desks and pencils: germs! Are they all bad? No. Some germs live in your stomach and help you with your food. But other germs make people sick. They love dirty hands, because hands go everywhere: to a door, to a friend, to your mouth.\n\nSo what should you do? Use soap, and sing “Happy Birthday” two times while you wash. Why two times? You should wash for twenty seconds, and the song is short!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where can you find germs?",
+     "options": [
+      "On doors, desks and pencils",
+      "Only in dirty water",
+      "Only on sick people"
+     ],
+     "hint": "The text names three things in a classroom."
+    },
+    {
+     "level": 1,
+     "prompt": "Are all germs bad?",
+     "options": [
+      "No, some of them help us.",
+      "Yes, they all make us sick.",
+      "No, they are all good."
+     ],
+     "hint": "Find the question in the text and read its answer."
+    },
+    {
+     "level": 2,
+     "prompt": "Why do bad germs love hands?",
+     "options": [
+      "Hands touch many things.",
+      "Hands are warm and soft.",
+      "Hands are bigger than germs."
+     ],
+     "hint": "Read the part after because."
+    },
+    {
+     "level": 2,
+     "prompt": "Why should you sing when you wash your hands?",
+     "options": [
+      "The song shows you how long to wash.",
+      "Germs don’t like music.",
+      "It is somebody’s birthday."
+     ],
+     "hint": "How many seconds do you need?"
+    },
+    {
+     "level": 3,
+     "prompt": "Tom washes his hands for five seconds. What should he do?",
+     "options": [
+      "He should wash them longer.",
+      "He should use less soap.",
+      "He should sing the song faster."
+     ],
+     "hint": "Compare five seconds with the number in the text."
+    },
+    {
+     "level": 2,
+     "prompt": "What is this text?",
+     "options": [
+      "Facts and advice about germs",
+      "A story about a birthday party",
+      "A letter to a doctor"
+     ],
+     "hint": "Does the text tell a story, or does it explain something?"
+    }
+   ]
+  },
+  "should-tired": {
+   "title": "Tired Leo",
+   "text": "Leo is asleep on his desk again. “What’s the matter?” asks the school nurse. “I don’t know,” says Leo. “I go to bed at nine. I eat breakfast, and I don’t play games at night.”\n\nThe nurse doesn’t understand. “Who sleeps in your room?” she asks. “Only Coco, my new kitten,” says Leo. “It plays with my feet all night.”\n\nThe nurse laughs. “You are doing everything right, Leo! But you should close your door at night. And Coco should sleep in the kitchen!”",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where is Leo sleeping at the start of the story?",
+     "options": [
+      "At school",
+      "In his bed",
+      "In the kitchen"
+     ],
+     "hint": "Who talks to him, and where does she work?"
+    },
+    {
+     "level": 1,
+     "prompt": "Which good thing does Leo do?",
+     "options": [
+      "He goes to bed at nine.",
+      "He closes his bedroom door.",
+      "He sleeps after breakfast."
+     ],
+     "hint": "Read Leo’s first answer."
+    },
+    {
+     "level": 2,
+     "prompt": "Why doesn’t the nurse understand the problem at first?",
+     "options": [
+      "Leo does the right things, but he is tired.",
+      "Leo is speaking in his sleep.",
+      "Leo doesn’t want to talk to her."
+     ],
+     "hint": "Think: early bed, breakfast, no games …"
+    },
+    {
+     "level": 2,
+     "prompt": "Why is Leo so tired?",
+     "options": [
+      "A little cat wakes him at night.",
+      "He plays games until midnight.",
+      "He is hungry in the morning."
+     ],
+     "hint": "What happens to his feet?"
+    },
+    {
+     "level": 2,
+     "prompt": "Which advice does the nurse give?",
+     "options": [
+      "Coco should sleep in another room.",
+      "Leo should go to bed at eight.",
+      "Leo should play with Coco in the evening."
+     ],
+     "hint": "Read her last words. Where should the door and the cat be?"
+    },
+    {
+     "level": 3,
+     "prompt": "Leo follows the advice tonight. How is he tomorrow?",
+     "options": [
+      "Probably not so tired",
+      "Probably angry with the nurse",
+      "Probably late for school"
+     ],
+     "hint": "What can he do all night when the door is closed?"
+    }
+   ]
+  },
+  "should-picnic": {
+   "title": "The Class Picnic",
+   "text": "Dear parents,\n\nOur picnic is on Friday in Green Park. Your child should bring a hat, some water and one thing to share. The children shouldn’t bring glass bottles, because little children play in the park, too. And please don’t pack bread for the ducks! It is bad for them.\n\nWe are walking to the park, so everybody should wear good shoes. After lunch, we should all clean up together. Rain? Then we eat in the school gym!\n\nMs. Rosa",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Who is the letter for?",
+     "options": [
+      "The parents",
+      "The children",
+      "The people in the park"
+     ],
+     "hint": "Look at the first two words."
+    },
+    {
+     "level": 2,
+     "prompt": "Which bag is right for the picnic?",
+     "options": [
+      "A hat, water in a plastic bottle and cookies for everyone",
+      "A hat, juice in a glass bottle and cookies for everyone",
+      "A hat, water in a plastic bottle and old bread for the ducks"
+     ],
+     "hint": "Check every thing in the bag. One wrong thing is enough!"
+    },
+    {
+     "level": 2,
+     "prompt": "Why shouldn’t the children bring glass bottles?",
+     "options": [
+      "Broken glass is dangerous for little children.",
+      "Glass bottles are too heavy for the bus.",
+      "The park sells drinks."
+     ],
+     "hint": "Who plays in the park, too?"
+    },
+    {
+     "level": 2,
+     "prompt": "“It is bad for them.” Who are “they”?",
+     "options": [
+      "The ducks",
+      "The small children",
+      "The parents"
+     ],
+     "hint": "Read the sentence before it."
+    },
+    {
+     "level": 2,
+     "prompt": "How does the class get to the park?",
+     "options": [
+      "On foot",
+      "By bus",
+      "In the parents’ cars"
+     ],
+     "hint": "Why are good shoes important?"
+    },
+    {
+     "level": 3,
+     "prompt": "It is raining on Friday. What happens?",
+     "options": [
+      "The class eats inside the school.",
+      "The children stay at home.",
+      "The class goes to the park after lunch."
+     ],
+     "hint": "Find the question about rain. What is a gym?"
+    }
+   ]
+  },
+  "should-olive": {
+   "bank": "should-story",
+   "long": true,
+   "title": "Ask Aunt Olive!",
+   "text": "Dear Aunt Olive,\n\nI’m new at my school. At lunch, everybody sits with their friends, and I sit alone. I want to talk to them, but then my face gets red. What should I do? Nina, 10\n\nDear Nina,\n\nYou shouldn’t start with a big group. Is there another child alone at lunch? You should sit down there and ask a question: “What are you reading?” And your red face? A good friend looks at your smile, not at your color.\n\nDear Aunt Olive,\n\nMy brother takes my things, and he never asks. Today I can’t find my best pen. Should I take his football? Tom, 11\n\nDear Tom,\n\nNo, you shouldn’t! Then he is angry, too, and you have two problems. You should tell him how you feel. You should also put your best things in a box on a high shelf. But first, you should look under your bed. Pens love to sleep there!\n\nAunt Olive",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What is Nina’s problem?",
+     "options": [
+      "She has no friends at her new school.",
+      "She doesn’t like her lunch.",
+      "Her friends are angry with her."
+     ],
+     "hint": "Where does she sit, and who with?"
+    },
+    {
+     "level": 2,
+     "prompt": "“I want to talk to them.” Who are “they”?",
+     "options": [
+      "The other children",
+      "Her teachers",
+      "Her parents"
+     ],
+     "hint": "Read the sentence before it."
+    },
+    {
+     "level": 2,
+     "prompt": "Who should Nina talk to first?",
+     "options": [
+      "One child who is alone",
+      "A big group of children",
+      "The teacher in the lunch room"
+     ],
+     "hint": "One person or many?"
+    },
+    {
+     "level": 3,
+     "prompt": "What does Aunt Olive think about a red face?",
+     "options": [
+      "It isn’t important.",
+      "It is a sign of a cold.",
+      "Nina should hide it."
+     ],
+     "hint": "Read the last two sentences of her first answer."
+    },
+    {
+     "level": 1,
+     "prompt": "What does Tom want to do?",
+     "options": [
+      "Take his brother’s football",
+      "Buy a new pen",
+      "Talk to his parents"
+     ],
+     "hint": "Read the end of Tom’s letter."
+    },
+    {
+     "level": 2,
+     "prompt": "Why is Tom’s idea bad?",
+     "options": [
+      "Then there are two problems.",
+      "The football is too old.",
+      "His brother can’t play without it."
+     ],
+     "hint": "Read the first sentence of the answer to Tom."
+    },
+    {
+     "level": 1,
+     "prompt": "Where should Tom put his best things?",
+     "options": [
+      "In a box on a high shelf",
+      "In a bag under his bed",
+      "In his brother’s room"
+     ],
+     "hint": "Look for the word shelf."
+    },
+    {
+     "level": 3,
+     "prompt": "What does Aunt Olive think at the end?",
+     "options": [
+      "Perhaps Tom’s brother doesn’t have the pen.",
+      "Tom should sleep under his bed.",
+      "Tom needs a new pen."
+     ],
+     "hint": "Where can the pen be? Then who has it?"
+    },
+    {
+     "level": 3,
+     "prompt": "What is true about both letters?",
+     "options": [
+      "The children want to know what they should do.",
+      "The children are new at their schools.",
+      "The children can’t find something."
+     ],
+     "hint": "Check every sentence for Nina and for Tom."
+    }
+   ]
+  },
+  "should-owls": {
+   "bank": "should-story",
+   "title": "Night Walk: Meet the Owls!",
+   "text": "Saturday, 8 p.m., Owl Forest. We meet at the old bridge!\n\nYou should wear dark clothes and quiet shoes. You should bring a small flashlight, but you shouldn’t point it at the owls. Bright light is bad for their eyes.\n\nYou shouldn’t bring your dog, because owls are afraid of dogs. And you shouldn’t eat chips! An owl can hear a mouse under the snow, so it can hear you, too.\n\nChildren under 12 should come with an adult. At 10 p.m., there is hot chocolate for everyone!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where does the walk start?",
+     "options": [
+      "At the old bridge",
+      "At the school",
+      "On the path near the snow"
+     ],
+     "hint": "Look at the first lines of the poster."
+    },
+    {
+     "level": 2,
+     "prompt": "Which child is ready for the walk?",
+     "options": [
+      "Ana has a black coat, soft shoes and a small flashlight.",
+      "Leo has a yellow coat, soft shoes and a small flashlight.",
+      "Sam has a black coat, soft shoes and his little dog."
+     ],
+     "hint": "Check the clothes, the shoes and the animals."
+    },
+    {
+     "level": 2,
+     "prompt": "Why shouldn’t people eat chips on the walk?",
+     "options": [
+      "Chips are noisy.",
+      "Owls like chips.",
+      "There is a big dinner later."
+     ],
+     "hint": "What can an owl do very well?"
+    },
+    {
+     "level": 2,
+     "prompt": "“Bright light is bad for their eyes.” Whose eyes?",
+     "options": [
+      "The owls’ eyes",
+      "The children’s eyes",
+      "The dogs’ eyes"
+     ],
+     "hint": "Who is the walk about?"
+    },
+    {
+     "level": 3,
+     "prompt": "Sam is ten. He wants to go on the walk. What should he do?",
+     "options": [
+      "Ask his dad to come, too",
+      "Go with his friend Leo, who is ten",
+      "Wait at the bridge until ten o’clock"
+     ],
+     "hint": "Read the line about age."
+    },
+    {
+     "level": 2,
+     "prompt": "What comes last on this evening?",
+     "options": [
+      "A hot drink",
+      "The walk on the path",
+      "The meeting at the bridge"
+     ],
+     "hint": "Put the times in order."
+    }
+   ]
+  },
+  "should-volcano": {
+   "bank": "should-story",
+   "title": "The Group Chat",
+   "text": "Sam: Help! I have a problem with our volcano for the science project!\n\nAna: Is it broken?\n\nSam: No, it’s too good. There is red water on the kitchen ceiling!\n\nMia: Ha ha! You should take a photo for our project.\n\nAna: No, Sam! You should clean it before your mom comes home.\n\nSam: She is home. She’s standing behind me.\n\nAna: Oh no! Is she angry?\n\nSam: She’s laughing. She says we should do the next test in the garden.\n\nMia: Your mom is the best! We should bring her flowers.\n\nAna: And a very long ladder for you, Sam!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What is Sam’s project?",
+     "options": [
+      "A volcano",
+      "A long ladder",
+      "A garden"
+     ],
+     "hint": "Read the first message."
+    },
+    {
+     "level": 2,
+     "prompt": "What is Sam’s problem?",
+     "options": [
+      "The kitchen is dirty now.",
+      "The volcano is broken.",
+      "He can’t find his mom."
+     ],
+     "hint": "Look up! What color is the water, and where is it?"
+    },
+    {
+     "level": 1,
+     "prompt": "Who wants a photo?",
+     "options": [
+      "Mia",
+      "Ana",
+      "Sam’s mom"
+     ],
+     "hint": "Find the word photo and look at the name."
+    },
+    {
+     "level": 2,
+     "prompt": "“She’s laughing.” Who is “she”?",
+     "options": [
+      "Sam’s mom",
+      "Mia",
+      "Ana"
+     ],
+     "hint": "Who is standing behind Sam?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why should they do the next test in the garden?",
+     "options": [
+      "There is no ceiling in a garden.",
+      "The garden needs water.",
+      "The volcano is too small for the kitchen."
+     ],
+     "hint": "What gets wet in the kitchen?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Sam need a ladder?",
+     "options": [
+      "To clean the ceiling",
+      "To take a better photo",
+      "To put flowers on the volcano"
+     ],
+     "hint": "Where is the red water? Can Sam reach it?"
+    }
+   ]
+  }
+ }
+}

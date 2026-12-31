@@ -43,7 +43,7 @@ export function renderLearn(ctx) {
     isLast
       ? (nextTopic
         ? button('Next lesson', { icon: 'next', kind: 'primary', onClick: () => go(['week', week.id, 'learn', nextTopic.id, '1']) })
-        : button('Practise now', { icon: 'practise', kind: 'gold', onClick: () => go(['week', week.id, 'practise']) }))
+        : button('Practice now', { icon: 'practise', kind: 'gold', onClick: () => go(['week', week.id, 'practise']) }))
       : button('Next', { icon: 'next', kind: 'primary', onClick: () => goStep(sIndex + 1) }));
 
   // Arrow keys for the teacher (not while typing).

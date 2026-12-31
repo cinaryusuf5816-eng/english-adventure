@@ -226,16 +226,25 @@ test('Change Machine: I play → He plays, and the + − ? overview', () => {
   assert.deepEqual(all, ['Sam watches TV.', "Sam doesn't watch TV.", 'Does Sam watch TV?']);
 });
 
-test('reading: a text keeps its questions in order, and no text starts for one or two questions', () => {
+test('reading: you choose texts, and every text keeps all its questions in order', () => {
   const pool = ['a', 'b', 'c'].flatMap((p) => Array.from({ length: 8 }, (_, i) => ({ id: `${p}${i}`, type: 'reading', bank: 'story', target: 'mixed', passage: p, level: 2 })));
   const firsts = new Set();
   for (let seed = 1; seed < 30; seed++) {
-    const ten = pickQuestions(pool, { bank: 'story', count: '10', rng: makeRng(seed) });
+    const ten = pickQuestions(pool, { bank: 'story', count: '1', rng: makeRng(seed) });
     assert.equal(ten.length, 8);
     assert.deepEqual(ten.map((q) => q.id), pool.filter((q) => q.passage === ten[0].passage).map((q) => q.id));
     firsts.add(ten[0].passage);
     assert.equal(pickQuestions(pool, { bank: 'story', count: 'all', rng: makeRng(seed) }).length, 24);
-    assert.equal(pickQuestions(pool, { bank: 'story', count: '5', rng: makeRng(seed) }).length, 5);
+    assert.equal(pickQuestions(pool, { bank: 'story', count: '2', rng: makeRng(seed) }).length, 16);
   }
   assert.equal(firsts.size, 3);
+});
+
+test('is not / are not: every short form is right, a wrong person is not', () => {
+  for (const [a, b] of [["She's not playing.", "She isn't playing."], ["We're not cheering now.", "We aren't cheering now."], ["Sam's not running.", "Sam isn't running."], ['Sam is not running.', "Sam isn't running."], ["I'm not singing.", 'I am not singing.'], ["Who's singing?", 'Who is singing?']]) {
+    assert.equal(checkText(a, [b]).correct, true, `${a} = ${b}`);
+    assert.equal(checkText(b, [a]).correct, true, `${b} = ${a}`);
+  }
+  assert.equal(checkText("They isn't playing.", ["They aren't playing."]).correct, false);
+  assert.equal(checkText("Sam's bag is not here.", ["Sam's bag isn't here."]).correct, true);
 });

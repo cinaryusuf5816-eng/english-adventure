@@ -1,0 +1,5059 @@
+{
+ "keep": [
+  "w5-have-fill-009",
+  "w5-have-fill-012",
+  "w5-have-fill-016",
+  "w5-have-fill-019",
+  "w5-have-order-006",
+  "w5-have-order-008",
+  "w5-have-order-016",
+  "w5-have-order-022",
+  "w5-have-situation-001",
+  "w5-have-situation-006",
+  "w5-have-situation-008",
+  "w5-have-situation-009",
+  "w5-have-situation-013",
+  "w5-have-situation-014",
+  "w5-have-same-001",
+  "w5-have-same-003",
+  "w5-have-same-004",
+  "w5-have-same-006",
+  "w5-have-same-008",
+  "w5-have-same-010",
+  "w5-have-text-001",
+  "w5-have-text-002",
+  "w5-have-text-003",
+  "w5-have-text-004",
+  "w5-have-text-005",
+  "w5-have-text-006",
+  "w5-have-talk-001",
+  "w5-have-chart-001",
+  "w5-have-talk-002",
+  "w5-have-chart-002",
+  "w5-have-talk-003",
+  "w5-have-chart-003",
+  "w5-have-talk-004",
+  "w5-have-chart-004",
+  "w5-have-talk-005",
+  "w5-have-chart-005",
+  "w5-have-halves-001",
+  "w5-have-halves-002",
+  "w5-have-halves-003",
+  "w5-have-halves-004",
+  "w5-have-who-001",
+  "w5-have-who-002",
+  "w5-have-who-003"
+ ],
+ "fixes": {
+  "w5-have-gap-001": {
+   "was": "It is a school rule. I ___ a uniform.",
+   "level": 1,
+   "prompt": "The penguins at the zoo are hungry at four. Mr. Bell ___ them some fish.",
+   "options": [
+    "has to give",
+    "have to give",
+    "has to gives"
+   ],
+   "hint": "Mr. Bell is one person. Look at the end of the last verb, too.",
+   "image": "",
+   "explain": "The penguins at the zoo are hungry at four. Mr. Bell has to give them some fish."
+  },
+  "w5-have-gap-002": {
+   "was": "It is a rule for photo day. Leo ___ a tie.",
+   "level": 1,
+   "prompt": "There is only one microphone, so the singers ___ it.",
+   "options": [
+    "have to share",
+    "has to share",
+    "have to shares"
+   ],
+   "hint": "How many singers are there: one or more?",
+   "image": "",
+   "explain": "There is only one microphone, so the singers have to share it."
+  },
+  "w5-have-gap-003": {
+   "was": "School starts at eight. I ___ up at seven.",
+   "level": 2,
+   "prompt": "The astronaut is going outside the spaceship. She ___ her suit first.",
+   "options": [
+    "has to put on",
+    "has to take off",
+    "have to put on"
+   ],
+   "hint": "There is no air outside. Is the suit on or off?",
+   "image": "",
+   "explain": "The astronaut is going outside the spaceship. She has to put on her suit first."
+  },
+  "w5-have-gap-004": {
+   "was": "Mia lives far from school. She ___ the bus.",
+   "level": 2,
+   "prompt": "The flour is on the top shelf, and the baker is short. He ___ on a chair.",
+   "options": [
+    "has to stand",
+    "has to sit",
+    "have to stand"
+   ],
+   "hint": "How does he get the flour from up there?",
+   "image": "",
+   "explain": "The flour is on the top shelf, and the baker is short. He has to stand on a chair."
+  },
+  "w5-have-gap-005": {
+   "was": "We are riding our bikes. We ___ helmets.",
+   "level": 1,
+   "prompt": "My cousins live on a small island. They ___ to school by boat.",
+   "options": [
+    "have to go",
+    "has to go",
+    "have to goes"
+   ],
+   "hint": "Two questions: Who is it? Is the last verb in its base form?",
+   "image": "",
+   "explain": "My cousins live on a small island. They have to go to school by boat."
+  },
+  "w5-have-gap-006": {
+   "was": "The homework is for tomorrow. Ana ___ her homework.",
+   "level": 2,
+   "prompt": "The river is deep, and there is no bridge. The horses ___ to the other side.",
+   "options": [
+    "have to swim",
+    "have to walk",
+    "has to swim"
+   ],
+   "hint": "Think about the deep water. Then count the horses.",
+   "image": "",
+   "explain": "The river is deep, and there is no bridge. The horses have to swim to the other side."
+  },
+  "w5-have-gap-007": {
+   "was": "The baby is sleeping. We ___ quiet.",
+   "level": 1,
+   "prompt": "The fish tank is green and dirty. Leo ___ it this afternoon.",
+   "options": [
+    "has to clean",
+    "have to clean",
+    "has to cleans"
+   ],
+   "hint": "Say “he” for Leo. What changes?",
+   "image": "",
+   "explain": "The fish tank is green and dirty. Leo has to clean it this afternoon."
+  },
+  "w5-have-gap-008": {
+   "was": "There are toys everywhere! Sam ___ his room.",
+   "level": 1,
+   "prompt": "The cake is still wet inside. It ___ in the oven for ten more minutes.",
+   "options": [
+    "has to stay",
+    "have to stay",
+    "has to staying"
+   ],
+   "hint": "It = the cake. After “to”, the verb has no ending.",
+   "image": "",
+   "explain": "The cake is still wet inside. It has to stay in the oven for ten more minutes."
+  },
+  "w5-have-gap-009": {
+   "was": "There are many people at the bus stop. They ___ in line.",
+   "level": 2,
+   "prompt": "The guitar has only five strings. Sam ___ a new one before the concert.",
+   "options": [
+    "has to buy",
+    "has to sell",
+    "has to buys"
+   ],
+   "hint": "Something is missing. How does Sam get it?",
+   "image": "",
+   "explain": "The guitar has only five strings. Sam has to buy a new one before the concert."
+  },
+  "w5-have-gap-010": {
+   "was": "My brother has a match in the morning. He ___ to bed early.",
+   "level": 2,
+   "prompt": "My parents are at work, and my little brother is hungry. I ___ something for him.",
+   "options": [
+    "have to cook",
+    "has to cook",
+    "have to cooks"
+   ],
+   "hint": "Who is the cook tonight? Look at the word before the gap.",
+   "image": "",
+   "explain": "My parents are at work, and my little brother is hungry. I have to cook something for him."
+  },
+  "w5-have-gap-011": {
+   "was": "The film is starting. You ___ off your phone.",
+   "level": 2,
+   "prompt": "The king in our play is very old. The actor ___ slowly and use a stick.",
+   "options": [
+    "has to walk",
+    "has to run",
+    "have to walk"
+   ],
+   "hint": "How does a very old man move?",
+   "image": "",
+   "explain": "The king in our play is very old. The actor has to walk slowly and use a stick."
+  },
+  "w5-have-gap-012": {
+   "was": "My sister wants to see the board. She ___ her glasses.",
+   "level": 1,
+   "prompt": "Two players are ill today. The coach ___ two new ones.",
+   "options": [
+    "has to find",
+    "have to find",
+    "has to finding"
+   ],
+   "hint": "Two players, but how many coaches?",
+   "image": "",
+   "explain": "Two players are ill today. The coach has to find two new ones."
+  },
+  "w5-have-gap-013": {
+   "was": "It is bedtime. You ___ your teeth.",
+   "level": 1,
+   "prompt": "There is thick fog over the airport. All the planes ___ on the ground.",
+   "options": [
+    "have to stay",
+    "has to stay",
+    "have to stays"
+   ],
+   "hint": "Look at “All the planes”.",
+   "image": "",
+   "explain": "There is thick fog over the airport. All the planes have to stay on the ground."
+  },
+  "w5-have-gap-014": {
+   "was": "Dad’s restaurant is open all week. He ___ on Saturday.",
+   "level": 2,
+   "prompt": "Ana needs a pencil for the test, but she has only a pen. She ___ a pencil from Sam.",
+   "options": [
+    "has to borrow",
+    "has to lend",
+    "have to borrow"
+   ],
+   "hint": "Does the pencil go to Ana or away from her?",
+   "image": "",
+   "explain": "Ana needs a pencil for the test, but she has only a pen. She has to borrow a pencil from Sam."
+  },
+  "w5-have-gap-015": {
+   "was": "The zoo is big and busy. The children ___ with the teacher.",
+   "level": 3,
+   "prompt": "The twins' kite is in a tall tree, and their ladder is too short. They ___ a longer one.",
+   "options": [
+    "have to find",
+    "has to find",
+    "have to climb"
+   ],
+   "hint": "Do they have a longer ladder now? “One” means a ladder.",
+   "image": "",
+   "explain": "The twins' kite is in a tall tree, and their ladder is too short. They have to find a longer one."
+  },
+  "w5-have-gap-016": {
+   "was": "There is no bus to Mom’s office. She ___ to work.",
+   "level": 3,
+   "prompt": "The recipe is for two people, but six people are coming. Mom ___ three times as much rice.",
+   "options": [
+    "has to cook",
+    "have to cook",
+    "has to eat"
+   ],
+   "hint": "Two people → six people. What is Mom's job in the kitchen?",
+   "image": "",
+   "explain": "The recipe is for two people, but six people are coming. Mom has to cook three times as much rice."
+  },
+  "w5-have-gap-017": {
+   "was": "The project is for tomorrow. My friends ___ their project.",
+   "level": 1,
+   "prompt": "Our robot's battery is empty. We ___ it for two hours.",
+   "options": [
+    "have to charge",
+    "has to charge",
+    "have to charging"
+   ],
+   "hint": "Start with “We”. Then look for the base verb.",
+   "image": "",
+   "explain": "Our robot's battery is empty. We have to charge it for two hours."
+  },
+  "w5-have-gap-018": {
+   "was": "We gave Ms. Rosa our tests today. She ___ our tests.",
+   "level": 1,
+   "prompt": "The little birds are learning to fly. We ___ the cat inside today.",
+   "options": [
+    "have to keep",
+    "has to keep",
+    "have to keeps"
+   ],
+   "hint": "“We” is more than one person.",
+   "image": "",
+   "explain": "The little birds are learning to fly. We have to keep the cat inside today."
+  },
+  "w5-have-gap-019": {
+   "was": "There is paint on the desks. Mia and Sam ___ their desks.",
+   "level": 2,
+   "prompt": "The show starts at seven, and the actors need an hour for their costumes. They ___ at the theater at six.",
+   "options": [
+    "have to be",
+    "has to be",
+    "have to are"
+   ],
+   "hint": "What is the base form of am, is and are?",
+   "image": "",
+   "explain": "The show starts at seven, and the actors need an hour for their costumes. They have to be at the theater at six."
+  },
+  "w5-have-gap-020": {
+   "was": "Pepper the cat is very sick. It ___ at the vet.",
+   "level": 2,
+   "prompt": "A giraffe has very long legs, and the water is on the ground. It ___ its front legs wide to drink.",
+   "options": [
+    "has to open",
+    "has to close",
+    "have to open"
+   ],
+   "hint": "How does the tall animal get its head down to the water?",
+   "image": "",
+   "explain": "A giraffe has very long legs, and the water is on the ground. It has to open its front legs wide to drink."
+  },
+  "w5-have-gap-021": {
+   "was": "Pepper is hungry. I ___ the cat.",
+   "level": 1,
+   "prompt": "Grandpa's glasses are broken. I ___ the newspaper to him.",
+   "options": [
+    "have to read",
+    "has to read",
+    "have to reads"
+   ],
+   "hint": "The gap is about “I”, not about Grandpa.",
+   "image": "",
+   "explain": "Grandpa's glasses are broken. I have to read the newspaper to him."
+  },
+  "w5-have-gap-022": {
+   "was": "The baby gets very tired. She ___ in the afternoon.",
+   "level": 1,
+   "prompt": "The goalkeeper's gloves are wet. She ___ them before the match.",
+   "options": [
+    "has to dry",
+    "have to dry",
+    "has to dries"
+   ],
+   "hint": "She = the goalkeeper. What happens to the last verb after “to”?",
+   "image": "",
+   "explain": "The goalkeeper's gloves are wet. She has to dry them before the match."
+  },
+  "w5-have-gap-023": {
+   "was": "There is a test tomorrow. I ___ tonight.",
+   "level": 2,
+   "prompt": "Mom's phone is ringing, but she is driving. She ___ the car before she answers.",
+   "options": [
+    "has to stop",
+    "has to start",
+    "have to stop"
+   ],
+   "hint": "Is the car moving at the moment?",
+   "image": "",
+   "explain": "Mom's phone is ringing, but she is driving. She has to stop the car before she answers."
+  },
+  "w5-have-gap-024": {
+   "was": "Leo wants to ask a question in class. He ___ his hand.",
+   "level": 3,
+   "prompt": "The museum opens at ten. It is half past nine, and our class is already at the door. We ___ for thirty minutes.",
+   "options": [
+    "have to wait",
+    "has to wait",
+    "have to hurry"
+   ],
+   "hint": "Is the class early or late? Use both times.",
+   "image": "",
+   "explain": "The museum opens at ten. It is half past nine, and our class is already at the door. We have to wait for thirty minutes."
+  },
+  "w5-have-gap-025": {
+   "was": "Our shoes are full of mud. We ___ off our shoes.",
+   "level": 2,
+   "prompt": "Ana is the captain of the boat, and Sam is the cook. At noon, he ___ lunch for everybody.",
+   "options": [
+    "has to make",
+    "have to make",
+    "has to order"
+   ],
+   "hint": "“He” is the cook. How does a cook get lunch on a boat?",
+   "image": "",
+   "explain": "Ana is the captain of the boat, and Sam is the cook. At noon, he has to make lunch for everybody."
+  },
+  "w5-have-gap-026": {
+   "was": "Today is the last day. Mia ___ her library book.",
+   "level": 3,
+   "prompt": "The whole band is here, but the music is still at school. Somebody ___ back and get it.",
+   "options": [
+    "has to go",
+    "have to go",
+    "has to goes"
+   ],
+   "hint": "“Somebody” takes the same form as he or she.",
+   "image": "",
+   "explain": "The whole band is here, but the music is still at school. Somebody has to go back and get it."
+  },
+  "w5-mcq-013": {
+   "was": "The school rule says Leo must wear a uniform. Choose the correct sentence.",
+   "level": 1,
+   "prompt": "Leo and Ana go to the same school. Which sentence is right?",
+   "options": [
+    "They have to wear the same clothes.",
+    "They has to wear the same clothes.",
+    "They have to wears the same clothes."
+   ],
+   "hint": "Leo and Ana = two people.",
+   "image": "uniform",
+   "explain": "They have to wear the same clothes."
+  },
+  "w5-mcq-014": {
+   "was": "The bus driver says the children must wait in line. Choose the correct sentence.",
+   "level": 2,
+   "prompt": "The bus door is small, so the four friends are standing one behind another. Which sentence is right?",
+   "options": [
+    "They have to get on one by one.",
+    "They have to get on all together.",
+    "They has to get on one by one."
+   ],
+   "hint": "A small door: how many people go in at the same time?",
+   "image": "wait-line",
+   "explain": "They have to get on one by one."
+  },
+  "w5-mcq-015": {
+   "was": "Ana needs a pencil for the quiz. Choose the correct sentence.",
+   "level": 1,
+   "prompt": "Ana has ten questions and only ten minutes. Which sentence is right?",
+   "options": [
+    "She has to work fast.",
+    "She have to work fast.",
+    "She has to works fast."
+   ],
+   "hint": "Check two verbs in every sentence.",
+   "image": "quiz",
+   "explain": "She has to work fast."
+  },
+  "w5-mcq-016": {
+   "was": "Taking a book home? The rule says pupils must show a library card. Choose the correct sentence.",
+   "level": 2,
+   "prompt": "At the library desk, the rule is: “No card, no book!” Which sentence is right?",
+   "options": [
+    "Mia has to show her card.",
+    "Mia has to shows her card.",
+    "Mia has to buy the book."
+   ],
+   "hint": "What does the librarian want to see?",
+   "image": "check-out",
+   "explain": "Mia has to show her card."
+  },
+  "w5-mcq-020": {
+   "was": "Ask if a signed form is required for your group. Choose the correct sentence.",
+   "level": 2,
+   "prompt": "There is a line for a name on the form. Sam asks his teacher. Which question is right?",
+   "options": [
+    "Does my dad have to sign here?",
+    "Do my dad have to sign here?",
+    "Does my dad has to sign here?"
+   ],
+   "hint": "One dad. And only one word in the question shows this.",
+   "image": "form",
+   "explain": "Does my dad have to sign here?"
+  },
+  "w5-mcq-021": {
+   "was": "Ask if the school requires Leo to wear black shoes. Choose the correct sentence.",
+   "level": 1,
+   "prompt": "Sam's sneakers are orange, but the school concert is a big event. He asks his teacher about the rules. Which question is right?",
+   "options": [
+    "Do I have to wear black shoes?",
+    "Does I have to wear black shoes?",
+    "Do I have to wearing black shoes?"
+   ],
+   "hint": "How does a question with “I” begin?",
+   "image": "clothes-shoes",
+   "explain": "Do I have to wear black shoes?"
+  },
+  "w5-mcq-022": {
+   "was": "Ask the students if they need to come by boat. Choose the correct sentence.",
+   "level": 2,
+   "prompt": "There is no road to this school, only a river. You ask the pupils. Which question is right?",
+   "options": [
+    "Do you have to come by boat?",
+    "Do you have to come by bus?",
+    "Does you have to come by boat?"
+   ],
+   "hint": "What travels on a river?",
+   "image": "boat-school",
+   "explain": "Do you have to come by boat?"
+  },
+  "w5-mcq-023": {
+   "was": "Ask if Sam needs to bring a notebook. Choose the correct sentence.",
+   "level": 2,
+   "prompt": "Mia has an apple. The sign says: “No food for the giraffes!” Which sentence is right?",
+   "options": [
+    "Mia has to keep her apple in her bag.",
+    "Mia has to give her apple to a giraffe.",
+    "Mia have to keep her apple in her bag."
+   ],
+   "hint": "Read the sign again. What happens to the apple?",
+   "image": "field-trip",
+   "explain": "Mia has to keep her apple in her bag."
+  },
+  "w5-mcq-024": {
+   "was": "The rule says Ana must leave her desk clean. Choose the correct sentence.",
+   "level": 1,
+   "prompt": "Oh no, there is juice on Ana's desk! Which sentence is right?",
+   "options": [
+    "She has to wipe it up now.",
+    "She have to wipe it up now.",
+    "She has to wipes it up now."
+   ],
+   "hint": "She = one person. The last verb stays short.",
+   "image": "clean-up",
+   "explain": "She has to wipe it up now."
+  },
+  "w5-have-sentence-001": {
+   "was": "Our shoes are full of mud. Which sentence is right?",
+   "level": 1,
+   "prompt": "The tent is wet after the storm. Which sentence is right?",
+   "options": [
+    "We have to dry it in the sun.",
+    "We has to dry it in the sun.",
+    "We have to dries it in the sun."
+   ],
+   "hint": "Look at “We” first, then at the verb after “to”.",
+   "image": "",
+   "explain": "We have to dry it in the sun."
+  },
+  "w5-have-sentence-002": {
+   "was": "Today is the last day. Which sentence is right?",
+   "level": 1,
+   "prompt": "The magician's rabbit is not in the hat! Which sentence is right?",
+   "options": [
+    "He has to find it before the show.",
+    "He have to find it before the show.",
+    "He has to finds it before the show."
+   ],
+   "hint": "He = the magician. Two of the three have a small mistake.",
+   "image": "",
+   "explain": "He has to find it before the show."
+  },
+  "w5-have-sentence-003": {
+   "was": "The bus comes in two minutes. Which sentence is right?",
+   "level": 2,
+   "prompt": "The lifeguard sees a child in deep water. Which sentence is right?",
+   "options": [
+    "She has to jump in at once.",
+    "She has to look the other way.",
+    "She have to jump in at once."
+   ],
+   "hint": "What is a lifeguard's job?",
+   "image": "",
+   "explain": "She has to jump in at once."
+  },
+  "w5-have-sentence-004": {
+   "was": "It is snowing. Which sentence is right?",
+   "level": 2,
+   "prompt": "Tonight's soup is for a hundred people. Which sentence is right?",
+   "options": [
+    "The cooks have to use a very big pot.",
+    "The cooks have to use a very small pot.",
+    "The cooks has to use a very big pot."
+   ],
+   "hint": "How much soup is it? And how many cooks?",
+   "image": "",
+   "explain": "The cooks have to use a very big pot."
+  },
+  "w5-have-sentence-005": {
+   "was": "There is no milk at home. Which sentence is right?",
+   "level": 2,
+   "prompt": "There is no air on the moon. Which sentence is right?",
+   "options": [
+    "Astronauts have to take air with them.",
+    "Astronauts have to look for air there.",
+    "Astronauts has to take air with them."
+   ],
+   "hint": "They need air. Where does it come from?",
+   "image": "",
+   "explain": "Astronauts have to take air with them."
+  },
+  "w5-have-sentence-006": {
+   "was": "There aren’t enough books today. Which sentence is right?",
+   "level": 1,
+   "prompt": "Leo is a drummer, but his left arm hurts. Which sentence is right?",
+   "options": [
+    "He has to play with one hand today.",
+    "He have to play with one hand today.",
+    "He has to playing with one hand today."
+   ],
+   "hint": "Read only the verbs: which three words go together?",
+   "image": "",
+   "explain": "He has to play with one hand today."
+  },
+  "w5-have-sentence-007": {
+   "was": "They want to learn the game. Which sentence is right?",
+   "level": 3,
+   "prompt": "The treasure map is in two halves. The Red Team has one half, and the Blue Team has the other. Which sentence is right?",
+   "options": [
+    "The teams have to work together.",
+    "The teams have to hide their halves.",
+    "The teams has to work together."
+   ],
+   "hint": "Is half a map enough?",
+   "image": "",
+   "explain": "The teams have to work together."
+  },
+  "w5-have-sentence-008": {
+   "was": "It is my brother’s turn today. Which sentence is right?",
+   "level": 1,
+   "prompt": "There is a big hole in the road. Which sentence is right?",
+   "options": [
+    "The cars have to go around it.",
+    "The cars has to go around it.",
+    "The cars have to goes around it."
+   ],
+   "hint": "One car or more?",
+   "image": "",
+   "explain": "The cars have to go around it."
+  },
+  "w5-have-sentence-009": {
+   "was": "The traffic light is red. Which sentence is right?",
+   "level": 2,
+   "prompt": "The elevator is broken, and our apartment is on the sixth floor. Which sentence is right?",
+   "options": [
+    "We have to climb the stairs.",
+    "We have to take the elevator.",
+    "We has to climb the stairs."
+   ],
+   "hint": "How do we get up there today?",
+   "image": "",
+   "explain": "We have to climb the stairs."
+  },
+  "w5-have-sentence-010": {
+   "was": "My sister’s concert is on Sunday. Which sentence is right?",
+   "level": 1,
+   "prompt": "It is 7:55. My sister's train leaves at 8:00, and she is still at home. Which sentence is right?",
+   "options": [
+    "She has to be very quick.",
+    "She have to be very quick.",
+    "She has to is very quick."
+   ],
+   "hint": "Which form of “is” comes after “to”?",
+   "image": "",
+   "explain": "She has to be very quick."
+  },
+  "w5-have-sentence-011": {
+   "was": "It is very noisy here. Which sentence is right?",
+   "level": 3,
+   "prompt": "The hotel has breakfast from seven to nine. Our bus leaves at half past seven. Which sentence is right?",
+   "options": [
+    "We have to eat at seven.",
+    "We have to eat at half past eight.",
+    "We has to eat at seven."
+   ],
+   "hint": "Eat first, then get on the bus. Compare the times.",
+   "image": "",
+   "explain": "We have to eat at seven."
+  },
+  "w5-have-sentence-012": {
+   "was": "The car doesn’t start. Which sentence is right?",
+   "level": 1,
+   "prompt": "The vet is looking into Pepper's ears. Which sentence is right?",
+   "options": [
+    "The cat has to sit still.",
+    "The cat have to sit still.",
+    "The cat has to sits still."
+   ],
+   "hint": "The cat = it.",
+   "image": "",
+   "explain": "The cat has to sit still."
+  },
+  "w5-have-sentence-013": {
+   "was": "Lunch is ready. Which sentence is right?",
+   "level": 1,
+   "prompt": "The twins have one computer and two projects. Which sentence is right?",
+   "options": [
+    "They have to take turns.",
+    "They has to take turns.",
+    "They have to takes turns."
+   ],
+   "hint": "Twins = two people.",
+   "image": "",
+   "explain": "They have to take turns."
+  },
+  "w5-have-sentence-014": {
+   "was": "The plants are very dry. Which sentence is right?",
+   "level": 2,
+   "prompt": "The plane is taking off. Which sentence is right?",
+   "options": [
+    "The flight attendant has to sit down, too.",
+    "The flight attendant has to bring drinks now.",
+    "The flight attendant have to sit down, too."
+   ],
+   "hint": "The plane is going up fast. Is it safe to walk around?",
+   "image": "",
+   "explain": "The flight attendant has to sit down, too."
+  },
+  "w5-have-sentence-015": {
+   "was": "The class trip is on Friday. Which sentence is right?",
+   "level": 1,
+   "prompt": "There are fifty snails in Grandma's garden. Which sentence is right?",
+   "options": [
+    "She has to pick them up by hand.",
+    "She have to pick them up by hand.",
+    "She has to picks them up by hand."
+   ],
+   "hint": "Fifty snails, but only one grandma.",
+   "image": "",
+   "explain": "She has to pick them up by hand."
+  },
+  "w5-have-sentence-016": {
+   "was": "There is snow on the road. Which sentence is right?",
+   "level": 2,
+   "prompt": "The path to school is full of ice. Which sentence is right?",
+   "options": [
+    "The children have to walk carefully.",
+    "The children have to run to school.",
+    "The children has to walk carefully."
+   ],
+   "hint": "Ice is slippery. And “children” is not one child.",
+   "image": "",
+   "explain": "The children have to walk carefully."
+  },
+  "w5-have-sentence-017": {
+   "was": "Their show is next week. Which sentence is right?",
+   "level": 3,
+   "prompt": "Nuts make Sam ill, and these cookies come from a shop. Which sentence is right?",
+   "options": [
+    "He has to read the box first.",
+    "He has to eat them quickly.",
+    "He have to read the box first."
+   ],
+   "hint": "What does Sam want to know about the cookies?",
+   "image": "",
+   "explain": "He has to read the box first."
+  },
+  "w5-have-sentence-018": {
+   "was": "It is very hot today. Which sentence is right?",
+   "level": 1,
+   "prompt": "In the school play, Leo is a tree. Which sentence is right?",
+   "options": [
+    "He has to stand still for an hour.",
+    "He have to stand still for an hour.",
+    "He has to stands still for an hour."
+   ],
+   "hint": "Trees do not move, and verbs after “to” have no ending.",
+   "image": "",
+   "explain": "He has to stand still for an hour."
+  },
+  "w5-have-sentence-019": {
+   "was": "Ten people are coming to dinner. Which sentence is right?",
+   "level": 2,
+   "prompt": "Mom's car is at the garage all week. Which sentence is right?",
+   "options": [
+    "She has to take the train to work.",
+    "She has to drive her car to work.",
+    "She have to take the train to work."
+   ],
+   "hint": "Where is the car this week?",
+   "image": "",
+   "explain": "She has to take the train to work."
+  },
+  "w5-have-sentence-020": {
+   "was": "It is Grandma’s birthday. Which sentence is right?",
+   "level": 1,
+   "prompt": "It is Grandpa's turn in the chess game. Which sentence is right?",
+   "options": [
+    "He has to move a piece.",
+    "He have to move a piece.",
+    "He has to moving a piece."
+   ],
+   "hint": "Whose turn is it? One person's.",
+   "image": "",
+   "explain": "He has to move a piece."
+  },
+  "w5-have-sentence-021": {
+   "was": "It is a rule at our green school. Which sentence is right?",
+   "level": 2,
+   "prompt": "The paint on this bench is still wet. Which sentence is right?",
+   "options": [
+    "People have to sit somewhere else.",
+    "People have to sit here.",
+    "People has to sit somewhere else."
+   ],
+   "hint": "“People” is a word for many. Think about their clothes, too!",
+   "image": "",
+   "explain": "People have to sit somewhere else."
+  },
+  "w5-have-sentence-022": {
+   "was": "Ana’s brother is still in class. Which sentence is right?",
+   "level": 3,
+   "prompt": "The skateboard costs fifty euros. Ana has thirty. Which sentence is right?",
+   "options": [
+    "She has to save twenty euros.",
+    "She has to save thirty euros.",
+    "She have to save twenty euros."
+   ],
+   "hint": "50 – 30 = …",
+   "image": "",
+   "explain": "She has to save twenty euros."
+  },
+  "w5-have-sentence-023": {
+   "was": "The bus is moving. Which sentence is right?",
+   "level": 2,
+   "prompt": "A bear is sleeping in the cave. Which sentence is right?",
+   "options": [
+    "The hikers have to leave quietly.",
+    "The hikers have to shout for help.",
+    "The hikers has to leave quietly."
+   ],
+   "hint": "What happens when a bear wakes up?",
+   "image": "",
+   "explain": "The hikers have to leave quietly."
+  },
+  "w5-have-sentence-024": {
+   "was": "It is a rule on the class trip. Which sentence is right?",
+   "level": 1,
+   "prompt": "At camp, everybody carries something. Which sentence is right?",
+   "options": [
+    "Leo has to carry the lamp.",
+    "Leo have to carry the lamp.",
+    "Leo has carry the lamp."
+   ],
+   "hint": "One of the sentences has a missing word.",
+   "image": "",
+   "explain": "Leo has to carry the lamp."
+  },
+  "w5-have-sentence-025": {
+   "was": "Ask a new friend about school clothes. Which question is right?",
+   "level": 1,
+   "prompt": "“Yes, I do. The water is bad for my eyes.” Which question is right?",
+   "options": [
+    "Do you have to wear swimming goggles?",
+    "Does you have to wear swimming goggles?",
+    "Do you have to wears swimming goggles?"
+   ],
+   "hint": "The answer has “I”, so the question has …",
+   "image": "",
+   "explain": "Do you have to wear swimming goggles?"
+  },
+  "w5-have-sentence-026": {
+   "was": "Ask about Leo in class. Which question is right?",
+   "level": 2,
+   "prompt": "“At the desk near the door.” Which question is right?",
+   "options": [
+    "Where do we have to pay?",
+    "When do we have to pay?",
+    "Where we have to pay?"
+   ],
+   "hint": "Is the answer a time or a place?",
+   "image": "",
+   "explain": "Where do we have to pay?"
+  },
+  "w5-have-sentence-027": {
+   "was": "Ask the teacher about the class trip. Which question is right?",
+   "level": 2,
+   "prompt": "“Twice a day, after breakfast and after dinner.” Which question is right?",
+   "options": [
+    "How often does she have to take it?",
+    "How often does she has to take it?",
+    "How much does she have to take?"
+   ],
+   "hint": "“Twice” counts the times.",
+   "image": "",
+   "explain": "How often does she have to take it?"
+  },
+  "w5-have-sentence-028": {
+   "was": "Ask about Ana in the morning. Which question is right?",
+   "level": 2,
+   "prompt": "“Because Grandpa is recording a song.” Which question is right?",
+   "options": [
+    "Why do we have to whisper?",
+    "Why does we have to whisper?",
+    "Where do we have to whisper?"
+   ],
+   "hint": "Which question word asks for a reason?",
+   "image": "",
+   "explain": "Why do we have to whisper?"
+  },
+  "w5-have-sentence-029": {
+   "was": "Ask your teacher about your work. Which question is right?",
+   "level": 3,
+   "prompt": "“The goalkeeper does.” Which question is right?",
+   "options": [
+    "Who has to wear a different shirt?",
+    "Who have to wear a different shirt?",
+    "What does he have to wear?"
+   ],
+   "hint": "The answer is a person, and “who” is like he or she.",
+   "image": "",
+   "explain": "Who has to wear a different shirt?"
+  },
+  "w5-have-sentence-030": {
+   "was": "Ask about Mia on Sunday. Which question is right?",
+   "level": 1,
+   "prompt": "“No, she doesn't. Her aunt is taking her in the car.” Which question is right?",
+   "options": [
+    "Does Mia have to go by bus?",
+    "Do Mia have to go by bus?",
+    "Does Mia has to go by bus?"
+   ],
+   "hint": "Look at the short answer: she …",
+   "image": "",
+   "explain": "Does Mia have to go by bus?"
+  },
+  "w5-have-sentence-031": {
+   "was": "Ask about the other class. Which question is right?",
+   "level": 3,
+   "prompt": "“Three: a hat, a red nose and very big shoes.” Which question is right?",
+   "options": [
+    "How many things do clowns have to wear?",
+    "How many things does clowns have to wear?",
+    "How many clowns have to wear a hat?"
+   ],
+   "hint": "Three what? Three people or three things?",
+   "image": "",
+   "explain": "How many things do clowns have to wear?"
+  },
+  "w5-have-sentence-032": {
+   "was": "Ask about Sam and housework. Which question is right?",
+   "level": 2,
+   "prompt": "“Before Friday.” Which question is right?",
+   "options": [
+    "When does Leo have to give back the skates?",
+    "When do Leo have to give back the skates?",
+    "Where does Leo have to give back the skates?"
+   ],
+   "hint": "Friday tells you the time. Leo tells you the helper word.",
+   "image": "",
+   "explain": "When does Leo have to give back the skates?"
+  },
+  "w5-have-sentence-033": {
+   "was": "Ask your friend about Pepper. Which question is right?",
+   "level": 1,
+   "prompt": "“Yes, he does. People want warm bread at six.” Which question is right?",
+   "options": [
+    "Does the baker have to start at three?",
+    "Does the baker has to start at three?",
+    "Do the baker have to start at three?"
+   ],
+   "hint": "The answer has “he”. What is the first word of the question?",
+   "image": "",
+   "explain": "Does the baker have to start at three?"
+  },
+  "w5-have-sentence-034": {
+   "was": "Ask about Dad. It is a holiday. Which question is right?",
+   "level": 1,
+   "prompt": "“Yes, they do. The horses are afraid of noise.” Which question is right?",
+   "options": [
+    "Do the riders have to speak softly?",
+    "Does the riders have to speak softly?",
+    "Do the riders has to speak softly?"
+   ],
+   "hint": "Riders = they.",
+   "image": "",
+   "explain": "Do the riders have to speak softly?"
+  },
+  "w5-have-sentence-035": {
+   "was": "Ask about the children at the door. Which question is right?",
+   "level": 2,
+   "prompt": "“A towel, a cap and some sun cream.” Which question is right?",
+   "options": [
+    "What does Sam have to pack?",
+    "What do Sam have to pack?",
+    "Where does Sam have to pack?"
+   ],
+   "hint": "The answer is a list of things.",
+   "image": "",
+   "explain": "What does Sam have to pack?"
+  },
+  "w5-have-sentence-036": {
+   "was": "Ask about Ms. Rosa and the weekend. Which question is right?",
+   "level": 3,
+   "prompt": "“The one with the red door.” Which question is right?",
+   "options": [
+    "Which house do we have to find?",
+    "Which house does we have to find?",
+    "Whose house do we have to find?"
+   ],
+   "hint": "“The one” means one house from many. Is there an owner in the answer?",
+   "image": "",
+   "explain": "Which house do we have to find?"
+  },
+  "w5-fill-013": {
+   "was": "It is a school rule. We ___ uniforms.",
+   "level": 1,
+   "text": "Bees get angry when people run. The beekeepers ___ slowly.",
+   "cue": "move",
+   "pool": [
+    "have to move",
+    "has to move",
+    "have to moves"
+   ],
+   "hint": "How many beekeepers are there?",
+   "image": ""
+  },
+  "w5-fill-014": {
+   "was": "The teacher says we must stay together. We ___ with her.",
+   "level": 1,
+   "text": "This giraffe is shy, so Mia and Sam ___ very quietly beside it.",
+   "cue": "stand",
+   "pool": [
+    "have to stand",
+    "has to stand",
+    "have to standing"
+   ],
+   "hint": "Mia and Sam = they.",
+   "image": "field-trip"
+  },
+  "w5-fill-015": {
+   "was": "I need a signed form. I ___ it in.",
+   "level": 1,
+   "text": "Mom's name is already on the form. Now I ___ on the second line.",
+   "cue": "sign",
+   "pool": [
+    "have to sign",
+    "has to sign",
+    "have to signs"
+   ],
+   "hint": "Read the word before the gap.",
+   "image": "form"
+  },
+  "w5-fill-016": {
+   "was": "The bus driver says everyone must line up. You ___ in line.",
+   "level": 2,
+   "text": "The roller coaster is only for tall people, so a man ___ every child first.",
+   "cue": "measure",
+   "pool": [
+    "has to measure",
+    "have to measure",
+    "has to measures"
+   ],
+   "hint": "Who does the job: the man or the children?",
+   "image": ""
+  },
+  "w5-fill-017": {
+   "was": "Ana must take the quiz. She ___ it before lunch.",
+   "level": 1,
+   "text": "Ana has no eraser, so she ___ before she writes.",
+   "cue": "think",
+   "pool": [
+    "has to think",
+    "have to think",
+    "has to thinks"
+   ],
+   "hint": "She = one person. After “to” comes the base verb.",
+   "image": "quiz"
+  },
+  "w5-fill-018": {
+   "was": "A uniform is required. Leo ___ one.",
+   "level": 1,
+   "text": "The detective has a plan. He ___ it secret, because the thief is listening.",
+   "cue": "keep",
+   "pool": [
+    "has to keep",
+    "have to keep",
+    "has to keeping"
+   ],
+   "hint": "One detective. No ending after “to”.",
+   "image": ""
+  },
+  "w5-fill-019": {
+   "was": "The teacher says Ana must wipe the spill. She ___ her desk.",
+   "level": 1,
+   "text": "Our ice cream is melting in the sun. We ___ it fast!",
+   "cue": "eat",
+   "pool": [
+    "have to eat",
+    "has to eat",
+    "have to ate"
+   ],
+   "hint": "The gap is about us, not about the ice cream.",
+   "image": ""
+  },
+  "w5-fill-020": {
+   "was": "Mia must use her card. She ___ it to the librarian.",
+   "level": 1,
+   "text": "This old car has no buttons for the windows. The driver ___ them by hand.",
+   "cue": "open",
+   "pool": [
+    "has to open",
+    "have to open",
+    "has to opens"
+   ],
+   "hint": "The driver = he or she.",
+   "image": ""
+  },
+  "w5-fill-027": {
+   "was": "___ we have to bring the form on Friday?",
+   "level": 2,
+   "text": "“___ in pen?” “Yes, you do. Pencil is not OK.”",
+   "cue": "I / write",
+   "pool": [
+    "Do I have to write",
+    "Does I have to write",
+    "Do I has to write"
+   ],
+   "hint": "A question: helper word first, then the person.",
+   "image": ""
+  },
+  "w5-fill-028": {
+   "was": "___ they have to wait here?",
+   "level": 2,
+   "text": "“___ into the deep pool?” “Yes, they do. It is a diving class.”",
+   "cue": "they / jump",
+   "pool": [
+    "Do they have to jump",
+    "Does they have to jump",
+    "Do they have to jumps"
+   ],
+   "hint": "The short answer shows you the first word.",
+   "image": ""
+  },
+  "w5-fill-029": {
+   "was": "___ Leo have to wear a tie?",
+   "level": 2,
+   "text": "“___ in a box?” “Yes, it does. That is the rule for cats on planes.”",
+   "cue": "Pepper / travel",
+   "pool": [
+    "Does Pepper have to travel",
+    "Do Pepper have to travel",
+    "Does Pepper has to travel"
+   ],
+   "hint": "Pepper = it. Only one word in a question has the s.",
+   "image": ""
+  },
+  "w5-fill-030": {
+   "was": "___ Ana have to use a pencil?",
+   "level": 3,
+   "text": "“What ___ at the start?” “He has to wait for the whistle.”",
+   "cue": "the runner / do",
+   "pool": [
+    "does the runner have to do",
+    "do the runner have to do",
+    "does the runner has to do"
+   ],
+   "hint": "“He” in the answer is the runner. Here you need “do” twice, in two forms.",
+   "image": ""
+  },
+  "w5-have-fill-001": {
+   "was": "My brother is a firefighter. He ___ a helmet at work.",
+   "level": 2,
+   "text": "A deer sleeps very little, because it ___ careful all night.",
+   "cue": "be",
+   "pool": [
+    "has to be",
+    "have to be",
+    "has to is"
+   ],
+   "hint": "A deer = it. Do not change the base verb.",
+   "image": ""
+  },
+  "w5-have-fill-005": {
+   "was": "“___ Leo have to get up early tomorrow?” “Yes, he does.”",
+   "level": 3,
+   "text": "“Why ___ his face every night?” “Because he is a clown, and the paint is thick.”",
+   "cue": "he / wash",
+   "pool": [
+    "does he have to wash",
+    "do he have to wash",
+    "does he has to wash"
+   ],
+   "hint": "After “Why” comes the helper word, then the person.",
+   "image": ""
+  },
+  "w5-have-fill-011": {
+   "was": "Mia’s concert is on Saturday, so she ___ every evening this week.",
+   "level": 2,
+   "text": "There is no elevator in the bell tower, so the guide ___ 200 steps every morning.",
+   "cue": "climb",
+   "pool": [
+    "has to climb",
+    "have to climb",
+    "has to climbs"
+   ],
+   "hint": "200 steps, but one guide.",
+   "image": ""
+  },
+  "w5-have-fill-014": {
+   "was": "“___ have to pay for the museum?” “Yes, we do.”",
+   "level": 2,
+   "text": "“___ for the museum?” “Yes, we do. It's three euros.”",
+   "cue": "we / pay",
+   "pool": [
+    "Do we have to pay",
+    "Does we have to pay",
+    "Do we has to pay"
+   ],
+   "hint": "“We” in the answer, “we” in the question.",
+   "image": ""
+  },
+  "w5-have-fill-017": {
+   "was": "This plant is very dry. Somebody ___ it.",
+   "level": 3,
+   "text": "The robot's arm is loose. One of the inventors ___ it before the show.",
+   "cue": "fix",
+   "pool": [
+    "has to fix",
+    "have to fix",
+    "has to fixes"
+   ],
+   "hint": "Careful: “One of the …” How many people do the job?",
+   "image": ""
+  },
+  "w5-have-fill-020": {
+   "was": "Shh! The baby is asleep. Everybody ___ quietly.",
+   "level": 2,
+   "text": "In this game, nobody talks. Everybody ___ with their hands.",
+   "cue": "answer",
+   "pool": [
+    "has to answer",
+    "have to answer",
+    "has to answers"
+   ],
+   "hint": "“Everybody” means many people, but the verb is like the verb for he or she.",
+   "image": ""
+  },
+  "w5-have-fill-002": {
+   "was": "Our dog is ill, so we ___ it medicine twice a day.",
+   "hint": "The dog is ill, but who gives the medicine?"
+  },
+  "w5-have-fill-003": {
+   "was": "The soup is too hot. You ___ for a few minutes.",
+   "hint": "Is the gap about the soup or about you?"
+  },
+  "w5-have-fill-004": {
+   "was": "“Why is Sam running?” “He ___ the bus!”",
+   "hint": "Why is he running? One person, base verb after “to”."
+  },
+  "w5-have-fill-006": {
+   "was": "There is ice on the road, so Dad ___ slowly.",
+   "hint": "“Dad” is before the gap. Which form goes with he?",
+   "level": 1
+  },
+  "w5-have-fill-007": {
+   "was": "My sister and I share a room, so we ___ it together.",
+   "hint": "My sister and I = which short word?",
+   "level": 2
+  },
+  "w5-have-fill-008": {
+   "was": "My shoes are too small now. We ___ a new pair.",
+   "hint": "Who goes to the shop: the shoes or we?"
+  },
+  "w5-have-fill-010": {
+   "was": "The last bus is at nine, so Ana and Mia ___ the party at half past eight.",
+   "hint": "Two names together: he, she or they?",
+   "level": 2
+  },
+  "w5-have-fill-013": {
+   "was": "Airports all over the world use English, so a pilot ___ it well.",
+   "hint": "“A pilot” is one person."
+  },
+  "w5-have-fill-015": {
+   "was": "Nurses sometimes ___ at night.",
+   "hint": "“Nurses” ends in s: one or many?"
+  },
+  "w5-have-fill-018": {
+   "was": "The words in the newspaper are small, so Grandpa ___ his glasses.",
+   "hint": "The words are small, but the gap is about Grandpa."
+  },
+  "w5-jumbled-019": {
+   "was": "Leo has to wear a school uniform",
+   "level": 1,
+   "sentence": "The pirate has to dig under the old tree.",
+   "hint": "Who first, then the job, then the place.",
+   "image": "",
+   "addAnswer": [
+    "The old pirate has to dig under the tree."
+   ]
+  },
+  "w5-jumbled-020": {
+   "was": "They have to wait in line for the bus",
+   "level": 1,
+   "sentence": "The firefighters have to take the cat out of the tree.",
+   "hint": "What is the problem? What is the place?",
+   "image": ""
+  },
+  "w5-jumbled-021": {
+   "was": "Ana has to take a quiz",
+   "level": 1,
+   "sentence": "Ana has to check her answers twice.",
+   "hint": "“Twice” tells how many times. It comes last.",
+   "image": "quiz"
+  },
+  "w5-jumbled-022": {
+   "was": "We have to stay with the group",
+   "level": 1,
+   "sentence": "The teacher has to count the pupils on the bus.",
+   "hint": "One person counts, many people sit.",
+   "image": "",
+   "addAnswer": [
+    "The teacher on the bus has to count the pupils."
+   ]
+  },
+  "w5-jumbled-023": {
+   "was": "Mia has to make a plan",
+   "level": 1,
+   "sentence": "Mia has to plan three parties in one week.",
+   "hint": "How many parties? How many weeks?",
+   "image": "plan",
+   "addAnswer": [
+    "In one week Mia has to plan three parties."
+   ]
+  },
+  "w5-jumbled-024": {
+   "was": "You have to clean up the desk",
+   "level": 2,
+   "sentence": "You have to hold the baby's head carefully.",
+   "hint": "What do you hold? How? The “how” word is the last one.",
+   "image": "",
+   "addAnswer": [
+    "You have to carefully hold the baby's head."
+   ]
+  },
+  "w5-jumbled-031": {
+   "was": "Does Leo have to wear a school uniform",
+   "level": 1,
+   "sentence": "Does a snake have to drink water?",
+   "hint": "It is a question. Which word opens it?",
+   "image": ""
+  },
+  "w5-jumbled-032": {
+   "was": "Do we have to wait in line for the bus",
+   "level": 1,
+   "sentence": "Do we have to put on our life jackets?",
+   "hint": "You are on a boat. Ask with “we”.",
+   "image": "",
+   "addAnswer": [
+    "Do we have to put our life jackets on?"
+   ]
+  },
+  "w5-jumbled-033": {
+   "was": "Does Ana have to raise her hand",
+   "level": 2,
+   "sentence": "Does the queen have to cook her own dinner?",
+   "hint": "“Her own” stands before a thing. Which thing?",
+   "image": ""
+  },
+  "w5-jumbled-034": {
+   "was": "Do you have to check out a book",
+   "level": 1,
+   "sentence": "Do the dancers have to buy their shoes?",
+   "hint": "Helper word, then the people, then the job.",
+   "image": ""
+  },
+  "w5-jumbled-035": {
+   "was": "Does Mia have to read a book",
+   "level": 1,
+   "sentence": "Does Mia have to read the whole book?",
+   "hint": "“Whole” stands before the thing Mia is holding.",
+   "image": "read"
+  },
+  "w5-jumbled-036": {
+   "was": "Do they have to stay with the group",
+   "level": 1,
+   "sentence": "Do the twins have to share one bed?",
+   "hint": "Two children, but how many beds? Begin with the helper word.",
+   "image": ""
+  },
+  "w5-have-order-001": {
+   "was": "I have to wear a uniform",
+   "level": 1,
+   "sentence": "I have to tell you a big secret.",
+   "hint": "Tell who? Then tell what?",
+   "image": ""
+  },
+  "w5-have-order-002": {
+   "was": "Sam has to share a book",
+   "level": 2,
+   "sentence": "Sam has to win this game or go home.",
+   "hint": "“Or” stands between the two things.",
+   "image": "",
+   "addAnswer": [
+    "Sam has to go home or win this game."
+   ]
+  },
+  "w5-have-order-003": {
+   "was": "I have to get up at seven",
+   "level": 2,
+   "sentence": "My alarm is broken, so Mom has to wake me.",
+   "hint": "First the problem, then “so”, then Mom's job.",
+   "image": ""
+  },
+  "w5-have-order-004": {
+   "was": "My brother has to walk the dog",
+   "level": 2,
+   "sentence": "The mail carrier has to be friendly to our dog.",
+   "hint": "Who comes to the house? Who lives in it?",
+   "image": ""
+  },
+  "w5-have-order-005": {
+   "was": "We have to wear helmets",
+   "level": 3,
+   "sentence": "We have to cross the desert before our water is gone.",
+   "hint": "Two ideas and one little word of time between them.",
+   "image": "",
+   "addAnswer": [
+    "Before our water is gone we have to cross the desert.",
+    "We have to cross our desert before the water is gone.",
+    "Before the water is gone we have to cross our desert."
+   ]
+  },
+  "w5-have-order-007": {
+   "was": "We have to be quiet",
+   "level": 2,
+   "sentence": "You have to turn the key to the left.",
+   "hint": "What do you turn? Then the direction.",
+   "image": ""
+  },
+  "w5-have-order-009": {
+   "was": "They have to learn the rules",
+   "level": 2,
+   "sentence": "They have to hide before Leo counts to twenty.",
+   "hint": "It is a game. What do the players do before twenty?",
+   "image": "",
+   "addAnswer": [
+    "Before Leo counts to twenty they have to hide."
+   ]
+  },
+  "w5-have-order-010": {
+   "was": "Mom has to buy some bread",
+   "level": 2,
+   "sentence": "Mom has to sell the car because it is too small.",
+   "hint": "“Because” starts the reason.",
+   "image": "",
+   "addAnswer": [
+    "Because it is too small Mom has to sell the car."
+   ]
+  },
+  "w5-have-order-011": {
+   "was": "You have to turn off your phone",
+   "level": 2,
+   "sentence": "You have to sit down when the music stops.",
+   "hint": "First the job, then the moment.",
+   "image": "",
+   "addAnswer": [
+    "When the music stops you have to sit down."
+   ]
+  },
+  "w5-have-order-012": {
+   "was": "The bus driver has to stop at the light",
+   "level": 2,
+   "sentence": "The bus driver has to wait until everybody is sitting.",
+   "hint": "“Until” shows the end of the wait.",
+   "image": "",
+   "addAnswer": [
+    "Until everybody is sitting the bus driver has to wait."
+   ]
+  },
+  "w5-have-order-013": {
+   "was": "You have to brush your teeth",
+   "level": 3,
+   "sentence": "You have to answer the parrot, or it gets angry.",
+   "hint": "The word with the comma ends the first idea.",
+   "image": ""
+  },
+  "w5-have-order-014": {
+   "was": "Leo has to drink more water",
+   "level": 1,
+   "sentence": "Leo has to learn ten lines for the school play.",
+   "hint": "How many lines? What are they for?",
+   "image": "",
+   "addAnswer": [
+    "For the school play Leo has to learn ten lines."
+   ]
+  },
+  "w5-have-order-015": {
+   "was": "The children have to stay with the teacher",
+   "level": 1,
+   "sentence": "The goalkeeper has to watch the ball all the time.",
+   "hint": "The time words stand at the end.",
+   "image": "",
+   "addAnswer": [
+    "All the time the goalkeeper has to watch the ball."
+   ]
+  },
+  "w5-have-order-017": {
+   "was": "My friends have to finish their project",
+   "level": 1,
+   "sentence": "My cousins have to take two trains and a boat.",
+   "hint": "Two things with “and” between them.",
+   "image": "",
+   "addAnswer": [
+    "My cousins have to take a boat and two trains."
+   ]
+  },
+  "w5-have-order-018": {
+   "was": "Ana has to wait for her brother",
+   "level": 1,
+   "sentence": "Ana has to carry the eggs very slowly.",
+   "hint": "What does she carry? How?",
+   "image": "",
+   "addAnswer": [
+    "Ana has to very slowly carry the eggs."
+   ]
+  },
+  "w5-have-order-019": {
+   "was": "Do the children have to wait outside",
+   "level": 1,
+   "sentence": "Do the campers have to cook on a fire?",
+   "hint": "Ask about the campers. The place comes last.",
+   "image": ""
+  },
+  "w5-have-order-020": {
+   "was": "Does Ms. Rosa have to teach on Saturday",
+   "level": 1,
+   "sentence": "Does Ms. Rosa have to learn all our names?",
+   "hint": "“All” stands before “our”.",
+   "image": ""
+  },
+  "w5-have-order-021": {
+   "was": "Do they have to wear helmets",
+   "level": 2,
+   "sentence": "What time do the acrobats have to be here?",
+   "hint": "Two question words, then the helper word.",
+   "image": ""
+  },
+  "w5-have-order-023": {
+   "was": "Do we have to read this page",
+   "level": 2,
+   "sentence": "How many pages do we have to read for Monday?",
+   "hint": "“How many” wants its thing next to it.",
+   "image": "",
+   "addAnswer": [
+    "For Monday how many pages do we have to read?"
+   ]
+  },
+  "w5-have-order-024": {
+   "was": "Does Mia have to practise every day",
+   "level": 2,
+   "sentence": "Why does Mia have to start the game again?",
+   "hint": "Reason word, helper word, person.",
+   "image": ""
+  },
+  "w5-have-order-025": {
+   "was": "Do you have to go now",
+   "level": 2,
+   "sentence": "Where do you have to get off the bus?",
+   "hint": "Place word first. “Get off” stays together.",
+   "image": ""
+  },
+  "w5-have-order-026": {
+   "was": "Does Ana have to clean her room",
+   "level": 2,
+   "sentence": "Who has to feed the snakes this weekend?",
+   "hint": "With “Who” in front, there is no extra helper word.",
+   "image": "",
+   "addAnswer": [
+    "This weekend who has to feed the snakes?"
+   ]
+  },
+  "w5-have-order-027": {
+   "was": "Do I have to write my name",
+   "level": 3,
+   "sentence": "How often do astronauts have to call their families?",
+   "hint": "“How often” asks about the number of times.",
+   "image": ""
+  },
+  "w5-have-order-028": {
+   "was": "Does Sam have to learn all the words",
+   "level": 3,
+   "sentence": "When does the dentist have to see Sam again?",
+   "hint": "Time word, helper word, one person. “Again” is last.",
+   "image": "",
+   "addAnswer": [
+    "When does Sam have to see the dentist again?"
+   ]
+  },
+  "w5-change-016": {
+   "was": "Mia has to check out a book.",
+   "level": 1,
+   "from": "The clown has to make everybody laugh.",
+   "cue": "Make a question (?).",
+   "sentence": "Does the clown have to make everybody laugh?",
+   "hint": "The clown = he or she. Which helper word opens the question?",
+   "image": ""
+  },
+  "w5-change-017": {
+   "was": "Sam has to wear a school uniform.",
+   "level": 1,
+   "from": "The ants have to carry the food home.",
+   "cue": "Make a question (?).",
+   "sentence": "Do the ants have to carry the food home?",
+   "hint": "One ant or many ants?",
+   "image": ""
+  },
+  "w5-change-018": {
+   "was": "We have to clean up the desk.",
+   "level": 1,
+   "from": "The goat has to sleep outside.",
+   "cue": "Make a question (?).",
+   "sentence": "Does the goat have to sleep outside?",
+   "hint": "The goat = it. The helper word takes the s.",
+   "image": ""
+  },
+  "w5-change-019": {
+   "was": "They have to wait in line for the bus.",
+   "level": 1,
+   "from": "The sailors have to sleep in small beds.",
+   "cue": "Make a question (?).",
+   "sentence": "Do the sailors have to sleep in small beds?",
+   "hint": "The sailors = they.",
+   "image": ""
+  },
+  "w5-change-020": {
+   "was": "Ana has to raise her hand.",
+   "level": 1,
+   "from": "The princess has to answer three questions.",
+   "cue": "Make a question (?).",
+   "sentence": "Does the princess have to answer three questions?",
+   "hint": "Princess ends in s, but she is one person.",
+   "image": ""
+  },
+  "w5-have-change-001": {
+   "was": "I have to wear a uniform.",
+   "level": 2,
+   "from": "I have to brush my horse.",
+   "cue": "Now start with “Ana”.",
+   "sentence": "Ana has to brush her horse.",
+   "hint": "Two words change. Whose horse is it now?",
+   "image": ""
+  },
+  "w5-have-change-002": {
+   "was": "I have to get up at seven.",
+   "level": 2,
+   "from": "We have to feed our chickens at six.",
+   "cue": "Now start with “Grandpa”.",
+   "sentence": "Grandpa has to feed his chickens at six.",
+   "hint": "Two words change. Whose chickens are they now?",
+   "image": ""
+  },
+  "w5-have-change-003": {
+   "was": "We have to be quiet.",
+   "level": 1,
+   "from": "The drummer has to sit at the back.",
+   "cue": "Now start with “The drummers”.",
+   "sentence": "The drummers have to sit at the back.",
+   "hint": "One drummer → many drummers.",
+   "image": ""
+  },
+  "w5-have-change-004": {
+   "was": "I have to feed the cat.",
+   "level": 2,
+   "from": "I have to look after my little cousin.",
+   "cue": "Now start with “Mia”.",
+   "sentence": "Mia has to look after her little cousin.",
+   "hint": "Mia = she. Look at “my”, too.",
+   "image": ""
+  },
+  "w5-have-change-005": {
+   "was": "I have to study tonight.",
+   "level": 1,
+   "from": "This robot has to learn new words.",
+   "cue": "Now start with “These robots”.",
+   "sentence": "These robots have to learn new words.",
+   "hint": "It → they. Only the first verb changes.",
+   "image": ""
+  },
+  "w5-have-change-006": {
+   "was": "We have to take off our shoes.",
+   "level": 2,
+   "from": "Ana has to wash her hands and face.",
+   "cue": "Now start with “I”.",
+   "sentence": "I have to wash my hands and face.",
+   "hint": "Ana's hands → whose hands?",
+   "image": ""
+  },
+  "w5-have-change-007": {
+   "was": "We have to leave now.",
+   "level": 1,
+   "from": "My aunt has to change trains twice.",
+   "cue": "Now start with “We”.",
+   "sentence": "We have to change trains twice.",
+   "hint": "One person → more people.",
+   "image": ""
+  },
+  "w5-have-change-008": {
+   "was": "We have to recycle the paper.",
+   "level": 2,
+   "from": "You have to find your own seat.",
+   "cue": "Now start with “Leo”.",
+   "sentence": "Leo has to find his own seat.",
+   "hint": "It is Leo's seat now. Two words change.",
+   "image": ""
+  },
+  "w5-have-change-009": {
+   "was": "Leo has to wear a tie.",
+   "level": 2,
+   "from": "Leo: “I have to bake forty cookies.”",
+   "cue": "Ask Leo about it. Start with Do or Does.",
+   "sentence": "Do you have to bake forty cookies?",
+   "hint": "You are talking to Leo: I → you.",
+   "image": ""
+  },
+  "w5-have-change-010": {
+   "was": "Mia has to take the bus.",
+   "level": 3,
+   "from": "Ana: “We have to leave our bikes here.”",
+   "cue": "Ask Ana and her friends about it. Start with Do or Does.",
+   "sentence": "Do you have to leave your bikes here?",
+   "hint": "You are talking to them. “We” changes, and “our” changes, too.",
+   "image": ""
+  },
+  "w5-have-change-011": {
+   "was": "Ana has to finish her homework.",
+   "level": 2,
+   "from": "Mia's cousin has to fly home alone.",
+   "cue": "Make a question (?).",
+   "sentence": "Does Mia's cousin have to fly home alone?",
+   "hint": "Who flies: Mia or one other person?",
+   "image": ""
+  },
+  "w5-have-change-012": {
+   "was": "Sam has to clean his room.",
+   "level": 3,
+   "from": "Every camper has to carry a map.",
+   "cue": "Make a question (?).",
+   "sentence": "Does every camper have to carry a map?",
+   "hint": "“Every camper” means all of them, but the verb is for one person.",
+   "image": ""
+  },
+  "w5-have-change-013": {
+   "was": "My brother has to go to bed early.",
+   "level": 2,
+   "from": "My brother has to share his desk.",
+   "cue": "A friend asks you about your brother. Start with Do or Does.",
+   "sentence": "Does your brother have to share his desk?",
+   "hint": "The friend is talking to you: my → …",
+   "image": ""
+  },
+  "w5-have-change-014": {
+   "was": "My sister has to wear her glasses.",
+   "level": 3,
+   "from": "Mia: “My parents have to sign this.”",
+   "cue": "Ask Mia about it. Start with Do or Does.",
+   "sentence": "Do your parents have to sign this?",
+   "hint": "How many parents? And whose parents, when you talk to Mia?",
+   "image": ""
+  },
+  "w5-have-change-015": {
+   "was": "Dad has to work on Saturday.",
+   "level": 1,
+   "from": "The scientists have to work in the dark.",
+   "cue": "Make a question (?).",
+   "sentence": "Do the scientists have to work in the dark?",
+   "hint": "The scientists = they.",
+   "image": ""
+  },
+  "w5-have-change-016": {
+   "was": "Mom has to drive to work.",
+   "level": 1,
+   "from": "The cook has to wash all the pots.",
+   "cue": "Make a question (?).",
+   "sentence": "Does the cook have to wash all the pots?",
+   "hint": "Many pots, but one cook.",
+   "image": ""
+  },
+  "w5-have-change-017": {
+   "was": "They have to wear helmets.",
+   "level": 3,
+   "from": "Grandpa: “I have to take my pills at noon.”",
+   "cue": "Ask Grandpa about it. Start with Do or Does.",
+   "sentence": "Do you have to take your pills at noon?",
+   "hint": "You are talking to Grandpa. Two words change with the person.",
+   "image": ""
+  },
+  "w5-have-change-018": {
+   "was": "The children have to stay with the teacher.",
+   "level": 1,
+   "from": "The puppies have to stay with their mother.",
+   "cue": "Make a question (?).",
+   "sentence": "Do the puppies have to stay with their mother?",
+   "hint": "One mother, but how many puppies?",
+   "image": ""
+  },
+  "w5-have-change-019": {
+   "was": "Mia and Sam have to clean their desks.",
+   "level": 2,
+   "from": "Mr. and Mrs. Kaya have to close their shop early.",
+   "cue": "Make a question (?).",
+   "sentence": "Do Mr. and Mrs. Kaya have to close their shop early?",
+   "hint": "Mr. and Mrs. Kaya = they.",
+   "image": ""
+  },
+  "w5-have-change-020": {
+   "was": "They have to buy some milk.",
+   "level": 1,
+   "from": "The medicine has to stay in the fridge.",
+   "cue": "Make a question (?).",
+   "sentence": "Does the medicine have to stay in the fridge?",
+   "hint": "The medicine = it.",
+   "image": ""
+  },
+  "w5-have-change-021": {
+   "was": "They have to listen to the coach.",
+   "level": 3,
+   "from": "Ana: “Sam and I have to start again.”",
+   "cue": "Ask Ana about it. Start with Do or Does.",
+   "sentence": "Do you and Sam have to start again?",
+   "hint": "You are talking to Ana: “Sam and I” → “… and Sam”.",
+   "image": "",
+   "addAnswer": [
+    "Do Sam and you have to start again?",
+    "Do you have to start again?"
+   ]
+  },
+  "w5-fix-011": {
+   "was": "Leo have to wear a uniform.",
+   "level": 1,
+   "sentence": "Our singer has to rest her voice today.",
+   "wrongWord": "have",
+   "rightWord": "has",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ],
+   "hint": "Say “she” for our singer. Does the sentence sound right?",
+   "image": ""
+  },
+  "w5-fix-012": {
+   "was": "We has to take a quiz.",
+   "level": 1,
+   "sentence": "The visitors have to leave their bags at the desk.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ],
+   "hint": "Visitors: one or more?",
+   "image": ""
+  },
+  "w5-fix-013": {
+   "was": "Ana has to cleans up her desk.",
+   "level": 1,
+   "sentence": "The spider has to repair its web again.",
+   "wrongWord": "repairs",
+   "rightWord": "repair",
+   "pool": [
+    "repair",
+    "repairing",
+    "repaired"
+   ],
+   "hint": "One verb has an ending after “to”.",
+   "image": ""
+  },
+  "w5-fix-016": {
+   "was": "Does Leo has to wear a uniform?",
+   "level": 2,
+   "sentence": "Does the magician have to practice this trick?",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "haves",
+    "having"
+   ],
+   "hint": "In a question, the s is only in the first word.",
+   "image": ""
+  },
+  "w5-fix-017": {
+   "was": "Does we have to bring a form?",
+   "level": 2,
+   "sentence": "Do the judges have to give a number?",
+   "wrongWord": "Does",
+   "rightWord": "Do",
+   "pool": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "hint": "Judges = they. Look at the start.",
+   "image": ""
+  },
+  "w5-fix-018": {
+   "was": "Does Ana have to wears black shoes?",
+   "level": 2,
+   "sentence": "Does this plant have to stand in the sun?",
+   "wrongWord": "stands",
+   "rightWord": "stand",
+   "pool": [
+    "stand",
+    "standing",
+    "stood"
+   ],
+   "hint": "Look at the verb after “to”.",
+   "image": ""
+  },
+  "w5-have-fix-001": {
+   "was": "Mia have to take the bus.",
+   "level": 1,
+   "sentence": "Mia has to clean her brushes after art class.",
+   "wrongWord": "cleaning",
+   "rightWord": "clean",
+   "pool": [
+    "clean",
+    "cleans",
+    "cleaned"
+   ],
+   "hint": "Look at the verb after “to”. Does it need an ending?",
+   "image": ""
+  },
+  "w5-have-fix-002": {
+   "was": "I has to get up at seven.",
+   "level": 1,
+   "sentence": "Does he have to go so soon?",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "haves",
+    "having"
+   ],
+   "hint": "Which verb comes after “Does he …”? Its base form!",
+   "image": ""
+  },
+  "w5-have-fix-003": {
+   "was": "Sam has to cleans his room.",
+   "level": 1,
+   "sentence": "They have to wait outside the cave.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ],
+   "hint": "They = more than one person.",
+   "image": ""
+  },
+  "w5-have-fix-004": {
+   "was": "We has to be quiet.",
+   "level": 2,
+   "sentence": "What time do you have to be there?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "are",
+    "is"
+   ],
+   "hint": "Which helper word goes with you?",
+   "image": ""
+  },
+  "w5-have-fix-005": {
+   "was": "My sister have to wear her glasses.",
+   "level": 1,
+   "sentence": "My grandparents have to water fifty roses.",
+   "wrongWord": "watering",
+   "rightWord": "water",
+   "pool": [
+    "water",
+    "waters",
+    "watered"
+   ],
+   "hint": "After “to”, the verb has no ending.",
+   "image": ""
+  },
+  "w5-have-fix-006": {
+   "was": "You have to turns off your phone.",
+   "level": 2,
+   "sentence": "Who has to open the curtain?",
+   "wrongWord": "have",
+   "rightWord": "has",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ],
+   "hint": "“Who” is like he or she.",
+   "image": ""
+  },
+  "w5-have-fix-007": {
+   "was": "Mom have to drive to work.",
+   "level": 2,
+   "sentence": "Everybody has to hold the rope.",
+   "wrongWord": "have",
+   "rightWord": "has",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ],
+   "hint": "“Everybody” is like he or she, not like they.",
+   "image": ""
+  },
+  "w5-have-fix-008": {
+   "was": "The children has to stay with the teacher.",
+   "level": 1,
+   "sentence": "The baby elephant has to walk behind its mother.",
+   "wrongWord": "walked",
+   "rightWord": "walk",
+   "pool": [
+    "walk",
+    "walks",
+    "walking"
+   ],
+   "hint": "Is this a story about yesterday? Look after “to”.",
+   "image": ""
+  },
+  "w5-have-fix-009": {
+   "was": "Pepper has to stays at the vet.",
+   "level": 2,
+   "sentence": "We have to be ready in ten minutes.",
+   "wrongWord": "are",
+   "rightWord": "be",
+   "pool": [
+    "be",
+    "is",
+    "being"
+   ],
+   "hint": "am, is, are: what is the base form?",
+   "image": ""
+  },
+  "w5-have-fix-010": {
+   "was": "Mia and Sam has to clean their desks.",
+   "level": 3,
+   "sentence": "You have to be careful with that old vase.",
+   "wrongWord": "are",
+   "rightWord": "be",
+   "pool": [
+    "be",
+    "is",
+    "being"
+   ],
+   "hint": "You are careful. But which form comes after “to”?",
+   "image": ""
+  },
+  "w5-have-fix-011": {
+   "was": "Leo have to raise his hand.",
+   "level": 2,
+   "sentence": "Does your dog have to take a bath?",
+   "wrongWord": "Do",
+   "rightWord": "Does",
+   "pool": [
+    "Does",
+    "Is",
+    "Has"
+   ],
+   "hint": "Your dog = it. Check the first word.",
+   "image": ""
+  },
+  "w5-have-fix-012": {
+   "was": "I have to studies tonight.",
+   "level": 2,
+   "sentence": "Where does the ship have to turn?",
+   "wrongWord": "turns",
+   "rightWord": "turn",
+   "pool": [
+    "turn",
+    "turning",
+    "turned"
+   ],
+   "hint": "One s in the question is enough.",
+   "image": ""
+  },
+  "w5-have-fix-013": {
+   "was": "Ana have to wear a coat.",
+   "level": 2,
+   "sentence": "Why does Ana have to wear sunglasses in the snow?",
+   "wrongWord": "do",
+   "rightWord": "does",
+   "pool": [
+    "does",
+    "is",
+    "has"
+   ],
+   "hint": "Ana = she. Look between “Why” and “Ana”.",
+   "image": ""
+  },
+  "w5-have-fix-014": {
+   "was": "We has to leave now.",
+   "level": 2,
+   "sentence": "Sam and his dad have to paint the fence.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ],
+   "hint": "Count the people before the verb.",
+   "image": ""
+  },
+  "w5-have-fix-015": {
+   "was": "My brother has to walks the dog.",
+   "level": 3,
+   "sentence": "One of the wheels has to come off.",
+   "wrongWord": "have",
+   "rightWord": "has",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ],
+   "hint": "How many wheels come off? Not all of them!",
+   "image": ""
+  },
+  "w5-have-fix-016": {
+   "was": "They has to listen to the coach.",
+   "level": 3,
+   "sentence": "Does she have to sing alone? Yes, she does.",
+   "wrongWord": "has",
+   "rightWord": "does",
+   "pool": [
+    "does",
+    "do",
+    "is"
+   ],
+   "hint": "The short answer repeats the helper word of the question.",
+   "image": ""
+  },
+  "w5-have-fix-017": {
+   "was": "Dad have to fix the car.",
+   "level": 1,
+   "sentence": "The police officer has to ask some questions.",
+   "wrongWord": "asks",
+   "rightWord": "ask",
+   "pool": [
+    "ask",
+    "asking",
+    "asked"
+   ],
+   "hint": "One verb has an s too many.",
+   "image": ""
+  },
+  "w5-have-fix-018": {
+   "was": "You have to returns this book.",
+   "level": 1,
+   "sentence": "You have to push the red button twice.",
+   "wrongWord": "pushes",
+   "rightWord": "push",
+   "pool": [
+    "push",
+    "pushing",
+    "pushed"
+   ],
+   "hint": "Look after “to”.",
+   "image": ""
+  },
+  "w5-have-fix-019": {
+   "was": "Does you have to wear a uniform?",
+   "level": 2,
+   "sentence": "How often do we have to change the water?",
+   "wrongWord": "does",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "are",
+    "have"
+   ],
+   "hint": "We = more than one person.",
+   "image": ""
+  },
+  "w5-have-fix-020": {
+   "was": "Does Leo has to wear glasses?",
+   "level": 1,
+   "sentence": "Does Leo have to eat the whole pie?",
+   "wrongWord": "haves",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "has",
+    "having"
+   ],
+   "hint": "One of these words does not exist in English.",
+   "image": ""
+  },
+  "w5-have-fix-021": {
+   "was": "Does we have to bring lunch?",
+   "level": 2,
+   "sentence": "Do I have to say my name first?",
+   "wrongWord": "Am",
+   "rightWord": "Do",
+   "pool": [
+    "Do",
+    "Does",
+    "Is"
+   ],
+   "hint": "The verb is “have to”. Which helper word opens the question?",
+   "image": ""
+  },
+  "w5-have-fix-022": {
+   "was": "Does Ana has to walk to school?",
+   "level": 2,
+   "sentence": "Somebody has to hold the ladder for Dad.",
+   "wrongWord": "have",
+   "rightWord": "has",
+   "pool": [
+    "has",
+    "having",
+    "haves"
+   ],
+   "hint": "“Somebody” is one person. We just don't know who.",
+   "image": ""
+  },
+  "w5-have-fix-023": {
+   "was": "Does I have to finish this today?",
+   "level": 3,
+   "sentence": "The children in this photo have to stand very still.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ],
+   "hint": "Who stands still: the photo or the children?",
+   "image": ""
+  },
+  "w5-have-fix-024": {
+   "was": "Does Mia has to get up early?",
+   "level": 2,
+   "sentence": "What does a judge have to know?",
+   "wrongWord": "knows",
+   "rightWord": "know",
+   "pool": [
+    "know",
+    "knowing",
+    "knew"
+   ],
+   "hint": "The helper word already has the s.",
+   "image": ""
+  },
+  "w5-have-fix-025": {
+   "was": "Does they have to take a test?",
+   "level": 2,
+   "sentence": "My sister and I have to sit in the back.",
+   "wrongWord": "has",
+   "rightWord": "have",
+   "pool": [
+    "have",
+    "having",
+    "haves"
+   ],
+   "hint": "My sister and I = we.",
+   "image": ""
+  },
+  "w5-have-fix-026": {
+   "was": "Does Sam has to help at home?",
+   "level": 2,
+   "sentence": "The water has to be hot for tea.",
+   "wrongWord": "is",
+   "rightWord": "be",
+   "pool": [
+    "be",
+    "being",
+    "been"
+   ],
+   "hint": "Look after “to”. Which form of the verb is the base form?",
+   "image": ""
+  },
+  "w5-have-fix-027": {
+   "was": "Does you have to feed the cat?",
+   "level": 3,
+   "sentence": "Which bus do we have to take?",
+   "wrongWord": "are",
+   "rightWord": "do",
+   "pool": [
+    "do",
+    "does",
+    "is"
+   ],
+   "hint": "The verb is “have to take”. Which helper word goes with we?",
+   "image": ""
+  },
+  "w5-have-fix-028": {
+   "was": "Does Dad has to work today?",
+   "level": 1,
+   "sentence": "Ana's parrot has to learn a new song.",
+   "wrongWord": "learned",
+   "rightWord": "learn",
+   "pool": [
+    "learn",
+    "learns",
+    "learning"
+   ],
+   "hint": "The song is new. The verb after “to” is short.",
+   "image": ""
+  },
+  "w5-have-situation-005": {
+   "was": "The sign on the pool door says: “Shower first!”",
+   "level": 1,
+   "prompt": "The sign on the pool door says: “Shower first!”",
+   "options": [
+    "Swimmers have to take a shower before they swim.",
+    "Swimmers have to take a shower after they swim.",
+    "Swimmers have to take a shower at home."
+   ],
+   "hint": "What does “first” mean here: before or after?",
+   "image": "",
+   "explain": "Swimmers have to take a shower before they swim."
+  },
+  "w5-have-situation-007": {
+   "was": "Sam’s football shoes are very muddy, and Mom has just cleaned the floor.",
+   "level": 2,
+   "prompt": "Sam's football shoes are very muddy, and the kitchen floor is clean and wet.",
+   "options": [
+    "He has to take off his shoes at the door.",
+    "He has to wear his shoes in the kitchen.",
+    "He has to buy new football shoes."
+   ],
+   "hint": "Think about Dad, who is still holding the mop.",
+   "image": "",
+   "explain": "He has to take off his shoes at the door."
+  },
+  "w5-have-same-002": {
+   "was": "Ana can’t go out before she finishes her homework.",
+   "level": 3,
+   "prompt": "First homework, then the park: that is Mom's rule for Ana.",
+   "options": [
+    "Ana has to finish her homework before she goes out.",
+    "Ana has to go to the park before her homework.",
+    "Ana has to do her homework in the park."
+   ],
+   "hint": "Which thing comes first? Look for “before”.",
+   "image": "",
+   "explain": "Ana has to finish her homework before she goes out."
+  },
+  "w5-have-situation-002": {
+   "was": "Leo’s bus leaves at 7:40. He needs ten minutes to walk to the bus stop.",
+   "level": 3,
+   "hint": "He walks first, then the bus leaves. Count back."
+  },
+  "w5-have-situation-011": {
+   "was": "It’s Leo’s turn to feed the class fish, but he is at the dentist.",
+   "level": 3
+  },
+  "w5-have-situation-012": {
+   "was": "Pilots, doctors and bus drivers: what is true for all of them?",
+   "level": 3
+  },
+  "w5-have-situation-003": {
+   "was": "There is no milk, no bread and no fruit in the kitchen.",
+   "level": 1
+  },
+  "w5-have-situation-004": {
+   "was": "You are flying to another country. What do you have to show at the airport?",
+   "level": 1,
+   "hint": "It has your photo, your name and your country in it."
+  },
+  "w5-have-situation-010": {
+   "was": "Dad’s car stops in the middle of the road. There is no gas in it.",
+   "level": 1
+  },
+  "w5-have-same-005": {
+   "was": "Stop at the red light! It’s the law.",
+   "level": 1
+  },
+  "w5-have-same-007": {
+   "was": "“No shoes on the mat, please.”",
+   "level": 1,
+   "hint": "The mat has to stay clean. What about your feet?"
+  },
+  "w5-have-same-009": {
+   "was": "The plants die without water.",
+   "level": 1,
+   "hint": "What do plants drink?"
+  },
+  "w5-have-decide-001": {
+   "was": "Sam has to get up at seven.",
+   "level": 1,
+   "statement": "The dog has to go out before Sam makes his sandwich.",
+   "answer": true,
+   "explain": "True. The dog goes out at 7:15, and the sandwich comes at 7:40.",
+   "hint": "Compare two times in the card."
+  },
+  "w5-have-decide-002": {
+   "was": "Sam has to catch the bus at seven.",
+   "level": 1,
+   "statement": "Sam has to catch the bus at a quarter to eight.",
+   "answer": false,
+   "explain": "False. He has to catch it at eight o'clock.",
+   "hint": "A quarter to eight = 7:45."
+  },
+  "w5-have-decide-003": {
+   "was": "Sam has to feed the dog before the bus.",
+   "level": 2,
+   "statement": "Sam has one hour, and he has to do three things before the bus comes.",
+   "answer": true,
+   "explain": "True. From 7:00 to 8:00, he has to get up, walk the dog and make a sandwich.",
+   "hint": "Count the lines before the bus."
+  },
+  "w5-have-decide-004": {
+   "was": "Sam has to feed the cat.",
+   "level": 1,
+   "statement": "Somebody else has to make Sam's food for school.",
+   "answer": false,
+   "explain": "False. Sam has to make his own sandwich.",
+   "hint": "Whose morning is it in the card?"
+  },
+  "w5-have-decide-005": {
+   "was": "Everyone has to wear an apron.",
+   "level": 1,
+   "statement": "Ana has very long hair, so she has to tie it back.",
+   "answer": true,
+   "explain": "True. The rule is for long hair.",
+   "hint": "Which rule is about hair?"
+  },
+  "w5-have-decide-006": {
+   "was": "The children have to turn on the oven.",
+   "level": 1,
+   "statement": "The pizza is ready for the oven. Leo has to turn the oven on.",
+   "answer": false,
+   "explain": "False. The teacher has to turn it on.",
+   "hint": "Look for the word “only”."
+  },
+  "w5-have-decide-007": {
+   "was": "We have to wash our hands first.",
+   "level": 2,
+   "statement": "The cooks have to clean the tables before they wash their hands.",
+   "answer": false,
+   "explain": "False. They have to wash their hands first and clean the tables at the end.",
+   "hint": "What is first, and what is last?"
+  },
+  "w5-have-decide-008": {
+   "was": "The teacher has to clean all the tables.",
+   "level": 2,
+   "statement": "Mia is nine, and all the other cooks are ten. Mia has to taste the food.",
+   "answer": true,
+   "explain": "True. Mia is the youngest cook.",
+   "hint": "Who is the youngest here?"
+  },
+  "w5-have-decide-009": {
+   "was": "Ana has to make her bed.",
+   "level": 2,
+   "statement": "It is raining this morning, so Ana has to walk the dog.",
+   "answer": true,
+   "explain": "True. On rainy days, it is Ana's job.",
+   "hint": "Look for the word “but” in the card."
+  },
+  "w5-have-decide-010": {
+   "was": "Ana has to walk the dog.",
+   "level": 1,
+   "statement": "After dinner, Mom and Dad have to wash the dishes.",
+   "answer": false,
+   "explain": "False. The children have to wash them.",
+   "hint": "Who cooks, and who washes?"
+  },
+  "w5-have-decide-011": {
+   "was": "Mom and Dad have to cook dinner.",
+   "level": 1,
+   "statement": "On Saturday, Ana's brother has to help with the house, too.",
+   "answer": true,
+   "explain": "True. The whole family has to clean on Saturday.",
+   "hint": "Who is in “the whole family”?"
+  },
+  "w5-have-decide-012": {
+   "was": "They have to clean the house on Sunday.",
+   "level": 2,
+   "statement": "Ana has to make two beds every morning.",
+   "answer": false,
+   "explain": "False. She has to make only her own bed.",
+   "hint": "Whose bed is it?"
+  },
+  "w5-have-decide-013": {
+   "was": "The players have to wear red shirts.",
+   "level": 2,
+   "statement": "The players have to be there one hour before the match.",
+   "answer": true,
+   "explain": "True. They come at four, and the match is at five.",
+   "hint": "Find two times and compare them."
+  },
+  "w5-have-decide-014": {
+   "was": "Leo has to wear gloves.",
+   "level": 3,
+   "statement": "Every player on the team has to wear a blue shirt.",
+   "answer": false,
+   "explain": "False. Leo has to wear a yellow shirt.",
+   "hint": "“Every” means all of them. Is there one player with another color?"
+  },
+  "w5-have-decide-015": {
+   "was": "The coach has to bring the ball.",
+   "level": 1,
+   "statement": "The coach has to bring the ball and the oranges.",
+   "answer": false,
+   "explain": "False. The parents have to bring the oranges.",
+   "hint": "Two things. Is it the same person?"
+  },
+  "w5-have-decide-016": {
+   "was": "The players have to come at five.",
+   "level": 3,
+   "statement": "We see six blue shirts and one yellow shirt. The player in yellow has to stop the ball.",
+   "answer": true,
+   "explain": "True. The player in yellow is Leo, the goalkeeper.",
+   "hint": "Who wears yellow? What is that player's job?"
+  },
+  "w5-have-short-001": {
+   "was": "Do you have to wear a uniform? ✓",
+   "level": 1,
+   "prompt": "“Do you have to wear a hat?” “___ The sun is very strong here.”",
+   "options": [
+    "Yes, I do.",
+    "No, I don't.",
+    "Yes, I am."
+   ],
+   "hint": "Is a hat important in the strong sun?",
+   "image": "",
+   "explain": "Yes, I do. The sun is very strong here."
+  },
+  "w5-have-short-002": {
+   "was": "Does Leo have to wear glasses? ✓",
+   "level": 1,
+   "prompt": "“Does Leo have to sit in front?” “___ The words on the board are too small for him.”",
+   "options": [
+    "Yes, he does.",
+    "No, he doesn't.",
+    "Yes, he has."
+   ],
+   "hint": "Is the front a good place for him? Then look at the first word of the question.",
+   "image": "",
+   "explain": "Yes, he does. The words on the board are too small for him."
+  },
+  "w5-have-short-003": {
+   "was": "Do we have to bring lunch? ✗",
+   "level": 1,
+   "prompt": "“Do we have to bring food for the trip?” “___ Lunch is in the ticket price.”",
+   "options": [
+    "No, we don't.",
+    "Yes, we do.",
+    "No, we aren't."
+   ],
+   "hint": "Is there lunch for everybody?",
+   "image": "",
+   "explain": "No, we don't. Lunch is in the ticket price."
+  },
+  "w5-have-short-004": {
+   "was": "Does Ana have to walk to school? ✗",
+   "level": 2,
+   "prompt": "“Does Ana have to swim today?” “___ She has a cold, so she is reading by the pool.”",
+   "options": [
+    "No, she doesn't.",
+    "Yes, she does.",
+    "No, she isn't."
+   ],
+   "hint": "Where is Ana now: in the water or next to it?",
+   "image": "",
+   "explain": "No, she doesn't. She has a cold, so she is reading by the pool."
+  },
+  "w5-have-short-005": {
+   "was": "Do I have to finish this today? ✓",
+   "level": 2,
+   "prompt": "“Do I have to write the title again?” “___ There is a mistake in it.”",
+   "options": [
+    "Yes, you do.",
+    "No, you don't.",
+    "Yes, I do."
+   ],
+   "hint": "One person asks “I”. What does the other person say?",
+   "image": "",
+   "explain": "Yes, you do. There is a mistake in it."
+  },
+  "w5-have-short-006": {
+   "was": "Does Mia have to get up early? ✗",
+   "level": 1,
+   "prompt": "“Does your mom have to work on Sunday?” “___ Her office is open from Monday to Friday.”",
+   "options": [
+    "No, she doesn't.",
+    "Yes, she does.",
+    "No, they don't."
+   ],
+   "hint": "Is the office open on Sunday?",
+   "image": "",
+   "explain": "No, she doesn't. Her office is open from Monday to Friday."
+  },
+  "w5-have-short-007": {
+   "was": "Do they have to take a test? ✓",
+   "level": 2,
+   "prompt": "“Do the monkeys have to stay inside in winter?” “___ It is too cold for them outside.”",
+   "options": [
+    "Yes, they do.",
+    "No, they don't.",
+    "Yes, it does."
+   ],
+   "hint": "Monkeys like warm weather. And there is more than one monkey.",
+   "image": "",
+   "explain": "Yes, they do. It is too cold for them outside."
+  },
+  "w5-have-short-008": {
+   "was": "Does Sam have to help at home? ✓",
+   "level": 2,
+   "prompt": "“Does Sam have to lock the door?” “___ He is the last person in the house.”",
+   "options": [
+    "Yes, he does.",
+    "No, he doesn't.",
+    "Yes, he is."
+   ],
+   "hint": "Nobody else is at home when he leaves.",
+   "image": "",
+   "explain": "Yes, he does. He is the last person in the house."
+  },
+  "w5-have-short-009": {
+   "was": "Do you have to feed the cat? ✓",
+   "level": 2,
+   "prompt": "“Do you have to sleep on the sofa tonight?” “___ Grandma is using my bed.”",
+   "options": [
+    "Yes, I do.",
+    "No, I don't.",
+    "Yes, you do."
+   ],
+   "hint": "Is there a free bed? And who is answering?",
+   "image": "",
+   "explain": "Yes, I do. Grandma is using my bed."
+  },
+  "w5-have-short-010": {
+   "was": "Does Dad have to work today? ✗",
+   "level": 2,
+   "prompt": "“Does the new boy have to speak English here?” “___ His teacher speaks Turkish, too.”",
+   "options": [
+    "No, he doesn't.",
+    "Yes, he does.",
+    "No, she doesn't."
+   ],
+   "hint": "Two languages are OK. And who is the question about?",
+   "image": "",
+   "explain": "No, he doesn't. His teacher speaks Turkish, too."
+  },
+  "w5-have-short-011": {
+   "was": "Do the children have to wait outside? ✓",
+   "level": 1,
+   "prompt": "“Do the actors have to know all the words?” “___ There is no paper on the stage.”",
+   "options": [
+    "Yes, they do.",
+    "No, they don't.",
+    "Yes, they have."
+   ],
+   "hint": "They have no paper to read from.",
+   "image": "",
+   "explain": "Yes, they do. There is no paper on the stage."
+  },
+  "w5-have-short-012": {
+   "was": "Does Ms. Rosa have to teach on Saturday? ✗",
+   "level": 1,
+   "prompt": "“Does Ms. Rosa have to check the tests at home?” “___ She always does it at school.”",
+   "options": [
+    "No, she doesn't.",
+    "Yes, she does.",
+    "No, she hasn't."
+   ],
+   "hint": "Where does she check them?",
+   "image": "",
+   "explain": "No, she doesn't. She always does it at school."
+  },
+  "w5-have-short-013": {
+   "was": "Do they have to wear helmets? ✓",
+   "level": 3,
+   "prompt": "“Do you and Leo have to go now?” “___ Our train is at six, and it is ten to six!”",
+   "options": [
+    "Yes, we do.",
+    "Yes, they do.",
+    "No, we don't."
+   ],
+   "hint": "You and Leo → which word in the answer? And how much time is left?",
+   "image": "",
+   "explain": "Yes, we do. Our train is at six, and it is ten to six!"
+  },
+  "w5-have-short-014": {
+   "was": "Does Pepper have to go to the vet? ✓",
+   "level": 2,
+   "prompt": "“Does Pepper have to stay in the basket?” “___ The train door is still open!”",
+   "options": [
+    "Yes, it does.",
+    "No, it doesn't.",
+    "Yes, it has."
+   ],
+   "hint": "What does a cat do when it sees an open door?",
+   "image": "",
+   "explain": "Yes, it does. The train door is still open!"
+  },
+  "w5-have-short-015": {
+   "was": "Do we have to read this page? ✓",
+   "level": 3,
+   "prompt": "“Do we have to save the file?” “___ The computer does it for us.”",
+   "options": [
+    "No, we don't.",
+    "Yes, we do.",
+    "No, it doesn't."
+   ],
+   "hint": "Who saves the file? The answer is about us.",
+   "image": "",
+   "explain": "No, we don't. The computer does it for us."
+  },
+  "w5-have-short-016": {
+   "was": "Does Mia have to practise every day? ✓",
+   "level": 2,
+   "prompt": "“Does Mia have to eat her soup with a fork?” “___ There are no spoons left!”",
+   "options": [
+    "Yes, she does.",
+    "No, she doesn't.",
+    "Yes, there are."
+   ],
+   "hint": "Poor Mia! Is there another way?",
+   "image": "",
+   "explain": "Yes, she does. There are no spoons left!"
+  },
+  "w5-have-short-017": {
+   "was": "Do you have to go now? ✗",
+   "level": 3,
+   "prompt": "“Do you have to go by plane?” “___ There is a train, too, and it is cheaper.”",
+   "options": [
+    "No, I don't.",
+    "Yes, I do.",
+    "No, there isn't."
+   ],
+   "hint": "Is the plane the only way?",
+   "image": "",
+   "explain": "No, I don't. There is a train, too, and it is cheaper."
+  },
+  "w5-have-short-018": {
+   "was": "Does Ana have to clean her room? ✗",
+   "level": 2,
+   "prompt": "“Does Ana have to tell the whole story?” “___ Two or three sentences are enough.”",
+   "options": [
+    "No, she doesn't.",
+    "Yes, she does.",
+    "No, they don't."
+   ],
+   "hint": "Is a short story OK?",
+   "image": "",
+   "explain": "No, she doesn't. Two or three sentences are enough."
+  },
+  "w5-have-short-019": {
+   "was": "Do I have to write my name? ✓",
+   "level": 1,
+   "prompt": "“Do I have to hold the rope?” “___ Both hands, please!”",
+   "options": [
+    "Yes, you do.",
+    "No, you don't.",
+    "Yes, I do."
+   ],
+   "hint": "The other person says “please”. What does he or she want?",
+   "image": "",
+   "explain": "Yes, you do. Both hands, please!"
+  },
+  "w5-have-short-020": {
+   "was": "Does Sam have to learn all the words? ✓",
+   "level": 3,
+   "prompt": "“Does this lamp have to stay on all night?” “___ The baby chicks need the warm light.”",
+   "options": [
+    "Yes, it does.",
+    "No, it doesn't.",
+    "Yes, they do."
+   ],
+   "hint": "The question is about the lamp, not about the chicks.",
+   "image": "",
+   "explain": "Yes, it does. The baby chicks need the warm light."
+  },
+  "w5-dialogue-008": {
+   "was": "Does Leo have to wear a tie? / ___ Ties are required at his school.",
+   "level": 1,
+   "lines": [
+    [
+     "Sam",
+     "Does Leo have to wear a tie on Fridays?"
+    ],
+    [
+     "Ana",
+     "___ Friday is “free clothes day” at his school."
+    ]
+   ],
+   "options": [
+    "No, he doesn't.",
+    "Yes, he does.",
+    "No, he isn't."
+   ],
+   "hint": "“Free clothes day”: is there a rule for clothes?",
+   "image": ""
+  },
+  "w5-dialogue-010": {
+   "was": "___ bring a signed form? / Yes, you do.",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "___ to sign this form?"
+    ],
+    [
+     "Ms. Rosa",
+     "Yes, he does. Or your mom. One name is enough."
+    ]
+   ],
+   "options": [
+    "Does my dad have",
+    "Do my dad have",
+    "Do I have"
+   ],
+   "hint": "Read the answer: who is “he”?",
+   "image": "form"
+  },
+  "w5-dialogue-016": {
+   "was": "___ wait in line for the bus? / Yes, you do.",
+   "level": 2,
+   "lines": [
+    [
+     "Ana",
+     "Where ___?"
+    ],
+    [
+     "Ms. Rosa",
+     "Behind the yellow line, please. The bus is coming."
+    ]
+   ],
+   "options": [
+    "do we have to stand",
+    "does we have to stand",
+    "we have to stand"
+   ],
+   "hint": "After “Where”, a helper word comes before the person.",
+   "image": ""
+  },
+  "w5-have-dialogue-001": {
+   "was": "Let’s play! / Sorry, I ___ finish my homework.",
+   "level": 2,
+   "lines": [
+    [
+     "Mia",
+     "Come on, Leo! We are all in the water!"
+    ],
+    [
+     "Leo",
+     "One minute. I ___ first. It is the rule here."
+    ]
+   ],
+   "options": [
+    "have to shower",
+    "has to shower",
+    "have to swim"
+   ],
+   "hint": "What do you do before you go into a pool?",
+   "image": ""
+  },
+  "w5-have-dialogue-002": {
+   "was": "Where is Sam? / At home. He ___ clean his room.",
+   "level": 1,
+   "lines": [
+    [
+     "Ana",
+     "Where is Sam?"
+    ],
+    [
+     "Mia",
+     "In the garden. He ___ his cousin's ball."
+    ]
+   ],
+   "options": [
+    "has to look for",
+    "have to look for",
+    "has looking for"
+   ],
+   "hint": "Sam = he. Is the little word “to” there?",
+   "image": ""
+  },
+  "w5-have-dialogue-003": {
+   "was": "___ to wear a helmet? / Yes, you do. It’s a rule.",
+   "level": 1,
+   "lines": [
+    [
+     "Leo",
+     "___ a key for this treasure box?"
+    ],
+    [
+     "Grandpa",
+     "Yes, you do. It is under a stone in the garden."
+    ]
+   ],
+   "options": [
+    "Do I have to find",
+    "Does I have to find",
+    "Do I has to find"
+   ],
+   "hint": "Grandpa says “Yes, you do.” So Leo asks about …",
+   "image": ""
+  },
+  "w5-have-dialogue-004": {
+   "was": "___ to go now? / Yes, she does. Her bus is here.",
+   "level": 2,
+   "lines": [
+    [
+     "Sam",
+     "Why ___ the same song every day?"
+    ],
+    [
+     "Ana",
+     "Because her singing test is on Monday."
+    ]
+   ],
+   "options": [
+    "does Mia have to sing",
+    "do Mia have to sing",
+    "does Mia has to sing"
+   ],
+   "hint": "“Her” test: one girl. The s is only in the helper word.",
+   "image": ""
+  },
+  "w5-have-dialogue-005": {
+   "was": "Why are you up so early? / I ___ catch the bus at seven.",
+   "level": 2,
+   "lines": [
+    [
+     "Dad",
+     "Why are you up so early? It is Sunday!"
+    ],
+    [
+     "Mia",
+     "The hens ___ their breakfast, Dad. And it is my week."
+    ]
+   ],
+   "options": [
+    "have to get",
+    "has to get",
+    "have to gets"
+   ],
+   "hint": "The gap is about the hens, not about Mia.",
+   "image": ""
+  },
+  "w5-have-dialogue-006": {
+   "was": "What’s the rule in the lab? / We ___ wear glasses.",
+   "level": 2,
+   "lines": [
+    [
+     "Ms. Rosa",
+     "What is the rule in the science lab, Leo?"
+    ],
+    [
+     "Leo",
+     "Nobody eats there, and everybody ___ gloves."
+    ]
+   ],
+   "options": [
+    "has to wear",
+    "have to wear",
+    "has to wears"
+   ],
+   "hint": "“Everybody” takes the verb form of he or she.",
+   "image": ""
+  },
+  "w5-have-dialogue-007": {
+   "was": "Do we have to write our names? / ___ Write them at the top.",
+   "level": 2,
+   "lines": [
+    [
+     "Sam",
+     "Do I have to pay now?"
+    ],
+    [
+     "Waiter",
+     "___ You pay at the end."
+    ]
+   ],
+   "options": [
+    "No, you don't.",
+    "No, I don't.",
+    "Yes, you do."
+   ],
+   "hint": "Now or later? And who is talking to whom?",
+   "image": ""
+  },
+  "w5-have-dialogue-008": {
+   "was": "Does your dad have to work today? / ___ His shop is open.",
+   "level": 3,
+   "lines": [
+    [
+     "Ana",
+     "Who ___ the dragon in our play?"
+    ],
+    [
+     "Ms. Rosa",
+     "Leo does. He has the loudest voice."
+    ]
+   ],
+   "options": [
+    "has to be",
+    "have to be",
+    "has to is"
+   ],
+   "hint": "“Who” is like he or she. What is the base form of is?",
+   "image": ""
+  },
+  "w5-have-dialogue-009": {
+   "was": "Is Pepper OK? / It’s sick. It ___ take medicine.",
+   "level": 1,
+   "lines": [
+    [
+     "Mia",
+     "Is Pepper OK?"
+    ],
+    [
+     "Vet",
+     "Yes, but it ___ less. It is too heavy."
+    ]
+   ],
+   "options": [
+    "has to eat",
+    "have to eat",
+    "has to eats"
+   ],
+   "hint": "It = one cat.",
+   "image": ""
+  },
+  "w5-have-dialogue-010": {
+   "was": "Can Mia and Ana come? / Not now. They ___ study.",
+   "level": 2,
+   "lines": [
+    [
+     "Leo",
+     "How many tickets ___?"
+    ],
+    [
+     "Dad",
+     "Five. Grandma and Grandpa are coming, too."
+    ],
+    [
+     "Leo",
+     "And who has to pay?"
+    ],
+    [
+     "Dad",
+     "Me, as always!"
+    ]
+   ],
+   "options": [
+    "do we have to buy",
+    "does we have to buy",
+    "do we have to sell"
+   ],
+   "hint": "Are Leo and Dad visitors, or do they work at the ticket desk?",
+   "image": ""
+  }
+ },
+ "add": [
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 1,
+   "from": "The pilot has to check **the wheels**.",
+   "sentence": "What does the pilot have to check?",
+   "extra": [
+    "has",
+    "Who"
+   ],
+   "hint": "The wheels are things. Which question word asks about things?"
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 1,
+   "from": "We have to meet **at the old bridge**.",
+   "sentence": "Where do we have to meet?",
+   "extra": [
+    "does",
+    "What"
+   ],
+   "hint": "A bridge is a place.",
+   "also": [
+    "Where do you have to meet?"
+   ]
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 1,
+   "from": "The show has to start **at eight**.",
+   "sentence": "What time does the show have to start?",
+   "extra": [
+    "has",
+    "do"
+   ],
+   "hint": "Look at the clock. The question begins with two words.",
+   "also": [
+    "When does the show have to start?",
+    "At what time does the show have to start?"
+   ]
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 2,
+   "from": "Ana has to call **the vet**.",
+   "sentence": "Who does Ana have to call?",
+   "extra": [
+    "has",
+    "What"
+   ],
+   "hint": "The vet is a person. After the question word comes a helper word."
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 2,
+   "from": "Leo has to stay in bed **because his leg is broken**.",
+   "sentence": "Why does Leo have to stay in bed?",
+   "extra": [
+    "has",
+    "do"
+   ],
+   "hint": "“Because” gives a reason."
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 2,
+   "from": "They have to clean the cage **twice a week**.",
+   "sentence": "How often do they have to clean the cage?",
+   "extra": [
+    "does",
+    "When"
+   ],
+   "hint": "“Twice a week” counts the times."
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 3,
+   "from": "**The captain** has to make the plan.",
+   "sentence": "Who has to make the plan?",
+   "extra": [
+    "does",
+    "have"
+   ],
+   "hint": "You ask about the person who does it. Do you need a helper word?"
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 2,
+   "from": "The twins have to sell **fifty** tickets.",
+   "sentence": "How many tickets do the twins have to sell?",
+   "extra": [
+    "does",
+    "much"
+   ],
+   "hint": "Fifty is a number. The thing comes right after the question words."
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 3,
+   "from": "Sam has to travel **with his aunt**.",
+   "sentence": "Who does Sam have to travel with?",
+   "extra": [
+    "has",
+    "Where"
+   ],
+   "hint": "The little word “with” goes to the end."
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 3,
+   "from": "Mia has to speak **for ten minutes**.",
+   "sentence": "How long does Mia have to speak?",
+   "extra": [
+    "has",
+    "often"
+   ],
+   "hint": "Not the time on the clock, but the length of time.",
+   "also": [
+    "How many minutes does Mia have to speak?"
+   ]
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 2,
+   "from": "I have to turn left **at the bakery**.",
+   "sentence": "Where do I have to turn left?",
+   "extra": [
+    "does",
+    "When"
+   ],
+   "hint": "The bakery is a place.",
+   "also": [
+    "Where do you have to turn left?"
+   ]
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 3,
+   "from": "**Two players** have to leave the game.",
+   "sentence": "Who has to leave the game?",
+   "extra": [
+    "do",
+    "does"
+   ],
+   "hint": "“Who” is like he or she, for two people, too.",
+   "also": [
+    "How many players have to leave the game?"
+   ]
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 1,
+   "from": "The ship has to leave **on Tuesday**.",
+   "sentence": "When does the ship have to leave?",
+   "extra": [
+    "has",
+    "Where"
+   ],
+   "hint": "Tuesday is a day. Which word asks about time?",
+   "also": [
+    "What day does the ship have to leave?",
+    "On what day does the ship have to leave?"
+   ]
+  },
+  {
+   "bank": "have-ask",
+   "type": "change",
+   "level": 2,
+   "from": "The bus has to stop here **because a tree is on the road**.",
+   "sentence": "Why does the bus have to stop here?",
+   "extra": [
+    "has",
+    "What"
+   ],
+   "hint": "Ask about the reason."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Leo's bus leaves at 8:10. The walk to the stop takes ten minutes, and on the way he always buys a sandwich. That takes five minutes. When does he have to leave home?",
+   "options": [
+    "At five to eight.",
+    "At eight o'clock.",
+    "At ten past eight."
+   ],
+   "hint": "Add the two times first. Then count back from the bus.",
+   "explain": "10 + 5 = 15 minutes. 8:10 – 15 minutes = 7:55. He has to leave home at five to eight."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Ana has a dog, Mia has a cat, and Leo has a parrot. The sign on the train says: “Dogs are welcome. Cats and birds only in a box.” Who has to bring a box?",
+   "options": [
+    "Mia and Leo.",
+    "Only Mia.",
+    "Ana and Leo."
+   ],
+   "hint": "A parrot is a …",
+   "explain": "A parrot is a bird, so Mia and Leo have to bring a box."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Mia is ill. She has to take one pill in the morning, one at noon and one at night, for two days. How many pills does she have to take?",
+   "options": [
+    "Six.",
+    "Three.",
+    "Five."
+   ],
+   "hint": "Count one day first. How many days are there?",
+   "explain": "Three pills a day for two days: she has to take six pills."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "“I have to stand all day, and I have to be careful with people's ears. My scissors are very sharp!” Who is speaking?",
+   "options": [
+    "A hairdresser.",
+    "An ear doctor.",
+    "A cook."
+   ],
+   "hint": "All the clues have to fit. Who works with scissors near your ears?",
+   "explain": "A hairdresser has to cut hair with sharp scissors."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Mia, Ana and Sam have three jobs: cook, wash up and set the table. Ana has to wash up. Mia doesn't cook today. What does Mia have to do?",
+   "options": [
+    "She has to set the table.",
+    "She has to cook.",
+    "She has to wash up."
+   ],
+   "hint": "Two jobs are not Mia's. What is left?",
+   "explain": "Ana has to wash up, and Sam has to cook. So Mia has to set the table."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The chicken has to be in the oven for 40 minutes. The guests are coming at seven, and dinner has to be ready then. When does Dad have to put the chicken in?",
+   "options": [
+    "At twenty past six.",
+    "At twenty to seven.",
+    "At seven o'clock."
+   ],
+   "hint": "7:00 – 40 minutes = …",
+   "explain": "7:00 – 40 minutes = 6:20. He has to put it in at twenty past six."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Sam's team has three goals, and the other team has four. There is one minute left! How many goals does Sam's team have to score to win?",
+   "options": [
+    "Two.",
+    "One.",
+    "Four."
+   ],
+   "hint": "With one more goal, both teams have the same number.",
+   "explain": "3 + 2 = 5, and 5 is more than 4. They have to score two goals."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Which sentence means the same as “No ticket, no ride”?",
+   "options": [
+    "Everybody has to have a ticket.",
+    "Nobody has a ticket today.",
+    "Everybody has to ride alone."
+   ],
+   "hint": "You want a ride. What do you need?",
+   "explain": "Everybody has to have a ticket for the ride."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "All swimmers have to wear a cap. Children under eight have to wear arm bands, too. Tim is six. What does he have to wear?",
+   "options": [
+    "A cap and arm bands.",
+    "Only a cap.",
+    "Only arm bands."
+   ],
+   "hint": "“Too” means one more thing. Is Tim under eight?",
+   "explain": "Tim is a swimmer and he is under eight, so he has to wear a cap and arm bands."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "The ship leaves at nine. People with a car have to be there one hour before, and people on foot half an hour before. The Kaya family is coming by car. When do they have to be there?",
+   "options": [
+    "At eight o'clock.",
+    "At half past eight.",
+    "At nine o'clock."
+   ],
+   "hint": "Which rule is for this family?",
+   "explain": "They have a car: nine o'clock – one hour = eight o'clock."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "“I have to wear it on my head, but it isn't a hat. I have to close it under my chin. Then I have to look left and right.” Where is the speaker?",
+   "options": [
+    "On a bike at the road.",
+    "In a swimming pool.",
+    "In a cold bed."
+   ],
+   "hint": "What is “it”? Why does the speaker look left and right?",
+   "explain": "“It” is a helmet. The speaker is on a bike and has to look for cars."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "In the photo we see Mia, Sam and Ana, but not Leo. Leo is not ill, and he is there, too. Why?",
+   "options": [
+    "Leo has to hold the camera.",
+    "Leo have to hold the camera.",
+    "Leo has to stand in front of Sam."
+   ],
+   "hint": "The photo does not take itself!",
+   "explain": "Leo has to hold the camera, so he is not in the photo."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Grandpa has to see the dentist on the first Monday in June. Today is Thursday, May 30. When does he have to go?",
+   "options": [
+    "In four days.",
+    "Tomorrow.",
+    "In four weeks."
+   ],
+   "hint": "Count: Friday, Saturday …",
+   "explain": "Friday, Saturday, Sunday, Monday: he has to go in four days."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 1,
+   "prompt": "You have to break it before you put it in a cake, and a hen makes it. What is it?",
+   "options": [
+    "An egg.",
+    "A cookie.",
+    "An apple."
+   ],
+   "hint": "Two clues: break, and an animal with wings.",
+   "explain": "You have to break an egg before you put it in a cake."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "Sam wants to play the drums at home. The baby is asleep upstairs, and Dad is on the phone in the kitchen. Where does Sam have to go?",
+   "options": [
+    "To the garage.",
+    "To the kitchen.",
+    "To his room upstairs."
+   ],
+   "hint": "Two places are not OK. Which place is empty?",
+   "explain": "The baby is upstairs and Dad is in the kitchen, so Sam has to go to the garage."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Ana has to read three books in June. Today is June 20, and she is still reading the first one. What does she have to do?",
+   "options": [
+    "She has to read more every day.",
+    "She has to read one more book.",
+    "She has to wait until July."
+   ],
+   "hint": "How many books are left? How many days are left?",
+   "explain": "She is still in book one, and there are two more books and only ten days. She has to read more every day."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 3,
+   "prompt": "Read the three rules: “Red cards start. Blue cards wait. Green cards help the reds.” Leo has a green card, and Mia has a red card. What does Leo have to do?",
+   "options": [
+    "He has to help Mia.",
+    "He has to wait for Mia.",
+    "He has to start with a blue card."
+   ],
+   "hint": "Find the rule for Leo's color. Then find Mia's color.",
+   "explain": "Green cards have to help the reds, and Mia has a red card."
+  },
+  {
+   "bank": "have-hard",
+   "type": "mcq",
+   "level": 2,
+   "prompt": "It has to sleep all winter, so it has to eat a lot in the fall. It ___ very fat before the snow comes.",
+   "options": [
+    "has to get",
+    "have to get",
+    "has to stay"
+   ],
+   "hint": "It eats a lot. Is it already fat before that?",
+   "explain": "It has to get very fat before the snow comes. (It is a bear!)"
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "Rules for the Bouncy Castle",
+   "lines": [
+    "Every child have to take off his or her shoes.",
+    "Small children have to stay with an adult.",
+    "You have to leave your drinks outside.",
+    "Everybody has to stop when the bell rings."
+   ],
+   "wrong": 1,
+   "explain": "“Every child” is one person: Every child has to take off his or her shoes.",
+   "hint": "Look at the first two or three words of every line. One or more?"
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 1,
+   "title": "Mia's To-do List",
+   "lines": [
+    "I have to write to Aunt Zoe.",
+    "I have to fix my kite.",
+    "I have to buys new pencils.",
+    "I have to find my other blue sock."
+   ],
+   "wrong": 3,
+   "explain": "After “have to” comes the base verb: I have to buy new pencils.",
+   "hint": "Look at the verb after “to” in every line."
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "At the Space Center",
+   "lines": [
+    "The astronauts have to sleep in bags.",
+    "Nina has to write a report tonight.",
+    "What does the captain have to do?",
+    "The robot has to checks the lights.",
+    "Everybody has to be ready at six."
+   ],
+   "wrong": 4,
+   "explain": "After “has to” comes the base verb: The robot has to check the lights.",
+   "hint": "One verb has an s too many."
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "A Note for the Cat Sitter",
+   "lines": [
+    "Pepper has to eat twice a day, so you have to come in the morning and in the evening.",
+    "The food is on the top shelf, because the cat steals it.",
+    "At night, Pepper has to stay inside.",
+    "So you have to leave the door open when you go home.",
+    "Thank you! Pepper loves you."
+   ],
+   "wrong": 4,
+   "explain": "Pepper has to stay inside at night, so the door has to be closed.",
+   "hint": "Read what Pepper does at night. Which line is dangerous?",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Questions for the Baker",
+   "lines": [
+    "What time do you have to start?",
+    "Do your son have to help you?",
+    "How many cakes do you have to bake?",
+    "Who has to clean the oven?"
+   ],
+   "wrong": 2,
+   "explain": "Your son = he: Does your son have to help you?",
+   "hint": "Who is each question about?"
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "From Leo's Diary",
+   "lines": [
+    "Our play is tomorrow, and I have to remember forty lines.",
+    "Ms. Rosa and I has to move the paper castle.",
+    "Ana has to wear a beard, because she is the king.",
+    "Everybody has to be there at five.",
+    "Does a king have to sing? Ana hopes not!"
+   ],
+   "wrong": 2,
+   "explain": "Ms. Rosa and I = we: Ms. Rosa and I have to move the paper castle.",
+   "hint": "In one line there are two people together."
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Packing for the North Pole",
+   "lines": [
+    "It is very cold there, so I have to take my warmest hat.",
+    "My boots have to be big, because I wear three pairs of socks.",
+    "I have to pack my swimsuit for the warm sea.",
+    "The days are dark in winter, so I have to bring a lamp."
+   ],
+   "wrong": 3,
+   "explain": "The sea at the North Pole is ice cold, so a swimsuit is no help there.",
+   "hint": "Think about the weather at the North Pole.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "A Night at the Museum",
+   "lines": [
+    "Visitors have to bring a sleeping bag.",
+    "One parent has to come with every group.",
+    "Everyone has to be quiet after ten.",
+    "You have to leave before the museum opens.",
+    "The dinosaurs has to stay behind the glass. Don't touch!"
+   ],
+   "wrong": 5,
+   "explain": "The dinosaurs = they: The dinosaurs have to stay behind the glass.",
+   "hint": "Say he, she, it or they for the first words of every line."
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 3,
+   "title": "Ask the Coach",
+   "lines": [
+    "Does the goalkeeper have to stay near the goal?",
+    "What do the other players have to do?",
+    "Who has to choose the captain?",
+    "Why does the captain has to wear a band?",
+    "Do we have to run in the rain, too?"
+   ],
+   "wrong": 4,
+   "explain": "After “does”, use the base form: Why does the captain have to wear a band?",
+   "hint": "Look at the second verb in every question."
+  },
+  {
+   "bank": "have-spot",
+   "type": "spot",
+   "level": 2,
+   "title": "Safety on the Boat",
+   "lines": [
+    "Everybody has to sit down.",
+    "The captain has watch the weather.",
+    "The children have to wear life jackets.",
+    "We have to turn back when the wind is strong."
+   ],
+   "wrong": 2,
+   "explain": "The little word “to” is missing: The captain has to watch the weather.",
+   "hint": "One line is one word too short."
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "The Lost Key",
+   "lines": [
+    [
+     "Mia",
+     "Dad, the door is closed, and nobody is at home!"
+    ],
+    [
+     "Dad",
+     "Then you have to use your key."
+    ],
+    [
+     "Mia",
+     "My key is in my school bag."
+    ],
+    [
+     "Dad",
+     "And where is your bag?"
+    ],
+    [
+     "Mia",
+     "In the house!"
+    ],
+    [
+     "Dad",
+     "Oh no! Then we have to wait for Mom."
+    ]
+   ],
+   "hint": "Every answer picks up a word from the line before: key, bag …"
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 1,
+   "title": "A Table for Three",
+   "lines": [
+    [
+     "Waiter",
+     "Sorry, we have no free table. You have to wait."
+    ],
+    [
+     "Mom",
+     "How long do we have to wait?"
+    ],
+    [
+     "Waiter",
+     "About an hour."
+    ],
+    [
+     "Mom",
+     "An hour? Then we have to find another restaurant."
+    ],
+    [
+     "Waiter",
+     "Stop! Two people are leaving right now."
+    ]
+   ],
+   "hint": "Find the question about time. Which line answers it?"
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "A Fish Called Captain",
+   "lines": [
+    [
+     "Sam",
+     "I have a new fish. Its name is Captain."
+    ],
+    [
+     "Ana",
+     "Nice name! How often do you have to feed it?"
+    ],
+    [
+     "Sam",
+     "Once a day. And on Saturdays, I have to clean its tank."
+    ],
+    [
+     "Ana",
+     "On Saturdays? But we have football then!"
+    ],
+    [
+     "Sam",
+     "That's OK. I have to finish before the match."
+    ]
+   ],
+   "hint": "Who starts with the news? Then look for “Once a day”."
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "At the Airport",
+   "lines": [
+    [
+     "Officer",
+     "Good morning. Do you have any water in your bag?"
+    ],
+    [
+     "Leo",
+     "Yes, one bottle."
+    ],
+    [
+     "Officer",
+     "Sorry. You have to drink it here or leave it."
+    ],
+    [
+     "Leo",
+     "All of it? It is a very big bottle!"
+    ],
+    [
+     "Officer",
+     "Yes, all of it."
+    ],
+    [
+     "Leo",
+     "OK, it's empty. Now I have to find a bathroom!"
+    ]
+   ],
+   "hint": "The bottle is full first and empty at the end."
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "The Sleepy King",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Leo! The play is starting. Why are you in your pajamas?"
+    ],
+    [
+     "Leo",
+     "This is my costume. I'm the sleepy king!"
+    ],
+    [
+     "Ms. Rosa",
+     "Oh, of course! And where is your crown?"
+    ],
+    [
+     "Leo",
+     "Sam has it. He has to paint it gold."
+    ],
+    [
+     "Ms. Rosa",
+     "Gold paint? Now? Then he has to be very fast!"
+    ]
+   ],
+   "hint": "Questions and answers go together: Why …? Where …?"
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "Mia's Homework Robot",
+   "lines": [
+    [
+     "Ana",
+     "What is that thing on your desk?"
+    ],
+    [
+     "Mia",
+     "It's my homework robot!"
+    ],
+    [
+     "Ana",
+     "A robot? Does it have to eat?"
+    ],
+    [
+     "Mia",
+     "No, but I have to charge it every night."
+    ],
+    [
+     "Ana",
+     "And are its answers always right?"
+    ],
+    [
+     "Mia",
+     "Never. I have to check every one."
+    ],
+    [
+     "Ana",
+     "Then why do you need it?"
+    ]
+   ],
+   "hint": "First: What is it? The word “Then” shows the last idea."
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "A Noise at Camp",
+   "lines": [
+    [
+     "Sam",
+     "Psst, Leo! Are you asleep?"
+    ],
+    [
+     "Leo",
+     "No. What's wrong?"
+    ],
+    [
+     "Sam",
+     "I have to go to the bathroom, but it's very dark."
+    ],
+    [
+     "Leo",
+     "Here, take my lamp."
+    ],
+    [
+     "Sam",
+     "Thanks. But what is that terrible noise?"
+    ],
+    [
+     "Leo",
+     "That's only Ms. Rosa. She is snoring!"
+    ]
+   ],
+   "hint": "What does Sam say thank you for?"
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "Grandma Calls",
+   "lines": [
+    [
+     "Grandma",
+     "Hello, Mia! What time does your train get here?"
+    ],
+    [
+     "Mia",
+     "At five. Where do I have to get off?"
+    ],
+    [
+     "Grandma",
+     "At the third stop, after the long bridge."
+    ],
+    [
+     "Mia",
+     "OK, the third stop. And who is waiting for me there?"
+    ],
+    [
+     "Grandma",
+     "Grandpa is. You have to look for a big red umbrella."
+    ],
+    [
+     "Mia",
+     "An umbrella? But it's sunny today!"
+    ],
+    [
+     "Grandma",
+     "I know. He just loves that umbrella!"
+    ]
+   ],
+   "hint": "First the time, then the place, then the person."
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 2,
+   "title": "The Hippo's Birthday",
+   "lines": [
+    [
+     "Ana",
+     "Mr. Bell, why are you carrying ten cabbages?"
+    ],
+    [
+     "Mr. Bell",
+     "It's the hippo's birthday, and I have to make a cake."
+    ],
+    [
+     "Ana",
+     "A cake? With cabbages?"
+    ],
+    [
+     "Mr. Bell",
+     "Yes! And it has to be very big."
+    ],
+    [
+     "Ana",
+     "How big?"
+    ],
+    [
+     "Mr. Bell",
+     "Forty kilos. That's one dinner for a hippo!"
+    ]
+   ],
+   "hint": "The questions get shorter and shorter."
+  },
+  {
+   "bank": "have-lineup",
+   "type": "lineup",
+   "level": 3,
+   "title": "The Cake Thief",
+   "lines": [
+    [
+     "Ana",
+     "The last piece of cake is gone! I have to find the thief."
+    ],
+    [
+     "Leo",
+     "Good idea. Who do you have to ask first?"
+    ],
+    [
+     "Ana",
+     "You!"
+    ],
+    [
+     "Leo",
+     "Me? Why?"
+    ],
+    [
+     "Ana",
+     "Because there is chocolate on your nose."
+    ],
+    [
+     "Leo",
+     "Oh. Do I have to go to prison now?"
+    ],
+    [
+     "Ana",
+     "No, but you have to bake a new cake!"
+    ]
+   ],
+   "hint": "“Because” answers “Why?”. “No, but …” answers a question, too."
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 1,
+   "title": "Jobs on the Farm",
+   "rows": [
+    [
+     "Grandpa / have to / milk the cows",
+     "Grandpa has to milk the cows."
+    ],
+    [
+     "the children / have to / find the eggs",
+     "The children have to find the eggs."
+    ],
+    [
+     "the dog / have to / watch the sheep",
+     "The dog has to watch the sheep."
+    ]
+   ],
+   "hint": "One person or animal, or more? The rest of the note stays the same."
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 1,
+   "title": "Before the Party",
+   "rows": [
+    [
+     "Mia / have to / write the invitations",
+     "Mia has to write the invitations."
+    ],
+    [
+     "we / have to / bake a cake",
+     "We have to bake a cake."
+    ],
+    [
+     "Dad / have to / move the sofa",
+     "Dad has to move the sofa."
+    ],
+    [
+     "my friends / have to / choose the music",
+     "My friends have to choose the music."
+    ]
+   ],
+   "hint": "Say he, she, we or they for the first word of the note."
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 1,
+   "title": "Short Answers (✓ yes, ✗ no)",
+   "rows": [
+    [
+     "Do we have to hurry? ✓",
+     "Yes, we do.",
+     "Yes, you do."
+    ],
+    [
+     "Does the cat have to see the vet? ✗",
+     "No, it doesn't.",
+     "No, she doesn't.",
+     "No, he doesn't."
+    ],
+    [
+     "Do your parents have to drive? ✓",
+     "Yes, they do."
+    ],
+    [
+     "Does Ana have to sing? ✗",
+     "No, she doesn't."
+    ]
+   ],
+   "hint": "The answer uses the first word of the question again."
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 2,
+   "title": "Questions about Pilots",
+   "rows": [
+    [
+     "pilots / have to / speak English ?",
+     "Do pilots have to speak English?"
+    ],
+    [
+     "a pilot / have to / know the weather ?",
+     "Does a pilot have to know the weather?"
+    ],
+    [
+     "what / pilots / have to / check ?",
+     "What do pilots have to check?"
+    ],
+    [
+     "where / a pilot / have to / sit ?",
+     "Where does a pilot have to sit?"
+    ]
+   ],
+   "hint": "A helper word is missing in every note: which one?"
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 2,
+   "title": "The School Newspaper",
+   "rows": [
+    [
+     "Sam / have to / take the photos",
+     "Sam has to take the photos."
+    ],
+    [
+     "when / Ana / have to / finish ?",
+     "When does Ana have to finish?"
+    ],
+    [
+     "we / have to / print 100 copies",
+     "We have to print 100 copies.",
+     "We have to print a hundred copies.",
+     "We have to print one hundred copies."
+    ],
+    [
+     "who / have to / check the spelling ?",
+     "Who has to check the spelling?"
+    ]
+   ],
+   "hint": "Look for the question mark first. With “who”, think of he or she."
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 2,
+   "title": "Rocket Day",
+   "rows": [
+    [
+     "at six / the captain / have to / test the radio",
+     "At six, the captain has to test the radio.",
+     "The captain has to test the radio at six."
+    ],
+    [
+     "at seven / the astronauts / have to / put on their suits",
+     "At seven, the astronauts have to put on their suits.",
+     "The astronauts have to put on their suits at seven.",
+     "At seven, the astronauts have to put their suits on.",
+     "The astronauts have to put their suits on at seven."
+    ],
+    [
+     "at eight / everybody / have to / leave the tower",
+     "At eight, everybody has to leave the tower.",
+     "Everybody has to leave the tower at eight."
+    ]
+   ],
+   "hint": "The time stands at the beginning or at the end. Is “everybody” like he or like they?"
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 2,
+   "title": "Camp Jobs",
+   "rows": [
+    [
+     "on Monday / Leo / have to / collect wood",
+     "On Monday, Leo has to collect wood.",
+     "Leo has to collect wood on Monday."
+    ],
+    [
+     "on Tuesday / the twins / have to / make soup",
+     "On Tuesday, the twins have to make soup.",
+     "The twins have to make soup on Tuesday."
+    ],
+    [
+     "on Wednesday / I / have to / clean the boats",
+     "On Wednesday, I have to clean the boats.",
+     "I have to clean the boats on Wednesday."
+    ],
+    [
+     "on Friday / Mr. Ford / have to / drive us home",
+     "On Friday, Mr. Ford has to drive us home.",
+     "Mr. Ford has to drive us home on Friday."
+    ]
+   ],
+   "hint": "The day, the person, the job. Days begin with a big letter."
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 3,
+   "title": "One Problem, One Job",
+   "rows": [
+    [
+     "the lamp is broken / so / Dad / have to / buy a new one",
+     "The lamp is broken, so Dad has to buy a new one."
+    ],
+    [
+     "the fridge is empty / so / we / have to / go shopping",
+     "The fridge is empty, so we have to go shopping."
+    ],
+    [
+     "the roads are icy / so / the bus / have to / go slowly",
+     "The roads are icy, so the bus has to go slowly."
+    ]
+   ],
+   "hint": "The person after “so” decides the verb."
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 3,
+   "title": "Interview with a Vet",
+   "rows": [
+    [
+     "you / have to / work at night ?",
+     "Do you have to work at night?"
+    ],
+    [
+     "how often / you / have to / wash your hands ?",
+     "How often do you have to wash your hands?"
+    ],
+    [
+     "your helper / have to / hold the animals ?",
+     "Does your helper have to hold the animals?"
+    ],
+    [
+     "why / the cats / have to / wait in another room ?",
+     "Why do the cats have to wait in another room?"
+    ]
+   ],
+   "hint": "Question word, helper word, person: this order never changes."
+  },
+  {
+   "bank": "have-write",
+   "type": "write",
+   "level": 3,
+   "title": "A New Person",
+   "rows": [
+    [
+     "I have to find my shoes. → Sam",
+     "Sam has to find his shoes."
+    ],
+    [
+     "He has to call his mom. → we",
+     "We have to call our mom."
+    ],
+    [
+     "We have to pack our bags. → Ana",
+     "Ana has to pack her bags.",
+     "Ana has to pack her bag."
+    ],
+    [
+     "She has to feed her rabbit. → I",
+     "I have to feed my rabbit."
+    ]
+   ],
+   "hint": "Two words change in every sentence: the verb and my, his, her or our."
+  },
+  {
+   "bank": "have-text",
+   "type": "cloze",
+   "level": 2,
+   "title": "Two Hours before the Play",
+   "text": "It is five o'clock, and the play starts at seven. Everybody is running! Leo [has to find|find] his left shoe. The twins [have to learn|learn] their last two lines. Ms. Rosa [has to sew|sew] a button on the king's coat.\n\n“And what [do I have to do|I / do]?” asks Sam. “You [have to blow up|blow up] the moon,” says Ana. “It's a balloon!”\n\nAnd Mia? She [has to sit|sit] in a corner for five minutes. She is the star tonight, and she is very nervous!",
+   "extra": [
+    "have to find",
+    "has to learn"
+   ],
+   "hint": "Say he, she, they, I or you for every person. One gap is a question."
+  },
+  {
+   "bank": "have-text",
+   "type": "cloze",
+   "level": 3,
+   "title": "The Umbrella Hat",
+   "talk": [
+    [
+     "Judge",
+     "What is your invention, Leo?"
+    ],
+    [
+     "Leo",
+     "A hat with an umbrella! First, you [have to put|put] it on."
+    ],
+    [
+     "Judge",
+     "And how [do I have to open|I / open] the umbrella?"
+    ],
+    [
+     "Leo",
+     "You [have to pull|pull] your left ear. Then the hat [has to count|count] to three."
+    ],
+    [
+     "Judge",
+     "Does it work in the wind, too?"
+    ],
+    [
+     "Leo",
+     "Yes, but then somebody [has to hold|hold] your legs!"
+    ],
+    [
+     "Judge",
+     "Oh! [Do I have to test|I / test] it today?"
+    ],
+    [
+     "Leo",
+     "Yes, [you do|✓]. The wind is perfect!"
+    ]
+   ],
+   "extra": [
+    "has to put",
+    "have to hold"
+   ],
+   "hint": "Who does it: the judge, the hat or somebody? Two gaps are questions."
+  },
+  {
+   "bank": "have-text",
+   "type": "cloze",
+   "level": 2,
+   "card": "have-visit",
+   "title": "A Day with the Turtles",
+   "list": [
+    "Everyone [has to be|be] at the gate at a quarter to nine.",
+    "Leo [has to carry|carry] the red bag.",
+    "Ana and Mia [have to bring|bring] the lunch boxes.",
+    "At eleven, Sam [has to help|help] Dr. Marin with the turtles.",
+    "At two o'clock, we [have to sing|sing] a song to say thank you."
+   ],
+   "extra": [
+    "have to be",
+    "has to bring"
+   ],
+   "hint": "Find the time or the name in the card. Then ask: one person or more?"
+  },
+  {
+   "bank": "have-halves",
+   "type": "cloze",
+   "level": 2,
+   "title": "Because …",
+   "list": [
+    "Dad has to wear swimming goggles in the kitchen, because [he is cutting onions].",
+    "The players have to stop, because [the referee is holding up his hand].",
+    "I have to climb in through the window, because [my key is inside].",
+    "We have to eat with our hands, because [the forks are still in the car].",
+    "The bees have to fly very far, because [there are no flowers here]."
+   ],
+   "hint": "Look for words that belong together: kitchen, players, window, eat, bees.",
+   "extra": []
+  },
+  {
+   "bank": "have-halves",
+   "type": "cloze",
+   "level": 3,
+   "title": "Who Says It?",
+   "list": [
+    "“You have to open your mouth very wide.” – [the dentist]",
+    "“You have to stay behind me. The lions are near.” – [the safari guide]",
+    "“You have to say it louder. The people in the last row are listening, too.” – [the theater teacher]",
+    "“You have to keep your arm still for two weeks.” – [the doctor]",
+    "“You have to bring it back before May 15.” – [the librarian]"
+   ],
+   "hint": "Find one key word in every line. Where do you hear this sentence?",
+   "extra": [
+    "the pilot"
+   ]
+  },
+  {
+   "bank": "have-halves",
+   "type": "cloze",
+   "level": 3,
+   "title": "One Problem, One Answer",
+   "list": [
+    "The picnic basket is still at home, so [Dad has to drive back].",
+    "The lifeguard is ill, so [the pool has to stay closed].",
+    "Both teams are wearing blue, so [one team has to change].",
+    "There is no wind today, so [the sailors have to row].",
+    "The thief speaks only Spanish, so [the detective has to learn some new words]."
+   ],
+   "hint": "Read the problem. Which people or places come with it?",
+   "extra": []
+  }
+ ],
+ "cards": {
+  "have-morning": {
+   "title": "Sam's school morning",
+   "lines": [
+    {
+     "mark": "time",
+     "text": "get up",
+     "time": "7:00"
+    },
+    {
+     "mark": "time",
+     "text": "walk the dog",
+     "time": "7:15"
+    },
+    {
+     "mark": "time",
+     "text": "make a sandwich for school",
+     "time": "7:40"
+    },
+    {
+     "mark": "time",
+     "text": "catch the bus",
+     "time": "8:00"
+    }
+   ]
+  },
+  "have-chef": {
+   "title": "Rules for the cooking club",
+   "text": "Put on your apron and wash your hands first. Long hair? Tie it back! Only the teacher turns on the oven. The youngest cook tastes the food. At the end, everybody cleans the tables."
+  },
+  "have-jobs": {
+   "title": "Jobs at Ana's home",
+   "text": "Ana makes her bed every morning. Her brother walks the dog, but on rainy days it is Ana's job. Mom and Dad cook, and the children wash the dishes. On Saturday, the whole family cleans the house."
+  },
+  "have-football": {
+   "title": "The football team",
+   "text": "Match on Sunday at five. All players: come at four! Blue shirts, please. Leo is our goalkeeper, so his shirt is yellow. The coach brings the ball, and the parents bring the oranges."
+  },
+  "have-visit": {
+   "title": "Class trip to the aquarium",
+   "lines": [
+    {
+     "mark": "time",
+     "text": "everyone: at the gate",
+     "time": "8:45"
+    },
+    {
+     "mark": "time",
+     "text": "Leo: the red bag · Ana and Mia: the lunch boxes",
+     "time": "9:00"
+    },
+    {
+     "mark": "time",
+     "text": "Sam: the turtles (with Dr. Marin)",
+     "time": "11:00"
+    },
+    {
+     "mark": "time",
+     "text": "a thank-you song",
+     "time": "14:00"
+    }
+   ]
+  }
+ },
+ "passages": {
+  "have-busy": {
+   "title": "Sorry, I'm Busy!",
+   "text": "Mia: Hi, Ana! Do you want to come to the pool at two?\n\nAna: Sorry! I have to clean my room first. Then I have to wash my muddy bike.\n\nMia: And after that?\n\nAna: I have to wait for my parents. They have to go to the market. We need twenty eggs and ten lemons.\n\nMia: Twenty eggs? Why?\n\nAna: Dad says it's a secret. But I have to be ready at five.\n\nMia: Oh! I have to be at your house at five, too. Ask your dad!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What does Ana have to do before she washes her bike?",
+     "options": [
+      "Clean her room.",
+      "Go to the market.",
+      "Buy ten lemons."
+     ],
+     "hint": "Look for “first” and “then”."
+    },
+    {
+     "level": 1,
+     "prompt": "Who has to go to the market?",
+     "options": [
+      "Ana's parents.",
+      "Ana and Mia.",
+      "Mia's dad."
+     ],
+     "hint": "Who is “they” in Ana's third message?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Ana say no to the pool?",
+     "options": [
+      "She has jobs to do at home.",
+      "Mia wants to go too early.",
+      "Her bike is too dirty."
+     ],
+     "hint": "What does she say after “Sorry”?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does Ana NOT know?",
+     "options": [
+      "The reason for the twenty eggs.",
+      "The time she has to be ready.",
+      "The place where her parents go."
+     ],
+     "hint": "Which thing is a secret?"
+    },
+    {
+     "level": 3,
+     "prompt": "What are the eggs and lemons probably for?",
+     "options": [
+      "A cake for a surprise party.",
+      "Mia's lunch at the pool.",
+      "The people at the market."
+     ],
+     "hint": "Think: twenty eggs, a secret, and a friend who is coming at five."
+    },
+    {
+     "level": 3,
+     "prompt": "Does Mia know the secret? How do we see that?",
+     "options": [
+      "Yes, because she has to be there at five, too.",
+      "Yes, because she asks about the eggs first.",
+      "No, because she wants to go to the pool."
+     ],
+     "hint": "Read Mia's last message again. What does her “Oh!” mean?"
+    }
+   ]
+  },
+  "have-zoo": {
+   "title": "A Letter from the Zoo",
+   "text": "Dear Class 4B,\n\nThank you for your letter. Yes, I have to get up at five, but I love my job! First, I have to feed the elephants. They eat a lot, so I have to use a small truck. Then I have to clean their pool.\n\nKiki, our baby elephant, has to have a bath every morning. She loves it! She fills her trunk with water and … splash! After that, I always have to change my clothes.\n\nSee you on Friday! You have to bring old clothes, too.\n\nMr. Bell",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What does Mr. Bell have to do first?",
+     "options": [
+      "Feed the elephants.",
+      "Clean the pool.",
+      "Give Kiki a bath."
+     ],
+     "hint": "The word “First” is in the letter."
+    },
+    {
+     "level": 1,
+     "prompt": "Why does he have to use a truck?",
+     "options": [
+      "There is a lot of food.",
+      "Kiki is very heavy.",
+      "The pool is far away."
+     ],
+     "hint": "What do the elephants do a lot?"
+    },
+    {
+     "level": 2,
+     "prompt": "“She loves it!” What does “it” mean?",
+     "options": [
+      "The bath.",
+      "The food.",
+      "The truck."
+     ],
+     "hint": "Read the sentence before it."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Mr. Bell have to change his clothes?",
+     "options": [
+      "He is wet.",
+      "He is going home.",
+      "He is meeting the class."
+     ],
+     "hint": "What does Kiki do with her trunk?"
+    },
+    {
+     "level": 3,
+     "prompt": "What is the class doing on Friday?",
+     "options": [
+      "Visiting the zoo.",
+      "Writing a letter to Kiki.",
+      "Feeding Mr. Bell's cat."
+     ],
+     "hint": "Who says “See you”, and where does he work?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why do the children have to bring old clothes?",
+     "options": [
+      "Kiki likes to play with water.",
+      "The elephants eat clothes.",
+      "Mr. Bell needs them for his truck."
+     ],
+     "hint": "What happens to people who stand near Kiki?"
+    }
+   ]
+  },
+  "have-story-morning": {
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What happens on Change Day?",
+     "options": [
+      "A pupil and the teacher change places.",
+      "Everybody wears different clothes.",
+      "The class goes to another school."
+     ],
+     "hint": "Read the first part again. Who does whose job?"
+    },
+    {
+     "level": 1,
+     "prompt": "What time does Ana have to be at school?",
+     "options": [
+      "At 7:30.",
+      "At 8:30.",
+      "At 10:00."
+     ],
+     "hint": "“Half past” comes after the hour."
+    },
+    {
+     "level": 1,
+     "prompt": "Which job is on Ana's list?",
+     "options": [
+      "Counting the pupils.",
+      "Cleaning the board.",
+      "Asking about homework."
+     ],
+     "hint": "Find the part with her long list."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Ana have to clap three times?",
+     "options": [
+      "The class is too noisy.",
+      "The lesson is over.",
+      "It is part of her game."
+     ],
+     "hint": "What is everybody doing at ten o'clock?"
+    },
+    {
+     "level": 2,
+     "prompt": "Where is Ms. Rosa when she asks her question?",
+     "options": [
+      "With the class.",
+      "In front of the board.",
+      "At home."
+     ],
+     "hint": "Where does the teacher have to sit on this day?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does everybody laugh?",
+     "options": [
+      "The teacher asks a typical pupil's question.",
+      "Ana gives a very funny answer.",
+      "Ana says no to homework."
+     ],
+     "hint": "Who usually wants to know this?"
+    },
+    {
+     "level": 2,
+     "prompt": "How does Ana feel at noon?",
+     "options": [
+      "Tired.",
+      "Angry.",
+      "Bored."
+     ],
+     "hint": "She sits down. Why?"
+    },
+    {
+     "level": 3,
+     "prompt": "How do Ana's ideas about the job change?",
+     "options": [
+      "First she thinks it is easy, then she knows it is hard.",
+      "First she thinks it is hard, then she knows it is easy.",
+      "First she loves the job, then she hates Change Day."
+     ],
+     "hint": "Compare the second part and the last part."
+    },
+    {
+     "level": 3,
+     "prompt": "“A hundred and one,” says Ms. Rosa. What does she mean?",
+     "options": [
+      "A teacher always has one more thing to do.",
+      "There are a hundred and one pupils at the school.",
+      "Ana has to do the job a hundred and one times."
+     ],
+     "hint": "It is a joke. What does Ana say just before?"
+    }
+   ]
+  },
+  "have-story-puppy": {
+   "image": "",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Whose puppy is Biscuit?",
+     "options": [
+      "Mrs. Hill's.",
+      "Sam's.",
+      "Dad's sister's."
+     ],
+     "hint": "Who goes away for a week?"
+    },
+    {
+     "level": 1,
+     "prompt": "How often does Sam have to feed Biscuit?",
+     "options": [
+      "Twice a day.",
+      "Once a day.",
+      "Every evening."
+     ],
+     "hint": "Two jobs are in one sentence. Which one is about food?"
+    },
+    {
+     "level": 1,
+     "prompt": "Why does Sam have to get up at six on Monday?",
+     "options": [
+      "The puppy has to go out.",
+      "He has to catch the bus.",
+      "Mrs. Hill is coming back."
+     ],
+     "hint": "Look for “because”."
+    },
+    {
+     "level": 2,
+     "prompt": "“A puppy is not a toy.” What does Dad mean?",
+     "options": [
+      "A puppy needs somebody every day.",
+      "A puppy costs more than a toy.",
+      "Sam has to give away his toys."
+     ],
+     "hint": "Read what Dad says next."
+    },
+    {
+     "level": 2,
+     "prompt": "Why is this week a good idea?",
+     "options": [
+      "Sam learns about the work with a dog.",
+      "Dad has to visit his family.",
+      "Mrs. Hill wants to sell Biscuit."
+     ],
+     "hint": "Sam says “I'm ready.” How does Dad find out?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why are Sam's boots wet?",
+     "options": [
+      "He has to walk the puppy in the rain.",
+      "He has to wash the puppy in the garden.",
+      "Biscuit puts them in the water."
+     ],
+     "hint": "What is the weather like, and what do they have to do?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why is the house so quiet on Sunday?",
+     "options": [
+      "Biscuit is not there now.",
+      "Sam is still asleep.",
+      "Dad is angry with Sam."
+     ],
+     "hint": "Who comes back on Sunday, and who goes with her?"
+    },
+    {
+     "level": 3,
+     "prompt": "“I have to buy more socks.” Why does Sam say this?",
+     "options": [
+      "He knows that puppies eat socks.",
+      "His feet are cold in the wet boots.",
+      "Mrs. Hill wants new socks."
+     ],
+     "hint": "Think back to Wednesday."
+    },
+    {
+     "level": 3,
+     "prompt": "What do we know about Sam at the end?",
+     "options": [
+      "He knows the hard work and still wants a dog.",
+      "He is tired and never wants a dog.",
+      "He wants to keep Biscuit and not give it back."
+     ],
+     "hint": "Dad asks a question. Sam looks at his boots and says …"
+    }
+   ]
+  },
+  "have-astronaut": {
+   "bank": "have-story",
+   "title": "Nina's Plan for Thursday",
+   "text": "SPACE STATION, THURSDAY\n\n6:00 Get up. I have to climb out of my sleeping bag on the wall!\n\n7:00 Breakfast. I have to catch my orange juice, because it flies.\n\n8:00 Olga and I have to go outside and repair a window. Max has to stay inside and talk to us on the radio.\n\n12:00 Sport for two hours. My legs have to stay strong.\n\n17:00 I have to answer twenty questions from a school in Izmir.\n\n21:00 Bed. The sun comes up sixteen times a day here, so I have to cover my eyes.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where does Nina sleep?",
+     "options": [
+      "In a bag on the wall.",
+      "In a bed by the window.",
+      "In a chair near the radio."
+     ],
+     "hint": "What does she do at six o'clock?"
+    },
+    {
+     "level": 1,
+     "prompt": "Who has to stay inside at eight?",
+     "options": [
+      "Max.",
+      "Olga.",
+      "Nina."
+     ],
+     "hint": "Two people go out. Who talks to them?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does Nina have to do after her sport?",
+     "options": [
+      "Talk to a school.",
+      "Repair a window.",
+      "Catch her juice."
+     ],
+     "hint": "Look at the time after 12:00."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Nina do sport for two hours?",
+     "options": [
+      "She has to keep her body strong.",
+      "She has to win a match.",
+      "She has to teach the children."
+     ],
+     "hint": "Which part of the body is in the plan?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Nina have to cover her eyes at night?",
+     "options": [
+      "Because it is not dark for long.",
+      "Because the lamp is broken.",
+      "Because her eyes hurt after work."
+     ],
+     "hint": "What does the sun do in space?"
+    },
+    {
+     "level": 3,
+     "prompt": "Which sentence is true?",
+     "options": [
+      "Two people have to work outside the station.",
+      "The children have to come to the station.",
+      "Everybody has to repair the window from inside."
+     ],
+     "hint": "Check who is where at 8:00 and at 17:00."
+    }
+   ]
+  },
+  "have-fridge": {
+   "bank": "have-story",
+   "title": "A Note on the Fridge",
+   "text": "Good morning, Ana and Efe!\n\nI have to work until six today, and Dad has to help Grandpa with his roof. So you are the bosses!\n\nEfe, you have to walk the dog. It has to wear the blue collar, because the red one is broken. Ana, you have to heat the soup. And somebody has to eat the old bananas!\n\nAt three, a man is bringing a big box. Efe, you have to sign for it, but don't show Ana the label. Ana, stop reading! Your birthday is on Saturday.\n\nLove, Mom",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Where is Dad today?",
+     "options": [
+      "At Grandpa's house.",
+      "At work until six.",
+      "At home with the box."
+     ],
+     "hint": "Who has a problem with a roof?"
+    },
+    {
+     "level": 1,
+     "prompt": "Why does the dog have to wear the blue collar?",
+     "options": [
+      "The other one is broken.",
+      "Efe loves blue.",
+      "The red one is for Saturday."
+     ],
+     "hint": "Look for “because”."
+    },
+    {
+     "level": 2,
+     "prompt": "What does Efe have to do at three?",
+     "options": [
+      "Write his name for a box.",
+      "Heat the soup for Ana.",
+      "Bring a box to Grandpa."
+     ],
+     "hint": "“Sign” is what you do with a pen."
+    },
+    {
+     "level": 2,
+     "prompt": "Which job has no name next to it?",
+     "options": [
+      "The bananas.",
+      "The soup.",
+      "The dog."
+     ],
+     "hint": "“Somebody” means Ana or Efe."
+    },
+    {
+     "level": 3,
+     "prompt": "What is probably in the box?",
+     "options": [
+      "A present for Ana.",
+      "Food for the dog.",
+      "Things for the roof."
+     ],
+     "hint": "What is happening on Saturday?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does Mom write “Ana, stop reading!”?",
+     "options": [
+      "The box has to stay a surprise.",
+      "The soup is getting cold.",
+      "The note is only for Dad."
+     ],
+     "hint": "Who does not know about the label?"
+    }
+   ]
+  },
+  "have-game": {
+   "bank": "have-story",
+   "title": "The Silent Zoo: A Game for Rainy Days",
+   "text": "You need: 4–8 players, a hat, cards, a pencil\n\n1. Every player has to write an animal on a card. It has to stay secret! Put it in the hat.\n\n2. The youngest player has to take the first card and play the animal, but only with hands, face and body.\n\n3. The others have to guess it in one minute. A right answer = one point.\n\n4. Nobody knows the animal? Then the player has to make its sound!\n\n5. The first player with five points wins. The last one has to make tea for everybody.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What do the players have to write on the cards?",
+     "options": [
+      "An animal.",
+      "Their names.",
+      "Their points."
+     ],
+     "hint": "Read rule 1."
+    },
+    {
+     "level": 1,
+     "prompt": "Sam is 10, Ana is 9 and Leo is 11. Who has to start?",
+     "options": [
+      "Ana.",
+      "Sam.",
+      "Leo."
+     ],
+     "hint": "Read rule 2. Look at the word before “player”."
+    },
+    {
+     "level": 2,
+     "prompt": "Why is the game called “The Silent Zoo”?",
+     "options": [
+      "The players have to show animals without sounds.",
+      "The players have to visit a zoo in the rain.",
+      "The animals at this zoo are always asleep."
+     ],
+     "hint": "“Silent” means very, very quiet."
+    },
+    {
+     "level": 2,
+     "prompt": "When does a player have to make a sound?",
+     "options": [
+      "When nobody has the right answer.",
+      "When he or she takes a card.",
+      "When the game is over."
+     ],
+     "hint": "Read rule 4."
+    },
+    {
+     "level": 3,
+     "prompt": "Mia has to make tea. What do we know?",
+     "options": [
+      "She has the fewest points.",
+      "She is the first with five points.",
+      "She is the youngest player."
+     ],
+     "hint": "Read the last rule. Is this job a prize?"
+    },
+    {
+     "level": 3,
+     "prompt": "Leo has the card “dog”. He looks at the others and says “Woof!” at once. What is wrong?",
+     "options": [
+      "He has to play the dog without a sound first.",
+      "He has to write “dog” on a new card first.",
+      "He has to wait for five points first."
+     ],
+     "hint": "Which rule comes before the sound?"
+    }
+   ]
+  },
+  "have-interview": {
+   "bank": "have-story",
+   "title": "Interview of the Week",
+   "text": "Leo: Mr. Demir, do you have to be strong?\n\nMr. Demir: Yes, I do. The dragon's head is ten kilos, and I have to carry it for two hours!\n\nLeo: What do you have to do before a show?\n\nMr. Demir: I have to drink a lot of water, because it is hot in there. And my son has to close the back.\n\nLeo: Do you have to learn many words?\n\nMr. Demir: Only “Roar!” But I have to say it forty times.\n\nLeo: What is the hardest part?\n\nMr. Demir: I have to sneeze very quietly!",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "What does Mr. Demir have to carry?",
+     "options": [
+      "The head of a dragon.",
+      "Ten bottles of water.",
+      "His little son."
+     ],
+     "hint": "What is ten kilos?"
+    },
+    {
+     "level": 1,
+     "prompt": "Who has to help him with the costume?",
+     "options": [
+      "His son.",
+      "Leo.",
+      "Another dragon."
+     ],
+     "hint": "Who closes the back?"
+    },
+    {
+     "level": 2,
+     "prompt": "Why does he have to drink a lot of water?",
+     "options": [
+      "It is hot inside the costume.",
+      "He has to swim in the show.",
+      "The show is ten hours long."
+     ],
+     "hint": "Read the words after “because”."
+    },
+    {
+     "level": 2,
+     "prompt": "What is true about his words in the show?",
+     "options": [
+      "He says the same word many times.",
+      "He has to learn forty different words.",
+      "He has to be silent all the time."
+     ],
+     "hint": "One word, but how many times?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does he have to sneeze quietly?",
+     "options": [
+      "The people have to believe in the dragon.",
+      "His son is asleep on the stage.",
+      "The water is very cold."
+     ],
+     "hint": "Do real dragons say “Achoo”?"
+    },
+    {
+     "level": 3,
+     "prompt": "What is a good title for this interview?",
+     "options": [
+      "The Man Inside the Dragon",
+      "How to Catch a Dragon",
+      "Ten Kilos of Water"
+     ],
+     "hint": "What is Mr. Demir's job?"
+    }
+   ]
+  },
+  "have-story-fog": {
+   "bank": "have-story",
+   "long": true,
+   "title": "The Night of the Big Fog",
+   "text": "Mr. Kaya works in the old lighthouse on Gull Island. Every evening, he has to turn on the big light. The ships have to see it, because there are sharp rocks in the water.\n\nTonight, the fog is thick, and the light is broken! Mr. Kaya's niece, Ela, is staying with him. “A ferry has to pass the island at nine,” he says. “We have to do something!”\n\nEla looks around. There is an old bell at the top, but its rope is gone. “Do we have to ring it?” “Yes, every minute!” says her uncle. So Ela takes off her long red scarf and ties it to the bell. Ding! Ding!\n\nThey have to pull and pull. Their arms hurt. Then, at nine, they hear a horn: “Toot, toot!” The ferry is turning away from the rocks.\n\nIn the morning, a boat brings a box to the island. There is a new lamp in it, and a note from the captain: “Thank you! And somebody has to give this girl a new scarf.” Under the note, there is a blue one.",
+   "questions": [
+    {
+     "level": 1,
+     "prompt": "Why do the ships have to see the light?",
+     "options": [
+      "There are rocks in the water.",
+      "The island is very far away.",
+      "The captains are new."
+     ],
+     "hint": "Look for “because” in the first part."
+    },
+    {
+     "level": 1,
+     "prompt": "Who is Ela?",
+     "options": [
+      "Mr. Kaya's niece.",
+      "The captain's daughter.",
+      "A girl on the ferry."
+     ],
+     "hint": "She calls Mr. Kaya “uncle”."
+    },
+    {
+     "level": 1,
+     "prompt": "What are the two problems tonight?",
+     "options": [
+      "The fog and the broken light.",
+      "The cold and the broken bell.",
+      "The rocks and the lost boat."
+     ],
+     "hint": "Read the first line of the second part."
+    },
+    {
+     "level": 2,
+     "prompt": "Why does Ela take off her scarf?",
+     "options": [
+      "The bell has no rope.",
+      "She is too hot at the top.",
+      "She wants to wave to the ferry."
+     ],
+     "hint": "What is gone?"
+    },
+    {
+     "level": 2,
+     "prompt": "How does the captain know about the danger?",
+     "options": [
+      "He hears the bell.",
+      "He sees the red scarf.",
+      "He reads a note."
+     ],
+     "hint": "In thick fog, you see very little. What helps?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does “Toot, toot!” tell Ela and her uncle?",
+     "options": [
+      "The ferry is near, and it is safe.",
+      "The ferry has to stop at the island.",
+      "The bell is too loud."
+     ],
+     "hint": "What is the ferry doing when they hear it?"
+    },
+    {
+     "level": 2,
+     "prompt": "What does Mr. Kaya have to do with the thing from the box?",
+     "options": [
+      "Put it in the lighthouse.",
+      "Give it back to the captain.",
+      "Tie it to the bell."
+     ],
+     "hint": "What is broken on the island?"
+    },
+    {
+     "level": 3,
+     "prompt": "Why does the captain send a scarf, too?",
+     "options": [
+      "He knows how Ela rings the bell.",
+      "He has too many blue scarves.",
+      "It is always cold in the fog."
+     ],
+     "hint": "Where is Ela's red scarf now?"
+    },
+    {
+     "level": 3,
+     "prompt": "Which title fits this story, too?",
+     "options": [
+      "A Scarf Saves a Ship",
+      "A Holiday on the Ferry",
+      "The Captain's Broken Lamp"
+     ],
+     "hint": "Which small thing helps in the story?"
+    }
+   ]
+  }
+ }
+}

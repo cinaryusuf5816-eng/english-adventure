@@ -1,0 +1,5125 @@
+{
+ "keep": [
+  "w3-mc-049",
+  "w3-mc-050",
+  "w3-mc-051",
+  "w3-mc-060",
+  "w3-jb-012",
+  "w3-clues-001",
+  "w3-clues-002",
+  "w3-clues-003",
+  "w3-clues-004",
+  "w3-clues-005",
+  "w3-clues-006",
+  "w3-clues-007",
+  "w3-clues-008",
+  "w3-clues-009",
+  "w3-clues-010",
+  "w3-clues-011",
+  "w3-clues-012",
+  "w3-clues-013",
+  "w3-clues-014",
+  "w3-clues-015",
+  "w3-clues-016",
+  "w3-clues-017",
+  "w3-clues-018",
+  "w3-clues-019",
+  "w3-clues-020",
+  "w3-cs-002",
+  "w3-cs-014",
+  "w3-cs-016",
+  "w3-fx-001",
+  "w3-fx-002",
+  "w3-fx-003",
+  "w3-text-001",
+  "w3-text-002",
+  "w3-text-003",
+  "w3-text-004",
+  "w3-text-005",
+  "w3-text-006",
+  "w3-talk-001",
+  "w3-talk-002",
+  "w3-talk-003",
+  "w3-talk-004",
+  "w3-talk-005",
+  "w3-chart-001",
+  "w3-chart-002",
+  "w3-chart-003",
+  "w3-chart-004",
+  "w3-halves-001",
+  "w3-halves-002",
+  "w3-halves-003",
+  "w3-halves-004",
+  "w3-who-001",
+  "w3-who-002",
+  "w3-who-003",
+  "w3-ld-001",
+  "w3-ld-003",
+  "w3-ld-004",
+  "w3-ld-006",
+  "w3-ld-007",
+  "w3-ld-010",
+  "w3-ld-011",
+  "w3-ld-012",
+  "w3-ld-013",
+  "w3-ld-014",
+  "w3-ld-016",
+  "w3-ld-018",
+  "w3-cd-004",
+  "w3-cd-006",
+  "w3-cd-008",
+  "w3-cd-009",
+  "w3-cd-010",
+  "w3-cd-011",
+  "w3-mv-023",
+  "w3-mv-024",
+  "w3-mv-025",
+  "w3-mv-026",
+  "w3-mv-027",
+  "w3-mv-028",
+  "w3-mv-029",
+  "w3-bd-007",
+  "w3-bd-008",
+  "w3-bd-009",
+  "w3-bd-013",
+  "w3-bd-015",
+  "w3-bd-016",
+  "w3-bd-017",
+  "w3-bd-019",
+  "w3-bd-020",
+  "w3-bd-021",
+  "w3-bd-022",
+  "w3-bd-023",
+  "w3-bb-001",
+  "w3-bb-002",
+  "w3-bb-003",
+  "w3-bb-004",
+  "w3-bb-005",
+  "w3-bb-006",
+  "w3-bb-007",
+  "w3-bb-009",
+  "w3-bb-010",
+  "w3-bb-011",
+  "w3-bb-012"
+ ],
+ "fixes": {
+  "w3-mc-001": {
+   "was": "___ is running around the cone? — Sam is.",
+   "prompt": "___ lives in that small house? — An old sailor and his parrot.",
+   "options": [
+    "Who",
+    "Where",
+    "When"
+   ],
+   "hint": "Is the answer a place, a time or somebody?",
+   "level": 1,
+   "image": "",
+   "explain": "Who lives in that small house? An old sailor and his parrot."
+  },
+  "w3-mc-002": {
+   "was": "___ is climbing through the hoop? — Mia is.",
+   "prompt": "___ do penguins eat? — Fish, most of the time.",
+   "options": [
+    "What",
+    "When",
+    "Where"
+   ],
+   "hint": "The answer is something on their plate!",
+   "level": 1,
+   "image": "",
+   "explain": "What do penguins eat? Fish, most of the time."
+  },
+  "w3-mc-003": {
+   "was": "___ is jumping over the hurdles? — Leo is.",
+   "prompt": "___ do the twins keep their bikes? — In Grandpa’s garage.",
+   "options": [
+    "Where",
+    "When",
+    "Whose"
+   ],
+   "hint": "In … tells you the place.",
+   "level": 1,
+   "image": "",
+   "explain": "Where do the twins keep their bikes? In Grandpa’s garage."
+  },
+  "w3-mc-004": {
+   "was": "___ is doing yoga? — Ana is.",
+   "prompt": "___ is the music so loud? — Because my brother is practicing the drums.",
+   "options": [
+    "Why",
+    "How",
+    "When"
+   ],
+   "hint": "The answer gives a reason.",
+   "level": 1,
+   "image": "",
+   "explain": "Why is the music so loud? Because my brother is practicing the drums."
+  },
+  "w3-mc-005": {
+   "was": "___ is going bowling? — Sam is.",
+   "prompt": "___ is this orange juice? — Two dollars.",
+   "options": [
+    "How much",
+    "How many",
+    "How long"
+   ],
+   "hint": "The answer is a price.",
+   "level": 1,
+   "image": "",
+   "explain": "How much is this orange juice? Two dollars."
+  },
+  "w3-mc-006": {
+   "was": "___ is passing the baton? — Mia is.",
+   "prompt": "___ legs does a spider have? — Eight.",
+   "options": [
+    "How many",
+    "How much",
+    "How long"
+   ],
+   "hint": "One leg, two legs, three legs: we can count them.",
+   "level": 1,
+   "image": "",
+   "explain": "How many legs does a spider have? Eight."
+  },
+  "w3-mc-007": {
+   "was": "___ is pushing the big ball? — Leo is.",
+   "prompt": "___ do you open this old box? — With this little key.",
+   "options": [
+    "How",
+    "Why",
+    "Who"
+   ],
+   "hint": "The answer tells you the way to do it.",
+   "level": 1,
+   "image": "",
+   "explain": "How do you open this old box? With this little key."
+  },
+  "w3-mc-008": {
+   "was": "___ is Mia passing? — The baton.",
+   "prompt": "___ does the library close on Fridays? — At five o’clock.",
+   "options": [
+    "What time",
+    "How long",
+    "How often"
+   ],
+   "hint": "Look at the clock to find the answer.",
+   "level": 1,
+   "image": "",
+   "explain": "What time does the library close on Fridays? At five o’clock."
+  },
+  "w3-mc-009": {
+   "was": "___ is Ana pulling? — A wagon.",
+   "prompt": "___ is the movie? — Two hours, with a break in the middle.",
+   "options": [
+    "How long",
+    "What time",
+    "How much"
+   ],
+   "hint": "Two hours: is it the start of the movie, the price, or from the start to the end?",
+   "level": 2,
+   "image": "",
+   "explain": "How long is the movie? Two hours, with a break in the middle."
+  },
+  "w3-mc-010": {
+   "was": "___ is Leo pushing? — A big ball.",
+   "prompt": "___ does your grandma visit you? — Once a month.",
+   "options": [
+    "How often",
+    "How long",
+    "How many"
+   ],
+   "hint": "Once, twice, every day … What do these words count?",
+   "level": 2,
+   "image": "",
+   "explain": "How often does your grandma visit you? Once a month."
+  },
+  "w3-mc-011": {
+   "was": "___ is Mia writing? — An exercise plan.",
+   "prompt": "___ umbrella is this? — It’s Ms. Rosa’s. Her name is on it.",
+   "options": [
+    "Whose",
+    "Who’s",
+    "Who"
+   ],
+   "hint": "We want to know the owner. Be careful: one of the words means “who is”.",
+   "level": 2,
+   "image": "",
+   "explain": "Whose umbrella is this? It’s Ms. Rosa’s. Her name is on it."
+  },
+  "w3-mc-012": {
+   "was": "___ is Sam playing? — Video games.",
+   "prompt": "___ bus goes to the zoo, the 12 or the 20? — The 20.",
+   "options": [
+    "Which",
+    "Whose",
+    "Where"
+   ],
+   "hint": "There are two buses, and you choose one of them.",
+   "level": 2,
+   "image": "",
+   "explain": "Which bus goes to the zoo, the 12 or the 20? The 20."
+  },
+  "w3-mc-013": {
+   "was": "___ is Mia playing? — Tennis.",
+   "prompt": "___ milk do we need for the pancakes? — Half a liter.",
+   "options": [
+    "How much",
+    "How many",
+    "How long"
+   ],
+   "hint": "Can you say “one milk, two milks”?",
+   "level": 2,
+   "image": "",
+   "explain": "How much milk do we need for the pancakes? Half a liter."
+  },
+  "w3-mc-014": {
+   "was": "___ is Leo doing? — He is doing karate.",
+   "prompt": "___ is your snake? — Nearly one meter.",
+   "options": [
+    "How long",
+    "How old",
+    "How many"
+   ],
+   "hint": "Measure it from the head to the tail.",
+   "level": 2,
+   "image": "",
+   "explain": "How long is your snake? Nearly one meter."
+  },
+  "w3-mc-015": {
+   "was": "___ is Leo running? — On the track.",
+   "prompt": "___ do owls sleep in the day? — Because they hunt at night.",
+   "options": [
+    "Why",
+    "When",
+    "Where"
+   ],
+   "hint": "The second sentence explains the first one.",
+   "level": 2,
+   "image": "",
+   "explain": "Why do owls sleep in the day? Because they hunt at night."
+  },
+  "w3-mc-016": {
+   "was": "___ is Ana doing yoga? — In the garden.",
+   "prompt": "___ is making that noise in the kitchen? — Pepper! The cat is in the cupboard.",
+   "options": [
+    "Who",
+    "Where",
+    "When"
+   ],
+   "hint": "The answer is a name.",
+   "level": 1,
+   "image": "",
+   "explain": "Who is making that noise in the kitchen? Pepper! The cat is in the cupboard."
+  },
+  "w3-mc-017": {
+   "was": "___ are the swimmers racing? — In the pool.",
+   "prompt": "Who ___ your plants when you are on vacation? — Our neighbor does.",
+   "options": [
+    "waters",
+    "water",
+    "does water"
+   ],
+   "hint": "Who is the subject here. Think of he or she. Do you need a helper verb?",
+   "level": 2,
+   "image": "",
+   "explain": "Who waters your plants when you are on vacation? Our neighbor does."
+  },
+  "w3-mc-018": {
+   "was": "___ is Mia walking? — Across the bridge.",
+   "prompt": "Who ___ the best cake in your family? — Dad, of course!",
+   "options": [
+    "makes",
+    "make",
+    "is make"
+   ],
+   "hint": "Change Who to Dad and say the sentence again.",
+   "level": 2,
+   "image": "",
+   "explain": "Who makes the best cake in your family? Dad, of course!"
+  },
+  "w3-mc-019": {
+   "was": "___ is Ana climbing? — Up the ladder.",
+   "prompt": "What ___ in this little box? — Nothing. It’s empty!",
+   "options": [
+    "is",
+    "are",
+    "does"
+   ],
+   "hint": "There is no other verb in the question.",
+   "level": 1,
+   "image": "",
+   "explain": "What is in this little box? Nothing. It’s empty!"
+  },
+  "w3-mc-020": {
+   "was": "___ is Leo taking the stairs? — At school.",
+   "prompt": "What ___ when you press the red button? — The robot says hello.",
+   "options": [
+    "happens",
+    "happen",
+    "does happen"
+   ],
+   "hint": "What is the subject here, and it works like “it”.",
+   "level": 3,
+   "image": "",
+   "explain": "What happens when you press the red button? The robot says hello."
+  },
+  "w3-mc-021": {
+   "was": "___ is Sam sitting? — On the sofa.",
+   "prompt": "Where ___ your cousins live? — In Canada.",
+   "options": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Your cousins = they. The verb is live.",
+   "level": 1,
+   "image": "",
+   "explain": "Where do your cousins live? In Canada."
+  },
+  "w3-mc-022": {
+   "was": "___ do you exercise? — After school.",
+   "prompt": "What ___ the chef cooking? — Onion soup. It smells great!",
+   "options": [
+    "is",
+    "does",
+    "do"
+   ],
+   "hint": "Look at the ending of the last verb.",
+   "level": 1,
+   "image": "",
+   "explain": "What is the chef cooking? Onion soup. It smells great!"
+  },
+  "w3-mc-023": {
+   "was": "___ does Leo walk to school? — In the morning.",
+   "prompt": "How ___ this old machine work? — You turn the handle.",
+   "options": [
+    "does",
+    "is",
+    "do"
+   ],
+   "hint": "One machine, and the verb has no -ing.",
+   "level": 2,
+   "image": "",
+   "explain": "How does this old machine work? You turn the handle."
+  },
+  "w3-mc-024": {
+   "was": "___ do you play tag? — At break time.",
+   "prompt": "Why ___ those people wearing raincoats? — It’s raining at the stadium.",
+   "options": [
+    "are",
+    "do",
+    "is"
+   ],
+   "hint": "How many people? And look at the ending of the verb.",
+   "level": 2,
+   "image": "",
+   "explain": "Why are those people wearing raincoats? It’s raining at the stadium."
+  },
+  "w3-mc-025": {
+   "was": "___ do you stretch? — Before and after sport.",
+   "prompt": "What time ___ the sun rise in summer? — Very early, before six.",
+   "options": [
+    "does",
+    "is",
+    "do"
+   ],
+   "hint": "Rise is the main verb. The sun = it.",
+   "level": 2,
+   "image": "",
+   "explain": "What time does the sun rise in summer? Very early, before six."
+  },
+  "w3-mc-026": {
+   "was": "___ do they have a break? — After the game.",
+   "prompt": "How many students ___ to school by bike? — Nine.",
+   "options": [
+    "come",
+    "comes",
+    "are come"
+   ],
+   "hint": "Say the answer as a sentence: “Nine students …”",
+   "level": 3,
+   "image": "",
+   "explain": "How many students come to school by bike? Nine."
+  },
+  "w3-mc-027": {
+   "was": "___ does Sam start? — When he has the baton.",
+   "prompt": "Why are you whispering?",
+   "options": [
+    "Because the baby is sleeping.",
+    "In the baby’s room.",
+    "Very quietly."
+   ],
+   "hint": "Choose the reason, not the place or the way.",
+   "level": 1,
+   "image": "",
+   "explain": "Why are you whispering? Because the baby is sleeping."
+  },
+  "w3-mc-028": {
+   "was": "___ are Sam and Leo running? — Together!",
+   "prompt": "How does Grandpa catch fish?",
+   "options": [
+    "With a small net.",
+    "Early in the morning.",
+    "Because he likes fish."
+   ],
+   "hint": "Which answer tells you the way to do it?",
+   "level": 1,
+   "image": "",
+   "explain": "How does Grandpa catch fish? With a small net."
+  },
+  "w3-mc-029": {
+   "was": "___ is Ana pulling the wagon? — With a rope.",
+   "prompt": "When do you feed the rabbits?",
+   "options": [
+    "Before breakfast.",
+    "In the garden.",
+    "Carrots and leaves."
+   ],
+   "hint": "One answer is a place, one is food, and one is a time.",
+   "level": 1,
+   "image": "",
+   "explain": "When do you feed the rabbits? Before breakfast."
+  },
+  "w3-mc-030": {
+   "was": "___ do runners win races? — They run fast!",
+   "prompt": "Where does this path go?",
+   "options": [
+    "Down to the beach.",
+    "Every morning.",
+    "In ten minutes."
+   ],
+   "hint": "Think of the end of the path.",
+   "level": 1,
+   "image": "",
+   "explain": "Where does this path go? Down to the beach."
+  },
+  "w3-mc-031": {
+   "was": "What is Leo pushing?",
+   "prompt": "How long is the break?",
+   "options": [
+    "Fifteen minutes.",
+    "At half past ten.",
+    "Three times a day."
+   ],
+   "hint": "Not the start! Count from the start to the end.",
+   "level": 2,
+   "image": "",
+   "explain": "How long is the break? Fifteen minutes."
+  },
+  "w3-mc-032": {
+   "was": "What is Sam playing?",
+   "prompt": "How much water is in the bottle?",
+   "options": [
+    "Only half a liter.",
+    "On the kitchen table.",
+    "Five bottles."
+   ],
+   "hint": "We are asking about the water, not about the bottles.",
+   "level": 2,
+   "image": "",
+   "explain": "How much water is in the bottle? Only half a liter."
+  },
+  "w3-mc-033": {
+   "was": "What is Leo doing?",
+   "prompt": "Whose kite is in the tree?",
+   "options": [
+    "It’s Leo’s.",
+    "It’s Leo.",
+    "It’s very high."
+   ],
+   "hint": "We want the owner of the kite. Look at the small ’s.",
+   "level": 2,
+   "image": "",
+   "explain": "Whose kite is in the tree? It’s Leo’s."
+  },
+  "w3-mc-034": {
+   "was": "Where is Ana doing yoga?",
+   "prompt": "How often do the twins call their aunt?",
+   "options": [
+    "Every Sunday.",
+    "For an hour.",
+    "On their computer."
+   ],
+   "hint": "The question asks about the number of times.",
+   "level": 2,
+   "image": "",
+   "explain": "How often do the twins call their aunt? Every Sunday."
+  },
+  "w3-mc-035": {
+   "was": "Where is Mia walking?",
+   "prompt": "Who is Dad talking to?",
+   "options": [
+    "The new neighbors.",
+    "The old car.",
+    "In the garage."
+   ],
+   "hint": "Dad and … are talking. Who can answer him?",
+   "level": 2,
+   "image": "",
+   "explain": "Who is Dad talking to? The new neighbors."
+  },
+  "w3-mc-036": {
+   "was": "Where is Leo taking the stairs?",
+   "prompt": "Which shoes are you wearing to the party?",
+   "options": [
+    "The black ones.",
+    "They’re mine.",
+    "At seven o’clock."
+   ],
+   "hint": "You have many shoes at home. Choose!",
+   "level": 2,
+   "image": "",
+   "explain": "Which shoes are you wearing to the party? The black ones."
+  },
+  "w3-mc-037": {
+   "was": "When do you exercise?",
+   "prompt": "What does your aunt do?",
+   "options": [
+    "She’s a pilot.",
+    "She’s reading a map.",
+    "She’s fine, thanks."
+   ],
+   "hint": "The question is about every day: about her job.",
+   "level": 2,
+   "image": "",
+   "explain": "What does your aunt do? She’s a pilot."
+  },
+  "w3-mc-038": {
+   "was": "When do you play tag?",
+   "prompt": "What is the farmer doing?",
+   "options": [
+    "He’s giving water to the cows.",
+    "He grows tomatoes.",
+    "He’s behind the house."
+   ],
+   "hint": "The question is about this moment and about an action.",
+   "level": 2,
+   "image": "",
+   "explain": "What is the farmer doing? He’s giving water to the cows."
+  },
+  "w3-mc-039": {
+   "was": "When do they have a break?",
+   "prompt": "How do I get to the post office?",
+   "options": [
+    "Go past the bank and turn left.",
+    "It opens at nine o’clock.",
+    "It’s a small yellow building."
+   ],
+   "hint": "You don’t know the way. Which answer helps your feet?",
+   "level": 2,
+   "image": "",
+   "explain": "How do I get to the post office? Go past the bank and turn left."
+  },
+  "w3-mc-040": {
+   "was": "How are Sam and Leo running?",
+   "prompt": "Why is Sam carrying a big umbrella?",
+   "options": [
+    "Because the sky is dark.",
+    "Because the umbrella is blue.",
+    "Because he is outside."
+   ],
+   "hint": "All three start with Because. Which one is a good reason?",
+   "level": 2,
+   "image": "",
+   "explain": "Why is Sam carrying a big umbrella? Because the sky is dark."
+  },
+  "w3-mc-041": {
+   "was": "How do runners win races?",
+   "prompt": "What time is it in New York now?",
+   "options": [
+    "It’s seven in the morning.",
+    "It’s a very big city.",
+    "It’s seven hours by plane."
+   ],
+   "hint": "Two answers have the same number. Which one is on a clock?",
+   "level": 2,
+   "image": "",
+   "explain": "What time is it in New York now? It’s seven in the morning."
+  },
+  "w3-mc-042": {
+   "was": "How are Mia and Ana tying their legs together?",
+   "prompt": "How far is the lighthouse from here?",
+   "options": [
+    "About two kilometers.",
+    "About two hundred years.",
+    "About thirty meters high."
+   ],
+   "hint": "One answer is its age, one is its height, and one is the way to it.",
+   "level": 3,
+   "image": "",
+   "explain": "How far is the lighthouse from here? About two kilometers."
+  },
+  "w3-mc-043": {
+   "was": "Why are their legs tied together?",
+   "prompt": "Who helps Ana with her homework?",
+   "options": [
+    "Her big sister does.",
+    "Her big sister is.",
+    "She helps her big sister."
+   ],
+   "hint": "Who gives the help? Then look at the verb: helps. Which short answer goes with it?",
+   "level": 3,
+   "image": "",
+   "explain": "Who helps Ana with her homework? Her big sister does."
+  },
+  "w3-mc-044": {
+   "was": "Why are you cheering?",
+   "prompt": "Who is feeding the horses?",
+   "options": [
+    "The farmer is.",
+    "The farmer does.",
+    "The horses are."
+   ],
+   "hint": "Which small verb is in the question? The short answer needs the same one.",
+   "level": 3,
+   "image": "",
+   "explain": "Who is feeding the horses? The farmer is."
+  },
+  "w3-mc-045": {
+   "was": "Why is Sam stretching?",
+   "prompt": "How tall is the new basketball player?",
+   "options": [
+    "Nearly two meters.",
+    "Twenty-two.",
+    "Number ten."
+   ],
+   "hint": "One answer is an age, and one is on the shirt.",
+   "level": 2,
+   "image": "",
+   "explain": "How tall is the new basketball player? Nearly two meters."
+  },
+  "w3-mc-046": {
+   "was": "Which question is right?",
+   "prompt": "Which question is right?",
+   "options": [
+    "What are the monkeys eating?",
+    "What the monkeys are eating?",
+    "What do the monkeys eating?"
+   ],
+   "hint": "After What comes the helper verb. The main verb ends in -ing.",
+   "level": 2,
+   "image": "",
+   "explain": "What are the monkeys eating?"
+  },
+  "w3-mc-047": {
+   "was": "Which question is right?",
+   "prompt": "Which question is right?",
+   "options": [
+    "How much does this hat cost?",
+    "How much costs this hat?",
+    "How much is this hat cost?"
+   ],
+   "hint": "Cost is the main verb. Which helper verb goes with a hat (it)?",
+   "level": 2,
+   "image": "",
+   "explain": "How much does this hat cost?"
+  },
+  "w3-mc-048": {
+   "was": "Which question is right?",
+   "prompt": "Which question is right?",
+   "options": [
+    "Who lives upstairs?",
+    "Who does live upstairs?",
+    "Who live upstairs?"
+   ],
+   "hint": "Who is the subject. Do you need a helper verb? Think of he or she.",
+   "level": 3,
+   "image": "",
+   "explain": "Who lives upstairs?"
+  },
+  "w3-mc-052": {
+   "was": "I breathe with my ___.",
+   "prompt": "Mia is blowing up a balloon. The air comes from her ___.",
+   "options": [
+    "lungs",
+    "heart",
+    "bones"
+   ],
+   "hint": "You breathe in and out with them.",
+   "level": 1,
+   "image": "b-lungs",
+   "explain": "Mia is blowing up a balloon. The air comes from her lungs."
+  },
+  "w3-mc-053": {
+   "was": "I think with my ___.",
+   "prompt": "Chess is like a sport for your ___. You sit, but you think and think!",
+   "options": [
+    "brain",
+    "heart",
+    "muscles"
+   ],
+   "hint": "Which part of the body thinks?",
+   "level": 1,
+   "image": "b-brain",
+   "explain": "Chess is like a sport for your brain. You sit, but you think and think!"
+  },
+  "w3-mc-054": {
+   "was": "My ___ hold up my body.",
+   "prompt": "The doctor is looking at an X-ray of Leo’s leg. She sees his ___.",
+   "options": [
+    "bones",
+    "lungs",
+    "brain"
+   ],
+   "hint": "They are hard, and they are inside the leg.",
+   "level": 1,
+   "image": "",
+   "explain": "The doctor is looking at an X-ray of Leo’s leg. She sees his bones."
+  },
+  "w3-mc-055": {
+   "was": "Leo is ___. He needs a break.",
+   "prompt": "Leo’s legs hurt, and his eyes are closing. He is ___.",
+   "options": [
+    "tired",
+    "excited",
+    "strong"
+   ],
+   "hint": "Do you feel like this before or after a long race?",
+   "level": 1,
+   "image": "w-tired",
+   "explain": "Leo’s legs hurt, and his eyes are closing. He is tired."
+  },
+  "w3-mc-056": {
+   "was": "Mia ___ gymnastics after school.",
+   "prompt": "After school, Mia ___ gymnastics, and Sam plays soccer.",
+   "options": [
+    "does",
+    "plays",
+    "goes"
+   ],
+   "hint": "Gymnastics is not a game with a ball, and it doesn’t end in -ing.",
+   "level": 1,
+   "image": "act-gymnastics",
+   "explain": "After school, Mia does gymnastics, and Sam plays soccer."
+  },
+  "w3-mc-057": {
+   "was": "Let’s ___ bowling on Saturday!",
+   "prompt": "It’s very cold, and the lake is all ice. Let’s ___ skating!",
+   "options": [
+    "go",
+    "do",
+    "play"
+   ],
+   "hint": "Look at the ending of the sport: skating, swimming, bowling.",
+   "level": 1,
+   "image": "",
+   "explain": "It’s very cold, and the lake is all ice. Let’s go skating!"
+  },
+  "w3-mc-058": {
+   "was": "My friends ___ tag in the park every afternoon.",
+   "prompt": "In winter, my cousins ___ chess next to the fire.",
+   "options": [
+    "play",
+    "do",
+    "go"
+   ],
+   "hint": "Chess is a game.",
+   "level": 1,
+   "image": "",
+   "explain": "In winter, my cousins play chess next to the fire."
+  },
+  "w3-mc-059": {
+   "was": "Leo is ___ his coach for help.",
+   "prompt": "Ana’s ball is on the roof. She is ___ Dad for the ladder.",
+   "options": [
+    "asking",
+    "passing",
+    "pulling"
+   ],
+   "hint": "Dad has a ladder, and Ana needs it. She is talking to him.",
+   "level": 1,
+   "image": "",
+   "explain": "Ana’s ball is on the roof. She is asking Dad for the ladder."
+  },
+  "w3-jb-001": {
+   "was": "Sam is running around the cone",
+   "sentence": "The bees are flying around the flowers.",
+   "hint": "Who is flying? Start with the small animals.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-002": {
+   "was": "Mia is climbing through the hoop",
+   "sentence": "A mouse is running through the kitchen.",
+   "hint": "First the animal, then is + -ing, then the place.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-003": {
+   "was": "Leo is jumping over the hurdles",
+   "sentence": "The horse is jumping over the fence.",
+   "hint": "Which one jumps: the animal or the fence?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-004": {
+   "was": "Ana is climbing up the ladder",
+   "sentence": "The firefighters are climbing up a very long ladder.",
+   "hint": "Put “very long” before the thing.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-005": {
+   "was": "Sam is sliding down the slide",
+   "sentence": "We are skiing down the mountain.",
+   "hint": "Who? + are + action + where?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-006": {
+   "was": "Mia is walking across the bridge",
+   "sentence": "A family of ducks is walking across the road.",
+   "hint": "“A family of …” is the subject.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-007": {
+   "was": "Leo is crawling under the bench",
+   "sentence": "The submarine is moving under the ice.",
+   "hint": "It is a ship, and it is below something cold.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-008": {
+   "was": "Ana is jumping into the sandbox",
+   "sentence": "Pepper is jumping into Grandpa’s suitcase.",
+   "hint": "The cat first. Whose suitcase is it?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-009": {
+   "was": "Sam is stepping out of the sandbox",
+   "sentence": "The bear is coming out of its cave.",
+   "hint": "“Out of” always stays together.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-010": {
+   "was": "Leo is running past the goal",
+   "sentence": "The parade is going past our window.",
+   "hint": "Our goes with a thing in our house.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-011": {
+   "was": "Mia is running between the trees",
+   "sentence": "The ball is rolling between the goalkeeper’s legs.",
+   "hint": "Oh no, it’s a goal! What is rolling?",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-013": {
+   "was": "Who is running around the cone",
+   "sentence": "Who is knocking on the door?",
+   "hint": "The question word is the subject. The verb comes right after it.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-014": {
+   "was": "Who is climbing through the hoop",
+   "sentence": "Who wants a piece of cake?",
+   "hint": "No do or does here. “A piece of …” stays together.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-015": {
+   "was": "Who is jumping over the hurdles",
+   "sentence": "Who feeds the fish on the weekend?",
+   "hint": "The time comes last.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-016": {
+   "was": "Who is doing yoga",
+   "sentence": "Who is singing in the shower?",
+   "hint": "Question word + is + -ing verb + place.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-017": {
+   "was": "Who is going bowling",
+   "sentence": "Who drives the school bus?",
+   "hint": "Say the answer first: “Mr. Bell drives …” Now ask.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-018": {
+   "was": "Who is passing the baton",
+   "sentence": "Who is hiding behind the green curtain?",
+   "hint": "The color comes before the thing.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-019": {
+   "was": "Who is pushing the big ball",
+   "sentence": "Who washes the dishes in your family?",
+   "hint": "The verb has -es, so there is no does.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-020": {
+   "was": "What is Mia passing",
+   "sentence": "What is the magician pulling out of his hat?",
+   "hint": "Question word + is + person + -ing verb. “His” goes with the hat.",
+   "level": 3,
+   "image": ""
+  },
+  "w3-jb-021": {
+   "was": "What is Ana pulling",
+   "sentence": "What do you usually have for breakfast?",
+   "hint": "“Usually” stands before the main verb.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-022": {
+   "was": "What is Leo pushing",
+   "sentence": "What are the children building on the beach?",
+   "hint": "The helper verb comes before the children.",
+   "level": 2,
+   "image": "",
+   "addAnswer": [
+    "What are the children on the beach building?"
+   ]
+  },
+  "w3-jb-023": {
+   "was": "What is Mia writing",
+   "sentence": "What time does the last bus leave?",
+   "hint": "Two words make the question word. The main verb is at the end.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-024": {
+   "was": "What is Sam playing",
+   "sentence": "What kind of music does Mia like?",
+   "hint": "“What kind of …” needs a thing after it. Then comes the helper verb.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-025": {
+   "was": "What is Mia playing",
+   "sentence": "What is in your backpack?",
+   "hint": "Your goes with a thing.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-026": {
+   "was": "What is Leo doing",
+   "sentence": "What does your brother want for his birthday?",
+   "hint": "does + person + base verb.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-027": {
+   "was": "Where is Leo running",
+   "sentence": "Where does your best friend live?",
+   "hint": "does comes before the person. The main verb is last.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-028": {
+   "was": "Where is Ana doing yoga",
+   "sentence": "Where are all those people running?",
+   "hint": "“All those” goes with people.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-029": {
+   "was": "Where are the swimmers racing",
+   "sentence": "Where is the nearest bus stop?",
+   "hint": "Two words make one place: bus …",
+   "level": 1,
+   "image": ""
+  },
+  "w3-jb-030": {
+   "was": "Where is Mia walking",
+   "sentence": "How much sugar do you put in your tea?",
+   "hint": "“How much” needs a thing right after it.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-031": {
+   "was": "Where is Ana climbing",
+   "sentence": "How many languages does your mother speak?",
+   "hint": "“How many” + things + helper verb + person + verb.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-032": {
+   "was": "Where is Leo taking the stairs",
+   "sentence": "How long does it take to walk to the castle?",
+   "hint": "Start: “How long does it take …” What do you want to do? And where?",
+   "level": 3,
+   "image": ""
+  },
+  "w3-jb-033": {
+   "was": "Where is Sam sitting",
+   "sentence": "How often does Ana practice the piano?",
+   "hint": "Two words make the question word. Then: helper verb, person, verb.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-034": {
+   "was": "When do you exercise",
+   "sentence": "Why are you wearing two different socks?",
+   "hint": "The number comes before “different”.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-jb-035": {
+   "was": "When does Leo walk to school",
+   "sentence": "Why doesn’t your cat like the rain?",
+   "hint": "The helper verb already has “not” in it. It comes before the cat.",
+   "level": 3,
+   "image": ""
+  },
+  "w3-jb-036": {
+   "was": "When do you play tag",
+   "sentence": "Whose phone is ringing in the classroom?",
+   "hint": "Whose needs a thing right after it.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fb-001": {
+   "was": "___ is Ana doing yoga? — In the garden.",
+   "text": "“___ homework do we have today?” “Only one page.”",
+   "pool": [
+    "How much",
+    "How many",
+    "How long"
+   ],
+   "hint": "Can you say “two homeworks”? No, we don’t count it.",
+   "level": 2,
+   "image": "",
+   "explain": "“How much homework do we have today?” “Only one page.”"
+  },
+  "w3-fb-002": {
+   "was": "___ is Mia walking? — Across the bridge.",
+   "text": "“___ windows does your classroom have?” “Four.”",
+   "pool": [
+    "How many",
+    "How much",
+    "How long"
+   ],
+   "hint": "The answer is a number of things.",
+   "level": 1,
+   "image": "",
+   "explain": "“How many windows does your classroom have?” “Four.”"
+  },
+  "w3-fb-003": {
+   "was": "___ is Leo taking the stairs? — At school.",
+   "text": "“___ do I put the dirty plates?” “In the sink, please.”",
+   "pool": [
+    "Where",
+    "When",
+    "What"
+   ],
+   "hint": "The sink is a place in the kitchen.",
+   "level": 1,
+   "image": "",
+   "explain": "“Where do I put the dirty plates?” “In the sink, please.”"
+  },
+  "w3-fb-004": {
+   "was": "___ do you exercise? — After school.",
+   "text": "“___ does it take to boil an egg?” “About eight minutes.”",
+   "pool": [
+    "How long",
+    "How often",
+    "What time"
+   ],
+   "hint": "You look at the clock at the start and at the end.",
+   "level": 2,
+   "image": "",
+   "explain": "“How long does it take to boil an egg?” “About eight minutes.”"
+  },
+  "w3-fb-005": {
+   "was": "___ do you play tag? — At break time.",
+   "text": "“___ do you brush your dog?” “Twice a week.”",
+   "pool": [
+    "How often",
+    "How long",
+    "How much"
+   ],
+   "hint": "Twice = two times. The question counts the times.",
+   "level": 2,
+   "image": "",
+   "explain": "“How often do you brush your dog?” “Twice a week.”"
+  },
+  "w3-fb-006": {
+   "was": "___ do they have a break? — After the game.",
+   "text": "“___ dessert do you want, the ice cream or the fruit?” “The fruit, please.”",
+   "pool": [
+    "Which",
+    "Whose",
+    "Who"
+   ],
+   "hint": "There are two desserts. Choose one!",
+   "level": 2,
+   "image": "",
+   "explain": "“Which dessert do you want, the ice cream or the fruit?” “The fruit, please.”"
+  },
+  "w3-fb-007": {
+   "was": "___ are Sam and Leo running? — Together!",
+   "text": "“___ glasses are these?” “They’re Grandpa’s. He needs them for his newspaper.”",
+   "pool": [
+    "Whose",
+    "Who’s",
+    "Who"
+   ],
+   "hint": "The answer has ’s: it names the owner.",
+   "level": 2,
+   "image": "",
+   "explain": "“Whose glasses are these?” “They’re Grandpa’s. He needs them for his newspaper.”"
+  },
+  "w3-fb-008": {
+   "was": "___ do runners win races? — They run fast!",
+   "text": "“___ takes the dog out when it rains?” “Always me!”",
+   "pool": [
+    "Who",
+    "When",
+    "Whose"
+   ],
+   "hint": "The answer is “me”.",
+   "level": 2,
+   "image": "",
+   "explain": "“Who takes the dog out when it rains?” “Always me!”"
+  },
+  "w3-fb-009": {
+   "was": "___ are Mia and Ana tying their legs together? — With a scarf.",
+   "text": "“___ does the baby sleep so much?” “Because she is growing.”",
+   "pool": [
+    "Why",
+    "When",
+    "How much"
+   ],
+   "hint": "Growing is hard work! It is the reason.",
+   "level": 1,
+   "image": "",
+   "explain": "“Why does the baby sleep so much?” “Because she is growing.”"
+  },
+  "w3-fb-010": {
+   "was": "___ are their legs tied together? — Because it is a three-legged race.",
+   "text": "“___ do you spell your last name?” “K-A-Y-A.”",
+   "pool": [
+    "How",
+    "What",
+    "Why"
+   ],
+   "hint": "The answer shows you the way to write it.",
+   "level": 2,
+   "image": "",
+   "explain": "“How do you spell your last name?” “K-A-Y-A.”"
+  },
+  "w3-fb-011": {
+   "was": "___ are you cheering? — Because I want my team to win!",
+   "text": "“___ is your math test?” “On Thursday.”",
+   "pool": [
+    "When",
+    "Where",
+    "What"
+   ],
+   "hint": "Thursday is a day.",
+   "level": 1,
+   "image": "",
+   "explain": "“When is your math test?” “On Thursday.”"
+  },
+  "w3-fb-012": {
+   "was": "___ is Sam stretching? — Because it is good for the body.",
+   "text": "“___ are you looking at?” “That strange bird on the roof.”",
+   "pool": [
+    "What",
+    "Where",
+    "When"
+   ],
+   "hint": "You are looking at a thing or an animal.",
+   "level": 2,
+   "image": "",
+   "explain": "“What are you looking at?” “That strange bird on the roof.”"
+  },
+  "w3-fb-013": {
+   "was": "Sam is running ___ the cone.",
+   "text": "There is a big hole in the road, so the cars drive ___ it.",
+   "pool": [
+    "around",
+    "through",
+    "into"
+   ],
+   "hint": "The drivers are careful. They don’t want to fall in!",
+   "level": 1,
+   "image": "",
+   "explain": "There is a big hole in the road, so the cars drive around it."
+  },
+  "w3-fb-014": {
+   "was": "Mia is climbing ___ the hoop.",
+   "text": "The window is open. A bird is flying ___ it into my room!",
+   "pool": [
+    "through",
+    "over",
+    "around"
+   ],
+   "hint": "It goes in on one side and comes out on the other.",
+   "level": 1,
+   "image": "",
+   "explain": "The window is open. A bird is flying through it into my room!"
+  },
+  "w3-fb-015": {
+   "was": "Leo is jumping ___ the hurdles.",
+   "text": "There is some water on the path. Ana jumps ___ it, and her shoes stay dry.",
+   "pool": [
+    "over",
+    "into",
+    "through"
+   ],
+   "hint": "Her feet don’t touch the water.",
+   "level": 1,
+   "image": "",
+   "explain": "There is some water on the path. Ana jumps over it, and her shoes stay dry."
+  },
+  "w3-fb-016": {
+   "was": "Ana is climbing ___ the ladder.",
+   "text": "The castle is at the top. We are walking ___ the hill to see it.",
+   "pool": [
+    "up",
+    "down",
+    "under"
+   ],
+   "hint": "Is the castle high or low?",
+   "level": 1,
+   "image": "",
+   "explain": "The castle is at the top. We are walking up the hill to see it."
+  },
+  "w3-fb-017": {
+   "was": "Sam is sliding ___ the slide.",
+   "text": "Grandpa is at the top of the ladder, and lunch is ready. He is climbing ___.",
+   "pool": [
+    "down",
+    "up",
+    "over"
+   ],
+   "hint": "Lunch is on the ground, not in the sky.",
+   "level": 1,
+   "image": "",
+   "explain": "Grandpa is at the top of the ladder, and lunch is ready. He is climbing down."
+  },
+  "w3-fb-018": {
+   "was": "Mia is walking ___ the bridge.",
+   "text": "The swimmers start on one side of the lake and finish on the other side. They swim ___ the lake.",
+   "pool": [
+    "across",
+    "past",
+    "out of"
+   ],
+   "hint": "Think of a line from side to side.",
+   "level": 2,
+   "image": "",
+   "explain": "The swimmers start on one side of the lake and finish on the other side. They swim across the lake."
+  },
+  "w3-fb-019": {
+   "was": "Leo is crawling ___ the bench.",
+   "text": "The fence is high, but there is a space at the bottom. The fox goes ___ the fence.",
+   "pool": [
+    "under",
+    "over",
+    "around"
+   ],
+   "hint": "Where is the space?",
+   "level": 2,
+   "image": "",
+   "explain": "The fence is high, but there is a space at the bottom. The fox goes under the fence."
+  },
+  "w3-fb-020": {
+   "was": "Ana is jumping ___ the sandbox.",
+   "text": "It’s raining. Quick, open the door and get ___ the car!",
+   "pool": [
+    "into",
+    "out of",
+    "around"
+   ],
+   "hint": "Where is it dry?",
+   "level": 1,
+   "image": "",
+   "explain": "It’s raining. Quick, open the door and get into the car!"
+  },
+  "w3-fb-021": {
+   "was": "Sam is stepping ___ the sandbox.",
+   "text": "The last bell rings, and all the children run ___ the school. It’s time to go home!",
+   "pool": [
+    "out of",
+    "into",
+    "towards"
+   ],
+   "hint": "Are the children inside or outside when the bell rings?",
+   "level": 2,
+   "image": "",
+   "explain": "The last bell rings, and all the children run out of the school. It’s time to go home!"
+  },
+  "w3-fb-022": {
+   "was": "Leo is running ___ the goal.",
+   "text": "The bus is full, so it doesn’t stop. It drives ___ us, and we wait for the next one.",
+   "pool": [
+    "past",
+    "into",
+    "between"
+   ],
+   "hint": "It comes, it goes, and it is gone.",
+   "level": 2,
+   "image": "",
+   "explain": "The bus is full, so it doesn’t stop. It drives past us, and we wait for the next one."
+  },
+  "w3-fb-023": {
+   "was": "Mia is running ___ the trees.",
+   "text": "The library is on the left, and the bank is on the right. The small street goes ___ them.",
+   "pool": [
+    "between",
+    "over",
+    "into"
+   ],
+   "hint": "The street has a building on each side.",
+   "level": 2,
+   "image": "",
+   "explain": "The library is on the left, and the bank is on the right. The small street goes between them."
+  },
+  "w3-fb-024": {
+   "was": "Where ___ the swimmers racing?",
+   "text": "Where ___ the tourists going with those big cameras?",
+   "pool": [
+    "are",
+    "is",
+    "do"
+   ],
+   "hint": "One tourist or more? And look at the ending of go.",
+   "level": 2,
+   "image": "",
+   "explain": "Where are the tourists going with those big cameras?"
+  },
+  "w3-fb-025": {
+   "was": "Where ___ Ana climbing?",
+   "text": "What ___ this word mean? It isn’t in my dictionary.",
+   "pool": [
+    "does",
+    "is",
+    "do"
+   ],
+   "hint": "Mean is the main verb. This word = it.",
+   "level": 2,
+   "image": "",
+   "explain": "What does this word mean? It isn’t in my dictionary."
+  },
+  "w3-fb-026": {
+   "was": "What ___ the children having?",
+   "text": "Why ___ the lights on? Nobody is in the room.",
+   "pool": [
+    "are",
+    "is",
+    "do"
+   ],
+   "hint": "One light or more? There is no other verb.",
+   "level": 2,
+   "image": "",
+   "explain": "Why are the lights on? Nobody is in the room."
+  },
+  "w3-fb-027": {
+   "was": "How ___ Ana pulling the wagon?",
+   "text": "How ___ snakes move without legs?",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Snakes = they. The verb has no -ing.",
+   "level": 2,
+   "image": "",
+   "explain": "How do snakes move without legs?"
+  },
+  "w3-fb-028": {
+   "was": "When ___ you exercise?",
+   "text": "When ___ you and your sister walk the dog?",
+   "pool": [
+    "do",
+    "does",
+    "are"
+   ],
+   "hint": "Two people: you and your sister = you.",
+   "level": 1,
+   "image": "",
+   "explain": "When do you and your sister walk the dog?"
+  },
+  "w3-fb-029": {
+   "was": "When ___ Leo walk to school?",
+   "text": "What time ___ your dad get up on Sundays?",
+   "pool": [
+    "does",
+    "is",
+    "do"
+   ],
+   "hint": "Your dad = he. Get up is the main verb.",
+   "level": 2,
+   "image": "",
+   "explain": "What time does your dad get up on Sundays?"
+  },
+  "w3-fb-030": {
+   "was": "Where ___ they play tag?",
+   "text": "“Who ___ the key to the gym?” “Mr. Bell does.”",
+   "pool": [
+    "has",
+    "have",
+    "does have"
+   ],
+   "hint": "Who is the subject. Think of he or she.",
+   "level": 3,
+   "image": "",
+   "explain": "“Who has the key to the gym?” “Mr. Bell does.”"
+  },
+  "w3-cs-001": {
+   "was": "Sam is running around the cone.",
+   "from": "The kite is flying over the lake.",
+   "cue": "Make a question with Where.",
+   "sentence": "Where is the kite flying?",
+   "hint": "The place goes away. The helper verb comes before the kite.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-cs-003": {
+   "was": "Leo is jumping over the hurdles.",
+   "from": "The boys go to chess club on Mondays.",
+   "cue": "Make a question with When.",
+   "sentence": "When do the boys go to chess club?",
+   "hint": "The day goes away. The boys = they. Which helper verb do they need?",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-004": {
+   "was": "Ana is climbing up the ladder.",
+   "from": "Mr. Kaya lives next door.",
+   "cue": "Make a question with Who.",
+   "sentence": "Who lives next door?",
+   "hint": "The question word takes the place of Mr. Kaya. Nothing else changes.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-005": {
+   "was": "Sam is sliding down the slide.",
+   "from": "The train leaves at six o’clock.",
+   "cue": "Make a question with What time.",
+   "sentence": "What time does the train leave?",
+   "hint": "The -s moves from the verb to the helper verb.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-006": {
+   "was": "Mia is walking across the bridge.",
+   "from": "Mia is painting the fence.",
+   "cue": "Make a question with What … doing?",
+   "sentence": "What is Mia doing?",
+   "hint": "Ask about the whole action, not only about the fence.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-cs-007": {
+   "was": "Leo is crawling under the bench.",
+   "from": "Grandpa keeps his money in an old sock.",
+   "cue": "Make a question with Where.",
+   "sentence": "Where does Grandpa keep his money?",
+   "hint": "Which words tell you the place? They go away. Look at the -s of the verb, too.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-008": {
+   "was": "Ana is jumping into the sandbox.",
+   "from": "The frogs are jumping into the pond.",
+   "cue": "Make a question with What … doing?",
+   "sentence": "What are the frogs doing?",
+   "hint": "Ask about the action. How many frogs are there?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-cs-009": {
+   "was": "Leo is running past the goal.",
+   "from": "A big truck is driving past the school.",
+   "cue": "Make a question with What.",
+   "sentence": "What is driving past the school?",
+   "hint": "Ask about the truck. The question word takes its place.",
+   "level": 3,
+   "image": ""
+  },
+  "w3-cs-010": {
+   "was": "Mia is running between the trees.",
+   "from": "Ana knows the answer.",
+   "cue": "Make a question with Who.",
+   "sentence": "Who knows the answer?",
+   "hint": "Do you need does? Look: the question word is the subject.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-011": {
+   "was": "Mia is passing the baton on the track.",
+   "from": "The ticket costs five dollars.",
+   "cue": "Make a question with How much.",
+   "sentence": "How much does the ticket cost?",
+   "hint": "The price goes away. The helper verb comes before the ticket.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-012": {
+   "was": "Leo is running on the track.",
+   "from": "The museum has twelve rooms.",
+   "cue": "Make a question with How many.",
+   "sentence": "How many rooms does the museum have?",
+   "hint": "Which word can you count? It comes right after the question word. And has changes!",
+   "level": 3,
+   "image": ""
+  },
+  "w3-cs-013": {
+   "was": "Leo is pushing a big ball across the playground.",
+   "from": "This river is 300 kilometers long.",
+   "cue": "Make a question with How long.",
+   "sentence": "How long is this river?",
+   "hint": "The number goes away. There is no other verb, only “is”.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-015": {
+   "was": "Ana is doing yoga in the garden.",
+   "from": "Leo is wearing a helmet because he is riding a horse.",
+   "cue": "Make a question with Why.",
+   "sentence": "Why is Leo wearing a helmet?",
+   "hint": "The reason goes away: everything after “because”.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-017": {
+   "was": "Sam is stretching because it is good for the body.",
+   "from": "Sam waters the plants twice a week.",
+   "cue": "Make a question with How often.",
+   "sentence": "How often does Sam water the plants?",
+   "hint": "“Twice a week” goes away. The verb loses its -s.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-cs-018": {
+   "was": "They are running together.",
+   "from": "The people in the desert travel by camel.",
+   "cue": "Make a question with How.",
+   "sentence": "How do the people in the desert travel?",
+   "hint": "The people in the desert = they. The camel goes away.",
+   "level": 3,
+   "image": "",
+   "addAnswer": [
+    "How do people in the desert travel?"
+   ]
+  },
+  "w3-fx-004": {
+   "was": "When is Leo tired? Because running is hard work.",
+   "sentence": "Why are the cows running? Because a dog is behind them.",
+   "wrongWord": "When",
+   "rightWord": "Why",
+   "pool": [
+    "Why",
+    "Where",
+    "Who"
+   ],
+   "hint": "Read the answer. Is it a time or a reason?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-fx-005": {
+   "was": "Why is Ana pulling the wagon? With a rope.",
+   "sentence": "How much water do you drink? Six glasses a day.",
+   "wrongWord": "many",
+   "rightWord": "much",
+   "pool": [
+    "much",
+    "long",
+    "often"
+   ],
+   "hint": "Can we count water without glasses?",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fx-006": {
+   "was": "Where are Mia walking?",
+   "sentence": "Where are your grandparents going? To the theater.",
+   "wrongWord": "is",
+   "rightWord": "are",
+   "pool": [
+    "are",
+    "do",
+    "does"
+   ],
+   "hint": "Your grandparents: one person or two?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-fx-007": {
+   "was": "What is they having?",
+   "sentence": "What are the scientists looking for?",
+   "wrongWord": "do",
+   "rightWord": "are",
+   "pool": [
+    "are",
+    "is",
+    "does"
+   ],
+   "hint": "Look at the ending of look. Which helper verb goes with it?",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fx-008": {
+   "was": "Where is the swimmers racing?",
+   "sentence": "Where does this road go? To the sea.",
+   "wrongWord": "do",
+   "rightWord": "does",
+   "pool": [
+    "does",
+    "is",
+    "are"
+   ],
+   "hint": "This road = it.",
+   "level": 1,
+   "image": ""
+  },
+  "w3-fx-009": {
+   "was": "Where is Leo jump now?",
+   "sentence": "Why is the baby crying? She is hungry.",
+   "wrongWord": "cry",
+   "rightWord": "crying",
+   "pool": [
+    "crying",
+    "cries",
+    "to cry"
+   ],
+   "hint": "It is happening now. Which ending do we need after “is”?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-fx-010": {
+   "was": "Who is go bowling?",
+   "sentence": "How does a fish breathe underwater?",
+   "wrongWord": "breathes",
+   "rightWord": "breathe",
+   "pool": [
+    "breathe",
+    "breathing",
+    "to breathe"
+   ],
+   "hint": "The question already has does. What happens to the other verb?",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fx-011": {
+   "was": "When does you exercise?",
+   "sentence": "Who wants more soup? There is a lot!",
+   "wrongWord": "want",
+   "rightWord": "wants",
+   "pool": [
+    "wants",
+    "wanting",
+    "to want"
+   ],
+   "hint": "Who works like he or she.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fx-012": {
+   "was": "When do Leo walk to school?",
+   "sentence": "Whose jacket is on the floor? It’s Ana’s.",
+   "wrongWord": "Who’s",
+   "rightWord": "Whose",
+   "pool": [
+    "Whose",
+    "Who",
+    "Where"
+   ],
+   "hint": "We are looking for the owner of the jacket. Is it “who is”?",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fx-013": {
+   "was": "Leo is jumping under the hurdles.",
+   "sentence": "The river is deep, but we walk over the bridge and stay dry.",
+   "wrongWord": "under",
+   "rightWord": "over",
+   "pool": [
+    "over",
+    "into",
+    "between"
+   ],
+   "hint": "Where is the water: above the bridge or below it?",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fx-014": {
+   "was": "Leo is crawling over the bench.",
+   "sentence": "The water goes through a long pipe to our kitchen.",
+   "wrongWord": "around",
+   "rightWord": "through",
+   "pool": [
+    "through",
+    "over",
+    "past"
+   ],
+   "hint": "Is the water inside or outside the pipe?",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fx-015": {
+   "was": "Sam is sliding up the slide.",
+   "sentence": "The café is on the roof, so we walk up the stairs.",
+   "wrongWord": "down",
+   "rightWord": "up",
+   "pool": [
+    "up",
+    "under",
+    "around"
+   ],
+   "hint": "Is the roof high or low?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-fx-016": {
+   "was": "Ana is jumping past the sandbox.",
+   "sentence": "The water is warm. Mia is jumping into the pool.",
+   "wrongWord": "over",
+   "rightWord": "into",
+   "pool": [
+    "into",
+    "past",
+    "between"
+   ],
+   "hint": "Mia wants to swim. Is she wet after the jump?",
+   "level": 1,
+   "image": ""
+  },
+  "w3-fx-017": {
+   "was": "Mia is running around the trees.",
+   "sentence": "The boat is sailing between two small islands.",
+   "wrongWord": "into",
+   "rightWord": "between",
+   "pool": [
+    "between",
+    "up",
+    "out of"
+   ],
+   "hint": "One island is on the left, and one is on the right.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-fx-018": {
+   "was": "Mia is climbing across the hoop.",
+   "sentence": "The players run around the field four times to get warm.",
+   "wrongWord": "between",
+   "rightWord": "around",
+   "pool": [
+    "around",
+    "under",
+    "up"
+   ],
+   "hint": "They start and finish at the same place, like a circle.",
+   "level": 2,
+   "image": ""
+  },
+  "w3-ld-002": {
+   "was": "Mia is climbing through the hoop.",
+   "statement": "Mia goes in on one side of the hoop and comes out on the other side.",
+   "answer": true,
+   "explain": "True. That is the meaning of “through the hoop”.",
+   "hint": "Which small word stands before “the hoop” on the card?",
+   "level": 2
+  },
+  "w3-ld-005": {
+   "was": "Leo is crawling under the hurdles.",
+   "statement": "The hurdles are above Leo’s head.",
+   "answer": false,
+   "explain": "False. Leo is jumping over them, so they are below him.",
+   "hint": "Where is Leo when he jumps? And where are the hurdles then?",
+   "level": 2
+  },
+  "w3-ld-008": {
+   "was": "Where are Mia and Sam? In the pool.",
+   "statement": "Who is running now? Mia is.",
+   "answer": false,
+   "explain": "False. Mia is passing the baton. Now Sam is running.",
+   "hint": "Be careful: who gives the baton, and who takes it?",
+   "level": 2
+  },
+  "w3-ld-009": {
+   "was": "Leo isn't running.",
+   "statement": "Leo is shouting for his friends.",
+   "answer": true,
+   "explain": "True. He is cheering.",
+   "hint": "What do people do when they cheer?",
+   "level": 2
+  },
+  "w3-ld-015": {
+   "was": "The children aren't running now.",
+   "statement": "The game is still going on.",
+   "answer": false,
+   "explain": "False. The title says “After the game”, and they aren’t running now.",
+   "hint": "Read the title, too.",
+   "level": 2
+  },
+  "w3-ld-017": {
+   "was": "A good way to bounce back is to quit the team.",
+   "statement": "You lose a game and say, “I don’t want to play again.” This is bouncing back.",
+   "answer": false,
+   "explain": "False. Don’t quit the team. Keep trying!",
+   "hint": "Which line on the card is like these words? Is it ✓ or ✗?",
+   "level": 2
+  },
+  "w3-cd-001": {
+   "was": "Who is running around the cone? / ___",
+   "lines": [
+    [
+     "Mia",
+     "Who has my blue pencil?"
+    ],
+    [
+     "Ana",
+     "___"
+    ],
+    [
+     "Mia",
+     "Leo, give it back, please!"
+    ]
+   ],
+   "options": [
+    "Leo does.",
+    "Leo is.",
+    "Leo has a red one."
+   ],
+   "hint": "Look at the verb in the question: has. Which short answer goes with it?",
+   "level": 2,
+   "image": "",
+   "explain": "Who has my blue pencil? Leo does."
+  },
+  "w3-cd-002": {
+   "was": "___ is Mia passing? / The baton.",
+   "lines": [
+    [
+     "Leo",
+     "___ is this box so heavy?"
+    ],
+    [
+     "Ana",
+     "It’s full of books!"
+    ]
+   ],
+   "options": [
+    "Why",
+    "What",
+    "Who"
+   ],
+   "hint": "Ana gives the reason, but she doesn’t say “because”.",
+   "level": 1,
+   "image": "",
+   "explain": "Why is this box so heavy? It’s full of books!"
+  },
+  "w3-cd-003": {
+   "was": "Where is Leo? / ___",
+   "lines": [
+    [
+     "Sam",
+     "Where is Pepper?"
+    ],
+    [
+     "Mia",
+     "___"
+    ]
+   ],
+   "options": [
+    "Under your bed, I think.",
+    "The cat is very hungry.",
+    "Because it is sleeping."
+   ],
+   "hint": "Sam wants to find the cat. What helps him?",
+   "level": 1,
+   "image": "",
+   "explain": "Where is Pepper? Under your bed, I think."
+  },
+  "w3-cd-005": {
+   "was": "___ do runners win races? / They run fast!",
+   "lines": [
+    [
+     "Sam",
+     "___ do you make this pizza?"
+    ],
+    [
+     "Cook",
+     "First I make the bread, and then I add tomatoes and cheese."
+    ]
+   ],
+   "options": [
+    "How",
+    "Where",
+    "Why"
+   ],
+   "hint": "First … and then … The cook explains the steps.",
+   "level": 1,
+   "image": "",
+   "explain": "How do you make this pizza? First I make the bread, and then I add tomatoes and cheese."
+  },
+  "w3-cd-007": {
+   "was": "What is Ana doing? / ___",
+   "lines": [
+    [
+     "Leo",
+     "What are you doing, Dad?"
+    ],
+    [
+     "Dad",
+     "___"
+    ],
+    [
+     "Leo",
+     "Oh, good! I want some toast."
+    ]
+   ],
+   "options": [
+    "I’m fixing the toaster.",
+    "I fix cars every day.",
+    "I’m in the kitchen."
+   ],
+   "hint": "Leo asks about now and about an action.",
+   "level": 2,
+   "image": "",
+   "explain": "What are you doing, Dad? I’m fixing the toaster."
+  },
+  "w3-cd-012": {
+   "was": "I missed the ball. I am disappointed. / That's OK. Let's ___ more.",
+   "lines": [
+    [
+     "Leo",
+     "The ball never goes over the net! I’m so disappointed."
+    ],
+    [
+     "Coach",
+     "That’s OK. Let’s ___ more."
+    ]
+   ],
+   "options": [
+    "practice",
+    "complain",
+    "sleep"
+   ],
+   "hint": "What makes you better?",
+   "level": 1,
+   "image": "",
+   "explain": "That’s OK. Let’s practice more."
+  },
+  "w3-mv-001": {
+   "was": "Look. Sam is running ___ the cone.",
+   "hint": "Look at the line of his feet: is it like a circle?"
+  },
+  "w3-mv-002": {
+   "was": "Look. Mia is climbing ___ the hoop.",
+   "hint": "Is Mia next to the hoop, on it, or inside it for a moment?"
+  },
+  "w3-mv-003": {
+   "was": "Look. Leo is jumping ___ the hurdles.",
+   "hint": "Are his feet higher or lower than the hurdles?"
+  },
+  "w3-mv-004": {
+   "was": "Look. Ana is climbing ___ the ladder.",
+   "hint": "Is her head going to the sky or to the ground?"
+  },
+  "w3-mv-005": {
+   "was": "Look. Sam is sliding ___ the slide.",
+   "hint": "Where is he in two seconds: at the top or on the ground?"
+  },
+  "w3-mv-006": {
+   "was": "Look. Mia is walking ___ the bridge.",
+   "hint": "She starts on one side and finishes on the other."
+  },
+  "w3-mv-007": {
+   "was": "Look. Leo is crawling ___ the bench.",
+   "hint": "The bench is above his back."
+  },
+  "w3-mv-008": {
+   "was": "Look. Ana is jumping ___ the sandbox.",
+   "hint": "Where are her feet after the jump? In the sand!"
+  },
+  "w3-mv-009": {
+   "was": "Look. Sam is stepping ___ the sandbox.",
+   "hint": "Is he coming or leaving?"
+  },
+  "w3-mv-010": {
+   "was": "Look. Leo is running ___ the goal.",
+   "hint": "The goal is behind him in a second. He doesn’t stop."
+  },
+  "w3-mv-011": {
+   "was": "Look. Mia is running ___ the trees.",
+   "hint": "Count the trees. Where is one, and where is the other?"
+  },
+  "w3-mv-012": {
+   "was": "Where is Sam running?",
+   "prompt": "The Moon travels ___ the Earth. It takes about 27 days.",
+   "options": [
+    "around",
+    "through",
+    "into"
+   ],
+   "hint": "Draw it: the Earth is in the middle of the circle.",
+   "level": 1,
+   "image": "",
+   "explain": "The Moon travels around the Earth. It takes about 27 days."
+  },
+  "w3-mv-013": {
+   "was": "Where is Mia climbing?",
+   "prompt": "You are at the aquarium. You see the sharks ___ a big window.",
+   "options": [
+    "through",
+    "over",
+    "around"
+   ],
+   "hint": "Your eyes look in on one side of the glass. The sharks are on the other side.",
+   "level": 1,
+   "image": "",
+   "explain": "You are at the aquarium. You see the sharks through a big window."
+  },
+  "w3-mv-014": {
+   "was": "Where is Leo jumping?",
+   "prompt": "Where are the hurdles now?",
+   "options": [
+    "Below Leo.",
+    "Above Leo.",
+    "Behind Leo."
+   ],
+   "hint": "Leo is in the air. Look down!",
+   "level": 1,
+   "image": "prep-over",
+   "explain": "Where are the hurdles now? Below Leo."
+  },
+  "w3-mv-015": {
+   "was": "Where is Ana climbing?",
+   "prompt": "A squirrel is on the grass, and its nest is at the top of a tree. Where does it run?",
+   "options": [
+    "Up the tree.",
+    "Down the tree.",
+    "Past the tree."
+   ],
+   "hint": "Is the nest high or low?",
+   "level": 1,
+   "image": "",
+   "explain": "A squirrel is on the grass, and its nest is at the top of a tree. Where does it run? Up the tree."
+  },
+  "w3-mv-016": {
+   "was": "Where is Sam sliding?",
+   "prompt": "What comes next for Sam?",
+   "options": [
+    "His feet touch the ground.",
+    "He is at the top again.",
+    "He is under the slide."
+   ],
+   "hint": "He is going down. Where does the slide end?",
+   "level": 1,
+   "image": "prep-down",
+   "explain": "What comes next for Sam? His feet touch the ground."
+  },
+  "w3-mv-017": {
+   "was": "Where is Mia walking?",
+   "prompt": "You can walk across a ___.",
+   "options": [
+    "bridge",
+    "door",
+    "ladder"
+   ],
+   "hint": "It has two sides, and you walk from one side to the other.",
+   "level": 2,
+   "image": "",
+   "explain": "You can walk across a bridge."
+  },
+  "w3-mv-018": {
+   "was": "Where is Leo crawling?",
+   "prompt": "You can walk through a ___.",
+   "options": [
+    "door",
+    "table",
+    "ladder"
+   ],
+   "hint": "It is open. You are in one room, and then you are in the next room.",
+   "level": 2,
+   "image": "",
+   "explain": "You can walk through a door."
+  },
+  "w3-mv-019": {
+   "was": "Where is Ana jumping?",
+   "prompt": "You can climb out of a ___.",
+   "options": [
+    "swimming pool",
+    "bridge",
+    "road"
+   ],
+   "hint": "First you are inside it!",
+   "level": 2,
+   "image": "",
+   "explain": "You can climb out of a swimming pool."
+  },
+  "w3-mv-020": {
+   "was": "Where is Sam stepping?",
+   "prompt": "Toothpaste comes ___ the tube when you press it.",
+   "options": [
+    "out of",
+    "into",
+    "over"
+   ],
+   "hint": "Is it inside before you press or after you press?",
+   "level": 1,
+   "image": "",
+   "explain": "Toothpaste comes out of the tube when you press it."
+  },
+  "w3-mv-021": {
+   "was": "Where is Leo running?",
+   "prompt": "A plane flies ___ our house every evening. We look at the sky and wave.",
+   "options": [
+    "over",
+    "under",
+    "into"
+   ],
+   "hint": "We look up to see it.",
+   "level": 1,
+   "image": "",
+   "explain": "A plane flies over our house every evening. We look at the sky and wave."
+  },
+  "w3-mv-022": {
+   "was": "Where is Mia running?",
+   "prompt": "Where are the two trees?",
+   "options": [
+    "On Mia’s left and on her right.",
+    "Behind Mia, side by side.",
+    "In front of Mia, side by side."
+   ],
+   "hint": "Mia is running between them. Look at each side of her.",
+   "level": 2,
+   "image": "prep-between",
+   "explain": "Where are the two trees? On Mia’s left and on her right."
+  },
+  "w3-mv-030": {
+   "was": "Which one is a direction?",
+   "prompt": "You want to go to the other side of the road. Which direction is right?",
+   "options": [
+    "Walk across the road.",
+    "Walk along the road.",
+    "Walk up the road."
+   ],
+   "hint": "Be careful: with two of these you stay on the same side!",
+   "level": 2,
+   "image": "",
+   "explain": "Walk across the road."
+  },
+  "w3-bd-001": {
+   "was": "Look. What is it?",
+   "hint": "It beats all day and all night."
+  },
+  "w3-bd-002": {
+   "was": "Look. What are they?",
+   "hint": "Air goes into them, and then out again."
+  },
+  "w3-bd-003": {
+   "was": "Look. What is it?",
+   "hint": "It works hard in a math lesson."
+  },
+  "w3-bd-004": {
+   "was": "Look. What are they?",
+   "hint": "They are hard and white, and you have about 200."
+  },
+  "w3-bd-005": {
+   "was": "Look. What are they?",
+   "hint": "You use them to lift, push and pull."
+  },
+  "w3-bd-006": {
+   "was": "Mia is full of ___.",
+   "prompt": "Mia is jumping very high. She is full of ___.",
+   "options": [
+    "energy",
+    "air",
+    "water"
+   ],
+   "hint": "She isn’t tired at all. She wants to move!",
+   "level": 1,
+   "image": "w-energy",
+   "explain": "Mia is jumping very high. She is full of energy."
+  },
+  "w3-bd-010": {
+   "was": "Sam is ___ his muscles.",
+   "prompt": "Sam is ___ his muscles before the game.",
+   "options": [
+    "stretching",
+    "pushing",
+    "breathing"
+   ],
+   "hint": "His arms are up, and he feels a little taller.",
+   "level": 1,
+   "image": "w-stretch",
+   "explain": "Sam is stretching his muscles before the game."
+  },
+  "w3-bd-011": {
+   "was": "Mia is ___ hard after her run.",
+   "prompt": "Mia is ___ hard after her run.",
+   "options": [
+    "breathing",
+    "stretching",
+    "sleeping"
+   ],
+   "hint": "Her lungs are working.",
+   "level": 1,
+   "image": "w-breathe",
+   "explain": "Mia is breathing hard after her run."
+  },
+  "w3-bd-012": {
+   "was": "Leo is ___ a big ball.",
+   "prompt": "Leo is ___ a very big ball.",
+   "options": [
+    "pushing",
+    "pulling",
+    "throwing"
+   ],
+   "hint": "His hands are on the ball, and it is rolling away from him.",
+   "level": 1,
+   "image": "w-push",
+   "explain": "Leo is pushing a very big ball."
+  },
+  "w3-bd-014": {
+   "was": "Mia is writing an ___ plan.",
+   "prompt": "“Monday: bike. Tuesday: swimming. Thursday: yoga.” What is Mia writing?",
+   "options": [
+    "An exercise plan.",
+    "A shopping list.",
+    "A birthday card."
+   ],
+   "hint": "All the words are activities for her body.",
+   "level": 1,
+   "image": "w-plan",
+   "explain": "“Monday: bike. Tuesday: swimming. Thursday: yoga.” What is Mia writing? An exercise plan."
+  },
+  "w3-bd-018": {
+   "was": "Stretch before and after ___.",
+   "prompt": "Why does Sam stretch before the game?",
+   "options": [
+    "Because it gets his muscles ready.",
+    "Because the game is over.",
+    "Because he wants to be tired."
+   ],
+   "hint": "It is before the game. What does his body need?",
+   "level": 2,
+   "image": "w-stretch",
+   "explain": "Why does Sam stretch before the game? Because it gets his muscles ready."
+  },
+  "w3-bd-024": {
+   "was": "Mia and Ana are ___.",
+   "hint": "Listen: is there music in the hall?"
+  },
+  "w3-ac-001": {
+   "was": "Mia is ___ gymnastics.",
+   "hint": "It isn’t a ball game, and it doesn’t end in -ing."
+  },
+  "w3-ac-002": {
+   "was": "Leo is ___ baseball.",
+   "hint": "It is a team game with a ball."
+  },
+  "w3-ac-003": {
+   "was": "Leo is ___ karate.",
+   "hint": "We use the same verb for karate, yoga and judo."
+  },
+  "w3-ac-004": {
+   "was": "Sam ___ skating every Saturday.",
+   "hint": "Skating ends in -ing. Think of swimming and bowling, too."
+  },
+  "w3-ac-005": {
+   "was": "Ana ___ swimming every Saturday.",
+   "prompt": "Ana ___ swimming before breakfast. The water is cold!",
+   "options": [
+    "goes",
+    "does",
+    "plays"
+   ],
+   "hint": "Look at the last three letters of the sport.",
+   "level": 1,
+   "image": "sp-pool",
+   "explain": "Ana goes swimming before breakfast. The water is cold!"
+  },
+  "w3-ac-006": {
+   "was": "The children are ___ tag.",
+   "hint": "It is a game: you run and touch your friends."
+  },
+  "w3-ac-007": {
+   "was": "Sam ___ bowling every Saturday.",
+   "prompt": "Grandpa and his friends ___ bowling on Fridays. Grandpa always wins!",
+   "options": [
+    "go",
+    "do",
+    "play"
+   ],
+   "hint": "Bowl + ing. Which verb likes -ing sports?",
+   "level": 1,
+   "image": "",
+   "explain": "Grandpa and his friends go bowling on Fridays. Grandpa always wins!"
+  },
+  "w3-ac-008": {
+   "was": "Mia is ___ tennis.",
+   "hint": "You need a ball for this sport."
+  },
+  "w3-ac-009": {
+   "was": "Ana is ___ yoga.",
+   "hint": "There is no ball, and nobody wins or loses."
+  },
+  "w3-ac-010": {
+   "was": "What is Mia doing?",
+   "hint": "Her hands are on the mat, and her feet are in the air."
+  },
+  "w3-ac-011": {
+   "was": "What is Leo playing?",
+   "hint": "What is Leo holding? That tells you the sport."
+  },
+  "w3-ac-012": {
+   "was": "What is Ana bouncing?",
+   "hint": "It goes down and comes up again."
+  },
+  "w3-ac-013": {
+   "was": "What is Leo doing?",
+   "prompt": "What do you wear for this sport?",
+   "options": [
+    "A white suit and a belt.",
+    "A helmet and skates.",
+    "A swimsuit and a cap."
+   ],
+   "hint": "Look at Leo’s clothes.",
+   "level": 2,
+   "image": "act-karate",
+   "explain": "What do you wear for this sport? A white suit and a belt."
+  },
+  "w3-ac-014": {
+   "was": "What is Ana doing?",
+   "hint": "The rope goes over her head and under her feet."
+  },
+  "w3-ac-015": {
+   "was": "What is Sam doing?",
+   "prompt": "Why is Sam wearing a helmet?",
+   "options": [
+    "Because he is skating.",
+    "Because it is snowing.",
+    "Because he is riding a bike."
+   ],
+   "hint": "Look at his feet.",
+   "level": 2,
+   "image": "act-skating",
+   "explain": "Why is Sam wearing a helmet? Because he is skating."
+  },
+  "w3-ac-016": {
+   "was": "What is Ana riding?",
+   "hint": "It has two wheels."
+  },
+  "w3-ac-017": {
+   "was": "Where is Ana swimming?",
+   "hint": "Is Ana dry or wet?"
+  },
+  "w3-ac-018": {
+   "was": "What are the children playing?",
+   "hint": "There is no ball and no racket. They run and touch."
+  },
+  "w3-ac-019": {
+   "was": "What are Mia and Sam running?",
+   "prompt": "What do Mia and Sam want to do?",
+   "options": [
+    "Win the race.",
+    "Catch a ball.",
+    "Have a break."
+   ],
+   "hint": "They are running fast, side by side.",
+   "level": 1,
+   "image": "sp-field",
+   "explain": "What do Mia and Sam want to do? Win the race."
+  },
+  "w3-ac-020": {
+   "was": "Who is going bowling?",
+   "prompt": "Where is the blue ball going?",
+   "options": [
+    "Towards the pins.",
+    "Into a basket.",
+    "Over a net."
+   ],
+   "hint": "What does Sam want to hit?",
+   "level": 2,
+   "image": "a-bowling",
+   "explain": "Where is the blue ball going? Towards the pins."
+  },
+  "w3-ac-021": {
+   "was": "Where is Ana doing yoga?",
+   "prompt": "What is Ana doing yoga on?",
+   "options": [
+    "A purple mat.",
+    "A wooden bench.",
+    "A blue sofa."
+   ],
+   "hint": "What is between Ana and the grass?",
+   "level": 2,
+   "image": "a-yoga",
+   "explain": "What is Ana doing yoga on? A purple mat."
+  },
+  "w3-ac-022": {
+   "was": "What are Sam and Leo running?",
+   "hint": "How many legs do you see? Two of them are together!"
+  },
+  "w3-ac-023": {
+   "was": "What is Mia passing to Sam?",
+   "prompt": "Sam has the baton now. What happens next?",
+   "options": [
+    "He starts to run.",
+    "He gives it back to Mia.",
+    "He sits down."
+   ],
+   "hint": "In a relay race, the runner with the baton …",
+   "level": 2,
+   "image": "r-relay",
+   "explain": "Sam has the baton now. What happens next? He starts to run."
+  },
+  "w3-ac-024": {
+   "was": "Where is the relay race?",
+   "hint": "It is red, and it has white lines."
+  },
+  "w3-ac-025": {
+   "was": "What do you need for tennis?",
+   "prompt": "What do you need for tennis?",
+   "options": [
+    "A racket and a ball.",
+    "A bat and a hoop.",
+    "A rope and a mat."
+   ],
+   "hint": "You hit something small over a net.",
+   "level": 1,
+   "image": "sp-racket",
+   "explain": "What do you need for tennis? A racket and a ball."
+  },
+  "w3-ac-026": {
+   "was": "What do you need for baseball?",
+   "prompt": "What do you need for baseball?",
+   "options": [
+    "A bat and a ball.",
+    "A racket and a net.",
+    "A hoop and a rope."
+   ],
+   "hint": "Leo hits something small with something long.",
+   "level": 1,
+   "image": "sp-bat",
+   "explain": "What do you need for baseball? A bat and a ball."
+  },
+  "w3-ac-027": {
+   "was": "What are Mia and Ana doing?",
+   "hint": "Their team is playing. What are the flags for?"
+  },
+  "w3-ac-028": {
+   "was": "Why do we play sports?",
+   "prompt": "Why do Sam and Leo play sports?",
+   "options": [
+    "Because sports are fun.",
+    "Because they are tired.",
+    "In the park, after school."
+   ],
+   "hint": "Look at their faces. And remember: a place is not a reason!",
+   "level": 1,
+   "image": "st-highfive",
+   "explain": "Why do Sam and Leo play sports? Because sports are fun."
+  },
+  "w3-ac-029": {
+   "was": "What are Mia and Ana tying together?",
+   "prompt": "What are Mia and Ana tying together?",
+   "options": [
+    "Their legs.",
+    "Their hands.",
+    "Their bags."
+   ],
+   "hint": "Think of the race: two runners, three …",
+   "level": 1,
+   "image": "r-tie",
+   "explain": "What are Mia and Ana tying together? Their legs."
+  },
+  "w3-ac-030": {
+   "was": "Who is cheering?",
+   "hint": "Who isn’t in the water?"
+  },
+  "w3-bb-008": {
+   "was": "Which words help you bounce back?",
+   "prompt": "Leo doesn’t know how to hold the bat. Which words help him bounce back?",
+   "options": [
+    "I can ask my coach for help.",
+    "Nobody can help me.",
+    "I don’t need this sport."
+   ],
+   "hint": "Who can show Leo what to do?",
+   "level": 2,
+   "image": "s-coach",
+   "explain": "I can ask my coach for help."
+  }
+ },
+ "add": [
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The underlined word is the subject, so the rest of the sentence stays the same.",
+   "from": "**Grandma** makes the best soup.",
+   "sentence": "Who makes the best soup?",
+   "extra": [
+    "does",
+    "make"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "You need a question word for a place.",
+   "from": "The bus stops **in front of the library**.",
+   "sentence": "Where does the bus stop?",
+   "extra": [
+    "stops",
+    "is"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "The answer is on the clock. Then comes the helper verb.",
+   "from": "The lesson starts **at nine o’clock**.",
+   "sentence": "What time does the lesson start?",
+   "extra": [
+    "starts",
+    "is"
+   ],
+   "also": [
+    "When does the lesson start?"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 1,
+   "hint": "Look at the helper verb in the sentence. It goes before the children.",
+   "from": "The children are building **a snowman**.",
+   "sentence": "What are the children building?",
+   "extra": [
+    "do",
+    "build"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "By boat, by bus, on foot: it is the way he travels.",
+   "from": "Mr. Kaya goes to work **by boat**.",
+   "sentence": "How does Mr. Kaya go to work?",
+   "extra": [
+    "goes",
+    "is"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "The underlined words are a reason.",
+   "from": "Ana is laughing **because the clown is funny**.",
+   "sentence": "Why is Ana laughing?",
+   "extra": [
+    "does",
+    "laugh"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "We can’t count water. Put “water” right after the question word.",
+   "from": "The elephant drinks **100 liters of** water a day.",
+   "sentence": "How much water does the elephant drink a day?",
+   "extra": [
+    "many",
+    "drinks"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "Only the number changes into a question word. The astronauts are the subject.",
+   "from": "**Three** astronauts live in the space station.",
+   "sentence": "How many astronauts live in the space station?",
+   "extra": [
+    "do",
+    "much"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Three times a week: you count the times, not the minutes.",
+   "from": "Sam plays the drums **three times a week**.",
+   "sentence": "How often does Sam play the drums?",
+   "extra": [
+    "plays",
+    "long"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "From the start to the end: four hours.",
+   "from": "The flight takes **four hours**.",
+   "sentence": "How long does the flight take?",
+   "extra": [
+    "takes",
+    "much"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Ask about the owner. The thing comes right after the question word.",
+   "from": "It’s **Leo’s** sandwich.",
+   "sentence": "Whose sandwich is it?",
+   "extra": [
+    "Who",
+    "Leo’s"
+   ],
+   "also": [
+    "Whose sandwich is this?"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The answer is a person. Don’t lose the small word at the end!",
+   "from": "Ana trains **with her dad**.",
+   "sentence": "Who does Ana train with?",
+   "extra": [
+    "trains",
+    "is"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The answer is a thing, and it is the subject.",
+   "from": "**The old clock** makes that strange noise.",
+   "sentence": "What makes that strange noise?",
+   "extra": [
+    "does",
+    "make"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Ask about the price. Look at the -s of the verb.",
+   "from": "The robot costs **ninety dollars**.",
+   "sentence": "How much does the robot cost?",
+   "extra": [
+    "many",
+    "costs"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "The underlined words tell you the direction.",
+   "from": "The turtles are walking **towards the sea**.",
+   "sentence": "Where are the turtles walking?",
+   "extra": [
+    "do",
+    "walk"
+   ],
+   "also": [
+    "Where are the turtles going?"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The answer is a person. The small word “to” stays at the end.",
+   "from": "Mia is writing a letter **to the mayor**.",
+   "sentence": "Who is Mia writing a letter to?",
+   "extra": [
+    "does",
+    "write"
+   ],
+   "also": [
+    "Who is Mia writing to?"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "We know the place. We don’t know the owner.",
+   "from": "**Dad’s** phone is under the sofa.",
+   "sentence": "Whose phone is under the sofa?",
+   "extra": [
+    "Who",
+    "Where"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "There are red bikes and blue bikes, and they choose. The twins = they.",
+   "from": "The twins want **the red** bikes, not the blue ones.",
+   "sentence": "Which bikes do the twins want?",
+   "extra": [
+    "does",
+    "Whose"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Which word starts the underlined part? It shows you the question word.",
+   "from": "The spider is hiding **because it is afraid of Pepper**.",
+   "sentence": "Why is the spider hiding?",
+   "extra": [
+    "does",
+    "hide"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 2,
+   "hint": "Keep the word “long”, but move it to the beginning.",
+   "from": "The tunnel is **two kilometers** long.",
+   "sentence": "How long is the tunnel?",
+   "extra": [
+    "does",
+    "much"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The small word before the underlined part stays at the end of the question.",
+   "from": "The goalkeeper is talking about **the next match**.",
+   "sentence": "What is the goalkeeper talking about?",
+   "extra": [
+    "does",
+    "talk"
+   ]
+  },
+  {
+   "bank": "ask",
+   "type": "change",
+   "level": 3,
+   "hint": "The underlined words are the subject, so you don’t need a helper verb.",
+   "from": "**A family of owls** lives in the old tower.",
+   "sentence": "What lives in the old tower?",
+   "extra": [
+    "does",
+    "live"
+   ],
+   "also": [
+    "Who lives in the old tower?"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Is it about the place, the minutes or the number of times?",
+   "prompt": "Dad says, “Twice a week, on Tuesdays and Fridays.” What is Sam’s question?",
+   "options": [
+    "How often do you swim, Dad?",
+    "How long do you swim, Dad?",
+    "Where do you swim, Dad?"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Two of the ideas don’t work. Check them with the text.",
+   "prompt": "Leo is in front of a wall. There is no door, and the wall is too high to climb. There is a hole in it at the bottom. How does Leo get to the other side?",
+   "options": [
+    "He crawls through the hole.",
+    "He jumps over the wall.",
+    "He walks past the hole."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Follow her with your finger. Where does the last step end?",
+   "prompt": "Ana walks into the shop, out of the shop, across the road and into the park. Where is she now?",
+   "options": [
+    "In the park.",
+    "In the shop.",
+    "On the road."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Where is the mouse when Pepper looks?",
+   "prompt": "A mouse runs into a box, out through a hole and under the sofa. Then Pepper looks into the box. What does the cat find there?",
+   "options": [
+    "Nothing.",
+    "The mouse.",
+    "A sofa."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "In only one question the question word is also the subject.",
+   "prompt": "Which question is right without do or does?",
+   "options": [
+    "Who lives in this castle?",
+    "Where she lives?",
+    "What time the show starts?"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Two questions are about minutes or hours. But one of them has a different number!",
+   "prompt": "The answer is “Forty minutes.” What is the question?",
+   "options": [
+    "How long is the lesson?",
+    "What time is the lesson?",
+    "How many minutes are there in an hour?"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "The answer is a person, and it has does, not is.",
+   "prompt": "The answer is “Grandma does.” What is the question?",
+   "options": [
+    "Who bakes this bread?",
+    "Who is baking the bread?",
+    "What does Grandma bake?"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Think of a road and a river, side by side.",
+   "prompt": "Leo is running along the river. Which sentence is true?",
+   "options": [
+    "The river is next to him all the time.",
+    "He runs over the river once.",
+    "He is going into the river."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Draw three circles. Who goes in the middle?",
+   "prompt": "Mia, Sam and Leo are standing in a line. Mia is between the two boys. Leo is first. Who is last?",
+   "options": [
+    "Sam is.",
+    "Mia is.",
+    "Leo is."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "What does the small word “past” tell you?",
+   "prompt": "The bus goes past the park and stops at the museum. Mia wants to get off at the park. What is the problem?",
+   "options": [
+    "The bus doesn’t stop at the park.",
+    "The bus doesn’t go near the park.",
+    "The museum is closed."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Three children have bikes. Cross out two of them.",
+   "prompt": "“Whose is the red bike?” “Well, it isn’t Ana’s, and Leo’s bike is blue. Only Ana, Leo and Sam have bikes.”",
+   "options": [
+    "It’s Sam’s.",
+    "It’s Ana’s.",
+    "It’s Leo’s."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "We count eggs. Half a kilo is not a number of things.",
+   "prompt": "At the market, Mom says, “Half a kilo, please.” What is the seller’s question?",
+   "options": [
+    "How much cheese do you want?",
+    "How many eggs do you want?",
+    "Which cheese do you want?"
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Say “Because …” before every answer. Which one sounds strange?",
+   "prompt": "“Why isn’t Sam eating his soup?” Which answer does NOT give a reason?",
+   "options": [
+    "It is in a blue bowl.",
+    "It is too hot.",
+    "He isn’t hungry."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Count with your fingers: up, up, then down …",
+   "prompt": "The elevator is on floor 3. It goes up two floors and then down four floors. Where is it now?",
+   "options": [
+    "On floor 1.",
+    "On floor 2.",
+    "On floor 5."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "The question is about now, and he isn’t at work.",
+   "prompt": "Dad is a bus driver, but today he is at home. What is he doing now?",
+   "options": [
+    "He is reading in the garden.",
+    "He is driving his bus.",
+    "He drives a bus."
+   ]
+  },
+  {
+   "bank": "hard",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Look at the first two words. Then look at the order of the words.",
+   "prompt": "Zoe wants to know two things about the skateboard: the price and the color. What does she ask?",
+   "options": [
+    "How much is it, and what color is it?",
+    "How many is it, and what color is it?",
+    "How much it is, and what color it is?"
+   ]
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 3,
+   "hint": "In one question, the question word is the subject. Does it need a helper verb?",
+   "title": "Questions for the Zookeeper",
+   "lines": [
+    "How many lions do you have?",
+    "What do the monkeys eat?",
+    "Who does clean the cages?",
+    "Where do the penguins sleep?",
+    "Are the bears sleeping now?"
+   ],
+   "wrong": 3,
+   "explain": "Who is the subject here, so we don’t need does. Right: Who cleans the cages?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Look at the first word of every line.",
+   "title": "Treasure Hunt: Directions",
+   "lines": [
+    "Start at the old oak tree.",
+    "Walk along the river to the bridge.",
+    "Go across the bridge and into the forest.",
+    "Climbing up the big rock.",
+    "Look under the flat stone."
+   ],
+   "wrong": 4,
+   "explain": "A direction starts with the base verb. Right: Climb up the big rock."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Check every verb: does it go with he?",
+   "title": "Lost Cat",
+   "lines": [
+    "This is our cat, Biscuit.",
+    "Biscuit is small and orange.",
+    "He like fish and warm beds.",
+    "He is wearing a blue collar.",
+    "Where is he? Please call us!"
+   ],
+   "wrong": 3,
+   "explain": "Biscuit is one cat: he likes. Right: He likes fish and warm beds."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Draw a small map: where is the house, and where is the pool?",
+   "title": "From My House to the Pool",
+   "lines": [
+    "My house is at the top of the hill.",
+    "Start at my front door.",
+    "Walk up the hill for five minutes.",
+    "Go past the bakery.",
+    "The pool is at the bottom of the hill, next to the park."
+   ],
+   "wrong": 3,
+   "explain": "The house is at the top and the pool is at the bottom, so you walk down the hill.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Look at the helper verb and at the ending of the verb after it.",
+   "title": "Questions for a Pilot",
+   "lines": [
+    "What time do you get up?",
+    "How many countries do you know?",
+    "Why do you like your job?",
+    "How long is the flight to Japan?",
+    "Where do you flying today?"
+   ],
+   "wrong": 5,
+   "explain": "Flying needs are, not do. Right: Where are you flying today?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Everything is happening now. Which ending do all the verbs need?",
+   "title": "Sports Day: Live!",
+   "lines": [
+    "Leo is running around the track.",
+    "Mia and Ana are jump over the hurdles.",
+    "Sam is crawling under the net.",
+    "Ms. Rosa is looking at her watch.",
+    "The parents are cheering."
+   ],
+   "wrong": 2,
+   "explain": "After are we need -ing. Right: Mia and Ana are jumping over the hurdles."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 1,
+   "hint": "Read the question word and the answer together: person, place, time or thing?",
+   "title": "Quiz Night: Questions and Answers",
+   "lines": [
+    "What do bees make? – Honey.",
+    "How many days are there in a week? – Seven.",
+    "Where do polar bears live? – In cold places.",
+    "When is New Year’s Day? – In the street.",
+    "Who works in a hospital? – Doctors and nurses."
+   ],
+   "wrong": 4,
+   "explain": "When asks about a time, but “in the street” is a place. New Year’s Day is on January 1.",
+   "prompt": "One answer does not fit its question. Which line is it?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Some lines have two verbs. Check both!",
+   "title": "My Dog’s Morning",
+   "lines": [
+    "Max wakes up at six.",
+    "He runs down the stairs to the kitchen.",
+    "He goes out of the house through his little door.",
+    "He runs around the garden three times.",
+    "He comes back and jump onto my bed."
+   ],
+   "wrong": 5,
+   "explain": "Max does two things in this line, and both verbs need -s: comes and jumps."
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 2,
+   "hint": "Much or many? Think: can you count the things?",
+   "title": "At the Clothes Shop",
+   "lines": [
+    "How much is this jacket?",
+    "Do you have it in blue?",
+    "How much pockets does it have?",
+    "Where is the mirror?",
+    "What time does the shop close?"
+   ],
+   "wrong": 3,
+   "explain": "We can count pockets. Right: How many pockets does it have?"
+  },
+  {
+   "bank": "spot",
+   "type": "spot",
+   "level": 3,
+   "hint": "What is every person doing? Read the last line, too: is the sister awake?",
+   "title": "A Message from the Mountains",
+   "lines": [
+    "It’s early morning at our camp.",
+    "Dad is making tea on a small fire.",
+    "My sister is sleeping in the tent.",
+    "She is telling Dad a funny story.",
+    "I’m writing very quietly, because I don’t want to wake her."
+   ],
+   "wrong": 4,
+   "explain": "My sister is sleeping, and I don’t want to wake her. So she isn’t telling a story.",
+   "prompt": "One line does not fit the text. Which one?"
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "The tourist says the last words of Ana again.",
+   "title": "The Way to the Museum",
+   "lines": [
+    [
+     "Tourist",
+     "Excuse me, where is the museum?"
+    ],
+    [
+     "Ana",
+     "It’s near the river. Go along this street to the bank."
+    ],
+    [
+     "Tourist",
+     "To the bank. OK. And then?"
+    ],
+    [
+     "Ana",
+     "Then turn left and walk across the bridge."
+    ],
+    [
+     "Tourist",
+     "Across the bridge. Thank you very much!"
+    ],
+    [
+     "Ana",
+     "You’re welcome!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "First comes the greeting. Then look for the same word in two lines.",
+   "title": "Interview with a Goalkeeper",
+   "lines": [
+    [
+     "Reporter",
+     "Hello, Tom. How often do you train?"
+    ],
+    [
+     "Tom",
+     "Hi! Five days a week."
+    ],
+    [
+     "Reporter",
+     "Five days! And what do you do on the other two?"
+    ],
+    [
+     "Tom",
+     "I sleep, and I play with my dogs."
+    ],
+    [
+     "Reporter",
+     "Dogs? How many do you have?"
+    ],
+    [
+     "Tom",
+     "Three. They are good goalkeepers, too!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 1,
+   "hint": "Mom repeats Sam’s last words. Because … answers which question?",
+   "title": "A Noise in the House",
+   "lines": [
+    [
+     "Mom",
+     "What’s that noise?"
+    ],
+    [
+     "Sam",
+     "I think somebody is in the kitchen."
+    ],
+    [
+     "Mom",
+     "In the kitchen? Who is it?"
+    ],
+    [
+     "Sam",
+     "It’s Pepper! The cat is on the table."
+    ],
+    [
+     "Mom",
+     "On the table? Why?"
+    ],
+    [
+     "Sam",
+     "Because the fish is there!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "First the price of one ticket, then the price of all the tickets.",
+   "title": "At the Ticket Office",
+   "lines": [
+    [
+     "Dad",
+     "Hello. How much are the tickets?"
+    ],
+    [
+     "Woman",
+     "Ten dollars for adults and five for children."
+    ],
+    [
+     "Dad",
+     "OK. One adult and two children, please."
+    ],
+    [
+     "Woman",
+     "That’s twenty dollars."
+    ],
+    [
+     "Dad",
+     "Here you are. What time does the show start?"
+    ],
+    [
+     "Woman",
+     "In two minutes. Run!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "“No, my phone …” Who is she answering?",
+   "title": "Whose Phone Is It?",
+   "lines": [
+    [
+     "Ms. Rosa",
+     "Listen! Whose phone is ringing?"
+    ],
+    [
+     "Leo",
+     "Not mine! Maybe it’s Ana’s."
+    ],
+    [
+     "Ana",
+     "No, my phone is at home."
+    ],
+    [
+     "Ms. Rosa",
+     "Then where is the noise coming from?"
+    ],
+    [
+     "Sam",
+     "From your bag, Ms. Rosa!"
+    ],
+    [
+     "Ms. Rosa",
+     "Oh no, it’s my phone. Sorry!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "“And you?” needs an answer in the next line.",
+   "title": "Where Are You?",
+   "lines": [
+    [
+     "Mia",
+     "Hi, Leo! Where are you?"
+    ],
+    [
+     "Leo",
+     "I’m on the bus. And you?"
+    ],
+    [
+     "Mia",
+     "I’m at the movie theater. What is next to the bus now?"
+    ],
+    [
+     "Leo",
+     "A big clock and a park."
+    ],
+    [
+     "Mia",
+     "A park? That’s here! Get off the bus now!"
+    ],
+    [
+     "Leo",
+     "OK, I’m getting off. See you in a minute!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "“It” in the doctor’s question is Ana’s knee.",
+   "title": "At the Doctor’s",
+   "lines": [
+    [
+     "Doctor",
+     "Good morning, Ana. What’s the problem?"
+    ],
+    [
+     "Ana",
+     "My knee hurts."
+    ],
+    [
+     "Doctor",
+     "When does it hurt?"
+    ],
+    [
+     "Ana",
+     "When I run up the stairs."
+    ],
+    [
+     "Doctor",
+     "And how often do you run up the stairs?"
+    ],
+    [
+     "Ana",
+     "Ten times a day. We live on the fifth floor!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "Because …, Into …, Your heart does: which question goes with each answer?",
+   "title": "Where Does the Air Go?",
+   "lines": [
+    [
+     "Sam",
+     "Grandpa, why do we breathe faster when we run?"
+    ],
+    [
+     "Grandpa",
+     "Because our muscles need more air."
+    ],
+    [
+     "Sam",
+     "And where does the air go first?"
+    ],
+    [
+     "Grandpa",
+     "Into your lungs, and then into your blood."
+    ],
+    [
+     "Sam",
+     "Into my blood? What moves it around my body?"
+    ],
+    [
+     "Grandpa",
+     "Your heart does. It never stops!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 2,
+   "hint": "The surprise comes last. Ana repeats Leo’s words.",
+   "title": "A Box at the Door",
+   "lines": [
+    [
+     "Ana",
+     "Look, there’s a box at the door. Who is it for?"
+    ],
+    [
+     "Leo",
+     "It’s for you. Your name is on it."
+    ],
+    [
+     "Ana",
+     "For me? Is it heavy?"
+    ],
+    [
+     "Leo",
+     "No, it isn’t. But it’s moving!"
+    ],
+    [
+     "Ana",
+     "Moving? Open it, quick!"
+    ],
+    [
+     "Leo",
+     "Oh, look! It’s a baby turtle!"
+    ]
+   ]
+  },
+  {
+   "bank": "lineup",
+   "type": "lineup",
+   "level": 3,
+   "hint": "First the floor, then the door.",
+   "title": "New at School",
+   "lines": [
+    [
+     "Zoe",
+     "Hi! Where is the gym, please?"
+    ],
+    [
+     "Sam",
+     "It’s on the second floor. Go up these stairs."
+    ],
+    [
+     "Zoe",
+     "OK. And which door is it?"
+    ],
+    [
+     "Sam",
+     "The blue one, between the library and the art room."
+    ],
+    [
+     "Zoe",
+     "Thanks! Are you coming, too?"
+    ],
+    [
+     "Sam",
+     "Yes, I am. Wait for me!"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 1,
+   "hint": "Three questions need a helper verb. One question has “be”.",
+   "title": "Questions for a New Friend",
+   "rows": [
+    [
+     "where / you / live?",
+     "Where do you live?"
+    ],
+    [
+     "what time / you / get up?",
+     "What time do you get up?"
+    ],
+    [
+     "how many / brothers / you / have?",
+     "How many brothers do you have?"
+    ],
+    [
+     "who / be / your best friend?",
+     "Who is your best friend?",
+     "Who’s your best friend?"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "He is one person. Which helper verb do you need? The main verb has no -s.",
+   "title": "Questions about a Superhero (every day)",
+   "rows": [
+    [
+     "where / he / live?",
+     "Where does he live?"
+    ],
+    [
+     "what / he / eat?",
+     "What does he eat?"
+    ],
+    [
+     "how fast / he / fly?",
+     "How fast does he fly?"
+    ],
+    [
+     "why / he / wear / a mask?",
+     "Why does he wear a mask?"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 1,
+   "hint": "Tell your friend what to do. Start with the verb.",
+   "title": "The Way to Leo’s House (directions)",
+   "rows": [
+    [
+     "go / out of / the station",
+     "Go out of the station."
+    ],
+    [
+     "walk / past / the bakery",
+     "Walk past the bakery."
+    ],
+    [
+     "go / across / the bridge",
+     "Go across the bridge."
+    ],
+    [
+     "walk / up / the hill",
+     "Walk up the hill."
+    ],
+    [
+     "turn / left / at the big tree",
+     "Turn left at the big tree."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 1,
+   "hint": "Everything is happening now. You need two parts: am, is or are and the -ing form.",
+   "title": "Sports Day: What Are They Doing Now?",
+   "rows": [
+    [
+     "Leo / run / around the track",
+     "Leo is running around the track.",
+     "Leo’s running around the track."
+    ],
+    [
+     "Mia and Ana / climb / up a rope",
+     "Mia and Ana are climbing up a rope."
+    ],
+    [
+     "Sam / eat / a sandwich",
+     "Sam is eating a sandwich.",
+     "Sam’s eating a sandwich."
+    ],
+    [
+     "the parents / cheer",
+     "The parents are cheering."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 2,
+   "hint": "One person or more? Put the helper verb right after the question word.",
+   "title": "At the Airport: Ask about Now",
+   "rows": [
+    [
+     "what / the pilot / do?",
+     "What is the pilot doing?",
+     "What’s the pilot doing?"
+    ],
+    [
+     "where / those people / run?",
+     "Where are those people running?"
+    ],
+    [
+     "why / the baby / cry?",
+     "Why is the baby crying?",
+     "Why’s the baby crying?"
+    ],
+    [
+     "who / sing?",
+     "Who is singing?",
+     "Who’s singing?"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 3,
+   "hint": "The question word is the subject. No helper verb, but look at the ending of the verb!",
+   "title": "Who Does What at Home? (every day)",
+   "rows": [
+    [
+     "who / cook / dinner?",
+     "Who cooks dinner?"
+    ],
+    [
+     "who / wash / the car?",
+     "Who washes the car?"
+    ],
+    [
+     "who / feed / the cat?",
+     "Who feeds the cat?"
+    ],
+    [
+     "who / get up / first?",
+     "Who gets up first?"
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 3,
+   "hint": "Mr. X does this every morning. Be careful with the word “not”.",
+   "title": "The Detective’s Notes (every morning)",
+   "rows": [
+    [
+     "Mr. X / leave / his house / at 7:30",
+     "Mr. X leaves his house at 7:30.",
+     "At 7:30, Mr. X leaves his house.",
+     "At 7:30 Mr. X leaves his house."
+    ],
+    [
+     "he / walk / through the park",
+     "He walks through the park."
+    ],
+    [
+     "he / not / talk / to anyone",
+     "He doesn’t talk to anyone.",
+     "He does not talk to anyone."
+    ],
+    [
+     "he / go / into the bank / at 8:00",
+     "He goes into the bank at 8:00.",
+     "At 8:00, he goes into the bank.",
+     "At 8:00 he goes into the bank."
+    ]
+   ]
+  },
+  {
+   "bank": "write",
+   "type": "write",
+   "level": 3,
+   "hint": "Read the answer first: a time, a price, a number of times or a place?",
+   "title": "Here Is the Answer. Write the Question!",
+   "rows": [
+    [
+     "the bus / leave – At 8:15.",
+     "What time does the bus leave?",
+     "When does the bus leave?"
+    ],
+    [
+     "the tickets / cost – Ten dollars.",
+     "How much do the tickets cost?"
+    ],
+    [
+     "you / go to the gym – Twice a week.",
+     "How often do you go to the gym?"
+    ],
+    [
+     "Ana / live – In Izmir.",
+     "Where does Ana live?"
+    ]
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 2,
+   "hint": "You want to walk there. The answer is a distance.",
+   "text": "“___ is the beach from the hotel?” “Only two hundred meters.”",
+   "pool": [
+    "How far",
+    "How long",
+    "How many"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 3,
+   "hint": "We are at the end of its way, and it isn’t here yet.",
+   "text": "The ship leaves the island and comes ___ us. It gets bigger and bigger.",
+   "pool": [
+    "towards",
+    "past",
+    "out of"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 3,
+   "hint": "The water is next to us all the time.",
+   "text": "We don’t go to the other side of the river. We walk ___ it, with the water on our left.",
+   "pool": [
+    "along",
+    "across",
+    "into"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 3,
+   "hint": "There are many players, and one of them is the captain. Choose one from a group.",
+   "text": "“___ of you is the captain?” “I am! My number is seven.”",
+   "pool": [
+    "Which",
+    "Whose",
+    "What"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 1,
+   "hint": "It’s Aunt Selin = It … Aunt Selin.",
+   "text": "“Who ___ on the phone?” “It’s Aunt Selin. She’s in Rome!”",
+   "pool": [
+    "is",
+    "does",
+    "are"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 3,
+   "hint": "They can’t go in. They want to see all four sides.",
+   "text": "The museum is closed today. The tourists are walking ___ it and taking photos from every side.",
+   "pool": [
+    "around",
+    "through",
+    "out of"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 3,
+   "hint": "The answer isn’t a time or a person. It shows the way you find it out.",
+   "text": "“___ do you know that he’s a detective?” “He is hiding behind a newspaper, and it has two holes in it!”",
+   "pool": [
+    "How",
+    "When",
+    "Who"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 3,
+   "hint": "The dog is the problem. It is a reason without “because”.",
+   "text": "“___ doesn’t Pepper come down?” “The dog is still under the tree.”",
+   "pool": [
+    "Why",
+    "When",
+    "How"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 2,
+   "hint": "Is the mouse safe inside or outside?",
+   "text": "The mouse sees the cat and runs ___ its hole. Now it is safe.",
+   "pool": [
+    "into",
+    "out of",
+    "past"
+   ]
+  },
+  {
+   "bank": "clues",
+   "type": "fill",
+   "level": 3,
+   "hint": "In at the top of the hole, out at the bottom.",
+   "text": "There is a hole in my pocket. My key falls ___ it and onto the street!",
+   "pool": [
+    "through",
+    "over",
+    "around"
+   ]
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 2,
+   "hint": "On Sundays = again and again. A question needs a helper verb.",
+   "text": "“Where ___ on Sundays?” “To our grandparents’ house.”",
+   "pool": [
+    "do you go",
+    "you go",
+    "are you go"
+   ],
+   "cue": "go"
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 2,
+   "hint": "Dad is in the kitchen now. And which comes first: the helper verb or the person?",
+   "text": "“What ___, Dad?” “Pancakes! They are ready in five minutes.”",
+   "pool": [
+    "are you making",
+    "do you make",
+    "you are making"
+   ],
+   "cue": "make"
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 3,
+   "hint": "Look at the short answer. Is it about now or about every day?",
+   "text": "“Who ___ next to you in class?” “Zoe does.”",
+   "pool": [
+    "sits",
+    "sit",
+    "is sitting"
+   ],
+   "cue": "sit"
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 3,
+   "hint": "You see the coat now, today. Then check the order of the words.",
+   "text": "“Why ___ a coat today? It’s 30 degrees!” “I’m a snowman in the school play!”",
+   "pool": [
+    "are you wearing",
+    "do you wear",
+    "you are wearing"
+   ],
+   "cue": "wear"
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 3,
+   "hint": "Which bus = it. It is the subject of the question.",
+   "text": "“Which bus ___ to the airport?” “The number 9 does.”",
+   "pool": [
+    "goes",
+    "go",
+    "does go"
+   ],
+   "cue": "go"
+  },
+  {
+   "bank": "fill",
+   "type": "fill",
+   "level": 3,
+   "hint": "The short answer shows you the helper verb.",
+   "text": "“Who ___ behind the door?” “Leo is. I see his shoes!”",
+   "pool": [
+    "is hiding",
+    "hides",
+    "hide"
+   ],
+   "cue": "hide"
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "hint": "Why is Sam sorry for his legs?",
+   "lines": [
+    [
+     "Sam",
+     "Excuse me, how do I get to the castle?"
+    ],
+    [
+     "Woman",
+     "Go ___ that hill. The castle is at the top."
+    ],
+    [
+     "Sam",
+     "At the top? Oh no, my poor legs!"
+    ]
+   ],
+   "options": [
+    "up",
+    "around",
+    "down"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Mr. Bell does, not Mr. Bell is. And think of he or she.",
+   "lines": [
+    [
+     "Leo",
+     "Who ___ your guitar lessons?"
+    ],
+    [
+     "Ana",
+     "Mr. Bell does. He’s very patient."
+    ]
+   ],
+   "options": [
+    "gives",
+    "give",
+    "is giving"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Sam’s last answer starts with a place. Then check the order of the words.",
+   "lines": [
+    [
+     "Ana",
+     "Is Mia in the library?"
+    ],
+    [
+     "Sam",
+     "No, she isn’t."
+    ],
+    [
+     "Ana",
+     "Then ___?"
+    ],
+    [
+     "Sam",
+     "She’s in the gym with Leo."
+    ]
+   ],
+   "options": [
+    "where is she",
+    "where she is",
+    "who is she"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 2,
+   "hint": "Eggs: do we count them or weigh them?",
+   "lines": [
+    [
+     "Dad",
+     "How many eggs do we need?"
+    ],
+    [
+     "Mia",
+     "___"
+    ],
+    [
+     "Dad",
+     "OK. And how much sugar?"
+    ]
+   ],
+   "options": [
+    "Three, I think.",
+    "Half a kilo, I think.",
+    "Yes, we need eggs."
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "Read the last line first.",
+   "lines": [
+    [
+     "Mia",
+     "Look, Leo is running out of the kitchen!"
+    ],
+    [
+     "Ana",
+     "___"
+    ],
+    [
+     "Mia",
+     "Because Pepper has his sandwich!"
+    ]
+   ],
+   "options": [
+    "Why is he running?",
+    "Where is he running?",
+    "How fast is he running?"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "“For two hours” is not a clock time. What does it measure?",
+   "lines": [
+    [
+     "Zoe",
+     "___"
+    ],
+    [
+     "Grandpa",
+     "For about two hours. Then we have a picnic."
+    ],
+    [
+     "Zoe",
+     "Two hours? That’s a lot!"
+    ]
+   ],
+   "options": [
+    "How long do you walk on Sundays?",
+    "When do you walk on Sundays?",
+    "Where do you walk on Sundays?"
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "The woman is surprised in the last line. Why?",
+   "lines": [
+    [
+     "Woman",
+     "Whose dog is this?"
+    ],
+    [
+     "Sam",
+     "___"
+    ],
+    [
+     "Woman",
+     "Then why is it following you?"
+    ]
+   ],
+   "options": [
+    "I don’t know. It isn’t mine.",
+    "It’s mine. Its name is Max.",
+    "It’s a big brown dog."
+   ]
+  },
+  {
+   "bank": "dialogue",
+   "type": "dialogue",
+   "level": 3,
+   "hint": "What does the last answer start with?",
+   "lines": [
+    [
+     "Reporter",
+     "Do you swim in a pool?"
+    ],
+    [
+     "Swimmer",
+     "No, I swim across big lakes."
+    ],
+    [
+     "Reporter",
+     "Wow! ___"
+    ],
+    [
+     "Swimmer",
+     "Because lakes have no walls. I love that!"
+    ]
+   ],
+   "options": [
+    "Why do you like lakes?",
+    "Where are the lakes?",
+    "How do you swim so fast?"
+   ]
+  },
+  {
+   "bank": "halves",
+   "type": "cloze",
+   "level": 3,
+   "hint": "All the answers have the same sister! Look at the verb in the question: plays or is playing?",
+   "title": "Five Questions, One Sister",
+   "list": [
+    "Who plays the violin? — [My sister does.]",
+    "Who is playing the violin now? — [My sister is.]",
+    "Who is that girl with the violin? — [She’s my sister.]",
+    "Whose violin is this? — [It’s my sister’s.]",
+    "Who is the new violin for? — [For my sister.]"
+   ]
+  },
+  {
+   "bank": "halves",
+   "type": "cloze",
+   "level": 3,
+   "hint": "The second word is important: often, long, far, much, many … or no second word.",
+   "title": "How …? How …? How …?",
+   "list": [
+    "How often do you swim? — [Every Saturday.]",
+    "How long do you swim? — [For about an hour.]",
+    "How far do you swim? — [Two kilometers.]",
+    "How much is a ticket for the pool? — [Four dollars.]",
+    "How many friends come with you? — [Two or three.]",
+    "How do you get there? — [On foot.]"
+   ]
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 3,
+   "hint": "Follow Mia and Grandpa with your finger: the way in, the wall, the lions, the arch, the way out.",
+   "title": "The Maze in the Park",
+   "text": "Mia and Grandpa go [into] the maze at two o’clock. First, they walk [along] a green wall. It is very long, and there is no door in it. Then they go [between] two stone lions, one on the left and one on the right, and [under] a low arch. Oh no, Grandpa’s hat!\n\nSuddenly, Mia hears music. “The café is next to the exit,” she says. “Let’s walk [towards] the music!” Five minutes later, they come [out of] the maze and order two big ice creams.",
+   "extra": [
+    "up",
+    "over"
+   ]
+  },
+  {
+   "bank": "text",
+   "type": "cloze",
+   "level": 2,
+   "hint": "Read the answer first. Dollars, minutes, meters, a number of people: what does each one measure?",
+   "title": "A Boat Trip",
+   "talk": [
+    [
+     "Woman",
+     "Hello. [How much] is a family ticket?"
+    ],
+    [
+     "Guide",
+     "Twenty dollars."
+    ],
+    [
+     "Woman",
+     "And [how long] is the boat trip?"
+    ],
+    [
+     "Guide",
+     "About an hour."
+    ],
+    [
+     "Woman",
+     "[How often] do the boats leave?"
+    ],
+    [
+     "Guide",
+     "Every thirty minutes."
+    ],
+    [
+     "Woman",
+     "[How many] people are there in one boat?"
+    ],
+    [
+     "Guide",
+     "Only twelve."
+    ],
+    [
+     "Woman",
+     "And [how deep] is the lake?"
+    ],
+    [
+     "Guide",
+     "Forty meters. But don’t worry, we have life jackets!"
+    ]
+   ],
+   "extra": [
+    "how old",
+    "how tall"
+   ]
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 1,
+   "hint": "Which animal is on the card?",
+   "card": "w3-maze",
+   "statement": "You see a stone animal near the start.",
+   "answer": true,
+   "explain": "You go past the stone lion."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "Look for the word Don’t.",
+   "card": "w3-maze",
+   "statement": "The right way goes over the little bridge.",
+   "answer": false,
+   "explain": "Don’t go across the bridge."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Where is the water in the maze? How do you pass it?",
+   "card": "w3-maze",
+   "statement": "There is water on your way, but you don’t get wet.",
+   "answer": true,
+   "explain": "You go around the pond, not through it."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Put the places in order: lion, hedges …",
+   "card": "w3-maze",
+   "statement": "The arch is the last thing before the exit.",
+   "answer": false,
+   "explain": "After the arch come the pond and the apple tree."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "How many Fridays are there in a week?",
+   "card": "w3-zoo",
+   "statement": "How often do the snakes eat? Once a week.",
+   "answer": true,
+   "explain": "They eat only on Fridays."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 2,
+   "hint": "Find the time and read it aloud.",
+   "card": "w3-zoo",
+   "statement": "What time do the monkeys get their fruit? At half past ten.",
+   "answer": false,
+   "explain": "They get it at 11:30, at half past eleven."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 1,
+   "hint": "Who works at the zoo?",
+   "card": "w3-zoo",
+   "statement": "Who feeds the animals? Mr. Okan does.",
+   "answer": true,
+   "explain": "He is the zookeeper."
+  },
+  {
+   "bank": "decide",
+   "type": "decide",
+   "level": 3,
+   "hint": "Look for “every day”. How many times do you find it?",
+   "card": "w3-zoo",
+   "statement": "Which animals get food every day? Only the penguins.",
+   "answer": false,
+   "explain": "The monkeys get food every day, too."
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Is it about this moment or about every day? Then check the order of the words.",
+   "prompt": "Mom is at the door with her coat on. “Where ___?” “To the market.”",
+   "options": [
+    "are you going",
+    "do you go",
+    "you are going"
+   ]
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Is there a violin in the room now, or is it about every week?",
+   "prompt": "“What instrument ___?” “The violin. I have a lesson every Friday.”",
+   "options": [
+    "do you play",
+    "are you playing",
+    "you play"
+   ]
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "We already know one answer. And one question has no helper verb.",
+   "prompt": "Zoe doesn’t eat lunch at school. What is the best question for her?",
+   "options": [
+    "Where do you eat lunch?",
+    "Where you eat lunch?",
+    "Do you eat lunch at school?"
+   ]
+  },
+  {
+   "bank": "mcq",
+   "type": "mcq",
+   "level": 3,
+   "hint": "He has a ticket, so he knows the price. What is missing?",
+   "prompt": "Sam has a ticket for the concert, and he knows the place. He doesn’t know the start time. What does he ask?",
+   "options": [
+    "When does it start?",
+    "Where is it?",
+    "How much is it?"
+   ]
+  },
+  {
+   "bank": "moving",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Think of a long line, and you walk next to it.",
+   "prompt": "We follow the beach for an hour, with the sea on one side. We walk ___ the beach.",
+   "options": [
+    "along",
+    "into",
+    "out of"
+   ]
+  },
+  {
+   "bank": "moving",
+   "type": "mcq",
+   "level": 1,
+   "hint": "The dog gets closer and closer to Sam.",
+   "prompt": "The dog sees Sam at the gate and runs ___ him with a happy bark.",
+   "options": [
+    "towards",
+    "out of",
+    "between"
+   ]
+  },
+  {
+   "bank": "moving",
+   "type": "mcq",
+   "level": 2,
+   "hint": "The flowers are outside.",
+   "prompt": "In the morning, the bees fly ___ their hive to look for flowers. In the evening, they come home.",
+   "options": [
+    "out of",
+    "into",
+    "under"
+   ]
+  },
+  {
+   "bank": "moving",
+   "type": "mcq",
+   "level": 3,
+   "hint": "With two of these, you never see the back.",
+   "prompt": "You want to see the front, the sides and the back of a statue. What do you do?",
+   "options": [
+    "I walk around it.",
+    "I walk past it.",
+    "I walk towards it."
+   ]
+  },
+  {
+   "bank": "body",
+   "type": "mcq",
+   "level": 1,
+   "hint": "Put your hand there now. Do you feel it?",
+   "prompt": "You want to feel your heart. Where do you put your hand?",
+   "options": [
+    "On my chest.",
+    "On my knee.",
+    "On my stomach."
+   ]
+  },
+  {
+   "bank": "body",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Two of them have a break when you sleep.",
+   "prompt": "Which muscle works all day and all night?",
+   "options": [
+    "The heart.",
+    "The muscle in my arm.",
+    "The muscle in my leg."
+   ]
+  },
+  {
+   "bank": "body",
+   "type": "mcq",
+   "level": 3,
+   "hint": "Think of his body. What works harder on the stairs?",
+   "prompt": "Leo takes the stairs, not the elevator. Why is this good for him?",
+   "options": [
+    "Because his legs and his heart work more.",
+    "Because the stairs are at school.",
+    "Because the elevator is very fast."
+   ]
+  },
+  {
+   "bank": "bounce",
+   "type": "mcq",
+   "level": 2,
+   "hint": "Which words give the team energy?",
+   "prompt": "The team is losing 0–3. What does a good captain say?",
+   "options": [
+    "We still have time. Come on!",
+    "It’s over. Let’s go home.",
+    "This is your mistake, Sam!"
+   ]
+  },
+  {
+   "bank": "bounce",
+   "type": "mcq",
+   "level": 2,
+   "hint": "With which idea does she get better?",
+   "prompt": "Ana isn’t happy with her drawing. How does she bounce back?",
+   "options": [
+    "She draws a little every day.",
+    "She gives her pencils to Sam.",
+    "She says, “I’m bad at everything.”"
+   ]
+  },
+  {
+   "bank": "bounce",
+   "type": "mcq",
+   "level": 3,
+   "hint": "With which question does she learn something?",
+   "prompt": "Mia is new in the swimming club, and everybody is faster. Which question helps her?",
+   "options": [
+    "How do you move your arms?",
+    "Why am I so bad at this?",
+    "What time do we go home?"
+   ]
+  },
+  {
+   "bank": "bounce",
+   "type": "mcq",
+   "level": 3,
+   "hint": "It means: not now, but maybe soon.",
+   "prompt": "“I can’t do it ___, but I’m learning.” Which little word helps you bounce back?",
+   "options": [
+    "yet",
+    "never",
+    "again"
+   ]
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 3,
+   "hint": "“Which of these …” is the subject. The verb comes right after it.",
+   "sentence": "Which of these keys opens the front door?"
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 3,
+   "hint": "“Always” stands before late. The day comes last.",
+   "sentence": "Why are you always late on Mondays?"
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 3,
+   "hint": "Two small sentences: the question first, then “when …”.",
+   "sentence": "Who looks after the baby when you are at work?",
+   "also": [
+    "When you are at work who looks after the baby?"
+   ]
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 2,
+   "hint": "First what we do, then the reason.",
+   "sentence": "We are going home because it is getting dark.",
+   "also": [
+    "Because it is getting dark we are going home."
+   ]
+  },
+  {
+   "bank": "jumbled",
+   "type": "jumbled",
+   "level": 2,
+   "hint": "Who is running? Where to? And what does it have?",
+   "sentence": "The dog is running towards me with my shoe.",
+   "also": [
+    "The dog is running with my shoe towards me."
+   ]
+  },
+  {
+   "bank": "fix",
+   "type": "fix",
+   "level": 2,
+   "hint": "One apple, two apples … Can you count them?",
+   "sentence": "How many apples do we need for the cake?",
+   "wrongWord": "much",
+   "rightWord": "many",
+   "pool": [
+    "many",
+    "often",
+    "long"
+   ]
+  },
+  {
+   "bank": "fix",
+   "type": "fix",
+   "level": 3,
+   "hint": "Which team = it. It is the subject, and there is no helper verb.",
+   "sentence": "Which team wears green shirts? Ours does.",
+   "wrongWord": "wear",
+   "rightWord": "wears",
+   "pool": [
+    "wears",
+    "wearing",
+    "to wear"
+   ]
+  },
+  {
+   "bank": "fix",
+   "type": "fix",
+   "level": 3,
+   "hint": "The road and the sea are side by side.",
+   "sentence": "The road goes along the coast, so we see the sea all the way.",
+   "wrongWord": "under",
+   "rightWord": "along",
+   "pool": [
+    "along",
+    "out of",
+    "into"
+   ]
+  }
+ ],
+ "cards": {
+  "w3-maze": {
+   "title": "The way through the maze",
+   "text": "Start at the gate. Go past the stone lion and turn left. Walk between the two tall hedges and go under the arch. Don’t go across the little bridge! Go around the pond. The exit is behind the apple tree."
+  },
+  "w3-zoo": {
+   "title": "Feeding times at the zoo",
+   "text": "Penguins: 10:00, fish, every day. Monkeys: 11:30, fruit, every day. Snakes: 2:00, only on Fridays. Crocodiles: 3:00, meat, on Mondays and Thursdays. Zookeeper: Mr. Okan."
+  }
+ },
+ "passages": {
+  "rd-p1": {
+   "title": "Why Is Mia Jumping?",
+   "image": "w-energy",
+   "text": "It is seven in the morning, and Mia is jumping in the park. An old man is watching her. “Is she doing gymnastics?” he thinks. No, she isn’t. Her kite is in a tree!\n\nMia jumps once, twice, ten times, but the tree is too tall. The old man smiles. He has a long umbrella, and he pulls the kite out of the tree with it.\n\n“Thank you!” says Mia. “And now I’m not cold, and I’m not sleepy. Jumping is great!”",
+   "questions": [
+    {
+     "prompt": "Where is Mia’s kite?",
+     "options": [
+      "In a tree.",
+      "Under an umbrella.",
+      "In the old man’s bag."
+     ],
+     "hint": "Read the end of the first part.",
+     "level": 1
+    },
+    {
+     "prompt": "Why is Mia jumping?",
+     "options": [
+      "She wants to get her kite.",
+      "She is doing gymnastics.",
+      "She is playing with the old man."
+     ],
+     "hint": "One answer is only the old man’s idea.",
+     "level": 2
+    },
+    {
+     "prompt": "How does the old man help Mia?",
+     "options": [
+      "With his umbrella.",
+      "He climbs up the tree.",
+      "He jumps very high."
+     ],
+     "hint": "He is smart. What does he have in his hand?",
+     "level": 2
+    },
+    {
+     "prompt": "“He pulls the kite out of the tree with it.” What is “it”?",
+     "options": [
+      "The umbrella.",
+      "The tree.",
+      "The kite."
+     ],
+     "hint": "Read the beginning of the same sentence.",
+     "level": 3
+    },
+    {
+     "prompt": "How does Mia feel at the end?",
+     "options": [
+      "Warm and happy.",
+      "Cold and sleepy.",
+      "Tired and sad."
+     ],
+     "hint": "She says, “I’m not … and I’m not …” So how does she feel?",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p2": {
+   "title": "Ask Dr. Beat",
+   "image": "w-breathe",
+   "text": "Dear Dr. Beat,\nI run up the hill to my school every morning. At the top, my heart goes boom-boom-boom, and I can’t talk! Is something wrong with me?\nMia\n\nDear Mia,\nNo, don’t worry! When you run, your muscles need more air. So you breathe faster, and your heart works faster, too. It moves the blood around your body. After a short break, it slows down again. Keep running! Your heart is a muscle, and exercise makes it strong.\nDr. Beat",
+   "questions": [
+    {
+     "prompt": "Where is Mia’s school?",
+     "options": [
+      "At the top of a hill.",
+      "Next to a hospital.",
+      "At the bottom of a hill."
+     ],
+     "hint": "Which way does Mia run every morning?",
+     "level": 1
+    },
+    {
+     "prompt": "Why does Mia write to Dr. Beat?",
+     "options": [
+      "She is worried about her heart.",
+      "She is often late for school.",
+      "She wants to be a doctor."
+     ],
+     "hint": "Read the last question in Mia’s letter.",
+     "level": 2
+    },
+    {
+     "prompt": "Why do we breathe faster when we run?",
+     "options": [
+      "Because our muscles need more air.",
+      "Because our heart needs a break.",
+      "Because we talk too much."
+     ],
+     "hint": "Find “When you run” in the answer to Mia.",
+     "level": 2
+    },
+    {
+     "prompt": "“It moves the blood around your body.” What is “it”?",
+     "options": [
+      "Your heart.",
+      "Your school.",
+      "The break."
+     ],
+     "hint": "Read the sentence before it.",
+     "level": 3
+    },
+    {
+     "prompt": "What happens after a short break?",
+     "options": [
+      "Mia’s heart gets slower.",
+      "Mia’s heart stops.",
+      "Mia runs down the hill."
+     ],
+     "hint": "“Slows down” has the same meaning as one of the answers.",
+     "level": 2
+    },
+    {
+     "prompt": "What does Dr. Beat want Mia to do?",
+     "options": [
+      "Run to school every day.",
+      "Walk to school slowly.",
+      "Take the bus to school."
+     ],
+     "hint": "Look for two words with an exclamation mark near the end.",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p3": {
+   "title": "Muscles: Questions and Answers",
+   "image": "b-muscles",
+   "text": "How many muscles do you have?\nMore than 600! Some are big, like the muscles in your legs. Some are very small, like the ones in your ears.\n\nHow do they work?\nA muscle never pushes. It only pulls. It pulls a bone, and your arm or your leg moves.\n\nWhich muscle never sleeps?\nYour heart!\n\nHow do we keep our muscles strong?\nMove, stretch and eat well. And smile! When you smile, the muscles in your face are working, too.",
+   "questions": [
+    {
+     "prompt": "Where are some very small muscles?",
+     "options": [
+      "In your ears.",
+      "In your legs.",
+      "In your bones."
+     ],
+     "hint": "Read the first answer to the end.",
+     "level": 1
+    },
+    {
+     "prompt": "How does your arm move?",
+     "options": [
+      "A muscle pulls a bone.",
+      "A muscle pushes a bone.",
+      "A bone pulls a muscle."
+     ],
+     "hint": "Two words are important: pull or push? And who does it?",
+     "level": 2
+    },
+    {
+     "prompt": "“… like the ones in your ears.” What does “the ones” mean?",
+     "options": [
+      "The muscles.",
+      "The legs.",
+      "The bones."
+     ],
+     "hint": "The whole answer is about one thing.",
+     "level": 3
+    },
+    {
+     "prompt": "Why is the heart different from the muscles in your legs?",
+     "options": [
+      "It works at night, too.",
+      "It isn’t a muscle.",
+      "It is in your face."
+     ],
+     "hint": "Which question in the text is about the heart?",
+     "level": 3
+    },
+    {
+     "prompt": "Which sentence is NOT true?",
+     "options": [
+      "You don’t use muscles when you smile.",
+      "You have hundreds of muscles.",
+      "Food is important for your muscles."
+     ],
+     "hint": "Check every sentence with the text. The last lines help you.",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p4": {
+   "title": "Live from the Obstacle Race",
+   "image": "cover",
+   "text": "“Hello from the obstacle race! Ana and Leo are at the gate. Three, two, one … go! Leo is running around the cone. He is very fast! Now he is climbing through the hoop. Oh no, what is he doing? He is stopping. His foot is in the hoop!\n\nAna is running past him, up the ladder and across the bridge. But wait! She is coming back. Why? She is helping Leo! Now they are going down the slide together. Who is the winner? I don’t know, but everybody is cheering!”",
+   "questions": [
+    {
+     "prompt": "What does Leo do first?",
+     "options": [
+      "He runs around the cone.",
+      "He climbs through the hoop.",
+      "He goes across the bridge."
+     ],
+     "hint": "What comes right after “go!”?",
+     "level": 1
+    },
+    {
+     "prompt": "Why does Leo stop?",
+     "options": [
+      "His foot is in the hoop.",
+      "He is very tired.",
+      "Ana is calling him."
+     ],
+     "hint": "Read the last sentence of the first part.",
+     "level": 1
+    },
+    {
+     "prompt": "Who is first on the bridge?",
+     "options": [
+      "Ana.",
+      "Leo.",
+      "Nobody."
+     ],
+     "hint": "Who is running, and who has a problem?",
+     "level": 2
+    },
+    {
+     "prompt": "Why does Ana come back?",
+     "options": [
+      "She wants to help Leo.",
+      "She wants to run around the cone.",
+      "The slide is closed."
+     ],
+     "hint": "Read the sentence after “Why?”.",
+     "level": 2
+    },
+    {
+     "prompt": "Who is speaking in this text?",
+     "options": [
+      "A reporter at the race.",
+      "Ana’s best friend.",
+      "A runner in the race."
+     ],
+     "hint": "The person sees everything and tells us about it, like on the radio.",
+     "level": 3
+    },
+    {
+     "prompt": "Why is everybody cheering at the end?",
+     "options": [
+      "Because Ana is a good friend.",
+      "Because Leo is the winner.",
+      "Because the race is over for Leo."
+     ],
+     "hint": "Nobody knows the winner. So what makes the people happy?",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p5": {
+   "bank": "reading",
+   "title": "How to Find Our Tent",
+   "text": "Hi Leo,\nWe are at Green Lake Camp! Come on Saturday. From the bus stop, walk along the lake for ten minutes. Don’t go across the first bridge. It’s old, and it’s closed. Go across the second one. Then walk through the forest, towards the smoke. Dad is always cooking, so there is always smoke! Our tent is yellow, and it is between two blue tents.\n\nWhy are you still reading? Pack your bag! And bring a towel. We jump into the lake every morning.\nSam",
+   "questions": [
+    {
+     "prompt": "What color is Sam’s tent?",
+     "options": [
+      "Yellow.",
+      "Blue.",
+      "Green."
+     ],
+     "hint": "There are three tents. Which one is in the middle?",
+     "level": 1
+    },
+    {
+     "prompt": "Why doesn’t Leo use the first bridge?",
+     "options": [
+      "Because it is closed.",
+      "Because it is too long.",
+      "Because it is in the forest."
+     ],
+     "hint": "Read the sentence after “the first bridge”.",
+     "level": 2
+    },
+    {
+     "prompt": "“Go across the second one.” What does “one” mean?",
+     "options": [
+      "Bridge.",
+      "Lake.",
+      "Tent."
+     ],
+     "hint": "The first … and the second …",
+     "level": 3
+    },
+    {
+     "prompt": "Leo is on the other side of the bridge. Where does he go now?",
+     "options": [
+      "Through the forest.",
+      "Along the lake.",
+      "To the bus stop."
+     ],
+     "hint": "Look for the word Then.",
+     "level": 2
+    },
+    {
+     "prompt": "Where does the smoke come from?",
+     "options": [
+      "From Dad’s cooking.",
+      "From a fire in the forest.",
+      "From the blue tents."
+     ],
+     "hint": "Who makes something hot all day?",
+     "level": 3
+    },
+    {
+     "prompt": "Why does Leo need a towel?",
+     "options": [
+      "Because they swim every day.",
+      "Because it often rains at the camp.",
+      "Because Sam’s towel is old."
+     ],
+     "hint": "What do they do every morning? How are they after that: wet or dry?",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p6": {
+   "bank": "reading",
+   "title": "School News: The Snail Trainer",
+   "text": "Who are you?\nI’m Omar, and I train snails.\n\nHow many snails do you have?\nNine. The champion is Flash.\n\nHow fast is he?\nVery fast for a snail! He goes across this table in four minutes.\n\nWhat is his secret?\nCucumber! I put a piece on the other side of the table, and he goes towards it.\n\nHow often do they race?\nOnce a month. The next race is on Sunday, in my garden. Come and watch, but don’t hurry. It’s a slow sport!",
+   "questions": [
+    {
+     "prompt": "How many snails does Omar have?",
+     "options": [
+      "Nine.",
+      "Four.",
+      "One."
+     ],
+     "hint": "There are two numbers in the text. One is about minutes.",
+     "level": 1
+    },
+    {
+     "prompt": "Who is Flash?",
+     "options": [
+      "A snail.",
+      "A trainer.",
+      "A reporter."
+     ],
+     "hint": "Flash is the champion of the races.",
+     "level": 2
+    },
+    {
+     "prompt": "Why does Flash go across the table?",
+     "options": [
+      "He wants the cucumber.",
+      "He is afraid of Omar.",
+      "He wants to go into the garden."
+     ],
+     "hint": "What is on the other side?",
+     "level": 2
+    },
+    {
+     "prompt": "How many races are there in a year?",
+     "options": [
+      "Twelve.",
+      "Nine.",
+      "Four."
+     ],
+     "hint": "Once a month. How many months are there in a year?",
+     "level": 3
+    },
+    {
+     "prompt": "Omar says, “Don’t hurry.” Why?",
+     "options": [
+      "Because a snail race takes a long time.",
+      "Because the race is next month.",
+      "Because his garden is very near."
+     ],
+     "hint": "Read his last sentence. It is a little joke.",
+     "level": 3
+    },
+    {
+     "prompt": "Which question is NOT in the interview?",
+     "options": [
+      "Where do the snails sleep?",
+      "How often do the snails race?",
+      "How many snails are there?"
+     ],
+     "hint": "Read only the questions in the text. Look for the same ideas.",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p7": {
+   "bank": "reading",
+   "title": "The Long Red Walk",
+   "text": "Christmas Island is a small island in the Indian Ocean. Millions of red crabs live in its forest. Once a year, when the rain comes, they all start to walk. Where are they going? To the sea!\n\nThey go down the hills, through gardens and across roads. Cars are dangerous for them, so people close some of the roads. There is also a special bridge for the crabs. They climb up one side and down the other, and the cars drive under them.\n\nWhy do they make this long trip? Because they put their eggs into the sea.",
+   "questions": [
+    {
+     "prompt": "Where do the red crabs live?",
+     "options": [
+      "In the forest.",
+      "In the sea.",
+      "In people’s gardens."
+     ],
+     "hint": "They walk to one of these places, and they walk through another one.",
+     "level": 1
+    },
+    {
+     "prompt": "When do the crabs start their trip?",
+     "options": [
+      "When it starts to rain.",
+      "When the roads are closed.",
+      "When the sea is warm."
+     ],
+     "hint": "Find the sentence with “once a year”.",
+     "level": 2
+    },
+    {
+     "prompt": "Why do people close some roads?",
+     "options": [
+      "Because they want to help the crabs.",
+      "Because they are afraid of the crabs.",
+      "Because the rain is dangerous."
+     ],
+     "hint": "What is dangerous for the crabs?",
+     "level": 2
+    },
+    {
+     "prompt": "The crabs are on their bridge. Where are the cars?",
+     "options": [
+      "Below the crabs.",
+      "Behind the crabs.",
+      "Next to the crabs."
+     ],
+     "hint": "Read the end of the second part. Which other word means the same?",
+     "level": 3
+    },
+    {
+     "prompt": "Why do the crabs go to the sea?",
+     "options": [
+      "For their eggs.",
+      "For their food.",
+      "For a swim."
+     ],
+     "hint": "The last question in the text helps you.",
+     "level": 3
+    },
+    {
+     "prompt": "Which sentence is true?",
+     "options": [
+      "You can see this trip every year.",
+      "The crabs make this trip every month.",
+      "Only a few crabs make this trip."
+     ],
+     "hint": "How often? How many crabs?",
+     "level": 3
+    }
+   ]
+  },
+  "rd-p8": {
+   "bank": "reading",
+   "title": "The Sandwich Thief",
+   "text": "Every day at ten o’clock, a sandwich disappears from Class 5B. Who is taking the sandwiches? Today Sam and Ana are hiding behind the curtain, and they are very quiet.\n\nThe classroom is empty, but the window is open. Suddenly, there is a noise. Somebody is coming through the window! It has a long black tail. It jumps over Leo’s chair, walks between two desks and puts its head into Mia’s bag. Then it runs out of the classroom with a cheese sandwich.\n\nSam and Ana follow the cat along the corridor, down the stairs and across the playground. It stops under the old tree. Four hungry kittens are waiting there! “So that’s why!” says Ana. “She isn’t a thief. She’s a mom!”\n\nNow the children bring an extra sandwich every day, and it is not for a student.",
+   "long": true,
+   "questions": [
+    {
+     "prompt": "Where are Sam and Ana hiding?",
+     "options": [
+      "Behind the curtain.",
+      "Under a desk.",
+      "Behind the old tree."
+     ],
+     "hint": "Read the first part. They want to see, but they don’t want the thief to see them.",
+     "level": 1
+    },
+    {
+     "prompt": "How does the cat come into the classroom?",
+     "options": [
+      "Through the window.",
+      "Through the door.",
+      "Along the corridor."
+     ],
+     "hint": "What is open?",
+     "level": 1
+    },
+    {
+     "prompt": "Whose sandwich does the cat take?",
+     "options": [
+      "Mia’s.",
+      "Leo’s.",
+      "Sam’s."
+     ],
+     "hint": "The cat jumps over a chair, but where does it put its head?",
+     "level": 2
+    },
+    {
+     "prompt": "What does the cat do first in the classroom?",
+     "options": [
+      "It jumps over a chair.",
+      "It walks between two desks.",
+      "It looks into a bag."
+     ],
+     "hint": "Put the three actions in order.",
+     "level": 2
+    },
+    {
+     "prompt": "Where does the cat stop?",
+     "options": [
+      "Under a tree.",
+      "On the stairs.",
+      "In the corridor."
+     ],
+     "hint": "Follow the cat to the end of its way.",
+     "level": 2
+    },
+    {
+     "prompt": "Why does the cat take sandwiches?",
+     "options": [
+      "Because her kittens are hungry.",
+      "Because she loves cheese.",
+      "Because the children give them to her."
+     ],
+     "hint": "Who is waiting for her?",
+     "level": 3
+    },
+    {
+     "prompt": "“She isn’t a thief,” says Ana. What does Ana mean?",
+     "options": [
+      "The cat has a good reason.",
+      "The cat doesn’t take the sandwiches.",
+      "A student takes the sandwiches."
+     ],
+     "hint": "Read Ana’s next sentence. How does she feel about the cat?",
+     "level": 3
+    },
+    {
+     "prompt": "Who is the extra sandwich for?",
+     "options": [
+      "The cat’s family.",
+      "Sam and Ana.",
+      "A new student."
+     ],
+     "hint": "Read the last sentence again. Not a student … so who?",
+     "level": 3
+    }
+   ]
+  }
+ }
+}

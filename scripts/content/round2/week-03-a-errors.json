@@ -1,0 +1,52 @@
+{
+ "fixes": {
+  "w3-text-001": {
+   "was": "The Obstacle Race",
+   "cloze": {
+    "title": "The Obstacle Race",
+    "text": "The race starts at the big tree. First, Leo climbs [up] the ladder and slides [down] the other side. Then he crawls [under] the low net on his stomach.\n\nThere is a small river with no bridge, so he swims [across] it. He jumps [over] three hurdles and runs [around] the last cone. He is first!",
+    "extra": [
+     "into",
+     "between"
+    ]
+   }
+  },
+  "w3-text-003": {
+   "was": "Run, Pepper, Run!",
+   "cloze": {
+    "title": "Run, Pepper, Run!",
+    "text": "Pepper the cat is running away from a dog! It runs [past] the shop without a look, [through] the open door of the school and [up] the stairs to the second floor. A minute later, it comes [out of] the school again and jumps [into] a box of old clothes in the garden.\n\nThe dog waits at the school door. Pepper is sleeping in the box, [between] a red hat and a blue sock.",
+    "extra": [
+     "across"
+    ]
+   }
+  },
+  "w3-talk-004": {
+   "was": "The Lost Bag",
+   "hint": "Read the answer first. A size → How big. A clock time → What time. A place → Where. My brother’s → Whose."
+  },
+  "w3-fx-003": {
+   "was": "Where is doing yoga?",
+   "sentence": "Who is doing yoga? Ana is.",
+   "wrongWord": "Where",
+   "rightWord": "Who",
+   "pool": [
+    "Who",
+    "What",
+    "When"
+   ],
+   "hint": "Read the answer: is it a place or a person?"
+  },
+  "w3-mc-027": {
+   "was": "___ does Sam start? — When he has the baton.",
+   "prompt": "___ does Sam start? — After Mia’s run.",
+   "options": [
+    "When",
+    "Where",
+    "Who"
+   ],
+   "hint": "Read the answer. Is it a time, a place or a person?"
+  }
+ },
+ "cards": {}
+}

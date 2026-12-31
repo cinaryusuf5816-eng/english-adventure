@@ -1,0 +1,26 @@
+{
+ "fixes": {
+  "w1-mc-003": {
+   "was": "Mia ___ a book.",
+   "prompt": "Mia ___ a new book every week.",
+   "options": [
+    "reads",
+    "reading",
+    "reades"
+   ]
+  },
+  "w1-jb-002": {
+   "was": "Mia reads a book",
+   "sentence": "Mia reads a book every night.",
+   "addAnswer": [
+    "Every night Mia reads a book"
+   ]
+  },
+  "w1-cs-011": {
+   "was": "She reads a book.",
+   "from": "Mia reads books in bed.",
+   "sentence": "Does Mia read books in bed?"
+  }
+ },
+ "cards": {}
+}

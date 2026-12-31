@@ -1,0 +1,238 @@
+{
+ "fixes": {
+  "w4-should-same-002": {
+   "was": "It’s a bad idea to swim after a big lunch.",
+   "prompt": "It’s a bad idea to swim alone in the sea.",
+   "options": [
+    "You shouldn’t swim alone in the sea.",
+    "You should swim alone in the sea.",
+    "You can’t swim in the sea."
+   ],
+   "hint": "Is it good advice to do it or not to do it?"
+  },
+  "w4-dr-016": {
+   "was": "Leo has a very big toothache. You say:",
+   "prompt": "Leo has a very bad toothache. You say:"
+  },
+  "w4-cs-006": {
+   "was": "Leo puts on a bandage.",
+   "addAnswer": [
+    "Leo should put a bandage on."
+   ]
+  },
+  "w4-should-change-024": {
+   "was": "Sam should put on a bandage.",
+   "addAnswer": [
+    "Should Sam put a bandage on?"
+   ]
+  },
+  "w4-often-talk-004": {
+   "was": "The Late Bus",
+   "cloze": {
+    "title": "The Late Bus",
+    "talk": [
+     [
+      "Ana",
+      "Where is the bus? It’s ten past eight!"
+     ],
+     [
+      "Sam",
+      "It [is always|always / be] late on Mondays."
+     ],
+     [
+      "Ana",
+      "How often [do you take|you / take] it?"
+     ],
+     [
+      "Sam",
+      "Almost every day. My mom [sometimes drives|sometimes / drive] me, but only when it snows."
+     ],
+     [
+      "Ana",
+      "How often [does it snow|it / snow] here?"
+     ],
+     [
+      "Sam",
+      "Once or twice a year. So I [usually wait|usually / wait] here with a book!"
+     ]
+    ],
+    "extra": [
+     "are always",
+     "do it snow"
+    ]
+   }
+  },
+  "w4-cd-002": {
+   "was": "What should I do? / ___",
+   "lines": [
+    [
+     "Mia",
+     "My throat hurts. What should I do?"
+    ],
+    [
+     "Doctor",
+     "___"
+    ]
+   ]
+  },
+  "w4-mc-033": {
+   "was": "Sam's knee hurts. What is the best advice?",
+   "prompt": "There is a cut on Sam’s knee. What is the best advice?",
+   "options": [
+    "He should put on a bandage.",
+    "He should run a race.",
+    "He should brush his teeth."
+   ],
+   "hint": "What can help a cut?"
+  },
+  "w4-fx-004": {
+   "was": "You shouldn’t use a tissue.",
+   "sentence": "You are sneezing. You should use a tissue.",
+   "wrongWord": "shouldn’t",
+   "rightWord": "should",
+   "pool": [
+    "should",
+    "can’t",
+    "don’t"
+   ],
+   "hint": "Is a tissue a good idea or a bad idea here?"
+  },
+  "w4-fx-005": {
+   "was": "You should share a drink.",
+   "sentence": "You have a bad cold. You shouldn’t share your drink.",
+   "wrongWord": "should",
+   "rightWord": "shouldn’t",
+   "pool": [
+    "shouldn’t",
+    "can",
+    "do"
+   ],
+   "hint": "What can your friend catch from your drink?"
+  },
+  "w4-fx-015": {
+   "was": "Mia never brushes her teeth before bed.",
+   "sentence": "Mia goes to bed with clean teeth. She always brushes them at night.",
+   "wrongWord": "never",
+   "rightWord": "always",
+   "pool": [
+    "always",
+    "not",
+    "once"
+   ],
+   "hint": "Are her teeth clean or dirty at bedtime?"
+  },
+  "w4-often-reading-001": {
+   "was": "When does Mia always get up?",
+   "prompt": "What time does Mia get up?"
+  },
+  "w4-rd-013": {
+   "was": "How often does Leo brush his teeth?",
+   "options": [
+    "Twice a day.",
+    "Never.",
+    "Once a week."
+   ],
+   "hint": "Read the first sentence. How many times is it?"
+  },
+  "w4-ld-008": {
+   "was": "Sam always cuts his nails.",
+   "statement": "Sam cuts his nails this week."
+  },
+  "w4-health-story-010": {
+   "was": "What does the thermometer show?",
+   "options": [
+    "Mia doesn’t have a fever.",
+    "Mia is very hot.",
+    "Mia should see a doctor."
+   ]
+  },
+  "w4-health-riddles-003": {
+   "was": "It is hard to talk or eat, and warm tea helps.",
+   "hint": "Which part of you hurts when you drink or talk?"
+  },
+  "w4-health-riddles-008": {
+   "was": "They are too small to see, but they can make you sick.",
+   "hint": "Soap and water wash them away."
+  },
+  "w4-often-chart-002": {
+   "was": "Who Does the Jobs?",
+   "hint": "Read × a day, × a week or × a month in the card. Then look at the person."
+  },
+  "w4-often-chart-003": {
+   "was": "Questions about Zoe",
+   "hint": "Read × a day, × a week or × a month in the card. Then look at the person."
+  },
+  "w4-health-who-001": {
+   "was": "What’s the Matter?",
+   "hint": "Find the clue words: what hurts, or what does the person do?"
+  },
+  "w4-health-who-002": {
+   "was": "What Is It?",
+   "hint": "Find the clue words: where do you use it, and what for?"
+  },
+  "w4-health-who-003": {
+   "was": "What Are They Like?",
+   "hint": "What does the person do? Which word is the best name for that?"
+  },
+  "w4-should-halves-003": {
+   "was": "Before, after, when",
+   "cloze": {
+    "title": "Before, after, when",
+    "list": [
+     "Before you eat, [you should wash your hands].",
+     "Your tissue is dirty now, so [you should throw it away].",
+     "Before you cross the road, [you should look left and right].",
+     "When you cough, [you should cover your mouth].",
+     "When you are lost in a big city, [you should ask a police officer]."
+    ],
+    "extra": [
+     "you should covers your mouth"
+    ]
+   }
+  },
+  "w4-hy-024": {
+   "was": "Which sentence is right?",
+   "image": "",
+   "prompt": "Tom’s nails are very long. Which sentence is right?",
+   "options": [
+    "He never cuts his nails.",
+    "He cuts never his nails.",
+    "Never he cuts his nails."
+   ],
+   "hint": "Where does never go: before or after the verb?"
+  },
+  "w4-jb-035": {
+   "was": "He never cuts his nails",
+   "image": "",
+   "sentence": "Tom never cuts his long nails."
+  },
+  "w4-often-gap-004": {
+   "was": "Not one time! Leo ___ bites his nails.",
+   "prompt": "Not one time! Ana ___ bites her nails.",
+   "options": [
+    "never",
+    "usually",
+    "sometimes"
+   ]
+  },
+  "w4-often-verb-004": {
+   "was": "Leo never ___ his nails.",
+   "text": "Ana never ___ her nails.",
+   "pool": [
+    "bites",
+    "bite",
+    "biting"
+   ]
+  },
+  "w4-often-answer-004": {
+   "was": "How often does Leo bite his nails? (0 days a week)",
+   "prompt": "How often does Ana bite her nails? (0 days a week)",
+   "options": [
+    "Ana never bites her nails.",
+    "Ana usually bites her nails.",
+    "Ana always bites her nails."
+   ]
+  }
+ },
+ "cards": {}
+}

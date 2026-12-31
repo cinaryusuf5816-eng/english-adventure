@@ -1,5 +1,6 @@
 // Printable worksheet + answer key made from the question banks.
 import { h, button, icon, picture } from '../ui.js';
+import { underlined } from '../activities/renderers.js';
 import { screen, weekBar } from './common.js';
 import { makeRng, newSeed, shuffled, shuffledNotSame, hashString } from '../core/rng.js';
 
@@ -48,7 +49,7 @@ function itemEl(ctx, q, n, opts, rng) {
         opts.wordBox && q.pool ? h('p', { class: 'ws-box' }, 'Word box: ', q.pool.join(' / ')) : null);
       break;
     case 'change':
-      parts.push(h('p', {}, h('strong', {}, q.cue ? `${q.cue} ` : q.task === 'negative' ? 'Make it negative: ' : 'Make a question: '), q.from), h('p', { class: 'ws-line' }, LINE));
+      parts.push(h('p', {}, h('strong', {}, q.cue ? `${q.cue} ` : q.task === 'negative' ? 'Make it negative: ' : 'Make a question: '), underlined(q.from)), h('p', { class: 'ws-line' }, LINE));
       break;
     case 'fix':
       parts.push(h('p', {}, q.words.join(' ')), h('p', { class: 'ws-line' }, 'Circle the mistake. Write it right: ', LINE));
@@ -58,7 +59,19 @@ function itemEl(ctx, q, n, opts, rng) {
       parts.push(cardClue(c), h('p', {}, `“${q.statement}”`, h('span', { class: 'ws-tf' }, '  True  /  False')));
       break;
     }
+    case 'spot':
+      parts.push(h('p', {}, h('strong', {}, `${q.title}. `), q.prompt), letters(q.options.map((o) => o.text)));
+      break;
+    case 'lineup': {
+      const mixed = shuffledNotSame(q.lines, makeRng(hashString(q.id) ^ opts.seed));
+      parts.push(h('p', {}, h('strong', {}, q.title), ' Write the numbers in order.'), h('ul', { class: 'ws-lines' }, mixed.map((l) => h('li', {}, '____  ', l.who ? h('strong', {}, `${l.who}: `) : null, l.text))));
+      break;
+    }
     case 'cloze': {
+      if (q.write) {
+        parts.push(h('p', {}, h('strong', {}, q.title)), q.card ? cardClue(ctx.week.cards[q.card]) : null, ...q.cues.map((c, i) => h('p', {}, `(${i + 1}) ${c}: ${LINE}`)));
+        break;
+      }
       let gap = 0;
       const blank = (text) => text.split('___').map((part, i) => (i ? `(${++gap}) ____________${!opts.wordBox && q.cues ? ` (${q.cues[gap - 1]})` : ''}${part}` : part)).join('');
       parts.push(h('p', {}, h('strong', {}, q.title)), q.card ? cardClue(ctx.week.cards[q.card]) : null,
@@ -76,6 +89,8 @@ function answerOf(q) {
   if (q.type === 'decide') return q.answer ? 'True' : 'False';
   if (q.type === 'jumbled') return q.answers[0] + (q.end || '');
   if (q.type === 'fill') return q.answers[0];
+  if (q.type === 'lineup') return q.lines.map((l) => (l.who ? `${l.who}: ${l.text}` : l.text)).join(' / ');
+  if (q.type === 'spot') return `${q.answer}) ${q.explain}`;
   if (q.options && q.answer) {
     const o = q.options.find((x) => x.id === q.answer);
     return `${q.answer}) ${o ? o.text : ''}`;

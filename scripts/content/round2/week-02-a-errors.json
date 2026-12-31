@@ -1,0 +1,9 @@
+{
+ "fixes": {
+  "w2-vb-020": {
+   "was": "Mia ___ washing. She is singing.",
+   "prompt": "Mia ___ washing her hands. She is singing."
+  }
+ },
+ "cards": {}
+}

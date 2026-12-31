@@ -16,8 +16,10 @@ const bankOf = (q) => q.bank || q.type;
 const COUNTS = ['5', '10', '15', 'all'];
 const TEXT_COUNTS = ['1', '2', '3', 'all'];
 const isCloze = (bank) => typeOf(bank) === 'cloze';
-const countsOf = (bank) => (isCloze(bank) ? TEXT_COUNTS : COUNTS);
-const defaultCount = (bank) => (isCloze(bank) ? '2' : '10');
+const isReading = (bank) => typeOf(bank) === 'reading';
+const byText = (bank) => isCloze(bank) || isReading(bank); // chosen by text, not by question
+const countsOf = (bank) => (byText(bank) ? TEXT_COUNTS : COUNTS);
+const defaultCount = (bank) => (isReading(bank) ? '1' : isCloze(bank) ? '2' : '10');
 const canType = (bank) => ['fill', 'change', 'cloze'].includes(typeOf(bank)) && bank.typed !== false;
 // A bank of one topic ("can-fill") says its question type; the older banks are named after it.
 const typeOf = (bank) => bank.type || bank.id;
@@ -52,6 +54,7 @@ function countsFor(ctx, bankId) {
   const qs = ctx.week.questions.filter((q) => bankOf(q) === bankId);
   const c = { all: qs.length };
   for (const q of qs) c[q.target] = (c[q.target] || 0) + 1;
+  c.texts = new Set(qs.map((q) => q.passage).filter(Boolean)).size;
   c.gaps = qs.reduce((n, q) => n + (q.type === 'cloze' ? q.answers.length : 0), 0);
   return c;
 }
@@ -68,7 +71,7 @@ export function renderPractiseMenu(ctx) {
       h('span', { class: 'bank-letter', 'aria-hidden': 'true' }, b.letter),
       h('span', { class: 'bank-title' }, b.title),
       h('span', { class: 'bank-text' }, b.description),
-      h('span', { class: 'bank-count' }, isCloze(b) ? `${c.all} ${b.unit || 'text'}s · ${c.gaps} gaps` : `${c.all} questions`),
+      h('span', { class: 'bank-count' }, isCloze(b) ? `${c.all} ${b.unit || 'text'}s · ${c.gaps} gaps` : isReading(b) ? `${c.texts} texts · ${c.all} questions` : `${c.all} questions`),
       savedInfo);
   };
 
@@ -80,9 +83,9 @@ export function renderPractiseMenu(ctx) {
     ctx.rerender();
   } });
 
-  return screen('Practise', weekBar(ctx, 'practise'),
+  return screen('Practice', weekBar(ctx, 'practise'),
     h('header', { class: 'section-head' },
-      h('h1', {}, 'Practise'),
+      h('h1', {}, 'Practice'),
       h('p', { class: 'lead' }, 'Choose an activity. Then choose how many questions or texts you want.'),
       h('p', { class: 'muted small' }, `${total} questions in Week ${ctx.week.entry.number}. Progress is saved only in this browser${isAvailable() ? '' : ' (saving is off now)'}.`)),
     groupSections(ctx.week.groups, ctx.week.banks, (list) => h('div', { class: 'bank-grid' }, list.map(bankCard))),
@@ -108,8 +111,8 @@ export function renderPractiseSetup(ctx) {
       h('input', { type: 'radio', name, value: v, checked: v === current }),
       h('span', {}, labelOf(v))))));
 
-  if (!isCloze(bank)) form.append(fieldset('Topic', 'target', targets, targets.includes(q.target) ? q.target : 'all', (t) => `${TARGET_LABELS[t]} · ${t === 'all' ? counts.all : counts[t]}`));
-  form.append(fieldset(isCloze(bank) ? `How many ${bank.unit || 'text'}s?` : 'How many?', 'n', countsOf(bank), countsOf(bank).includes(q.n) ? q.n : defaultCount(bank), (n) => (n === 'all' ? 'All' : n)));
+  if (!byText(bank) && targets.length > 2) form.append(fieldset('Topic', 'target', targets, targets.includes(q.target) ? q.target : 'all', (t) => `${TARGET_LABELS[t]} · ${t === 'all' ? counts.all : counts[t]}`));
+  form.append(fieldset(byText(bank) ? `How many ${bank.unit || 'text'}s?` : 'How many?', 'n', countsOf(bank), countsOf(bank).includes(q.n) ? q.n : defaultCount(bank), (n) => (n === 'all' ? 'All' : n)));
   if (canType(bank)) {
     form.append(fieldset('Help', 'support', ['help', 'less'], q.support === 'less' ? 'less' : 'help', (s) => (s === 'help' ? (typeOf(bank) === 'change' ? 'With word cards' : 'With a word box') : 'Less help: write it')));
   }
@@ -154,7 +157,7 @@ export function renderPractiseSetup(ctx) {
 }
 
 function notFoundBank(ctx) {
-  return screen('Practise', weekBar(ctx, 'practise'),
+  return screen('Practice', weekBar(ctx, 'practise'),
     h('section', { class: 'panel message' }, h('h1', {}, 'We could not find this activity.'),
       link('All activities', buildHash(['week', ctx.week.week.id, 'practise']), { kind: 'primary', icon: 'back' })));
 }
@@ -331,7 +334,7 @@ function resultsView(ctx, bank, session) {
   const sum = summarize(session, ctx.week.byId);
   const mistakes = mistakesOf(session, ctx.week.byId);
   const row = (label, value, cls) => h('li', { class: cls }, h('span', { class: 'res-num' }, String(value)), h('span', {}, label));
-  const retry = button(`Practise mistakes again (${mistakes.length})`, { icon: 'restart', kind: 'primary', onClick: () => {
+  const retry = button(`Practice mistakes again (${mistakes.length})`, { icon: 'restart', kind: 'primary', onClick: () => {
     const next = retrySession(session, ctx.week.byId);
     saveSession(ctx, next);
     ctx.rerender();
@@ -353,7 +356,7 @@ function resultsView(ctx, bank, session) {
         row('right after trying again', sum.withHelp, 'res-help'),
         row('answer was shown', sum.shown, 'res-shown'),
         row('not answered', sum.notDone, 'res-skip')),
-      sum.toPractise.length ? h('p', {}, 'You can practise: ', h('strong', {}, sum.toPractise.map((t) => TARGET_LABELS[t] || t).join(', '))) : h('p', {}, 'Great work!'),
+      sum.toPractise.length ? h('p', {}, 'You can practice: ', h('strong', {}, sum.toPractise.map((t) => TARGET_LABELS[t] || t).join(', '))) : h('p', {}, 'Great work!'),
       h('div', { class: 'actions' }, retry, again,
         link('Back to activities', buildHash(['week', week.id, 'practise']), { icon: 'back' }))));
 }

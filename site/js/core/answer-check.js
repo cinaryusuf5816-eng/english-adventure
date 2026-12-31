@@ -23,6 +23,11 @@ export function canonical(text) {
     .replace(/,/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
+    // Open the short forms of be first: “we're not”, “she's not”, “Sam's not” → … are / is not.
+    .replace(/\bi'm\b/g, 'i am')
+    .replace(/\b(he|she|it|what|who|where|when|how|that|there)'s\b/g, '$1 is')
+    .replace(/\b(\w+)'s not\b/g, '$1 is not')
+    .replace(/\b(we|you|they)'re\b/g, '$1 are')
     .replace(/\bdo not\b/g, "don't")
     .replace(/\bdoes not\b/g, "doesn't")
     // Present Continuous: short and long forms are the same answer.
@@ -30,10 +35,7 @@ export function canonical(text) {
     .replace(/\bare not\b/g, "aren't")
     // Advice: should not = shouldn't.
     .replace(/\bshould not\b/g, "shouldn't")
-    .replace(/\b(can not|cannot)\b/g, "can't")
-    .replace(/\bi'm\b/g, 'i am')
-    .replace(/\b(he|she|it|what|who|where)'s\b/g, '$1 is')
-    .replace(/\b(we|you|they)'re\b/g, '$1 are');
+    .replace(/\b(can not|cannot)\b/g, "can't");
 }
 
 const MISSING_APOSTROPHE = [

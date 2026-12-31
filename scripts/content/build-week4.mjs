@@ -5,6 +5,7 @@ import { SUBJECTS, VERBS, IMAGES } from './week4-data.mjs';
 import { META, WORDS, EXTRA_WORD_SETS, SPEAKING, PICTURE_REVEAL, QUESTION_DOOR, YES_NO } from './week4-week.mjs';
 import { GROUPS, BANKS, QUESTIONS, ALL_CARDS as CARDS, ALL_PASSAGES as PASSAGES, EXAMPLE_GROUPS, EXAMPLES, LEARN } from './week4-topics.mjs';
 import { applyFixes } from './fixes.mjs';
+import { applyRound2, american } from './round2.mjs';
 
 const REPO = fileURLToPath(new URL('../..', import.meta.url)).replace(/[\/]$/, '');
 const dir = `${REPO}/site/data/weeks/week-04`;
@@ -28,10 +29,10 @@ const base = {
   exampleGroups: EXAMPLE_GROUPS,
   examples: EXAMPLES
 };
-const { week, passages, cards, questions } = applyFixes(4, { week: base, questions: QUESTIONS, cards: CARDS, passages: PASSAGES });
-const banks = BANKS.map((b) => ({ ...b, expected: questions.filter((q) => (q.bank || q.type) === b.id).length }));
-writeFileSync(`${dir}/week.json`, JSON.stringify(week, null, 2) + '\n');
-writeFileSync(`${dir}/questions.json`, JSON.stringify({ weekId: 'week-04', contentVersion: '1.0.0', groups: GROUPS, banks, cards, passages, questions }, null, 2) + '\n');
+const { week, passages: texts, ...fixed } = applyFixes(4, { week: base, questions: QUESTIONS, cards: CARDS, passages: PASSAGES });
+const { banks, questions, cards, passages } = applyRound2(4, { ...fixed, banks: BANKS }, texts);
+writeFileSync(`${dir}/week.json`, JSON.stringify(american(week), null, 2) + '\n');
+writeFileSync(`${dir}/questions.json`, JSON.stringify({ weekId: 'week-04', contentVersion: '1.0.0', groups: GROUPS, banks, cards, passages: american(passages), questions }, null, 2) + '\n');
 
 const cur = JSON.parse(readFileSync(`${REPO}/site/data/curriculum.json`, 'utf8'));
 const i = cur.weeks.findIndex((w) => w.id === 'week-04');

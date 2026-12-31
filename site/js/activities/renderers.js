@@ -22,6 +22,11 @@ function blankify(text) {
   return frag;
 }
 
+/** “Ana trains **with her dad**.” → the words we ask about are underlined. */
+export function underlined(text) {
+  return String(text).split('**').map((part, i) => (i % 2 ? h('u', { class: 'asked' }, part) : part));
+}
+
 function questionPicture(ctx, key, opts = {}) {
   const img = key ? ctx.week.image(key) : null;
   return img ? picture(img, { className: 'q-pic', eager: true, sizes: '(max-width: 760px) 80vw, 34vw', ...opts }) : null;
@@ -133,12 +138,12 @@ function decide(ctx, q, session, data) {
 }
 
 // ---------- token builder (jumbled + change with help) ----------
-function tokenBuilder(tokens, { endMark = '' } = {}) {
+function tokenBuilder(tokens, { endMark = '', emptyText = 'Tap the words.' } = {}) {
   let placed = [];
   const bank = h('div', { class: 'token-bank', role: 'group', 'aria-label': 'Word cards' });
   const line = h('div', { class: 'token-line', role: 'group', 'aria-label': 'Your sentence' });
   const end = h('span', { class: 'token-end', 'aria-hidden': 'true' }, endMark);
-  const emptyHint = h('span', { class: 'token-empty' }, 'Tap the words.');
+  const emptyHint = h('span', { class: 'token-empty' }, emptyText);
   const tokenBtns = new Map();
   let locked = false;
   let onChange = () => {};
@@ -276,7 +281,10 @@ function change(ctx, q, session) {
   const work = h('div', { class: 'change-work' });
   if (help) {
     const rng = makeRng(session.seed ^ hashString(q.id));
-    tb = tokenBuilder(shuffledNotSame(words.map((w, i) => ({ id: `w${i}`, text: w })), rng), { endMark: end });
+    // Extra cards do not belong in the sentence: the learner has to choose the grammar, not only the order.
+    const cards = [...words.map((w, i) => ({ id: `w${i}`, text: w })), ...(q.extra || []).map((w, i) => ({ id: `x${i}`, text: w }))];
+    tb = tokenBuilder(shuffledNotSame(cards, rng), { endMark: end });
+    if (q.extra?.length) work.append(h('p', { class: 'extra-note' }, 'Careful! You do not need all the cards.'));
     work.append(tb.el);
   } else {
     input = textInput('Your new sentence', { wide: true });
@@ -285,7 +293,7 @@ function change(ctx, q, session) {
   return {
     el: h('div', { class: 'q-change' },
       h('div', { class: 'q-head' }, questionPicture(ctx, q.image),
-        h('div', { class: 'q-prompt' }, h('p', { class: 'q-kicker' }, task), h('p', { class: 'q-sentence from-sentence' }, q.from), q.time ? clock(q.time) : null)),
+        h('div', { class: 'q-prompt' }, h('p', { class: 'q-kicker' }, task), h('p', { class: 'q-sentence from-sentence' }, underlined(q.from)), q.time ? clock(q.time) : null)),
       work, answerLine),
     getResponse() {
       if (help) return { value: tb.ids, text: tb.texts.join(' ') + end, empty: !tb.ids.length };
@@ -361,7 +369,8 @@ function fix(ctx, q, session) {
 
 // ---------- a whole text with many gaps and one word box ----------
 function cloze(ctx, q, session, data) {
-  const typed = session.settings.support === 'less';
+  // write: whole sentences from notes, always typed. A text without verb clues always has its word box.
+  const typed = !!q.write || (session.settings.support === 'less' && !!q.cues && q.typed !== false);
   const values = q.answers.map(() => null); // card index (word box) or text (typed)
   const marks = q.answers.map(() => null);
   let active = 0;
@@ -383,7 +392,7 @@ function cloze(ctx, q, session, data) {
     const num = h('span', { class: 'cloze-num', 'aria-hidden': 'true' }, String(i + 1));
     let field;
     if (typed) {
-      field = textInput(`Gap ${i + 1}`);
+      field = textInput(q.write ? `Sentence ${i + 1}: ${q.cues[i]}` : `Gap ${i + 1}`, { wide: !!q.write });
       field.addEventListener('input', () => { values[i] = field.value; setMark(i, null); });
     } else {
       field = h('button', { type: 'button', class: 'cloze-gap' });
@@ -395,6 +404,7 @@ function cloze(ctx, q, session, data) {
       });
     }
     gaps[i] = field;
+    if (q.write) return h('span', { class: 'cloze-slot is-write' }, num, h('span', { class: 'cloze-cue' }, q.cues[i]), field);
     return h('span', { class: 'cloze-slot' }, num, field, typed && q.cues ? h('span', { class: 'cloze-cue' }, `(${q.cues[i]})`) : null);
   }
   function setMark(i, right) {
@@ -439,13 +449,13 @@ function cloze(ctx, q, session, data) {
     cards.forEach((b, id) => { const used = values.includes(id); b.disabled = used || locked; b.classList.toggle('is-gone', used); });
   }
   const left = () => values.filter((_, i) => !textAt(i).trim()).length;
-  const rightAt = (i) => checkText(textAt(i), [q.answers[i]]).correct;
+  const rightAt = (i) => checkText(textAt(i), [q.answers[i], ...(q.also?.[i] || [])]).correct;
   const side = q.card ? infoCard(ctx, data.cards[q.card]) : questionPicture(ctx, q.image);
   const el = h('div', { class: `q-cloze${side ? ' has-side' : ''}` },
     side ? h('div', { class: 'cloze-side' }, side) : null,
     h('div', { class: 'cloze-main' },
       h('h2', { class: 'cloze-title' }, q.title),
-      h('p', { class: 'q-kicker' }, typed ? 'Write the missing words.' : 'Tap a gap. Then tap a card.'),
+      h('p', { class: 'q-kicker' }, q.write ? 'Make a whole sentence from every note.' : typed ? 'Write the missing words.' : 'Tap a gap. Then tap a card.'),
       body, box));
   draw();
   return {
@@ -454,7 +464,7 @@ function cloze(ctx, q, session, data) {
     evaluate() {
       const good = q.answers.filter((_, i) => rightAt(i)).length;
       const all = good === q.answers.length;
-      return { correct: all, notes: all ? [] : [`${good} of ${q.answers.length} gaps are right. Look at the red gaps again.`] };
+      return { correct: all, notes: all ? [] : [q.write ? `${good} of ${q.answers.length} sentences are right. Look at the red ones again.` : `${good} of ${q.answers.length} gaps are right. Look at the red gaps again.`] };
     },
     markResult() { q.answers.forEach((_, i) => setMark(i, rightAt(i))); },
     restore(value) {
@@ -468,13 +478,52 @@ function cloze(ctx, q, session, data) {
     clear() { values.fill(null); marks.forEach((_, i) => setMark(i, null)); active = 0; draw(); },
     showAnswer() { q.answers.forEach((a, i) => { values[i] = typed ? a : i; }); draw(); },
     onCorrect() { q.answers.forEach((_, i) => setMark(i, true)); },
-    emptyMessage: (r) => (r.empty ? 'Fill in the gaps first.' : `Fill in all the gaps first. ${r.missing} to go.`),
+    emptyMessage: (r) => (q.write ? (r.empty ? 'Write your sentences first.' : `Write all the sentences first. ${r.missing} to go.`) : r.empty ? 'Fill in the gaps first.' : `Fill in all the gaps first. ${r.missing} to go.`),
     answerText: q.explain,
     inputs: typed ? gaps : []
   };
 }
 
-const RENDERERS = { mcq, jumbled, fill, change, fix, decide, dialogue, reading, cloze };
+// ---------- find the line with the mistake (a poster, a note, a list of rules) ----------
+function spot(ctx, q, session) {
+  const header = h('div', { class: 'q-head' }, questionPicture(ctx, q.image),
+    h('div', { class: 'q-prompt' }, h('p', { class: 'q-kicker' }, q.prompt), h('h2', { class: 'spot-title' }, q.title)));
+  const r = choiceRenderer(ctx, q, session, { header, options: q.options });
+  // The lines of a note stay in their order.
+  const group = r.el.querySelector('.options');
+  group.classList.add('spot-lines');
+  group.append(...q.options.map((o) => group.querySelector(`[data-option="${o.id}"]`)));
+  return r;
+}
+
+// ---------- put the lines of a talk in order ----------
+function lineup(ctx, q, session) {
+  const cards = q.lines.map((l, i) => ({ id: `l${i}`, text: l.who ? `${l.who}: ${l.text}` : l.text }));
+  const tb = tokenBuilder(shuffledNotSame(cards, makeRng(session.seed ^ hashString(q.id))), { emptyText: 'Tap the first line.' });
+  tb.el.classList.add('is-lines');
+  const answer = h('ol', { class: 'dialogue model-lines', hidden: true }, q.lines.map((l) => h('li', {}, l.who ? h('span', { class: 'who' }, l.who) : null, h('p', { class: 'line' }, l.text))));
+  const missing = () => cards.length - tb.ids.length;
+  return {
+    el: h('div', { class: 'q-lineup' },
+      h('div', { class: 'q-head' }, questionPicture(ctx, q.image), h('div', { class: 'q-prompt' }, h('h2', { class: 'spot-title' }, q.title), h('p', { class: 'q-kicker' }, 'What comes first? Tap the lines in order.'))),
+      tb.el, answer),
+    getResponse: () => ({ value: tb.ids, text: tb.texts.join(' / '), empty: !tb.ids.length, missing: missing() }),
+    evaluate() {
+      const texts = tb.texts;
+      const good = cards.findIndex((c, i) => c.text !== texts[i]);
+      return { correct: good < 0, notes: good < 0 ? [] : [good ? `The first ${good > 1 ? `${good} lines are` : 'line is'} right. Look at the next one again.` : 'Look at the first line again.'] };
+    },
+    emptyMessage: (r) => (r.empty ? 'Tap the lines in order first.' : `Use all the lines. ${r.missing} to go.`),
+    restore(value) { if (Array.isArray(value)) tb.set(value); },
+    lock: () => tb.lock(),
+    clear: () => tb.clear(),
+    showAnswer() { tb.el.hidden = true; answer.hidden = false; },
+    answerText: q.explain,
+    builder: tb
+  };
+}
+
+const RENDERERS = { spot, lineup, mcq, jumbled, fill, change, fix, decide, dialogue, reading, cloze };
 
 export function renderQuestion(ctx, q, session, data) {
   const fn = RENDERERS[q.type];
